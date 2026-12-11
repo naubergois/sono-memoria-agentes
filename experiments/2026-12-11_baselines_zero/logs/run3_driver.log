@@ -1,0 +1,8 @@
+done memeye/full_context rc=0
+done memeye/dense_rag rc=0
+done memeye/caption_only rc=0
+done memgallery/full_context rc=0
+done memgallery/dense_rag rc=0
+done memgallery/caption_only rc=1
+done emembench/caption_only rc=0
+RUN3_DONE

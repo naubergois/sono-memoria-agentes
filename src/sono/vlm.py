@@ -95,8 +95,14 @@ class MLXVLM:
         import mlx.core as mx
         prompt, images = self._prepare(messages)
         t0 = time.perf_counter()
+        kw = {}
+        pss = os.environ.get("SONO_PREFILL_STEP_SIZE")  # chunked prefill: lowers peak GPU memory on long prompts
+        if pss:
+            kw["prefill_step_size"] = int(pss)
+        if os.environ.get("SONO_CLEAR_CACHE") == "1":
+            mx.clear_cache()
         res = generate(self.model, self.processor, prompt, image=images or None,
-                       max_tokens=max_tokens or self.max_tokens, temperature=self.temperature, verbose=False)
+                       max_tokens=max_tokens or self.max_tokens, temperature=self.temperature, verbose=False, **kw)
         dt = time.perf_counter() - t0
         text = res.text if hasattr(res, "text") else str(res)
         out = GenOut(text=text.strip(), latency_s=dt, n_images=len(images),

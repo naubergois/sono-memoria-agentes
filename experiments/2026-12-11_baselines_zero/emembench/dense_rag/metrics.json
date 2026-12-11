@@ -1,0 +1,166 @@
+{
+  "benchmark": "emembench_crafter",
+  "baseline": "dense_rag",
+  "n_questions": 161,
+  "primary_metric": "EMemBench acc (ANLS/numeric/list, official eval_score.py)",
+  "primary": 0.27674258109040717,
+  "f1_na_aware": 0.19872736172295644,
+  "by_difficulty": {
+    "DIF_-1": {
+      "n": 80,
+      "n_total": 80,
+      "acc": 0.28194444444444444,
+      "f1": 0.1901901901901902,
+      "by_type": {
+        "Single‑Hop": {
+          "count": 15,
+          "acc": 0.3333333333333333,
+          "f1": 0.3703703703703704
+        },
+        "adversarial": {
+          "count": 18,
+          "acc": 0.6666666666666666,
+          "f1": 0.0
+        },
+        "Multi‑Hop": {
+          "count": 5,
+          "acc": 0.3111111111111111,
+          "f1": 0.3111111111111111
+        },
+        "Inducing": {
+          "count": 14,
+          "acc": 0.0,
+          "f1": 0.0
+        },
+        "Spatial": {
+          "count": 11,
+          "acc": 0.18181818181818182,
+          "f1": 0.2105263157894737
+        },
+        "Time": {
+          "count": 9,
+          "acc": 0.1111111111111111,
+          "f1": 0.13333333333333333
+        },
+        "Logical": {
+          "count": 8,
+          "acc": 0.125,
+          "f1": 0.15384615384615385
+        }
+      },
+      "footprint": {
+        "items": 197,
+        "images": 197,
+        "bytes": 1392412,
+        "tokens": 6209
+      },
+      "store_s": 11.758614749996923,
+      "n_calls": 80
+    },
+    "DIF_50": {
+      "n": 81,
+      "n_total": 81,
+      "acc": 0.2716049382716049,
+      "f1": 0.20689655172413796,
+      "by_type": {
+        "Single‑Hop": {
+          "count": 14,
+          "acc": 0.07142857142857142,
+          "f1": 0.07692307692307691
+        },
+        "adversarial": {
+          "count": 20,
+          "acc": 0.5,
+          "f1": 0.0
+        },
+        "Multi‑Hop": {
+          "count": 3,
+          "acc": 0.0,
+          "f1": 0.0
+        },
+        "Inducing": {
+          "count": 16,
+          "acc": 0.3125,
+          "f1": 0.4166666666666667
+        },
+        "Spatial": {
+          "count": 12,
+          "acc": 0.08333333333333333,
+          "f1": 0.09523809523809525
+        },
+        "Time": {
+          "count": 7,
+          "acc": 0.42857142857142855,
+          "f1": 0.4615384615384615
+        },
+        "Logical": {
+          "count": 9,
+          "acc": 0.2222222222222222,
+          "f1": 0.25
+        }
+      },
+      "footprint": {
+        "items": 197,
+        "images": 197,
+        "bytes": 1392412,
+        "tokens": 6209
+      },
+      "store_s": 12.457073334022425,
+      "n_calls": 81
+    }
+  },
+  "n_vlm_calls": 161,
+  "latency_per_call_s": 4.443919022532501,
+  "latency_per_question_s": 4.443919022532501,
+  "mean_prompt_tokens_per_call": 3552.527950310559,
+  "memory_footprint_total": {
+    "items": 197,
+    "images": 197,
+    "bytes": 1392412,
+    "tokens": 6209
+  },
+  "wall_clock_s": 843.5525254579843,
+  "peak_rss_gb": 1.591033935546875,
+  "peak_mlx_gb": 4.1013813354074955,
+  "cost_usd": 0.0,
+  "trajectory": "data/raw/emembench/log/seed1/randompolicy_200steps_10rounds_20261211-085428",
+  "config": {
+    "cmd": "answer",
+    "seed": 1,
+    "difficulties": [
+      -1,
+      50
+    ],
+    "baseline": "dense_rag",
+    "model": "/Users/naubergois/Projetos/sono-memoria-agentes/models/Qwen3-VL-4B-Instruct-4bit",
+    "image_max_side": 1536,
+    "frame_side": 192,
+    "mosaic_cols": 10,
+    "mosaic_cell": 160,
+    "mosaic_per_image": 200,
+    "mosaic_per_batch": 10,
+    "batch_size": 1,
+    "top_k": 10,
+    "max_tokens": 96,
+    "n_per_dif": 0,
+    "sample_seed": 0,
+    "out": "experiments/2026-12-11_baselines_zero/emembench",
+    "fake_vlm": false
+  },
+  "env": {
+    "python": "3.11.18",
+    "platform": "macOS-27.0-arm64-arm-64bit",
+    "machine": "arm64",
+    "torch": "2.15.0",
+    "mlx": "0.32.5",
+    "mlx_vlm": "0.8.4",
+    "transformers": "5.27.0",
+    "sentence_transformers": "6.3.0",
+    "numpy": "2.4.6",
+    "crafter": null,
+    "mps_available": true,
+    "cpu": "Apple M6",
+    "ram_gb": 16.0,
+    "git_commit": "6073e847e1b9db311e120044a77b9b11a56ff0f3"
+  }
+}

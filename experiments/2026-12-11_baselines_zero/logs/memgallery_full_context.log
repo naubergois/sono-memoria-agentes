@@ -1,0 +1,46 @@
+[full_context] Academic_Animal_Pet_Research_Life q3 em=0.00 lat=27.9s ctx~20521
+[full_context] Academic_Animal_Pet_Research_Life q4 em=1.00 lat=23.6s ctx~20521
+[full_context] Academic_Animal_Pet_Research_Life q16 em=0.00 lat=25.3s ctx~20521
+[full_context] Academic_Animal_Pet_Research_Life q24 em=1.00 lat=23.0s ctx~20521
+[full_context] Academic_Animal_Pet_Research_Life q30 em=1.00 lat=23.4s ctx~20521
+[full_context] Academic_Animal_Pet_Research_Life q38 em=1.00 lat=23.3s ctx~20521
+[full_context] Academic_Animal_Pet_Research_Life q53 em=0.00 lat=25.7s ctx~20521
+[full_context] Academic_Animal_Pet_Research_Life q58 em=0.00 lat=23.8s ctx~20521
+[full_context] Academic_Animal_Pet_Research_Life q66 em=0.00 lat=23.4s ctx~20521
+[full_context] Academic_Animal_Pet_Research_Life q75 em=0.00 lat=25.3s ctx~20521
+[full_context] Fashion_Personal_Care_Lifestyle_Shopping q0 em=1.00 lat=21.5s ctx~19967
+[full_context] Fashion_Personal_Care_Lifestyle_Shopping q5 em=0.00 lat=21.7s ctx~19967
+[full_context] Fashion_Personal_Care_Lifestyle_Shopping q10 em=0.00 lat=22.8s ctx~19967
+[full_context] Fashion_Personal_Care_Lifestyle_Shopping q24 em=0.00 lat=23.9s ctx~19967
+[full_context] Fashion_Personal_Care_Lifestyle_Shopping q25 em=1.00 lat=22.5s ctx~19967
+[full_context] Fashion_Personal_Care_Lifestyle_Shopping q32 em=0.00 lat=22.4s ctx~19967
+[full_context] Fashion_Personal_Care_Lifestyle_Shopping q35 em=0.00 lat=26.2s ctx~19967
+[full_context] Fashion_Personal_Care_Lifestyle_Shopping q37 em=0.00 lat=23.6s ctx~19967
+[full_context] Fashion_Personal_Care_Lifestyle_Shopping q43 em=1.00 lat=22.5s ctx~19967
+[full_context] Fashion_Personal_Care_Lifestyle_Shopping q59 em=1.00 lat=22.4s ctx~19967
+[full_context] Home_Repair_Maintenance_Cleaning q16 em=0.00 lat=42.0s ctx~28791
+[full_context] Home_Repair_Maintenance_Cleaning q18 em=0.00 lat=72.9s ctx~28791
+[full_context] Home_Repair_Maintenance_Cleaning q24 em=0.00 lat=444.1s ctx~28791
+[full_context] Home_Repair_Maintenance_Cleaning q28 em=0.00 lat=65.8s ctx~28791
+[full_context] Home_Repair_Maintenance_Cleaning q34 em=0.00 lat=41.0s ctx~28791
+[full_context] Home_Repair_Maintenance_Cleaning q42 em=1.00 lat=41.4s ctx~28791
+[full_context] Home_Repair_Maintenance_Cleaning q59 em=0.00 lat=40.0s ctx~28791
+[full_context] Home_Repair_Maintenance_Cleaning q60 em=1.00 lat=38.5s ctx~28791
+[full_context] Home_Repair_Maintenance_Cleaning q64 em=0.00 lat=43.0s ctx~28791
+[full_context] Home_Repair_Maintenance_Cleaning q65 em=0.00 lat=42.4s ctx~28791
+[full_context] Landscape_Travel_Architecture_Nature q9 em=0.00 lat=29.6s ctx~22771
+[full_context] Landscape_Travel_Architecture_Nature q12 em=0.00 lat=32.2s ctx~22771
+[full_context] Landscape_Travel_Architecture_Nature q39 em=1.00 lat=30.1s ctx~22771
+[full_context] Landscape_Travel_Architecture_Nature q40 em=1.00 lat=27.7s ctx~22771
+[full_context] Landscape_Travel_Architecture_Nature q42 em=0.00 lat=27.4s ctx~22771
+[full_context] Landscape_Travel_Architecture_Nature q48 em=0.00 lat=31.0s ctx~22771
+[full_context] Landscape_Travel_Architecture_Nature q52 em=0.00 lat=27.7s ctx~22771
+[full_context] Landscape_Travel_Architecture_Nature q71 em=0.00 lat=27.7s ctx~22771
+[full_context] Landscape_Travel_Architecture_Nature q72 em=0.00 lat=29.3s ctx~22771
+[full_context] Landscape_Travel_Architecture_Nature q77 em=0.00 lat=26.1s ctx~22771
+python(34528) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(34529) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(34532) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(34533) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(34534) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+{"benchmark": "memgallery", "baseline": "full_context", "n_questions": 40, "primary": 0.5055017320065786, "latency_per_question_s": 40.852459718850014, "wall_clock_s": 1658.6502353750002, "peak_rss_gb": 2.2567596435546875, "peak_mlx_gb": 7.761914309114218}

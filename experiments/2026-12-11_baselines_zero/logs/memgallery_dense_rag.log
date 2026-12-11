@@ -1,0 +1,57 @@
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 13203.34it/s]
+/Users/naubergois/Projetos/sono-memoria-agentes/src/sono/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  self.dim = self.m.get_sentence_embedding_dimension()
+Loading weights:   0%|          | 0/408 [00:00<?, ?it/s]Loading weights: 100%|██████████| 408/408 [00:00<00:00, 12306.91it/s]
+[dense_rag] Academic_Animal_Pet_Research_Life q3 em=0.00 lat=3.1s ctx~2200
+[dense_rag] Academic_Animal_Pet_Research_Life q4 em=1.00 lat=2.0s ctx~2189
+[dense_rag] Academic_Animal_Pet_Research_Life q16 em=0.00 lat=2.7s ctx~2113
+[dense_rag] Academic_Animal_Pet_Research_Life q24 em=1.00 lat=1.8s ctx~2177
+[dense_rag] Academic_Animal_Pet_Research_Life q30 em=1.00 lat=1.9s ctx~2189
+[dense_rag] Academic_Animal_Pet_Research_Life q38 em=1.00 lat=1.1s ctx~1212
+[dense_rag] Academic_Animal_Pet_Research_Life q53 em=0.00 lat=2.6s ctx~1752
+[dense_rag] Academic_Animal_Pet_Research_Life q58 em=0.00 lat=1.6s ctx~1361
+[dense_rag] Academic_Animal_Pet_Research_Life q66 em=1.00 lat=1.1s ctx~1271
+[dense_rag] Academic_Animal_Pet_Research_Life q75 em=0.00 lat=1.7s ctx~1469
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 12850.65it/s]
+/Users/naubergois/Projetos/sono-memoria-agentes/src/sono/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  self.dim = self.m.get_sentence_embedding_dimension()
+Loading weights:   0%|          | 0/408 [00:00<?, ?it/s]Loading weights: 100%|██████████| 408/408 [00:00<00:00, 12873.03it/s]
+[dense_rag] Fashion_Personal_Care_Lifestyle_Shopping q0 em=0.00 lat=2.9s ctx~2073
+[dense_rag] Fashion_Personal_Care_Lifestyle_Shopping q5 em=0.00 lat=1.0s ctx~1055
+[dense_rag] Fashion_Personal_Care_Lifestyle_Shopping q10 em=0.00 lat=1.4s ctx~876
+[dense_rag] Fashion_Personal_Care_Lifestyle_Shopping q24 em=0.00 lat=1.7s ctx~1380
+[dense_rag] Fashion_Personal_Care_Lifestyle_Shopping q25 em=1.00 lat=1.3s ctx~1095
+[dense_rag] Fashion_Personal_Care_Lifestyle_Shopping q32 em=0.00 lat=2.3s ctx~1560
+[dense_rag] Fashion_Personal_Care_Lifestyle_Shopping q35 em=0.00 lat=1.8s ctx~1202
+[dense_rag] Fashion_Personal_Care_Lifestyle_Shopping q37 em=0.00 lat=1.7s ctx~1283
+[dense_rag] Fashion_Personal_Care_Lifestyle_Shopping q43 em=1.00 lat=1.4s ctx~1205
+[dense_rag] Fashion_Personal_Care_Lifestyle_Shopping q59 em=1.00 lat=1.4s ctx~1338
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 6821.08it/s]
+/Users/naubergois/Projetos/sono-memoria-agentes/src/sono/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  self.dim = self.m.get_sentence_embedding_dimension()
+Loading weights:   0%|          | 0/408 [00:00<?, ?it/s]Loading weights:  22%|██▏       | 88/408 [00:00<00:00, 859.69it/s]Loading weights: 100%|██████████| 408/408 [00:00<00:00, 2140.53it/s]
+[dense_rag] Home_Repair_Maintenance_Cleaning q16 em=0.00 lat=2.4s ctx~1368
+[dense_rag] Home_Repair_Maintenance_Cleaning q18 em=0.00 lat=2.2s ctx~921
+[dense_rag] Home_Repair_Maintenance_Cleaning q24 em=0.00 lat=2.0s ctx~1297
+[dense_rag] Home_Repair_Maintenance_Cleaning q28 em=0.00 lat=1.4s ctx~1142
+[dense_rag] Home_Repair_Maintenance_Cleaning q34 em=0.00 lat=1.8s ctx~1190
+[dense_rag] Home_Repair_Maintenance_Cleaning q42 em=1.00 lat=1.0s ctx~1199
+[dense_rag] Home_Repair_Maintenance_Cleaning q59 em=0.00 lat=2.3s ctx~1486
+[dense_rag] Home_Repair_Maintenance_Cleaning q60 em=1.00 lat=1.6s ctx~1525
+[dense_rag] Home_Repair_Maintenance_Cleaning q64 em=0.00 lat=2.1s ctx~1338
+[dense_rag] Home_Repair_Maintenance_Cleaning q65 em=0.00 lat=1.2s ctx~1184
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 11893.66it/s]
+/Users/naubergois/Projetos/sono-memoria-agentes/src/sono/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  self.dim = self.m.get_sentence_embedding_dimension()
+Loading weights:   0%|          | 0/408 [00:00<?, ?it/s]Loading weights: 100%|██████████| 408/408 [00:00<00:00, 13455.23it/s]
+[dense_rag] Landscape_Travel_Architecture_Nature q9 em=1.00 lat=2.7s ctx~1572
+[dense_rag] Landscape_Travel_Architecture_Nature q12 em=0.00 lat=2.3s ctx~1944
+[dense_rag] Landscape_Travel_Architecture_Nature q39 em=1.00 lat=1.1s ctx~1180
+[dense_rag] Landscape_Travel_Architecture_Nature q40 em=1.00 lat=1.1s ctx~1176
+[dense_rag] Landscape_Travel_Architecture_Nature q42 em=1.00 lat=1.2s ctx~1267
+[dense_rag] Landscape_Travel_Architecture_Nature q48 em=0.00 lat=2.7s ctx~2004
+[dense_rag] Landscape_Travel_Architecture_Nature q52 em=0.00 lat=1.6s ctx~1556
+[dense_rag] Landscape_Travel_Architecture_Nature q71 em=1.00 lat=1.5s ctx~1530
+[dense_rag] Landscape_Travel_Architecture_Nature q72 em=0.00 lat=2.0s ctx~1573
+[dense_rag] Landscape_Travel_Architecture_Nature q77 em=0.00 lat=2.1s ctx~2015
+{"benchmark": "memgallery", "baseline": "dense_rag", "n_questions": 40, "primary": 0.5993380093969221, "latency_per_question_s": 1.8128484749997824, "wall_clock_s": 110.74754312499863, "peak_rss_gb": 3.6204986572265625, "peak_mlx_gb": 3.8507223203778267}
