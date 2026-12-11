@@ -5,3 +5,9 @@ done memeye/summ_rag rc=0 2026-12-11 19:30:04
 start memgallery/summ_rag 2026-12-11 19:30:04
 done memgallery/summ_rag rc=0 2026-12-11 19:50:24
 start emembench/summ_full 2026-12-11 19:50:24
+done emembench/summ_full rc=0 2026-12-11 20:08:03
+start memeye/summ_full 2026-12-11 20:08:03
+done memeye/summ_full rc=0 2026-12-11 20:19:59
+start memgallery/summ_full 2026-12-11 20:19:59
+done memgallery/summ_full rc=0 2026-12-11 20:26:49
+H3_DONE 2026-12-11 20:26:49
