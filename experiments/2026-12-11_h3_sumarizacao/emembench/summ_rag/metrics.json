@@ -1,0 +1,233 @@
+{
+  "benchmark": "emembench_crafter",
+  "baseline": "summ_rag",
+  "n_questions": 161,
+  "primary_metric": "EMemBench acc (ANLS/numeric/list, official eval_score.py)",
+  "primary": 0.2215320910973085,
+  "f1_na_aware": 0.15588723051409617,
+  "by_difficulty": {
+    "DIF_-1": {
+      "n": 80,
+      "n_total": 80,
+      "acc": 0.18888888888888888,
+      "f1": 0.1234567901234568,
+      "by_type": {
+        "Single‑Hop": {
+          "count": 15,
+          "acc": 0.23703703703703702,
+          "f1": 0.2962962962962963
+        },
+        "adversarial": {
+          "count": 18,
+          "acc": 0.5,
+          "f1": 0.0
+        },
+        "Multi‑Hop": {
+          "count": 5,
+          "acc": 0.11111111111111112,
+          "f1": 0.12345679012345681
+        },
+        "Inducing": {
+          "count": 14,
+          "acc": 0.07142857142857142,
+          "f1": 0.1
+        },
+        "Spatial": {
+          "count": 11,
+          "acc": 0.0,
+          "f1": 0.0
+        },
+        "Time": {
+          "count": 9,
+          "acc": 0.1111111111111111,
+          "f1": 0.16666666666666666
+        },
+        "Logical": {
+          "count": 8,
+          "acc": 0.0,
+          "f1": 0.0
+        }
+      },
+      "footprint": {
+        "items": 16,
+        "images": 0,
+        "bytes": 37103,
+        "tokens": 4415,
+        "offline": {
+          "n_caption_calls": 197,
+          "caption_gen_tokens_cap": 12608,
+          "caption_s": 258.33570846595103,
+          "n_caption_cached": 197,
+          "n_consolidation_calls": 16,
+          "consolidation_prompt_tokens": 24885,
+          "consolidation_gen_tokens": 4192,
+          "consolidation_gen_tokens_cap": 4192,
+          "consolidation_s": 99.04042570900856,
+          "n_summary_cached": 0,
+          "full_tokens": 6998,
+          "store_token_ceiling": 4422,
+          "budget": {
+            "store_ratio": 0.6,
+            "chunk_input_tokens": 1500,
+            "min_new_tokens": 32
+          },
+          "stored_tokens": 4415
+        },
+        "full_context_tokens": 7244
+      },
+      "store_s": 100.8449592500001,
+      "n_calls": 80
+    },
+    "DIF_50": {
+      "n": 81,
+      "n_total": 81,
+      "acc": 0.25377229080932784,
+      "f1": 0.18736383442265797,
+      "by_type": {
+        "Single‑Hop": {
+          "count": 14,
+          "acc": 0.14285714285714285,
+          "f1": 0.19047619047619047
+        },
+        "adversarial": {
+          "count": 20,
+          "acc": 0.55,
+          "f1": 0.0
+        },
+        "Multi‑Hop": {
+          "count": 3,
+          "acc": 0.1851851851851852,
+          "f1": 0.1851851851851852
+        },
+        "Inducing": {
+          "count": 16,
+          "acc": 0.125,
+          "f1": 0.16666666666666666
+        },
+        "Spatial": {
+          "count": 12,
+          "acc": 0.0,
+          "f1": 0.0
+        },
+        "Time": {
+          "count": 7,
+          "acc": 0.42857142857142855,
+          "f1": 0.6
+        },
+        "Logical": {
+          "count": 9,
+          "acc": 0.2222222222222222,
+          "f1": 0.3333333333333333
+        }
+      },
+      "footprint": {
+        "items": 16,
+        "images": 0,
+        "bytes": 37103,
+        "tokens": 4415,
+        "offline": {
+          "n_caption_calls": 197,
+          "caption_gen_tokens_cap": 12608,
+          "caption_s": 258.33570846595103,
+          "n_caption_cached": 197,
+          "n_consolidation_calls": 16,
+          "consolidation_prompt_tokens": 24885,
+          "consolidation_gen_tokens": 4192,
+          "consolidation_gen_tokens_cap": 4192,
+          "consolidation_s": 99.04042570900856,
+          "n_summary_cached": 16,
+          "full_tokens": 6998,
+          "store_token_ceiling": 4422,
+          "budget": {
+            "store_ratio": 0.6,
+            "chunk_input_tokens": 1500,
+            "min_new_tokens": 32
+          },
+          "stored_tokens": 4415
+        },
+        "full_context_tokens": 7244
+      },
+      "store_s": 0.34749625000040396,
+      "n_calls": 81
+    }
+  },
+  "n_vlm_calls": 161,
+  "latency_per_call_s": 3.876828001273318,
+  "latency_per_question_s": 3.876828001273318,
+  "mean_prompt_tokens_per_call": 3319.2670807453414,
+  "memory_footprint_total": {
+    "items": 16,
+    "images": 0,
+    "bytes": 37103,
+    "tokens": 4415,
+    "offline": {
+      "n_caption_calls": 197,
+      "caption_gen_tokens_cap": 12608,
+      "caption_s": 258.33570846595103,
+      "n_caption_cached": 197,
+      "n_consolidation_calls": 16,
+      "consolidation_prompt_tokens": 24885,
+      "consolidation_gen_tokens": 4192,
+      "consolidation_gen_tokens_cap": 4192,
+      "consolidation_s": 99.04042570900856,
+      "n_summary_cached": 0,
+      "full_tokens": 6998,
+      "store_token_ceiling": 4422,
+      "budget": {
+        "store_ratio": 0.6,
+        "chunk_input_tokens": 1500,
+        "min_new_tokens": 32
+      },
+      "stored_tokens": 4415
+    },
+    "full_context_tokens": 7244
+  },
+  "wall_clock_s": 733.516248625001,
+  "peak_rss_gb": 3.2199249267578125,
+  "peak_mlx_gb": 3.970641627907753,
+  "cost_usd": 0.0,
+  "trajectory": "data/raw/emembench/log/seed1/randompolicy_200steps_10rounds_20261211-085428",
+  "config": {
+    "cmd": "answer",
+    "seed": 1,
+    "difficulties": [
+      -1,
+      50
+    ],
+    "baseline": "summ_rag",
+    "store_ratio": 0.6,
+    "chunk_input_tokens": 1500,
+    "summ_top_k": 3,
+    "summ_token_budget": 16000,
+    "model": "/Users/naubergois/Projetos/sono-memoria-agentes/models/Qwen3-VL-4B-Instruct-4bit",
+    "image_max_side": 1536,
+    "frame_side": 192,
+    "mosaic_cols": 10,
+    "mosaic_cell": 160,
+    "mosaic_per_image": 200,
+    "mosaic_per_batch": 10,
+    "batch_size": 1,
+    "top_k": 10,
+    "max_tokens": 96,
+    "n_per_dif": 0,
+    "sample_seed": 0,
+    "out": "experiments/2026-12-11_h3_sumarizacao/emembench",
+    "fake_vlm": false
+  },
+  "env": {
+    "python": "3.11.18",
+    "platform": "macOS-27.0-arm64-arm-64bit",
+    "machine": "arm64",
+    "torch": "2.15.0",
+    "mlx": "0.32.5",
+    "mlx_vlm": "0.8.4",
+    "transformers": "5.27.0",
+    "sentence_transformers": "6.3.0",
+    "numpy": "2.4.6",
+    "crafter": null,
+    "mps_available": true,
+    "cpu": "Apple M6",
+    "ram_gb": 16.0,
+    "git_commit": "2e661ff3031b45b211bc9b8fe979c80155710a89"
+  }
+}

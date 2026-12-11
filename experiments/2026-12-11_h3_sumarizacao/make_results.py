@@ -16,7 +16,7 @@ def row(m, phase):
     off = d.get("offline_cost_total")
     if bench == "emembench" and d["baseline"].startswith("summ"):
         offs = [v["footprint"]["offline"] for v in d["by_difficulty"].values()]
-        off = {k: sum(o.get(k, 0) for o in offs) for k in KEYS}
+        off = {k: offs[0].get(k, 0) for k in KEYS}  # same trajectory/timeline for every difficulty -> one offline phase
         off["stored_tokens"] = fp.get("tokens"); off["full_tokens"] = fp.get("full_context_tokens")
     strict = (d.get("extra") or {}).get("strict_all_rotations")
     return dict(bench=bench, base=d["baseline"], phase=phase, n=d["n_questions"], score=d["primary"], strict=strict,
@@ -40,6 +40,6 @@ for r in sorted(rows, key=lambda r: (r["bench"], order.get(r["base"], 9))):
     os_ = f"{o['caption_s']:.0f} + {o['consolidation_s']:.0f}" if o else "—"
     out.append(f"| {r['bench']} | {r['base']} | {r['phase']} | {r['n']} | {f(r['score'])} | {f(r['strict'])} | {f(r['lat'],2)} | {f(r['tok'])} | {('—' if red is None else f'{100*red:.1f} %')} | {oc} | {og} | {os_} | {f(r['mlx'],2)} |")
 out += ["", "Mem-Gallery: F1 (fórmula oficial). MemEye: EM de múltipla escolha com viés removido (média de 4 rotações); strict = todas as rotações certas. EMemBench: acc oficial (`eval_score.py`).",
-        "Nos `summ_*`, o tempo offline de legenda vem do cache: é o tempo medido quando cada legenda foi gerada, na Fase 1 ou nesta rodada. No EMemBench, a fase offline roda uma vez por dificuldade, e os custos aparecem somados."]
+        "Nos `summ_*`, o tempo offline de legenda vem do cache: é o tempo medido quando cada legenda foi gerada, na Fase 1 ou nesta rodada. No EMemBench, as duas dificuldades usam a mesma trajetória e a mesma linha do tempo, então a fase offline é uma só (a segunda dificuldade reaproveita o cache). O custo aparece uma vez."]
 (E / "results.md").write_text("\n".join(out) + "\n")
 print("\n".join(out))
