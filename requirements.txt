@@ -1,0 +1,17 @@
+torch
+torchvision
+mlx
+mlx-vlm
+transformers
+sentence-transformers
+huggingface_hub
+numpy
+pillow
+scikit-learn
+pyyaml
+psutil
+tqdm
+nltk
+rouge-score
+crafter
+pytest

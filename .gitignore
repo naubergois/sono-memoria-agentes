@@ -1,0 +1,17 @@
+# dados brutos, caches e pesos de modelos nunca vao para o git
+data/raw/
+data/cache/
+models/*
+!models/README.md
+third_party/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+experiments/**/mosaics_*/
+.DS_Store

@@ -1,0 +1,211 @@
+#!/usr/bin/env python3
+"""Zero baselines on dialog-style multimodal memory benchmarks (Mem-Gallery, MemEye-MCQ).
+
+One baseline per process (so peak RAM is per baseline). Example:
+  python eval/run_dialog_bench.py --benchmark memeye --baseline full_context --n-per-task 6 --out experiments/X/memeye
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import random
+import sys
+import time
+from collections import defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+
+from sono.data import list_tasks, load_task  # noqa: E402
+from sono.memory import CaptionOnlyMemory, DenseRAGMemory, FullContextMemory  # noqa: E402
+from sono.runtime import Timer, dump, env_info, mlx_peak_gb, peak_rss_gb  # noqa: E402
+from sono import scoring  # noqa: E402
+
+BENCH = {
+    "memgallery": dict(dialog=ROOT / "data/raw/mem-gallery/data/dialog", image=ROOT / "data/raw/mem-gallery/data/image"),
+    "memeye": dict(dialog=ROOT / "data/raw/memeye/data/dialog", image=ROOT / "data/raw/memeye/data/image"),
+}
+# Mem-Gallery run_bench.py templates (verbatim)
+MSG_START = "\nThe retrieved memory contents are as follows:\n"
+AGENT_PROMPT = ("\nYour task is to answer the question about the conversation between {speaker_a} and {speaker_b} in a concise manner with the help of memory content.\n"
+                "Please only provide the content of the answer, without including introductory phrases like 'answer:'.\n"
+                "For questions that require answering a date or time, strictly follow the format and provide a specific date or time whenever possible.\n"
+                "Generate answers primarily concise, yet complete enough to accurately answer the questions.\n"
+                "The current question is as follows:\n{observation} {format_constraint}\n")
+Q_IMG = "\nHere is the attached image of the question:\n"
+
+
+def options_block(question, opts):  # MemEye runner._format_options_block (verbatim logic)
+    keys = [k for k in sorted(opts.keys()) if k != "answer"]
+    lines = [question, ""] + [f"{k}. {opts[k]}" for k in keys] + ["", f"Answer with ONLY the option letter ({', '.join(keys)}). Do not explain."]
+    return "\n".join(lines)
+
+
+def q_images(qa, task):
+    raw = []
+    s = qa.get("question_image")
+    if isinstance(s, str) and s.strip():
+        raw.append(s.strip())
+    elif isinstance(s, list):
+        raw += [str(x) for x in s if str(x).strip()]
+    raw += [str(x) for x in (qa.get("question_images") or [])]
+    from sono.data import _resolve
+    img_root = str(BENCH[task.benchmark]["image"])
+    out = []
+    for p in raw:
+        if p.startswith("../image/"):
+            p = os.path.join(img_root, p[len("../image/"):])
+        out.append(_resolve(p, os.path.dirname(task.dialog_path), img_root))
+    return out
+
+
+def build_memory(name, vlm, args):
+    if name == "full_context":
+        return FullContextMemory(vlm, token_budget=args.token_budget)
+    if name == "caption_only":
+        return CaptionOnlyMemory(vlm, token_budget=args.token_budget, cache_dir=str(ROOT / "data/cache/captions"))
+    if name == "dense_rag":
+        from sono.embed import SiglipEmbedder, TextEmbedder
+        return DenseRAGMemory(vlm, TextEmbedder(str(ROOT / "models/all-MiniLM-L6-v2")),
+                              SiglipEmbedder(str(ROOT / "models/siglip2-base-patch16-384")),
+                              top_k=args.top_k, token_budget=args.token_budget)
+    raise ValueError(name)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--benchmark", choices=list(BENCH), required=True)
+    ap.add_argument("--baseline", choices=["full_context", "dense_rag", "caption_only"], required=True)
+    ap.add_argument("--tasks", nargs="*", default=None, help="task stems; default all")
+    ap.add_argument("--n-per-task", type=int, default=0, help="0 = all questions")
+    ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--model", default=str(ROOT / "models/Qwen3-VL-4B-Instruct-4bit"))
+    ap.add_argument("--image-max-side", type=int, default=384)
+    ap.add_argument("--token-budget", type=int, default=24000)
+    ap.add_argument("--top-k", type=int, default=10)
+    ap.add_argument("--max-tokens", type=int, default=96)
+    ap.add_argument("--rotations", type=int, default=4, help="MemEye MCQ rotations to run (official = 4)")
+    ap.add_argument("--out", required=True)
+    ap.add_argument("--fake-vlm", action="store_true", help="tests only")
+    args = ap.parse_args()
+
+    random.seed(args.seed)
+    out = Path(args.out) / args.baseline
+    out.mkdir(parents=True, exist_ok=True)
+    t_wall = time.perf_counter()
+    if args.fake_vlm:
+        from sono.vlm import EchoVLM
+        vlm = EchoVLM("A")
+    else:
+        from sono.vlm import MLXVLM
+        vlm = MLXVLM(args.model, image_max_side=args.image_max_side, cache_dir=str(ROOT / "data/cache/img"),
+                     max_tokens=args.max_tokens)
+    ev = scoring.memeye_evaluator()
+    mg_sys = scoring.memgallery_prompt("sys_prompt.txt")
+    me_sys = scoring.memeye_prompt("sys_prompt_mcq.txt")
+    fmt = {"AR": scoring.memgallery_prompt("ar_prompt.txt"), "CD": scoring.memgallery_prompt("cd_prompt.txt"),
+           "VS": scoring.memgallery_prompt("vs_prompt.txt")}
+
+    paths = list_tasks(str(BENCH[args.benchmark]["dialog"]), args.benchmark)
+    if args.tasks:
+        paths = [p for p in paths if Path(p).stem in set(args.tasks)]
+    preds_f = open(out / "predictions.jsonl", "w", encoding="utf-8")
+    rows, per_task = [], {}
+    for p in paths:
+        task = load_task(p, str(BENCH[args.benchmark]["image"]), args.benchmark)
+        mem = build_memory(args.baseline, vlm, args)
+        with Timer() as ts:
+            mem.store(task.units)
+        idx = list(range(len(task.qas)))
+        if args.n_per_task and args.n_per_task < len(idx):
+            idx = sorted(random.Random(f"{args.seed}:{task.name}").sample(idx, args.n_per_task))
+        name = task.profile.get("name") if args.benchmark == "memgallery" else None
+        spk_a = f"user ({name})" if name else "user"
+        tq = []
+        for i in idx:
+            qa = task.qas[i]
+            qtext = qa.get("question", "")
+            qimgs = q_images(qa, task)
+            with Timer() as tr:
+                parts, info = mem.context_parts(qtext)
+            calls = []
+            if args.benchmark == "memgallery":
+                cat = str(qa.get("point", "")).upper()
+                fc = fmt.get(cat)
+                qp = AGENT_PROMPT.format(speaker_a=spk_a, speaker_b="assistant", observation=qtext,
+                                         format_constraint=("\n\n" + fc) if fc else "")
+                calls.append((None, mg_sys, qp))
+            else:
+                opts = qa.get("options")
+                rots = opts if isinstance(opts, list) else [opts]
+                for r in rots[: args.rotations]:
+                    calls.append((r, me_sys, options_block(qtext, {k: v for k, v in r.items() if k != "answer"})))
+            res = []
+            for rot, sysp, qp in calls:
+                content = [{"type": "text", "text": MSG_START}] + parts + [{"type": "text", "text": qp}]
+                for qi in qimgs:
+                    content += [{"type": "text", "text": Q_IMG}, {"type": "image", "path": qi}]
+                g = vlm.chat([{"role": "system", "content": sysp}, {"role": "user", "content": content}],
+                             max_tokens=args.max_tokens if args.benchmark == "memgallery" else 8)
+                r = dict(pred=g.text, latency_s=g.latency_s, prompt_tokens=g.prompt_tokens,
+                         gen_tokens=g.generation_tokens, n_images=g.n_images)
+                if rot is not None:
+                    ch = ev.extract_choice(g.text, valid_keys={k for k in rot if k != "answer"})
+                    r.update(choice=ch, gt=rot["answer"], em=float(ch == rot["answer"].strip().upper()))
+                res.append(r)
+            gt = qa.get("answer", "")
+            row = dict(benchmark=args.benchmark, task=task.name, qa_index=i, point=qa.get("point"),
+                       question=qtext, gt=gt, retrieval_s=tr.s, context=info, calls=res)
+            if args.benchmark == "memgallery":
+                pred = res[0]["pred"]
+                ex, contains = ev.score_open(pred, str(gt))
+                row.update(pred=pred, f1=ev.f1_score(pred, str(gt)), em=float(ex), contains=float(contains),
+                           bleu1=ev.bleu_score(pred, str(gt), weights=(1, 0, 0, 0)))
+            else:
+                ems = [c["em"] for c in res]
+                row.update(em=sum(ems) / len(ems), strict=float(all(e == 1.0 for e in ems)),
+                           valid=float(all(c["choice"] != "INVALID" for c in res)))
+            row["latency_s"] = sum(c["latency_s"] for c in res)
+            preds_f.write(json.dumps(row, ensure_ascii=False) + "\n"); preds_f.flush()
+            rows.append(row); tq.append(row)
+            print(f"[{args.baseline}] {task.name} q{i} em={row['em']:.2f} lat={row['latency_s']:.1f}s ctx~{info['est_context_tokens']}", flush=True)
+        per_task[task.name] = dict(n_questions=len(tq), n_total_questions=len(task.qas), store_s=ts.s,
+                                   footprint=mem.fp.as_dict(),
+                                   caption_stats=getattr(mem, "caption_stats", None),
+                                   n_units=len(task.units), n_images=sum(len(u.image_paths) for u in task.units))
+    preds_f.close()
+
+    def agg(rs, key):
+        return sum(r[key] for r in rs) / len(rs) if rs else None
+    by_point = defaultdict(list)
+    for r in rows:
+        pt = r["point"]
+        key = pt if isinstance(pt, str) else "".join(x[0] for x in pt) if isinstance(pt, list) else str(pt)
+        by_point[key].append(r)
+    calls = [c for r in rows for c in r["calls"]]
+    metrics = dict(
+        benchmark=args.benchmark, baseline=args.baseline, n_questions=len(rows), n_vlm_calls=len(calls),
+        primary_metric=("F1 (Mem-Gallery formula)" if args.benchmark == "memgallery" else "debiased MCQ EM over rotations"),
+        primary=agg(rows, "f1" if args.benchmark == "memgallery" else "em"),
+        em=agg(rows, "em"),
+        extra=({"bleu1": agg(rows, "bleu1"), "contains": agg(rows, "contains")} if args.benchmark == "memgallery"
+               else {"strict_all_rotations": agg(rows, "strict"), "valid_choice": agg(rows, "valid")}),
+        by_point={k: dict(n=len(v), score=agg(v, "f1" if args.benchmark == "memgallery" else "em")) for k, v in sorted(by_point.items())},
+        latency_per_question_s=agg(rows, "latency_s"),
+        latency_per_call_s=(sum(c["latency_s"] for c in calls) / len(calls)) if calls else None,
+        mean_prompt_tokens_per_call=(sum(c["prompt_tokens"] for c in calls) / len(calls)) if calls else None,
+        memory_footprint_total={k: sum(t["footprint"][k] for t in per_task.values()) for k in ["items", "images", "bytes", "tokens"]},
+        store_time_s=sum(t["store_s"] for t in per_task.values()),
+        wall_clock_s=time.perf_counter() - t_wall,
+        peak_rss_gb=peak_rss_gb(), peak_mlx_gb=mlx_peak_gb(),
+        cost_usd=0.0, per_task=per_task,
+        config=vars(args), env=env_info(),
+    )
+    dump(metrics, str(out / "metrics.json"))
+    print(json.dumps({k: metrics[k] for k in ["benchmark", "baseline", "n_questions", "primary", "latency_per_question_s", "wall_clock_s", "peak_rss_gb", "peak_mlx_gb"]}))
+
+
+if __name__ == "__main__":
+    main()
