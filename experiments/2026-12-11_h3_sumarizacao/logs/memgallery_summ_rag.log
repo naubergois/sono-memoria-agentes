@@ -1,0 +1,53 @@
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 15850.79it/s]
+/Users/naubergois/Projetos/sono-memoria-agentes/src/sono/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  self.dim = self.m.get_sentence_embedding_dimension()
+[summ_rag] Academic_Animal_Pet_Research_Life q3 em=0.00 lat=2.4s ctx~1817
+[summ_rag] Academic_Animal_Pet_Research_Life q4 em=0.00 lat=1.9s ctx~2245
+[summ_rag] Academic_Animal_Pet_Research_Life q16 em=0.00 lat=2.5s ctx~2245
+[summ_rag] Academic_Animal_Pet_Research_Life q24 em=1.00 lat=1.2s ctx~1527
+[summ_rag] Academic_Animal_Pet_Research_Life q30 em=1.00 lat=1.8s ctx~2245
+[summ_rag] Academic_Animal_Pet_Research_Life q38 em=1.00 lat=0.7s ctx~658
+[summ_rag] Academic_Animal_Pet_Research_Life q53 em=0.00 lat=2.5s ctx~1817
+[summ_rag] Academic_Animal_Pet_Research_Life q58 em=0.00 lat=1.6s ctx~1732
+[summ_rag] Academic_Animal_Pet_Research_Life q66 em=0.00 lat=1.0s ctx~1304
+[summ_rag] Academic_Animal_Pet_Research_Life q75 em=0.00 lat=1.4s ctx~916
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 11371.17it/s]
+/Users/naubergois/Projetos/sono-memoria-agentes/src/sono/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  self.dim = self.m.get_sentence_embedding_dimension()
+[summ_rag] Fashion_Personal_Care_Lifestyle_Shopping q0 em=1.00 lat=1.1s ctx~1511
+[summ_rag] Fashion_Personal_Care_Lifestyle_Shopping q5 em=0.00 lat=1.7s ctx~2031
+[summ_rag] Fashion_Personal_Care_Lifestyle_Shopping q10 em=0.00 lat=2.2s ctx~1337
+[summ_rag] Fashion_Personal_Care_Lifestyle_Shopping q24 em=0.00 lat=1.8s ctx~1808
+[summ_rag] Fashion_Personal_Care_Lifestyle_Shopping q25 em=0.00 lat=1.4s ctx~1225
+[summ_rag] Fashion_Personal_Care_Lifestyle_Shopping q32 em=0.00 lat=1.9s ctx~1907
+[summ_rag] Fashion_Personal_Care_Lifestyle_Shopping q35 em=0.00 lat=3.0s ctx~1441
+[summ_rag] Fashion_Personal_Care_Lifestyle_Shopping q37 em=0.00 lat=2.3s ctx~1505
+[summ_rag] Fashion_Personal_Care_Lifestyle_Shopping q43 em=1.00 lat=1.4s ctx~1802
+[summ_rag] Fashion_Personal_Care_Lifestyle_Shopping q59 em=0.00 lat=1.8s ctx~1369
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 12093.42it/s]
+/Users/naubergois/Projetos/sono-memoria-agentes/src/sono/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  self.dim = self.m.get_sentence_embedding_dimension()
+[summ_rag] Home_Repair_Maintenance_Cleaning q16 em=0.00 lat=1.7s ctx~1731
+[summ_rag] Home_Repair_Maintenance_Cleaning q18 em=0.00 lat=2.7s ctx~1428
+[summ_rag] Home_Repair_Maintenance_Cleaning q24 em=0.00 lat=2.2s ctx~1682
+[summ_rag] Home_Repair_Maintenance_Cleaning q28 em=0.00 lat=1.5s ctx~1403
+[summ_rag] Home_Repair_Maintenance_Cleaning q34 em=0.00 lat=1.6s ctx~1619
+[summ_rag] Home_Repair_Maintenance_Cleaning q42 em=1.00 lat=1.4s ctx~1909
+[summ_rag] Home_Repair_Maintenance_Cleaning q59 em=0.00 lat=1.8s ctx~1674
+[summ_rag] Home_Repair_Maintenance_Cleaning q60 em=0.00 lat=0.9s ctx~636
+[summ_rag] Home_Repair_Maintenance_Cleaning q64 em=0.00 lat=3.3s ctx~2247
+[summ_rag] Home_Repair_Maintenance_Cleaning q65 em=0.00 lat=1.9s ctx~2247
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 11372.36it/s]
+/Users/naubergois/Projetos/sono-memoria-agentes/src/sono/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  self.dim = self.m.get_sentence_embedding_dimension()
+[summ_rag] Landscape_Travel_Architecture_Nature q9 em=1.00 lat=1.2s ctx~1693
+[summ_rag] Landscape_Travel_Architecture_Nature q12 em=1.00 lat=2.0s ctx~2309
+[summ_rag] Landscape_Travel_Architecture_Nature q39 em=0.00 lat=1.6s ctx~2282
+[summ_rag] Landscape_Travel_Architecture_Nature q40 em=0.00 lat=2.1s ctx~2484
+[summ_rag] Landscape_Travel_Architecture_Nature q42 em=1.00 lat=1.7s ctx~2445
+[summ_rag] Landscape_Travel_Architecture_Nature q48 em=0.00 lat=3.8s ctx~2484
+[summ_rag] Landscape_Travel_Architecture_Nature q52 em=0.00 lat=1.5s ctx~2295
+[summ_rag] Landscape_Travel_Architecture_Nature q71 em=0.00 lat=1.2s ctx~1679
+[summ_rag] Landscape_Travel_Architecture_Nature q72 em=0.00 lat=1.7s ctx~1029
+[summ_rag] Landscape_Travel_Architecture_Nature q77 em=0.00 lat=1.7s ctx~2128
+{"benchmark": "memgallery", "baseline": "summ_rag", "n_questions": 40, "primary": 0.4430156270290677, "latency_per_question_s": 1.8260355073254686, "wall_clock_s": 1219.7695478329988, "peak_rss_gb": 3.4092864990234375, "peak_mlx_gb": 3.8807211741805077}

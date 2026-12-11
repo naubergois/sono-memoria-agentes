@@ -1,0 +1,7 @@
+start emembench/summ_rag 2026-12-11 18:56:02
+done emembench/summ_rag rc=0 2026-12-11 19:08:16
+start memeye/summ_rag 2026-12-11 19:08:16
+done memeye/summ_rag rc=0 2026-12-11 19:30:04
+start memgallery/summ_rag 2026-12-11 19:30:04
+done memgallery/summ_rag rc=0 2026-12-11 19:50:24
+start emembench/summ_full 2026-12-11 19:50:24
