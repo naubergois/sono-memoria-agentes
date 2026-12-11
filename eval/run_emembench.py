@@ -100,6 +100,12 @@ def upscale(src, cache, side):
     return out
 
 
+CRAFTER_CAPTION_PROMPT = ("This is one 64x64 frame of the game Crafter (top-down survival game), upscaled. "
+                          "Describe in 1-2 sentences what is visible around the player: terrain (grass, sand, water, "
+                          "tree, stone, coal, iron, diamond, lava), creatures (cow, zombie, skeleton), placed objects "
+                          "(table, furnace, plant) and the inventory bar.")
+
+
 def cmd_answer(a):
     import answer_crafter_qa as A
     from sono.runtime import Timer, dump, env_info, mlx_peak_gb, peak_rss_gb
@@ -151,10 +157,7 @@ def cmd_answer(a):
         elif a.baseline == "caption_only":
             from sono.memory import CaptionOnlyMemory
             cm = CaptionOnlyMemory(vlm, cache_dir=str(ROOT / "data/cache/captions"))
-            cm.CAPTION_PROMPT = ("This is one 64x64 frame of the game Crafter (top-down survival game), upscaled. "
-                                 "Describe in 1-2 sentences what is visible around the player: terrain (grass, sand, water, "
-                                 "tree, stone, coal, iron, diamond, lava), creatures (cow, zombie, skeleton), placed objects "
-                                 "(table, furnace, plant) and the inventory bar.")
+            cm.CAPTION_PROMPT = CRAFTER_CAPTION_PROMPT
             cm.caption_tokens = 64
             for p, t in fr:
                 captions[t] = cm._caption(upscale(str(p), str(ROOT / "data/cache/crafter_up"), a.frame_side))
@@ -172,9 +175,41 @@ def cmd_answer(a):
             ups = [upscale(str(frame_of[int(s["t"])]), str(ROOT / "data/cache/crafter_up"), a.frame_side) for s in steps]
             I = ie.encode_images(ups)
             fp["images"] = len(ups); fp["bytes"] += sum(os.path.getsize(p) for p, _ in fr) + T.nbytes + I.nbytes
+        elif a.baseline in ("summ_rag", "summ_full"):  # H3 equal-cost summarization control
+            import tempfile
+            from sono.data import Unit
+            from sono.memory import CaptionOnlyMemory
+            from sono.summary import SummaryBudget, SummaryMemory
+            mos = A.build_mosaic_images(fr, cols=a.mosaic_cols, cell=a.mosaic_cell, per_mosaic_max=a.mosaic_per_image)
+            mdir = Path(tempfile.mkdtemp()); mos_tok = 0
+            for k, b_ in enumerate(mos[: a.mosaic_per_batch]):
+                mp = mdir / f"mosaic_{k}.png"; mp.write_bytes(b_); mos_tok += vlm.image_tokens(str(mp))
+            frame_of = {int(s["t"]): frames_dir / s["frame"] for s in steps if s.get("frame")}
+            cache_cap = tempfile.mkdtemp() if a.fake_vlm else str(ROOT / "data/cache/captions")
+            cm = CaptionOnlyMemory(vlm, cache_dir=cache_cap)
+            cm.CAPTION_PROMPT = CRAFTER_CAPTION_PROMPT; cm.caption_tokens = 64
+            units, ftok = [], []
+            for ln, s_ in zip(tl_lines, steps):
+                t = int(s_["t"]); ip = []
+                if t in frame_of and frame_of[t].exists():
+                    ip = [upscale(str(frame_of[t]), str(ROOT / "data/cache/crafter_up"), a.frame_side)]
+                units.append(Unit(uid=f"t={t}", session_id="trajectory", date="", text=ln, image_paths=ip,
+                                  image_ids=[f"frame_t{t}"] * len(ip)))
+                ftok.append(vlm.count_text_tokens(ln) + mos_tok / max(1, len(steps)))  # full-context share
+            te = None
+            if a.baseline == "summ_rag":
+                from sono.embed import TextEmbedder
+                te = TextEmbedder(str(ROOT / "models/all-MiniLM-L6-v2"))
+            sm = SummaryMemory(vlm, SummaryBudget(store_ratio=a.store_ratio, chunk_input_tokens=a.chunk_input_tokens),
+                               token_budget=a.summ_token_budget, retrieval=(a.baseline == "summ_rag"), text_emb=te,
+                               top_k=a.summ_top_k, captioner=cm,
+                               summary_cache=(tempfile.mkdtemp() if a.fake_vlm else str(ROOT / "data/cache/summaries")))
+            sm.store(units, full_tokens=[int(round(x)) for x in ftok])
+            fp = dict(sm.fp.as_dict()); fp["offline"] = sm.offline_report()
+            fp["full_context_tokens"] = vlm.count_text_tokens(timeline) + mos_tok
         store.__exit__()
         # ---------------- answering
-        bs = 1 if a.baseline == "dense_rag" else a.batch_size
+        bs = 1 if a.baseline in ("dense_rag", "summ_rag") else a.batch_size
         rows = []
         for b in range(0, len(items), bs):
             batch = items[b:b + bs]
@@ -187,6 +222,10 @@ def cmd_answer(a):
             elif a.baseline == "caption_only":
                 cap_tl = [f"{ln}; frame_caption: {captions.get(int(s['t']), '')}" for ln, s in zip(tl_lines, steps)]
                 lines.append("\nContext timeline:\n" + "\n".join(cap_tl))
+                content += [{"type": "text", "text": "\n".join(lines)}]
+            elif a.baseline in ("summ_rag", "summ_full"):
+                parts, info = sm.context_parts(batch[0]["qtext"] if bs == 1 else "")
+                lines.append("\nContext memory (consolidated notes of the timeline; raw steps and frames were discarded):\n" + parts[0]["text"])
                 content += [{"type": "text", "text": "\n".join(lines)}]
             else:
                 q = batch[0]["qtext"]
@@ -267,7 +306,9 @@ def main():
     g = sub.add_parser("gen"); g.add_argument("--seed", type=int, default=1); g.add_argument("--difficulties", nargs="+", type=int, default=[-1, 50])
     s = sub.add_parser("answer")
     s.add_argument("--seed", type=int, default=1); s.add_argument("--difficulties", nargs="+", type=int, default=[-1, 50])
-    s.add_argument("--baseline", choices=["full_context", "dense_rag", "caption_only"], required=True)
+    s.add_argument("--baseline", choices=["full_context", "dense_rag", "caption_only", "summ_rag", "summ_full"], required=True)
+    s.add_argument("--store-ratio", type=float, default=0.6); s.add_argument("--chunk-input-tokens", type=int, default=1500)
+    s.add_argument("--summ-top-k", type=int, default=3); s.add_argument("--summ-token-budget", type=int, default=16000)
     s.add_argument("--model", default=str(ROOT / "models/Qwen3-VL-4B-Instruct-4bit"))
     s.add_argument("--image-max-side", type=int, default=1536)
     s.add_argument("--frame-side", type=int, default=192)

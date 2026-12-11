@@ -11,6 +11,7 @@ import json
 import os
 import random
 import sys
+import tempfile
 import time
 from collections import defaultdict
 from pathlib import Path
@@ -71,13 +72,24 @@ def build_memory(name, vlm, args):
         return DenseRAGMemory(vlm, TextEmbedder(str(ROOT / "models/all-MiniLM-L6-v2")),
                               SiglipEmbedder(str(ROOT / "models/siglip2-base-patch16-384")),
                               top_k=args.top_k, token_budget=args.token_budget)
+    if name in ("summ_rag", "summ_full"):  # H3 equal-cost summarization control
+        from sono.summary import SummaryBudget, SummaryMemory
+        te = None
+        if name == "summ_rag":
+            from sono.embed import TextEmbedder
+            te = TextEmbedder(str(ROOT / "models/all-MiniLM-L6-v2"))
+        return SummaryMemory(vlm, SummaryBudget(store_ratio=args.store_ratio, chunk_input_tokens=args.chunk_input_tokens),
+                             token_budget=args.summ_token_budget, retrieval=(name == "summ_rag"), text_emb=te,
+                             top_k=args.summ_top_k,
+                             caption_cache=(tempfile.mkdtemp() if args.fake_vlm else str(ROOT / "data/cache/captions")),
+                             summary_cache=(tempfile.mkdtemp() if args.fake_vlm else str(ROOT / "data/cache/summaries")))
     raise ValueError(name)
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--benchmark", choices=list(BENCH), required=True)
-    ap.add_argument("--baseline", choices=["full_context", "dense_rag", "caption_only"], required=True)
+    ap.add_argument("--baseline", choices=["full_context", "dense_rag", "caption_only", "summ_rag", "summ_full"], required=True)
     ap.add_argument("--tasks", nargs="*", default=None, help="task stems; default all")
     ap.add_argument("--n-per-task", type=int, default=0, help="0 = all questions")
     ap.add_argument("--seed", type=int, default=0)
@@ -87,6 +99,10 @@ def main():
     ap.add_argument("--top-k", type=int, default=10)
     ap.add_argument("--max-tokens", type=int, default=96)
     ap.add_argument("--rotations", type=int, default=4, help="MemEye MCQ rotations to run (official = 4)")
+    ap.add_argument("--store-ratio", type=float, default=0.6, help="H3: stored tokens <= ratio * full-memory tokens")
+    ap.add_argument("--chunk-input-tokens", type=int, default=1500)
+    ap.add_argument("--summ-top-k", type=int, default=3)
+    ap.add_argument("--summ-token-budget", type=int, default=16000)
     ap.add_argument("--out", required=True)
     ap.add_argument("--fake-vlm", action="store_true", help="tests only")
     args = ap.parse_args()
@@ -174,6 +190,7 @@ def main():
         per_task[task.name] = dict(n_questions=len(tq), n_total_questions=len(task.qas), store_s=ts.s,
                                    footprint=mem.fp.as_dict(),
                                    caption_stats=getattr(mem, "caption_stats", None),
+                                   offline=(mem.offline_report() if hasattr(mem, "offline_report") else None),
                                    n_units=len(task.units), n_images=sum(len(u.image_paths) for u in task.units))
     preds_f.close()
 
@@ -201,6 +218,11 @@ def main():
         wall_clock_s=time.perf_counter() - t_wall,
         peak_rss_gb=peak_rss_gb(), peak_mlx_gb=mlx_peak_gb(),
         cost_usd=0.0, per_task=per_task,
+        offline_cost_total=({k: sum(t["offline"][k] for t in per_task.values()) for k in
+                             ["n_caption_calls", "n_caption_cached", "caption_gen_tokens_cap", "caption_s", "n_consolidation_calls",
+                              "consolidation_prompt_tokens", "consolidation_gen_tokens", "consolidation_gen_tokens_cap",
+                              "consolidation_s", "n_summary_cached", "full_tokens", "store_token_ceiling", "stored_tokens"]}
+                            if per_task and all(t.get("offline") for t in per_task.values()) else None),
         config=vars(args), env=env_info(),
     )
     dump(metrics, str(out / "metrics.json"))

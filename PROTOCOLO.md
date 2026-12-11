@@ -2,7 +2,7 @@
 
 **Título de trabalho:** *Dormir para lembrar, separar para esquecer: consolidação offline com separação de padrões e esquecimento ativo para memória episódica visual em agentes VLM.*
 
-**Responsável:** Nauber Gois · **Fase atual:** 1 (fundação e baselines zero) · **Início:** 11/12/2026
+**Responsável:** Nauber Gois · **Fase atual:** 2 (controle H3 de sumarização de mesmo custo; Fase 1 concluída) · **Início:** 11/12/2026
 **Alvos de publicação:** IEEE TPAMI, Information Fusion, Neural Networks.
 
 ## 1. Objetivo
@@ -34,6 +34,12 @@ Todos com o **mesmo VLM local** (Qwen3-VL-4B-Instruct, 4 bits, MLX) e o mesmo pr
 3. **Só legendas (caption-only).** Na escrita, o próprio VLM legenda cada imagem; só as legendas são guardadas (imagens descartadas); a resposta usa apenas texto.
 
 Fases seguintes acrescentam: sumarização de mesmo custo (controle H3), separação de padrões (H1) e ciclo de sono completo (H2), com ablações de cada componente.
+
+## 4b. Controle H3 e orçamento de custo igual
+
+O controle H3 é a memória `summarize-then-store` (`src/sono/summary.py`). Depois de ingerir o fluxo, o mesmo VLM legenda as imagens e escreve uma nota-resumo por pedaço de ≤ 1 500 tokens, com no máximo `⌊0,6·T_full(pedaço)⌋` tokens. As unidades brutas e as imagens são descartadas. Na consulta, recuperam-se as notas (top-3 MiniLM) ou usam-se todas (≤ 16 000 tokens).
+
+O **orçamento offline** é a tupla (chamadas de legenda, chamadas de consolidação, teto de tokens de geração, teto de memória guardada = 0,6·T_full). Ele está definido em `experiments/2026-12-11_h3_sumarizacao/ORCAMENTO.md` e é **obrigatório** para a H2 e as ablações.
 
 ## 5. Métricas registradas em toda execução
 
