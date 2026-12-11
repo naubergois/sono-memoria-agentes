@@ -82,7 +82,7 @@ def build_memory(name, vlm, args):
                              token_budget=args.summ_token_budget, retrieval=(name == "summ_rag"), text_emb=te,
                              top_k=args.summ_top_k,
                              caption_cache=(tempfile.mkdtemp() if args.fake_vlm else str(ROOT / "data/cache/captions")),
-                             summary_cache=(tempfile.mkdtemp() if args.fake_vlm else str(ROOT / "data/cache/summaries")))
+                             summary_cache=(tempfile.mkdtemp() if args.fake_vlm else str(ROOT / "data/cache/summaries_v2")))
     raise ValueError(name)
 
 

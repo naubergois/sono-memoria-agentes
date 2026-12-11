@@ -195,7 +195,7 @@ def cmd_answer(a):
                     ip = [upscale(str(frame_of[t]), str(ROOT / "data/cache/crafter_up"), a.frame_side)]
                 units.append(Unit(uid=f"t={t}", session_id="trajectory", date="", text=ln, image_paths=ip,
                                   image_ids=[f"frame_t{t}"] * len(ip)))
-                ftok.append(vlm.count_text_tokens(ln) + mos_tok / max(1, len(steps)))  # full-context share
+                ftok.append(vlm.count_text_tokens(ln + "\n") + mos_tok / max(1, len(steps)))  # full-context share (v2)
             te = None
             if a.baseline == "summ_rag":
                 from sono.embed import TextEmbedder
@@ -203,8 +203,13 @@ def cmd_answer(a):
             sm = SummaryMemory(vlm, SummaryBudget(store_ratio=a.store_ratio, chunk_input_tokens=a.chunk_input_tokens),
                                token_budget=a.summ_token_budget, retrieval=(a.baseline == "summ_rag"), text_emb=te,
                                top_k=a.summ_top_k, captioner=cm,
-                               summary_cache=(tempfile.mkdtemp() if a.fake_vlm else str(ROOT / "data/cache/summaries")))
-            sm.store(units, full_tokens=[int(round(x)) for x in ftok])
+                               summary_cache=(tempfile.mkdtemp() if a.fake_vlm else str(ROOT / "data/cache/summaries_v2")))
+            # v2: T_full must equal the Phase 1 full-context footprint (timeline tokens + mosaic tokens);
+            # distribute any rounding remainder so that sum(ftok) == full_context_tokens exactly.
+            fc_tokens = vlm.count_text_tokens(timeline) + mos_tok
+            ft_int = [int(round(x)) for x in ftok]
+            ft_int[-1] += fc_tokens - sum(ft_int)
+            sm.store(units, full_tokens=ft_int)
             fp = dict(sm.fp.as_dict()); fp["offline"] = sm.offline_report()
             fp["full_context_tokens"] = vlm.count_text_tokens(timeline) + mos_tok
         store.__exit__()

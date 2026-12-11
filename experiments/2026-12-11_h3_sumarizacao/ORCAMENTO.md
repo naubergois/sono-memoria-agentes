@@ -1,5 +1,19 @@
 # Orçamento de custo igual — controle H3 e ciclo de sono H2
 
+> **Revisão v2 (11/12/2026, 20:30 UTC-3).** O teto de memória guardada agora **inclui os cabeçalhos das notas**: memória guardada (cabeçalhos incluídos) ≤ `⌊0,6·T_full⌋`, o que garante redução ≥ 40 %. Na v1 os cabeçalhos eram somados por cima do teto, e o EMemBench (39,1 %) e o MemEye (37,9 %) ficaram abaixo de 40 %. A v2 foi decidida pelo Nauber. Os resultados v1 estão em `v1/`. Onde o texto abaixo divergir desta revisão, vale a v2.
+>
+> Implementação v2 (`src/sono/summary.py`):
+> - Para cada pedaço, `cap_nota = ⌊0,6·T_full(pedaço)⌋`.
+> - `max_new_tokens = max(1, min(max(32, cap_nota), cap_nota − tokens(cabeçalho)))`.
+> - Depois da geração, se `tokens(cabeçalho + nota)` passar de `cap_nota`, a nota é cortada pelo fim. Isso garante a regra mesmo que o modelo passe do limite de tokens ou que a tokenização mude na junção.
+> - Como `Σ⌊0,6·xᵢ⌋ ≤ ⌊0,6·Σxᵢ⌋`, o total também fica dentro do teto.
+> - `metrics.json` registra `header_tokens`, `n_notes_trimmed` e `budget_version`.
+> - Cache de resumos v2: `data/cache/summaries_v2`, com a versão na chave. Os resumos v1 não são reaproveitados.
+>
+> **T_full no EMemBench.** Na v1, a soma das parcelas por passo dava 6 998 tokens, contra 7 244 do contexto completo da Fase 1 (linha do tempo tokenizada inteira + mosaicos), porque as quebras de linha entre passos não eram contadas. Na v2, a soma das parcelas é ajustada para ser exatamente igual ao T_full da Fase 1. A redução passa a ser medida sempre contra o T_full da Fase 1.
+>
+> **Mem-Gallery.** O v1 já cumpre a regra v2, tanto no total (48 989 ≤ ⌊0,6·92 050⌋ = 55 230) quanto em cada uma das 4 tarefas. Por isso não foi reexecutado.
+
 Definição normativa (vale para H3 e deve ser reutilizada **sem mudança** pelo ciclo de sono da H2 e pelas ablações).
 Implementação de referência: `src/sono/summary.py` (`SummaryBudget`, `SummaryMemory`).
 
@@ -12,7 +26,7 @@ Seja `T_full` o número de tokens que a memória inteira ocupa no baseline de co
 | Grandeza | Símbolo | Valor nesta rodada |
 |---|---|---|
 | Razão de armazenamento | `ρ` | 0,6 (redução ≥ 40 %, a meta da H2) |
-| Teto de memória guardada | `B_store` | `⌊ρ·T_full⌋` + cabeçalhos das notas (`[memory note a .. b] (datas)`) |
+| Teto de memória guardada | `B_store` | `⌊ρ·T_full⌋`, **cabeçalhos das notas incluídos** (v2) |
 | Chamadas de legenda | `N_cap` | 1 por imagem armazenada (96 tokens máx.; 64 no Crafter), cache compartilhado com o baseline caption-only |
 | Pedaços (chunks) | `N_chunk` | agrupamento guloso cronológico, sem cruzar sessão, ≤ 1 500 tokens de texto+legendas por pedaço |
 | Chamadas de consolidação | `N_cons` | `N_chunk` (1 chamada de geração por pedaço) |

@@ -49,7 +49,8 @@ def test_summary_memory_discards_raw_and_counts_offline_cost(tmp_path):
     assert o["n_caption_calls"] == 3                      # one caption per stored image
     assert o["n_consolidation_calls"] == len(m.summaries) == 1
     assert o["full_tokens"] == full.fp.tokens
-    assert o["consolidation_gen_tokens_cap"] == int(0.6 * full.fp.tokens)
+    assert o["consolidation_gen_tokens_cap"] == int(0.6 * full.fp.tokens) - o["header_tokens"]  # v2: headers in the cap
+    assert o["header_tokens"] > 0 and o["budget_version"] == "v2"
     assert m.fp.tokens <= o["store_token_ceiling"]        # stored memory within the H3/H2 ceiling
     # the consolidation prompt saw captions, not raw images
     consol = vlm.calls[-1][0]["content"]
@@ -59,7 +60,7 @@ def test_summary_memory_discards_raw_and_counts_offline_cost(tmp_path):
 
 
 def test_summary_rag_retrieves_relevant_note(tmp_path):
-    units = [Unit(uid=f"u{i}", session_id=f"s{i}", date="", text=w) for i, w in enumerate(["red red", "zebra zebra", "blue blue"])]
+    units = [Unit(uid=f"u{i}", session_id=f"s{i}", date="", text=(w + " ") * 40) for i, w in enumerate(["red red", "zebra zebra", "blue blue"])]
 
     class _Echo(EchoVLM):
         def chat(self, messages, max_tokens=None):
@@ -71,3 +72,32 @@ def test_summary_rag_retrieves_relevant_note(tmp_path):
     assert len(m.summaries) == 3                          # sessions never merged
     parts, info = m.context_parts("zebra")
     assert "zebra" in parts[0]["text"] and info["retrieved"] == [1]
+
+
+def test_v2_stored_tokens_including_headers_within_cap(tmp_path):
+    """v2 rule: stored memory INCLUDING note headers <= floor(0.6 * T_full), even if the VLM ignores max_tokens."""
+    import math
+
+    class _Verbose(EchoVLM):  # returns a long summary regardless of the generation cap
+        def chat(self, messages, max_tokens=None):
+            g = super().chat(messages, max_tokens)
+            g.text = "detail " * 400
+            return g
+    units = []
+    for i in range(12):
+        units.append(Unit(uid=f"D{i//4+1}:{i%4+1}", session_id=f"D{i//4+1}", date="2024-01-0%d" % (i // 4 + 1),
+                          text=f"user: message number {i} with some content " * 3))
+    units.append(Unit(uid="tiny", session_id="D9", date="", text="x"))  # tiny chunk: header may exceed its own cap
+    vlm = _Verbose()
+    m = _mem(tmp_path, vlm, retrieval=False, budget=SummaryBudget(chunk_input_tokens=120))
+    m.store(units)
+    full = FullContextMemory(vlm); full.store(units)
+    o = m.offline_report()
+    assert len(m.summaries) > 3
+    assert o["full_tokens"] == full.fp.tokens
+    assert m.fp.tokens <= math.floor(0.6 * full.fp.tokens)
+    assert o["store_token_ceiling"] == math.floor(0.6 * full.fp.tokens)
+    assert o["n_notes_trimmed"] >= 1
+    # every stored note individually respects its chunk cap, so the total is guaranteed too
+    for s_ in m.summaries:
+        assert s_["tokens"] == vlm.count_text_tokens(s_["text"])

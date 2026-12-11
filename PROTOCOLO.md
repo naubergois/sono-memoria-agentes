@@ -37,9 +37,9 @@ Fases seguintes acrescentam: sumarização de mesmo custo (controle H3), separa�
 
 ## 4b. Controle H3 e orçamento de custo igual
 
-O controle H3 é a memória `summarize-then-store` (`src/sono/summary.py`). Depois de ingerir o fluxo, o mesmo VLM legenda as imagens e escreve uma nota-resumo por pedaço de ≤ 1 500 tokens, com no máximo `⌊0,6·T_full(pedaço)⌋` tokens. As unidades brutas e as imagens são descartadas. Na consulta, recuperam-se as notas (top-3 MiniLM) ou usam-se todas (≤ 16 000 tokens).
+O controle H3 é a memória `summarize-then-store` (`src/sono/summary.py`). Depois de ingerir o fluxo, o mesmo VLM legenda as imagens e escreve uma nota-resumo por pedaço de ≤ 1 500 tokens, com a nota guardada, **incluindo o cabeçalho**, limitada a `⌊0,6·T_full(pedaço)⌋` tokens (regra v2, 11/12/2026; na v1 os cabeçalhos ficavam fora do teto). As unidades brutas e as imagens são descartadas. Na consulta, recuperam-se as notas (top-3 MiniLM) ou usam-se todas (≤ 16 000 tokens).
 
-O **orçamento offline** é a tupla (chamadas de legenda, chamadas de consolidação, teto de tokens de geração, teto de memória guardada = 0,6·T_full). Ele está definido em `experiments/2026-12-11_h3_sumarizacao/ORCAMENTO.md` e é **obrigatório** para a H2 e as ablações.
+O **orçamento offline** é a tupla (chamadas de legenda, chamadas de consolidação, teto de tokens de geração, teto de memória guardada = 0,6·T_full, cabeçalhos incluídos). Ele está definido em `experiments/2026-12-11_h3_sumarizacao/ORCAMENTO.md` e é **obrigatório** para a H2 e as ablações.
 
 ## 5. Métricas registradas em toda execução
 

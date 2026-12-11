@@ -5,7 +5,9 @@ Offline phase (after the episode stream is ingested, before any question):
   2. consecutive units are grouped into chunks (never crossing a session boundary, <= chunk_input_tokens of
      caption-rendered text);
   3. ONE VLM generation call per chunk writes a summary with max_new_tokens = floor(store_ratio * full tokens
-     of the chunk) (full tokens = tokens the raw chunk occupies in the full-context baseline, visual tokens included);
+     of the chunk) - header tokens (v2 rule: the stored note INCLUDING its header must fit
+     floor(store_ratio * full tokens of the chunk)); after generation the note is trimmed if it still exceeds
+     that cap (full tokens = tokens the raw chunk occupies in the full-context baseline, visual tokens included);
   4. raw units and images are DISCARDED; only summaries are stored.
 Query phase: either dense retrieval over summaries (MiniLM, the text channel of the dense-RAG baseline) or all
 summaries in context (oldest dropped first if over the token budget).
@@ -42,6 +44,7 @@ class SummaryBudget:
     store_ratio: float = 0.6          # stored tokens <= store_ratio * full-memory tokens  (>= 40 % reduction)
     chunk_input_tokens: int = 1500    # max caption-rendered input tokens per consolidation call
     min_new_tokens: int = 32
+    version: str = "v2"               # v2: headers counted inside the stored-memory cap
 
     def max_new(self, chunk_full_tokens: int) -> int:
         return max(self.min_new_tokens, int(math.floor(self.store_ratio * chunk_full_tokens)))
@@ -67,7 +70,7 @@ class SummaryMemory(BaseMemory):
 
     def __init__(self, vlm, budget: Optional[SummaryBudget] = None, token_budget: int = 16000,
                  retrieval: bool = True, text_emb=None, top_k: int = 3,
-                 caption_cache: str = "data/cache/captions", summary_cache: str = "data/cache/summaries",
+                 caption_cache: str = "data/cache/captions", summary_cache: str = "data/cache/summaries_v2",
                  captioner: Optional[CaptionOnlyMemory] = None):
         super().__init__(vlm, token_budget)
         self.budget = budget or SummaryBudget()
@@ -78,7 +81,8 @@ class SummaryMemory(BaseMemory):
         self.offline = dict(n_caption_calls=0, caption_gen_tokens_cap=0, caption_s=0.0, n_caption_cached=0,
                             n_consolidation_calls=0, consolidation_prompt_tokens=0, consolidation_gen_tokens=0,
                             consolidation_gen_tokens_cap=0, consolidation_s=0.0, n_summary_cached=0,
-                            full_tokens=0, store_token_ceiling=0)
+                            full_tokens=0, store_token_ceiling=0, header_tokens=0, n_notes_trimmed=0,
+                            budget_version=self.budget.version)
 
     # ---- helpers
     def _full_tokens(self, u: Unit) -> int:  # identical to FullContextMemory.store accounting
@@ -102,7 +106,7 @@ class SummaryMemory(BaseMemory):
 
     def _summarize(self, chunk_text: str, max_new: int) -> Dict[str, Any]:
         prompt = SUMMARY_PROMPT.format(words=max(20, int(max_new * 0.7)), chunk=chunk_text)
-        key = hashlib.sha1(f"{getattr(self.vlm,'model_path','fake')}|{max_new}|{prompt}".encode()).hexdigest()[:20]
+        key = hashlib.sha1(f"{self.budget.version}|{getattr(self.vlm,'model_path','fake')}|{max_new}|{prompt}".encode()).hexdigest()[:20]
         os.makedirs(self.summary_cache, exist_ok=True)
         cp = os.path.join(self.summary_cache, key + ".json")
         fake = hasattr(self.vlm, "calls")  # EchoVLM (tests): never read/write the cache
@@ -115,6 +119,23 @@ class SummaryMemory(BaseMemory):
             json.dump(d, open(cp, "w"))
         d["cached"] = False
         return d
+
+    def _ntok(self, text: str) -> int:
+        return self.vlm.count_text_tokens(text)
+
+    def _trim_to(self, text: str, cap: int) -> str:
+        """Shorten text so that it occupies at most `cap` tokens (deterministic, from the end)."""
+        if cap <= 0:
+            return ""
+        tok = getattr(self.vlm, "tokenizer", None)
+        if tok is not None:
+            ids = tok.encode(text, add_special_tokens=False)
+            if len(ids) <= cap:
+                return text
+            text = tok.decode(ids[:cap])
+        while text and self._ntok(text) > cap:   # safety for tokenizers without decode / fake VLM
+            text = text[:-max(1, len(text) // 20)]
+        return text.rstrip()
 
     # ---- write
     def store(self, units: List[Unit], full_tokens: Optional[List[int]] = None):
@@ -134,7 +155,14 @@ class SummaryMemory(BaseMemory):
         fp = Footprint()
         for ch in chunks:
             cft = sum(ft[i] for i in ch)
-            mx_new = self.budget.max_new(cft)
+            first, last = units[ch[0]], units[ch[-1]]
+            dates = first.date if first.date == last.date else f"{first.date} .. {last.date}"
+            head = f"[memory note {first.uid} .. {last.uid}]" + (f" ({dates})" if dates.strip(" .") else "")
+            note_cap = int(math.floor(self.budget.store_ratio * cft))       # v2: header included
+            htok = self._ntok(head + "\n")
+            if htok > note_cap:                                              # pathological: shorten the header
+                head = self._trim_to(head, max(0, note_cap - 1)); htok = self._ntok(head + "\n")
+            mx_new = max(1, min(self.budget.max_new(cft), note_cap - htok))
             d = self._summarize("\n\n".join(rin[i] for i in ch), mx_new)
             o["n_consolidation_calls"] += 1
             o["consolidation_prompt_tokens"] += int(d.get("prompt_tokens", 0))
@@ -142,17 +170,24 @@ class SummaryMemory(BaseMemory):
             o["consolidation_gen_tokens_cap"] += mx_new
             o["consolidation_s"] += float(d.get("latency_s", 0.0))
             o["n_summary_cached"] += int(bool(d.get("cached")))
-            first, last = units[ch[0]], units[ch[-1]]
-            dates = first.date if first.date == last.date else f"{first.date} .. {last.date}"
-            head = f"[memory note {first.uid} .. {last.uid}]" + (f" ({dates})" if dates.strip(" .") else "")
-            text = head + "\n" + d["summary"].strip()
-            ntok = self.vlm.count_text_tokens(text)
+            summ = d["summary"].strip()
+            text = head + "\n" + summ
+            if self._ntok(text) > note_cap:                                   # hard guarantee of the cap
+                summ = self._trim_to(summ, max(0, note_cap - htok))
+                text = (head + "\n" + summ) if summ else head
+                while self._ntok(text) > note_cap and summ:
+                    summ = summ[:-1].rstrip(); text = (head + "\n" + summ) if summ else head
+                if self._ntok(text) > note_cap:
+                    text = self._trim_to(text, note_cap)
+                o["n_notes_trimmed"] += 1
+            ntok = self._ntok(text)
+            assert ntok <= note_cap, (ntok, note_cap)
+            o["header_tokens"] += htok
             self.summaries.append(dict(text=text, tokens=ntok, units=[units[i].uid for i in ch]))
             fp.items += 1; fp.bytes += len(text.encode()); fp.tokens += ntok
             o["full_tokens"] += cft
         o["caption_s"] += self.cap.caption_stats.get("caption_time_s", 0.0)
-        o["store_token_ceiling"] = int(math.floor(self.budget.store_ratio * o["full_tokens"])) + \
-            sum(self.vlm.count_text_tokens(s["text"].split("\n", 1)[0] + "\n") for s in self.summaries)
+        o["store_token_ceiling"] = int(math.floor(self.budget.store_ratio * o["full_tokens"]))  # headers included (v2)
         if self.retrieval and self.te is not None and self.summaries:
             self.E = self.te.encode([s["text"] for s in self.summaries])
             fp.bytes += int(self.E.nbytes)
