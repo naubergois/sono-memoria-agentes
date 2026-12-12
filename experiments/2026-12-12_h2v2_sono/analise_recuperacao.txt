@@ -1,0 +1,32 @@
+bench | sistema | nº notas | tokens/nota | episódios/nota
+memeye | H3 | 236 | 261 | 3.6
+memeye | H2 v1 | 205 | 295 | 7.1
+memeye | H2 v2 sleep_rag | 236 | 268 | 3.6
+memeye | H2 v2 sleep_rag_label | 205 | 313 | 7.1
+memgallery | H3 | 88 | 557 | 9.0
+memgallery | H2 v1 | 88 | 562 | 12.7
+memgallery | H2 v2 sleep_rag | 88 | 584 | 9.0
+memgallery | H2 v2 sleep_rag_label | 88 | 615 | 12.7
+
+bench | sistema | ev-note no top3 | frac das notas-evidência no top3 | cobertura léxica evidência no contexto | ctx tokens | score médio
+memeye | H3 | 0.594 | 0.469 | 0.544 | 1364 | 0.391
+memeye | H2 v1 | 0.781 | 0.431 | 0.478 | 1371 | 0.375
+memeye | H2 v2 | 0.594 | 0.483 | 0.489 | 1203 | 0.320
+memeye | H2 v2 label | 0.844 | 0.402 | 0.493 | 1417 | 0.297
+memgallery | H3 | 0.800 | 0.762 | 0.535 | 1746 | 0.443
+memgallery | H2 v1 | 0.857 | 0.626 | 0.368 | 1738 | 0.393
+memgallery | H2 v2 | 0.629 | 0.595 | 0.442 | 1566 | 0.410
+memgallery | H2 v2 label | 0.629 | 0.488 | 0.414 | 1769 | 0.200
+
+MemEye rag: acerto por caso (nota de evidência no contexto / fora) — v1 vs v2
+v1 {True: (25, 0.34), False: (7, 0.5)}
+v2 {True: (19, 0.395), False: (13, 0.212)}
+memeye fração de palavras das linhas-chave nas notas v2: 0.15
+memgallery fração de palavras das linhas-chave nas notas v2: 0.29
+
+MemEye: escolhidas vs ouro — fração média de tokens da opção cobertos pelas notas do contexto; 'só linha-chave' = coberto pelas linhas-chave mas não pelo corpo
+v1 rag | chamadas erradas 80 | cobertura ouro 0.462 | cobertura opção errada escolhida 0.501 | ouro só na linha-chave — | errada só na linha-chave —
+v2 rag | chamadas erradas 87 | cobertura ouro 0.473 | cobertura opção errada escolhida 0.585 | ouro só na linha-chave 0.018 | errada só na linha-chave 0.014
+v1 full | chamadas erradas 75 | cobertura ouro 0.689 | cobertura opção errada escolhida 0.63 | ouro só na linha-chave — | errada só na linha-chave —
+v2 full | chamadas erradas 73 | cobertura ouro 0.735 | cobertura opção errada escolhida 0.723 | ouro só na linha-chave 0.035 | errada só na linha-chave 0.0
+H3 rag | chamadas erradas 78 | cobertura ouro 0.538 | cobertura opção errada escolhida 0.522 | ouro só na linha-chave — | errada só na linha-chave —

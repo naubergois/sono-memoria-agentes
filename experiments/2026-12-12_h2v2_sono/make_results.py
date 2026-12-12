@@ -88,7 +88,7 @@ def diag(bench, store_of, retrieved=None):
         for (b2, t2, qi), clue in qas.items():
             if b2 != bench or t2 != t: continue
             evc.append(cov("\n".join(units[c]["rendered"] for c in clue if c in units), alltxt))
-            if retrieved is not None and (t, qi) in retrieved:
+            if retrieved is not None and (t, qi) in retrieved and clue:
                 inctx.append(float(any(set(st[i]["units"]) & set(clue) for i in retrieved[(t, qi)])))
     return dict(img=(img_keep, img_tot), ev=mean(evc), inctx=mean(inctx) if inctx else None)
 
@@ -176,7 +176,7 @@ for r in rows:
                f"{o.get('n_prototype_calls','—')} + {o.get('n_replay_calls','—')} |")
 out += ["", "Orçamento de consulta: mesmas 3 notas recuperadas (rag) ou todas as notas (full), contexto de 16k; vizinho da mesma sessão só muda os candidatos, não o número de notas.", "",
         "## Diagnósticos de memória", "",
-        "| Benchmark | Execução | Fase | Rodadas com imagem cujo id ficou na nota | Cobertura média da evidência (todas as notas) | Nota de evidência no contexto (rag) |",
+        "| Benchmark | Execução | Fase | Rodadas com imagem cujo id ficou na nota | Cobertura média da evidência (todas as notas) | Nota de evidência no contexto (rag, só perguntas com pista) |",
         "|---|---|---|---|---|---|"]
 for r in rows:
     d = r["diag"]
@@ -191,6 +191,6 @@ for r in rows:
     if not d or r["bench"] != "emembench": continue
     a = d["acts"]
     out.append(f"| emembench | {r['base']} | {r['phase']} | {f(d['stepcov'])} | {a['MOVE_LEFT']} / {a['MOVE_RIGHT']} / {a['MOVE_UP']} / {a['MOVE_DOWN']} | {r.get('pred_na')} |")
-out += ["", "Diagnósticos: retenção de id = rodada com `image_id` cuja nota (alguma que a contém) traz o id literal; cobertura = fração dos tokens de conteúdo das rodadas-pista (`clue`) presentes no texto de todas as notas (aproximação léxica, mesma função de `analise/features.py`); EMemBench = dificuldade com os mesmos 197 passos da análise de erros (H2 v1/H3 reconstruídos em `analise/notes`)."]
+out += ["", "Diagnósticos: retenção de id = rodada com `image_id` cuja nota (alguma que a contém) traz o id literal; cobertura = fração dos tokens de conteúdo das rodadas-pista (`clue`) presentes no texto de todas as notas (aproximação léxica, mesma função de `analise/features.py`); nota de evidência no contexto é calculada só sobre as perguntas com rodada-pista anotada (`clue` não vazio): 35 das 40 do Mem-Gallery e 32 do MemEye. Incluir as 5 sem pista no denominador daria 0,750 para a H2 v1 e 0,700 para a H3, os números do relatório anterior; EMemBench = dificuldade com os mesmos 197 passos da análise de erros (H2 v1/H3 reconstruídos em `analise/notes`)."]
 (E / "results.md").write_text("\n".join(out) + "\n")
 print("\n".join(out))
