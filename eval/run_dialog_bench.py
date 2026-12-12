@@ -83,13 +83,28 @@ def build_memory(name, vlm, args):
                              top_k=args.summ_top_k,
                              caption_cache=(tempfile.mkdtemp() if args.fake_vlm else str(ROOT / "data/cache/captions")),
                              summary_cache=(tempfile.mkdtemp() if args.fake_vlm else str(ROOT / "data/cache/summaries_v2")))
+    if name in ("sleep_rag", "sleep_full"):  # H2 sleep cycle, same budget as H3 v2
+        from sono.embed import TextEmbedder
+        from sono.sleep import SleepConfig, SleepMemory
+        from sono.summary import SummaryBudget
+        te = TextEmbedder(str(ROOT / "models/all-MiniLM-L6-v2"))
+        cfg = SleepConfig(prioritize=not args.sleep_no_prio, graph=not args.sleep_no_graph, prune=args.sleep_prune,
+                          seed=args.seed)
+        return SleepMemory(vlm, SummaryBudget(store_ratio=args.store_ratio, chunk_input_tokens=args.chunk_input_tokens),
+                           cfg=cfg, token_budget=args.summ_token_budget, retrieval=(name == "sleep_rag"), text_emb=te,
+                           top_k=args.summ_top_k,
+                           caption_cache=(tempfile.mkdtemp() if args.fake_vlm else str(ROOT / "data/cache/captions")),
+                           summary_cache=(tempfile.mkdtemp() if args.fake_vlm else str(ROOT / "data/cache/sleep_h2")))
     raise ValueError(name)
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--benchmark", choices=list(BENCH), required=True)
-    ap.add_argument("--baseline", choices=["full_context", "dense_rag", "caption_only", "summ_rag", "summ_full"], required=True)
+    ap.add_argument("--baseline", choices=["full_context", "dense_rag", "caption_only", "summ_rag", "summ_full", "sleep_rag", "sleep_full"], required=True)
+    ap.add_argument("--sleep-no-prio", action="store_true"); ap.add_argument("--sleep-no-graph", action="store_true")
+    ap.add_argument("--sleep-prune", default="priority", choices=["priority", "oldest"])
+    ap.add_argument("--tag", default="", help="suffix for the output folder (ablations)")
     ap.add_argument("--tasks", nargs="*", default=None, help="task stems; default all")
     ap.add_argument("--n-per-task", type=int, default=0, help="0 = all questions")
     ap.add_argument("--seed", type=int, default=0)
@@ -108,7 +123,7 @@ def main():
     args = ap.parse_args()
 
     random.seed(args.seed)
-    out = Path(args.out) / args.baseline
+    out = Path(args.out) / (args.baseline + args.tag)
     out.mkdir(parents=True, exist_ok=True)
     t_wall = time.perf_counter()
     if args.fake_vlm:
@@ -218,10 +233,15 @@ def main():
         wall_clock_s=time.perf_counter() - t_wall,
         peak_rss_gb=peak_rss_gb(), peak_mlx_gb=mlx_peak_gb(),
         cost_usd=0.0, per_task=per_task,
+        budget_ok_all_tasks=(all(t["offline"].get("budget_ok", True) for t in per_task.values())
+                             if per_task and all(t.get("offline") for t in per_task.values()) else None),
         offline_cost_total=({k: sum(t["offline"][k] for t in per_task.values()) for k in
                              ["n_caption_calls", "n_caption_cached", "caption_gen_tokens_cap", "caption_s", "n_consolidation_calls",
                               "consolidation_prompt_tokens", "consolidation_gen_tokens", "consolidation_gen_tokens_cap",
-                              "consolidation_s", "n_summary_cached", "full_tokens", "store_token_ceiling", "stored_tokens"]}
+                              "consolidation_s", "n_summary_cached", "full_tokens", "store_token_ceiling", "stored_tokens"]
+                             + [k for k in ["header_tokens", "n_notes_trimmed", "n_prototype_calls", "n_replay_calls",
+                                            "h3_calls_budget", "h3_gen_tokens_budget", "n_lines_pruned", "n_graph_edges"]
+                                if all(k in t["offline"] for t in per_task.values())]}
                             if per_task and all(t.get("offline") for t in per_task.values()) else None),
         config=vars(args), env=env_info(),
     )

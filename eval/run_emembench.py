@@ -112,7 +112,7 @@ def cmd_answer(a):
     t_wall = time.perf_counter()
     run = latest_run(a.seed)
     frames_dir = run / "frames"
-    out_root = Path(a.out) / a.baseline
+    out_root = Path(a.out) / (a.baseline + a.tag)
     out_root.mkdir(parents=True, exist_ok=True)
     if a.fake_vlm:
         from sono.vlm import EchoVLM
@@ -175,7 +175,7 @@ def cmd_answer(a):
             ups = [upscale(str(frame_of[int(s["t"])]), str(ROOT / "data/cache/crafter_up"), a.frame_side) for s in steps]
             I = ie.encode_images(ups)
             fp["images"] = len(ups); fp["bytes"] += sum(os.path.getsize(p) for p, _ in fr) + T.nbytes + I.nbytes
-        elif a.baseline in ("summ_rag", "summ_full"):  # H3 equal-cost summarization control
+        elif a.baseline in ("summ_rag", "summ_full", "sleep_rag", "sleep_full"):  # H3 control / H2 sleep cycle
             import tempfile
             from sono.data import Unit
             from sono.memory import CaptionOnlyMemory
@@ -197,10 +197,19 @@ def cmd_answer(a):
                                   image_ids=[f"frame_t{t}"] * len(ip)))
                 ftok.append(vlm.count_text_tokens(ln + "\n") + mos_tok / max(1, len(steps)))  # full-context share (v2)
             te = None
-            if a.baseline == "summ_rag":
+            if a.baseline in ("summ_rag", "sleep_rag", "sleep_full"):
                 from sono.embed import TextEmbedder
                 te = TextEmbedder(str(ROOT / "models/all-MiniLM-L6-v2"))
-            sm = SummaryMemory(vlm, SummaryBudget(store_ratio=a.store_ratio, chunk_input_tokens=a.chunk_input_tokens),
+            if a.baseline.startswith("sleep"):
+                from sono.sleep import SleepConfig, SleepMemory
+                sm = SleepMemory(vlm, SummaryBudget(store_ratio=a.store_ratio, chunk_input_tokens=a.chunk_input_tokens),
+                                 cfg=SleepConfig(prioritize=not a.sleep_no_prio, graph=not a.sleep_no_graph,
+                                                 prune=a.sleep_prune, seed=a.sample_seed),
+                                 token_budget=a.summ_token_budget, retrieval=(a.baseline == "sleep_rag"), text_emb=te,
+                                 top_k=a.summ_top_k, captioner=cm,
+                                 summary_cache=(tempfile.mkdtemp() if a.fake_vlm else str(ROOT / "data/cache/sleep_h2")))
+            else:
+              sm = SummaryMemory(vlm, SummaryBudget(store_ratio=a.store_ratio, chunk_input_tokens=a.chunk_input_tokens),
                                token_budget=a.summ_token_budget, retrieval=(a.baseline == "summ_rag"), text_emb=te,
                                top_k=a.summ_top_k, captioner=cm,
                                summary_cache=(tempfile.mkdtemp() if a.fake_vlm else str(ROOT / "data/cache/summaries_v2")))
@@ -214,7 +223,7 @@ def cmd_answer(a):
             fp["full_context_tokens"] = vlm.count_text_tokens(timeline) + mos_tok
         store.__exit__()
         # ---------------- answering
-        bs = 1 if a.baseline in ("dense_rag", "summ_rag") else a.batch_size
+        bs = 1 if a.baseline in ("dense_rag", "summ_rag", "sleep_rag") else a.batch_size
         rows = []
         for b in range(0, len(items), bs):
             batch = items[b:b + bs]
@@ -228,7 +237,7 @@ def cmd_answer(a):
                 cap_tl = [f"{ln}; frame_caption: {captions.get(int(s['t']), '')}" for ln, s in zip(tl_lines, steps)]
                 lines.append("\nContext timeline:\n" + "\n".join(cap_tl))
                 content += [{"type": "text", "text": "\n".join(lines)}]
-            elif a.baseline in ("summ_rag", "summ_full"):
+            elif a.baseline in ("summ_rag", "summ_full", "sleep_rag", "sleep_full"):
                 parts, info = sm.context_parts(batch[0]["qtext"] if bs == 1 else "")
                 lines.append("\nContext memory (consolidated notes of the timeline; raw steps and frames were discarded):\n" + parts[0]["text"])
                 content += [{"type": "text", "text": "\n".join(lines)}]
@@ -311,7 +320,9 @@ def main():
     g = sub.add_parser("gen"); g.add_argument("--seed", type=int, default=1); g.add_argument("--difficulties", nargs="+", type=int, default=[-1, 50])
     s = sub.add_parser("answer")
     s.add_argument("--seed", type=int, default=1); s.add_argument("--difficulties", nargs="+", type=int, default=[-1, 50])
-    s.add_argument("--baseline", choices=["full_context", "dense_rag", "caption_only", "summ_rag", "summ_full"], required=True)
+    s.add_argument("--baseline", choices=["full_context", "dense_rag", "caption_only", "summ_rag", "summ_full", "sleep_rag", "sleep_full"], required=True)
+    s.add_argument("--sleep-no-prio", action="store_true"); s.add_argument("--sleep-no-graph", action="store_true")
+    s.add_argument("--sleep-prune", default="priority", choices=["priority", "oldest"]); s.add_argument("--tag", default="")
     s.add_argument("--store-ratio", type=float, default=0.6); s.add_argument("--chunk-input-tokens", type=int, default=1500)
     s.add_argument("--summ-top-k", type=int, default=3); s.add_argument("--summ-token-budget", type=int, default=16000)
     s.add_argument("--model", default=str(ROOT / "models/Qwen3-VL-4B-Instruct-4bit"))
