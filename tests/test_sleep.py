@@ -230,3 +230,87 @@ def test_v2_unchanged_by_v3_fields(tmp_path):
     assert [s["text"] for s in a.summaries] == [s["text"] for s in b.summaries]
     for q in ["red thing", "zebra Paris", f"{us[23].image_ids[0]}"]:
         assert a.select(q) == b.select(q)
+
+
+# ---------------------------------------------------------------- H2 v4
+def _v4(tmp, vlm, **kw):
+    return _mem(tmp, vlm, cfg=SleepConfig(version="h2v4", **kw))
+
+
+def _units_long_ids():
+    us = _units_img()
+    for k, u in enumerate(us):      # long MemEye-style ids make the key-line prefixes expensive
+        u.uid = f"BRAND_S{k // 5 + 1}:R{k % 5 + 1}"; u.session_id = f"BRAND_S{k // 5 + 1}"
+        u.image_ids = [f"CC{k // 5 + 1}:IMG_{k:03d}", f"CC{k // 5 + 1}:IMG_{k + 100:03d}"]
+    return us
+
+
+def _keyed(m):
+    out = set()
+    for s in m.summaries:
+        for ln in s["text"].split("\n")[1:]:
+            mm = re.match(r"- \[([^\]|]+?)(?:\s*\|[^\]]*)?\]", ln)
+            if mm:
+                out.add((id(s), mm.group(1).strip()))
+    return sum(1 for s in m.summaries for u in s["units"] if (id(s), u) in out), sum(len(s["units"]) for s in m.summaries)
+
+
+def test_v4_budget_compliance(tmp_path):
+    us = _units_img(); vlm = _Verbose()
+    m = _v4(tmp_path / "v4", vlm); m.store(us)
+    h3 = SummaryMemory(vlm, budget=SummaryBudget(chunk_input_tokens=150), retrieval=False,
+                       caption_cache=str(tmp_path / "c2"), summary_cache=str(tmp_path / "s2")); h3.store(us)
+    o, o3 = m.offline_report(), h3.offline_report()
+    assert m.fp.tokens <= math.floor(0.6 * sum(m._full_tokens(u) for u in us))
+    assert o["n_consolidation_calls"] <= o3["n_consolidation_calls"]
+    assert o["consolidation_gen_tokens_cap"] <= o3["consolidation_gen_tokens_cap"]
+    assert o["n_caption_calls"] == o3["n_caption_calls"]
+    assert o["budget_ok"] and o["key_tokens"] > 0
+
+
+def test_v4_shortens_lines_before_dropping():
+    m = SleepMemory(EchoVLM(), text_emb=_Emb(), cfg=SleepConfig(version="h2v4"))
+    lines = [f"- [BRAND_S1:R{k} | CC1:IMG_00{k}]: " + " ".join(f"word{k}x{j}" for j in range(12)) for k in range(5)]
+    pre = [l.split("]: ")[0] + "]" for l in lines]
+    cap = m._ntok("\n".join(pre)) + 2
+    out = m._cap_block_v4(list(lines), cap).split("\n")
+    assert len(out) == 5 and m._ntok("\n".join(out)) <= cap     # every episode keeps its prefix
+    out2 = m._cap_block_v4(list(lines), m._ntok("\n".join(pre[:3])))
+    assert out2.split("\n") == pre[:3]                            # only then whole lines are dropped
+    m2 = SleepMemory(EchoVLM(), text_emb=_Emb(), cfg=SleepConfig(version="h2v2"))
+    assert m2._key_block is not None   # v2 path untouched (exercised in test_v3_v4_fields_do_not_change_v2_v3)
+
+
+def test_v4_keeps_more_key_lines_than_v2_with_long_ids(tmp_path):
+    us = _units_long_ids(); vlm = _Verbose()
+    m2 = _v2(tmp_path / "v2", vlm); m2.store(us)
+    m4 = _v4(tmp_path / "v4", vlm); m4.store(us)
+    k2, n2 = _keyed(m2); k4, n4 = _keyed(m4)
+    assert k4 >= k2 and n4 == n2      # prefixes alone may exceed a tiny toy cap; never fewer lines than v2
+
+
+def test_v4_bm25_only_when_triggered(tmp_path):
+    us = _units_img()
+    m = _v4(tmp_path, _Verbose()); m.store(us)
+    q = "red green blue"                         # common words only: dense retrieval as in v2
+    idx = m.select(q)
+    assert not m.last_bm25["on"]
+    s = m.E @ np.asarray(m.te.encode([q])[0], np.float32)
+    assert int(np.argmax(s)) in idx
+    target = us[23].image_ids[0]                 # cited id held by a note: fusion + id boost
+    idx = m.select(f"What is shown in {target}?")
+    assert m.last_bm25["on"] and target.lower() in m.last_bm25["cited"]
+    assert any(us[23].uid in m.summaries[i]["units"] for i in idx)
+    _, info = m.context_parts("red green blue")
+    assert info["bm25"]["on"] is False
+
+
+def test_v3_v4_fields_do_not_change_v2_v3(tmp_path):
+    us = _units_long_ids(); vlm = _Verbose()
+    for mk in (_v2, _v3):
+        a = mk(tmp_path / f"{mk.__name__}a", vlm); a.store(us)
+        b = mk(tmp_path / f"{mk.__name__}b", vlm, bm25_idf_min=0.0); b.store(us)
+        assert [s["text"] for s in a.summaries] == [s["text"] for s in b.summaries]
+        for q in ["red thing", "zebra Paris", us[23].image_ids[0]]:
+            assert a.select(q) == b.select(q)
+            assert "bm25" not in a.context_parts(q)[1]

@@ -101,6 +101,8 @@ class SleepConfig:
     bm25_k1: float = 1.2             # standard BM25 parameters, fixed a priori
     bm25_b: float = 0.75
     id_boost: float = 1.0            # added to the fused score of notes containing an id cited in the question
+    # ---- H2 v4 (experiments/2026-12-12_h2v4_sono/DESENHO.md): ignored unless version == "h2v4"
+    bm25_idf_min: float = 2.0        # BM25 idf a query term must reach (and match >=1 note) to switch fusion on
 
     @property
     def v2(self) -> bool:
@@ -109,6 +111,10 @@ class SleepConfig:
     @property
     def v3(self) -> bool:
         return self.version == "h2v3"
+
+    @property
+    def v4(self) -> bool:
+        return self.version == "h2v4"
 
 
 def _z(x: np.ndarray) -> np.ndarray:
@@ -394,6 +400,8 @@ class SleepMemory(SummaryMemory):
                 else:
                     lines.append(self._key_line(units[i], toks[i], df, n, share, with_date=wd))
         block = "\n".join(lines)
+        if self.cfg.v4:
+            return self._cap_block_v4(lines, key_tok)
         # hard cap: drop rare tokens of the lowest-weight lines first, then whole lines
         while lines and self._ntok(block) > key_tok:
             j = min(range(len(lines)), key=lambda k: (":" not in lines[k], len(lines[k])))
@@ -404,6 +412,24 @@ class SleepMemory(SummaryMemory):
                 lines.pop(j)
             block = "\n".join(lines)
         return block
+
+    def _cap_block_v4(self, lines, key_tok):
+        """v4 hard cap: trim rare words from the longest line first until every line is its prefix
+        '- [uid | ids] (date) ACTIONS'; only then drop whole lines (last first)."""
+        def has_words(l):
+            return not l.startswith("# ") and "]" in l and ": " in l.split("]", 1)[1]
+        while lines and self._ntok("\n".join(lines)) > key_tok:
+            cand = [k for k in range(len(lines)) if has_words(lines[k])]
+            if cand:
+                j = max(cand, key=lambda k: (self._ntok(lines[k]), -k))
+                pre, words = lines[j].rsplit(": ", 1)
+                ws = words.split(" ")
+                lines[j] = pre if len(ws) <= 1 else pre + ": " + " ".join(ws[:-1])
+            else:
+                lines.pop()
+        while lines and lines[-1].startswith("# "):
+            lines.pop()
+        return "\n".join(lines)
 
     # ---------------------------------------------------------------- write
     def store(self, units: List[Unit], full_tokens: Optional[List[int]] = None):
@@ -588,7 +614,7 @@ class SleepMemory(SummaryMemory):
                 if wgt > 0:
                     self.adj[a][b] = wgt
         o["n_graph_edges"] = sum(len(x) for x in self.adj) // 2
-        if cfg.v3:   # lexical index over key lines + provenance ids (uids, image ids)
+        if cfg.v3 or cfg.v4:   # lexical index over key lines + provenance ids (uids, image ids)
             self._note_ids = []
             docs = []
             for nt, sm in zip(notes, self.summaries):
@@ -613,6 +639,11 @@ class SleepMemory(SummaryMemory):
         s = self.E @ np.asarray(self.te.encode([query])[0], np.float32)
         if self.cfg.v3:
             s = self._fused(query, s)
+        elif self.cfg.v4:
+            trig = self._bm25_trigger(query)
+            self.last_bm25 = trig
+            if trig["on"]:
+                s = self._fused(query, s)
         rank = [int(i) for i in np.argsort(-s, kind="stable")]
         if not self.cfg.graph or self.top_k < 2:
             pick = rank[: self.top_k]
@@ -633,6 +664,14 @@ class SleepMemory(SummaryMemory):
                     pick.append(next(i for i in rank if i not in pick)); continue
                 pick.append(max(cand, key=lambda b: (cand[b], -b)))
         return sorted(pick, key=lambda i: self.summaries[i]["first"])
+
+    def _bm25_trigger(self, query: str) -> Dict[str, Any]:
+        """v4: fusion only if the question cites an id held by a note, or has a term with BM25 idf >= bm25_idf_min
+        that occurs in at least one note's lexical document."""
+        cited = sorted(i for i in _query_ids(query) if any(i in ids for ids in self._note_ids))
+        rare = sorted({t for t in _lex_tokens(query) if len(t) >= 3 and not t.isdigit()
+                       and self._bm25.idf.get(t, 0.0) >= self.cfg.bm25_idf_min})
+        return dict(on=bool(cited or rare), cited=cited, rare=rare)
 
     def _fused(self, query: str, sem: np.ndarray) -> np.ndarray:
         """v3: RRF of semantic and BM25 ranks (equal weights, k fixed) + boost for notes holding a cited id.
@@ -680,9 +719,11 @@ class SleepMemory(SummaryMemory):
                 drop.append(i); total -= self.summaries[i]["tokens"]
         keep = [i for i in idx if i not in set(drop)]
         text = "\n\n".join(self.summaries[i]["text"] for i in keep)
-        return [{"type": "text", "text": text + "\n"}], dict(est_context_tokens=total, images_in_context=0,
-                                                              dropped_images=0, dropped_units=len(drop),
-                                                              units_in_context=len(keep), retrieved=keep)
+        info = dict(est_context_tokens=total, images_in_context=0, dropped_images=0, dropped_units=len(drop),
+                    units_in_context=len(keep), retrieved=keep)
+        if self.cfg.v4 and self.retrieval:
+            info["bm25"] = getattr(self, "last_bm25", None)
+        return [{"type": "text", "text": text + "\n"}], info
 
     def offline_report(self) -> Dict[str, Any]:
         d = super().offline_report(); d["sleep_cfg"] = asdict(self.cfg)
