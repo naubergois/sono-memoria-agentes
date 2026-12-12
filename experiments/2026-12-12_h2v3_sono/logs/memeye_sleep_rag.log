@@ -1,0 +1,57 @@
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 36601.99it/s]
+/Users/naubergois/Projetos/sono-memoria-agentes/src/sono/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  self.dim = self.m.get_sentence_embedding_dimension()
+[sleep_rag] Brand_Memory_Test q0 em=1.00 lat=1.3s ctx~383
+[sleep_rag] Brand_Memory_Test q2 em=0.00 lat=1.3s ctx~404
+[sleep_rag] Brand_Memory_Test q8 em=0.50 lat=1.3s ctx~396
+[sleep_rag] Brand_Memory_Test q23 em=0.25 lat=1.2s ctx~334
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 12908.64it/s]
+/Users/naubergois/Projetos/sono-memoria-agentes/src/sono/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  self.dim = self.m.get_sentence_embedding_dimension()
+[sleep_rag] Card_Playlog_Test q11 em=0.00 lat=4.0s ctx~1413
+[sleep_rag] Card_Playlog_Test q13 em=0.00 lat=4.2s ctx~1413
+[sleep_rag] Card_Playlog_Test q15 em=0.75 lat=4.2s ctx~1413
+[sleep_rag] Card_Playlog_Test q39 em=0.00 lat=4.1s ctx~1413
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 13203.74it/s]
+/Users/naubergois/Projetos/sono-memoria-agentes/src/sono/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  self.dim = self.m.get_sentence_embedding_dimension()
+[sleep_rag] Cartoon_Entertainment_Companion q11 em=1.00 lat=2.9s ctx~1104
+[sleep_rag] Cartoon_Entertainment_Companion q28 em=0.25 lat=3.0s ctx~1077
+[sleep_rag] Cartoon_Entertainment_Companion q43 em=0.25 lat=2.3s ctx~789
+[sleep_rag] Cartoon_Entertainment_Companion q65 em=1.00 lat=1.4s ctx~382
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 11541.90it/s]
+/Users/naubergois/Projetos/sono-memoria-agentes/src/sono/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  self.dim = self.m.get_sentence_embedding_dimension()
+[sleep_rag] Home_Renovation_Interior_Design q12 em=0.00 lat=5.8s ctx~2299
+[sleep_rag] Home_Renovation_Interior_Design q38 em=1.00 lat=6.0s ctx~2289
+[sleep_rag] Home_Renovation_Interior_Design q40 em=0.25 lat=5.2s ctx~1894
+[sleep_rag] Home_Renovation_Interior_Design q51 em=1.00 lat=5.8s ctx~2100
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 11870.13it/s]
+/Users/naubergois/Projetos/sono-memoria-agentes/src/sono/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  self.dim = self.m.get_sentence_embedding_dimension()
+[sleep_rag] Multi-Scene_Visual_Case_Archive_Assistant q4 em=0.00 lat=3.9s ctx~1384
+[sleep_rag] Multi-Scene_Visual_Case_Archive_Assistant q8 em=0.00 lat=4.6s ctx~1719
+[sleep_rag] Multi-Scene_Visual_Case_Archive_Assistant q24 em=0.75 lat=4.3s ctx~1594
+[sleep_rag] Multi-Scene_Visual_Case_Archive_Assistant q26 em=0.25 lat=4.7s ctx~1600
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 13702.09it/s]
+/Users/naubergois/Projetos/sono-memoria-agentes/src/sono/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  self.dim = self.m.get_sentence_embedding_dimension()
+[sleep_rag] Outdoor_Navigation_Route_Memory_Assistant q0 em=0.75 lat=3.0s ctx~1040
+[sleep_rag] Outdoor_Navigation_Route_Memory_Assistant q10 em=1.00 lat=3.1s ctx~1080
+[sleep_rag] Outdoor_Navigation_Route_Memory_Assistant q19 em=0.00 lat=3.2s ctx~1040
+[sleep_rag] Outdoor_Navigation_Route_Memory_Assistant q22 em=0.00 lat=3.1s ctx~1002
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 13574.23it/s]
+/Users/naubergois/Projetos/sono-memoria-agentes/src/sono/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  self.dim = self.m.get_sentence_embedding_dimension()
+[sleep_rag] Personal_Health_Dashboard_Assistant q4 em=0.25 lat=5.1s ctx~1895
+[sleep_rag] Personal_Health_Dashboard_Assistant q27 em=0.25 lat=5.5s ctx~1971
+[sleep_rag] Personal_Health_Dashboard_Assistant q36 em=0.25 lat=5.6s ctx~1988
+[sleep_rag] Personal_Health_Dashboard_Assistant q47 em=0.00 lat=5.6s ctx~1982
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 12725.36it/s]
+/Users/naubergois/Projetos/sono-memoria-agentes/src/sono/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  self.dim = self.m.get_sentence_embedding_dimension()
+[sleep_rag] Social_Chat_Memory_Test q4 em=0.75 lat=1.3s ctx~330
+[sleep_rag] Social_Chat_Memory_Test q19 em=0.25 lat=1.7s ctx~342
+[sleep_rag] Social_Chat_Memory_Test q27 em=0.25 lat=1.4s ctx~311
+[sleep_rag] Social_Chat_Memory_Test q33 em=0.00 lat=1.3s ctx~285
+{"benchmark": "memeye", "baseline": "sleep_rag", "n_questions": 32, "primary": 0.375, "latency_per_question_s": 3.4904589660595775, "wall_clock_s": 1032.9891777919984, "peak_rss_gb": 3.61663818359375, "peak_mlx_gb": 3.768564399331808}

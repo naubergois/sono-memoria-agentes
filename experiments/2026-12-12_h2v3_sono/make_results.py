@@ -171,7 +171,7 @@ for r in rows:
 out += ["", "Mem-Gallery: F1 (fórmula oficial). MemEye: EM de múltipla escolha com viés removido (4 rotações); strict = todas certas. "
         "EMemBench: acc oficial; factual = ouro com resposta (n=%s), not-answerable = ouro \"not answerable\" (n=%s)."
         % (next((r["n_fact"] for r in rows if "n_fact" in r), "—"), next((r["n_na"] for r in rows if "n_na" in r), "—")), "",
-        "## Conformidade de orçamento (H2 v2 contra a referência H3 do mesmo benchmark/variante)", "",
+        "## Conformidade de orçamento (H2 v2/v3 contra a referência H3 do mesmo benchmark/variante)", "",
         "| Benchmark | Execução | Fase | Tokens guardados ≤ ⌊0,6·T_full⌋ | Chamadas de legenda (= H3) | Chamadas de consolidação ≤ H3 | Tokens gerados (teto) ≤ teto H3 | budget_ok (assert) | Tokens de linhas-chave | Protótipos + replay |",
         "|---|---|---|---|---|---|---|---|---|---|"]
 for r in rows:

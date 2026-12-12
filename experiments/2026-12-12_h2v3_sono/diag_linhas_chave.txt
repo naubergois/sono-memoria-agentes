@@ -1,0 +1,9 @@
+versão | benchmark | rodada | episódios | sem linha-chave | % | notas com algum episódio sem linha | episódios sem linha em notas de ≤4 episódios
+H2 v2 | emembench | sleep_rag | 394 | 106 | 26.9 % | 30/32 | 0/0
+H2 v2 | memeye | sleep_rag | 848 | 143 | 16.9 % | 118/236 | 85/274
+H2 v2 | memeye | sleep_rag_label | 1452 | 1133 | 78.0 % | 186/205 | 107/142
+H2 v2 | memgallery | sleep_rag | 788 | 3 | 0.4 % | 3/88 | 0/42
+H2 v2 | memgallery | sleep_rag_label | 1117 | 467 | 41.8 % | 72/88 | 2/3
+H2 v3 | emembench | sleep_rag | 394 | 36 | 9.1 % | 26/32 | 0/0
+H2 v3 | memeye | sleep_rag | 848 | 359 | 42.3 % | 202/236 | 151/274
+H2 v3 | memgallery | sleep_rag | 788 | 45 | 5.7 % | 31/88 | 8/42
