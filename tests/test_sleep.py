@@ -1,4 +1,5 @@
 import math
+import re
 import sys
 from pathlib import Path
 
@@ -164,3 +165,68 @@ def test_v1_unchanged_by_v2_fields(tmp_path):
     a = _mem(tmp_path / "a", vlm); a.store(us)
     b = _mem(tmp_path / "b", vlm, cfg=SleepConfig(separation="label", key_frac=0.9, neighbor="similarity")); b.store(us)
     assert [s["text"] for s in a.summaries] == [s["text"] for s in b.summaries]
+
+
+# ---------------------------------------------------------------- H2 v3
+from sono.sleep import _BM25, _lex_tokens, _query_ids  # noqa: E402
+
+
+def _v3(tmp, vlm, **kw):
+    return _mem(tmp, vlm, cfg=SleepConfig(version="h2v3", **kw))
+
+
+def test_v3_budget_compliance_and_smaller_key_share(tmp_path):
+    us = _units_img(); vlm = _Verbose()
+    m3 = _v3(tmp_path / "v3", vlm); m3.store(us)
+    m2 = _v2(tmp_path / "v2", vlm); m2.store(us)
+    h3 = SummaryMemory(vlm, budget=SummaryBudget(chunk_input_tokens=150), retrieval=False,
+                       caption_cache=str(tmp_path / "c2"), summary_cache=str(tmp_path / "s2")); h3.store(us)
+    o, o3 = m3.offline_report(), h3.offline_report()
+    assert m3.fp.tokens <= math.floor(0.6 * sum(m3._full_tokens(u) for u in us))
+    assert o["n_consolidation_calls"] <= o3["n_consolidation_calls"]
+    assert o["consolidation_gen_tokens_cap"] <= o3["consolidation_gen_tokens_cap"]
+    assert o["n_caption_calls"] == o3["n_caption_calls"]
+    assert o["budget_ok"] and o["key_tokens"] > 0
+
+
+def test_v3_key_lines_are_copied_snippets_with_ids(tmp_path):
+    us = _units_img()
+    m = _v3(tmp_path, _Verbose()); m.store(us)
+    alltext = "\n".join(s["text"] for s in m.summaries)
+    assert sum(1 for u in us if u.image_ids[0] in alltext) >= 0.9 * len(us)
+    assert "MOVE_LEFT" in alltext
+    src = " ".join(u.text for u in us)
+    for s in m.summaries:
+        for ln in s["text"].split("\n")[1:]:
+            if ln.startswith("- [") and "]: " in ln:
+                snip = ln.split("]: ", 1)[1].split(" / ")[0].strip("…").strip()
+                snip = re.sub(r"^MOVE_LEFT\s*", "", snip)
+                if snip:
+                    assert " ".join(snip.split()[:3]) in " ".join(src.split())   # copied, not generated
+
+
+def test_lex_tokens_and_query_ids():
+    t = _lex_tokens("See D9:IMG_001 and t=113")
+    assert "d9:img_001" in t and "img_001" in t and "t=113" in t and "113" in t
+    assert _query_ids("What is the action at step 113?") >= {"t=113", "frame_t113"}
+    assert "d9:img_001" in _query_ids("Which image, D9:IMG_001 or D9:IMG_002?")
+    bm = _BM25([["a", "b"], ["c", "zebra"], []], 1.2, 0.75)
+    assert bm.scores(["zebra"]).argmax() == 1
+
+
+def test_v3_hybrid_retrieval_boosts_cited_id(tmp_path):
+    us = _units_img()
+    m = _v3(tmp_path, _Verbose()); m.store(us)
+    target = us[23].image_ids[0]
+    idx = m.select(f"What is shown in {target}?")
+    assert len(idx) == 3
+    assert any(us[23].uid in m.summaries[i]["units"] for i in idx)
+
+
+def test_v2_unchanged_by_v3_fields(tmp_path):
+    us = _units_img(); vlm = _Verbose()
+    a = _v2(tmp_path / "a", vlm); a.store(us)
+    b = _v2(tmp_path / "b", vlm, key_frac_v3=0.9, rrf_k=1, id_boost=5.0); b.store(us)
+    assert [s["text"] for s in a.summaries] == [s["text"] for s in b.summaries]
+    for q in ["red thing", "zebra Paris", f"{us[23].image_ids[0]}"]:
+        assert a.select(q) == b.select(q)

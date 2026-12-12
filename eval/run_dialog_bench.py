@@ -98,7 +98,7 @@ def build_memory(name, vlm, args):
                            top_k=args.summ_top_k,
                            caption_cache=(tempfile.mkdtemp() if args.fake_vlm else str(ROOT / "data/cache/captions")),
                            summary_cache=(tempfile.mkdtemp() if args.fake_vlm else
-                                          str(ROOT / ("data/cache/sleep_h2" if args.sleep_version == "h2v1" else "data/cache/sleep_h2v2"))))
+                                          str(ROOT / ({"h2v1": "data/cache/sleep_h2", "h2v2": "data/cache/sleep_h2v2"}.get(args.sleep_version, "data/cache/sleep_h2v3")))))
     raise ValueError(name)
 
 
@@ -109,7 +109,7 @@ def main():
     ap.add_argument("--sleep-no-prio", action="store_true"); ap.add_argument("--sleep-no-graph", action="store_true")
     ap.add_argument("--sleep-prune", default="priority", choices=["priority", "oldest"])
     ap.add_argument("--tag", default="", help="suffix for the output folder (ablations)")
-    ap.add_argument("--sleep-version", default="h2v1", choices=["h2v1", "h2v2"])
+    ap.add_argument("--sleep-version", default="h2v1", choices=["h2v1", "h2v2", "h2v3"])
     ap.add_argument("--sleep-separation", default="session", choices=["session", "label"])
     ap.add_argument("--answer-style", default="default", choices=["default", "short"],
                     help="short: Mem-Gallery prompt asks for the shortest answer, dialogue names and image ids (H2 v2)")

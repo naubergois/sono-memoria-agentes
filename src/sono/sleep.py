@@ -94,10 +94,21 @@ class SleepConfig:
     #                                  "label": cross-session prototypes allowed, lines grouped/labelled by session+date
     key_frac: float = 0.35           # share of each note's generated budget reserved for deterministic key lines
     neighbor: str = "session"        # retrieval 1-hop expansion: "session" (same-session temporal) | "similarity"
+    # ---- H2 v3 (experiments/2026-12-12_h2v3_sono/DESENHO.md): ignored unless version == "h2v3"
+    key_frac_v3: float = 0.20        # smaller key-line share; lines carry short copied caption/text snippets
+    key_min_per_ep_v3: int = 10      # floor per episode (room for ids + action)
+    rrf_k: int = 60                  # reciprocal rank fusion constant (Cormack et al. 2009), fixed a priori
+    bm25_k1: float = 1.2             # standard BM25 parameters, fixed a priori
+    bm25_b: float = 0.75
+    id_boost: float = 1.0            # added to the fused score of notes containing an id cited in the question
 
     @property
     def v2(self) -> bool:
         return self.version != "h2v1"
+
+    @property
+    def v3(self) -> bool:
+        return self.version == "h2v3"
 
 
 def _z(x: np.ndarray) -> np.ndarray:
@@ -114,6 +125,57 @@ def _entities(text: str) -> set:
 
 def _jacc(a: set, b: set) -> float:
     return len(a & b) / max(1, len(a | b))
+
+
+_LEX = re.compile(r"[a-z0-9]+(?:[:=_][a-z0-9]+)*")
+_STEP = re.compile(r"\bsteps?\s+(\d+)", re.I)
+
+
+def _lex_tokens(text: str) -> List[str]:
+    """Lexical tokens for BM25: compound ids kept whole (d9:img_001, t=113) plus their parts."""
+    out = []
+    for t in _LEX.findall(text.lower()):
+        parts = re.split(r"[:=]", t)
+        for x in ([t] + parts if len(parts) > 1 else [t]):
+            if (len(x) >= 2 or x.isdigit()) and x not in _STOP:
+                out.append(x)
+    return out
+
+
+def _query_ids(query: str) -> set:
+    """Ids a question may cite: compound tokens plus EMemBench 'step N' -> t=N / frame_tN (fixed rule)."""
+    ids = {t for t in _LEX.findall(query.lower()) if re.search(r"[:=_]", t)}
+    for n_ in _STEP.findall(query):
+        ids |= {f"t={n_}", f"frame_t{n_}"}
+    return ids
+
+
+class _BM25:
+    def __init__(self, docs: List[List[str]], k1: float, b: float):
+        self.k1, self.b = k1, b
+        self.tf = [{} for _ in docs]
+        for d, tf in zip(docs, self.tf):
+            for t in d:
+                tf[t] = tf.get(t, 0) + 1
+        self.dl = np.array([len(d) for d in docs], np.float32)
+        self.avg = float(self.dl.mean()) if len(docs) else 1.0
+        df: Dict[str, int] = {}
+        for tf in self.tf:
+            for t in tf:
+                df[t] = df.get(t, 0) + 1
+        N = len(docs)
+        self.idf = {t: math.log(1 + (N - c + 0.5) / (c + 0.5)) for t, c in df.items()}
+
+    def scores(self, q: List[str]) -> np.ndarray:
+        out = np.zeros(len(self.tf), np.float32)
+        for t in set(q):
+            if t not in self.idf:
+                continue
+            for j, tf in enumerate(self.tf):
+                f = tf.get(t, 0)
+                if f:
+                    out[j] += self.idf[t] * f * (self.k1 + 1) / (f + self.k1 * (1 - self.b + self.b * self.dl[j] / max(1e-6, self.avg)))
+        return out
 
 
 class SleepMemory(SummaryMemory):
@@ -258,6 +320,58 @@ class SleepMemory(SummaryMemory):
             line = base + ": " + " ".join(w for _, w in sorted(picked))
         return line
 
+    def _snippet_line(self, u, rin_u, df, n, budget_tok, with_date):
+        """v3 key line: ids + action + the densest short clause(s) copied verbatim from the caption/text."""
+        imgs = [i for i in u.image_ids if not i.startswith("frame_")]
+        acts = _ACT.findall(u.text)
+        base = f"- [{u.uid}" + (f" | {', '.join(dict.fromkeys(imgs))}" if imgs else "") + "]"
+        if with_date and u.date:
+            base += f" ({u.date})"
+        if acts:
+            base += " " + " ".join(acts)
+        if self._ntok(base) >= budget_tok:
+            return base
+        lines = []
+        for ln in rin_u.split("\n")[1:]:
+            l2 = ln.strip()
+            if not l2 or l2 in ("image:",) or l2.startswith("image_id:"):
+                continue
+            l2 = re.sub(r"^image_caption:\s*", "img: ", l2)
+            l2 = re.sub(r"^step \d+: action=[A-Z_]+; reason=[^;]*;\s*", "", l2)
+            l2 = re.sub(r"^user \(([^)]+)\):\s*", r"\1: ", l2)
+            l2 = re.sub(r"^(user|assistant):\s*", "", l2)
+            lines.append(l2)
+        clauses = [c.strip() for ln in lines for c in re.split(r"(?<=[.!?;])\s+", ln) if len(c.strip()) > 3]
+        def wsc(w_):
+            lw = w_.lower().strip("'-.,:/()\"")
+            if len(lw) < 3 or lw in _STOP:
+                return 0.0
+            return math.log((n + 1) / (df.get(lw, 0) + 0.5)) + (1.5 if (w_[0].isdigit() or w_[0].isupper()) else 0.0)
+
+        def score(c):
+            seen, sc = set(), 0.0
+            for w_ in c.split():
+                lw = w_.lower().strip("'-.,:/()\"")
+                if lw in seen:
+                    continue
+                seen.add(lw); sc += wsc(w_)
+            return sc / math.sqrt(max(1, self._ntok(c)))
+        ranked = sorted(range(len(clauses)), key=lambda k: (-score(clauses[k]), k))
+        picked: List[int] = []
+        for k in ranked:
+            trial = base + ": " + " / ".join(clauses[j] for j in sorted(picked + [k]))
+            if self._ntok(trial) <= budget_tok:
+                picked.append(k)
+            elif not picked:   # best clause alone does not fit: copy its densest contiguous word window
+                words = clauses[k].split(); sc = [wsc(x) for x in words]
+                for L in range(len(words) - 1, 0, -1):
+                    st = max(range(len(words) - L + 1), key=lambda j: (sum(sc[j:j + L]), -j))
+                    cand = " ".join(words[st:st + L])
+                    if self._ntok(base + ": …" + cand + "…") <= budget_tok:
+                        return base + ": " + ("…" if st > 0 else "") + cand + "…"
+                return base
+        return base + (": " + " / ".join(clauses[j] for j in sorted(picked)) if picked else "")
+
     def _key_block(self, idx, units, w, ft, df, toks, key_tok, label):
         """Key lines for one note, within key_tok tokens (shares proportional to full_tokens*w)."""
         idx = sorted(idx)
@@ -273,8 +387,12 @@ class SleepMemory(SummaryMemory):
                 lines.append(f"# session {sid}" + (f" ({ds[0]}{'..' + ds[-1] if len(ds) > 1 else ''})" if ds else ""))
             for i in mem_:
                 share = max(4, int(key_tok * ft[i] * w[i] / tot))
-                lines.append(self._key_line(units[i], toks[i], df, n, share,
-                                            with_date=(multi_date and not (label and len(sess) > 1))))
+                wd = multi_date and not (label and len(sess) > 1)
+                if self.cfg.v3:
+                    share = max(4, int(key_tok * ft[i] * w[i] / tot))
+                    lines.append(self._snippet_line(units[i], self._rin[i], df, n, share, with_date=wd))
+                else:
+                    lines.append(self._key_line(units[i], toks[i], df, n, share, with_date=wd))
         block = "\n".join(lines)
         # hard cap: drop rare tokens of the lowest-weight lines first, then whole lines
         while lines and self._ntok(block) > key_tok:
@@ -302,6 +420,7 @@ class SleepMemory(SummaryMemory):
         n = len(units)
         ft = list(full_tokens) if full_tokens is not None else [self._full_tokens(u) for u in units]
         rin = [self._render_in(u) for u in units]
+        self._rin = rin
         tin = [self._ntok(t) for t in rin]
         T_full = int(sum(ft)); S = int(math.floor(self.budget.store_ratio * T_full))
         o["full_tokens"] = T_full; o["store_token_ceiling"] = S
@@ -375,7 +494,8 @@ class SleepMemory(SummaryMemory):
         for k, ((kind, idx), head, htok, mx) in enumerate(zip(items, heads, htoks, alloc)):
             keyb = ""
             if cfg.v2 and mx >= 1:
-                ktarget = max(int(cfg.key_frac * mx), min(mx, 8 * len(idx)))   # at least room for ids + action
+                kf, kmin = (cfg.key_frac_v3, cfg.key_min_per_ep_v3) if cfg.v3 else (cfg.key_frac, 8)
+                ktarget = max(int(kf * mx), min(mx, kmin * len(idx)))   # at least room for ids + action
                 keyb = self._key_block(idx, units, w, ft, df, ktoks, min(mx, ktarget),
                                        label=(cfg.separation == "label"))
                 kt = self._ntok(keyb + "\n") if keyb else 0
@@ -468,6 +588,16 @@ class SleepMemory(SummaryMemory):
                 if wgt > 0:
                     self.adj[a][b] = wgt
         o["n_graph_edges"] = sum(len(x) for x in self.adj) // 2
+        if cfg.v3:   # lexical index over key lines + provenance ids (uids, image ids)
+            self._note_ids = []
+            docs = []
+            for nt, sm in zip(notes, self.summaries):
+                ids = set()
+                for i in nt["idx"]:
+                    ids.add(units[i].uid.lower()); ids |= {x.lower() for x in units[i].image_ids}
+                self._note_ids.append(ids)
+                docs.append(_lex_tokens((nt.get("keyb") or "") + "\n" + " ".join(sorted(ids))))
+            self._bm25 = _BM25(docs, cfg.bm25_k1, cfg.bm25_b)
         fp.bytes += int(self.E.nbytes) + 16 * o["n_graph_edges"]
         o["budget_ok"] = bool(fp.tokens <= S and o["n_consolidation_calls"] <= N_h3
                               and o["consolidation_gen_tokens_cap"] <= G_h3)
@@ -481,6 +611,8 @@ class SleepMemory(SummaryMemory):
         if not self.retrieval:
             return sorted(range(m), key=lambda i: self.summaries[i]["first"])
         s = self.E @ np.asarray(self.te.encode([query])[0], np.float32)
+        if self.cfg.v3:
+            s = self._fused(query, s)
         rank = [int(i) for i in np.argsort(-s, kind="stable")]
         if not self.cfg.graph or self.top_k < 2:
             pick = rank[: self.top_k]
@@ -501,6 +633,21 @@ class SleepMemory(SummaryMemory):
                     pick.append(next(i for i in rank if i not in pick)); continue
                 pick.append(max(cand, key=lambda b: (cand[b], -b)))
         return sorted(pick, key=lambda i: self.summaries[i]["first"])
+
+    def _fused(self, query: str, sem: np.ndarray) -> np.ndarray:
+        """v3: RRF of semantic and BM25 ranks (equal weights, k fixed) + boost for notes holding a cited id.
+        Returned scores are rescaled to [0, 1] so the neighbour rule's +0.1*edge weight keeps its v2 meaning."""
+        m = len(sem); k = self.cfg.rrf_k
+        lex = self._bm25.scores(_lex_tokens(query))
+        rs = np.empty(m); rs[np.argsort(-sem, kind="stable")] = np.arange(m)
+        rl = np.empty(m); rl[np.argsort(-lex, kind="stable")] = np.arange(m)
+        rl[lex <= 0] = m                      # no lexical match: worst rank
+        f = 1.0 / (k + 1 + rs) + 1.0 / (k + 1 + rl)
+        cited = _query_ids(query)
+        self.last_cited = sorted(cited)
+        if cited:
+            f = f + self.cfg.id_boost * np.array([float(bool(cited & ids)) for ids in self._note_ids])
+        return (f / f.max()).astype(np.float32) if f.max() > 0 else f.astype(np.float32)
 
     def _temporal_same_session(self, a: int, b: int) -> bool:
         ia, ib = self.summaries[a], self.summaries[b]
