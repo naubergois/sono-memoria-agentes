@@ -5,3 +5,11 @@ done memeye/sleep_rag rc=0 2026-12-11 22:27:31
 start memgallery/sleep_rag 2026-12-11 22:27:31
 done memgallery/sleep_rag rc=0 2026-12-11 22:45:30
 start emembench/sleep_full 2026-12-11 22:45:30
+done emembench/sleep_full rc=0 2026-12-11 23:02:22
+start memeye/sleep_full 2026-12-11 23:02:22
+done memeye/sleep_full rc=0 2026-12-11 23:12:54
+start memgallery/sleep_full 2026-12-11 23:12:54
+done memgallery/sleep_full rc=0 2026-12-11 23:19:53
+start emembench/sleep_rag_uniform 2026-12-11 23:19:53
+done emembench/sleep_rag_uniform rc=0 2026-12-11 23:31:06
+H2_DONE 2026-12-11 23:31:06
