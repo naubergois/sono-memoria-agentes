@@ -18,6 +18,9 @@ def load(m, phase):
     bench = m.parent.parent.name
     fp = d.get("memory_footprint_total") or {}
     off = d.get("offline_cost_total")
+    if off is not None and bench != "emembench":
+        off = dict(off)
+        off["n_notes_trimmed"] = sum((t.get("offline") or {}).get("n_notes_trimmed", 0) for t in d.get("per_task", {}).values())
     if bench == "emembench" and d["baseline"].startswith("summ"):
         off = [v["footprint"]["offline"] for v in d["by_difficulty"].values()][0]
     return dict(bench=bench, base=d["baseline"], phase=phase, n=d["n_questions"], score=d["primary"],

@@ -1,1 +1,5 @@
 start emembench/summ_rag 2026-12-11 20:30:11
+done emembench/summ_rag rc=0 2026-12-11 20:42:08
+start memeye/summ_rag 2026-12-11 20:42:08
+done memeye/summ_rag rc=0 2026-12-11 21:03:22
+start emembench/summ_full 2026-12-11 21:03:22
