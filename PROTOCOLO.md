@@ -41,6 +41,15 @@ O controle H3 é a memória `summarize-then-store` (`src/sono/summary.py`). Depo
 
 O **orçamento offline** é a tupla (chamadas de legenda, chamadas de consolidação, teto de tokens de geração, teto de memória guardada = 0,6·T_full, cabeçalhos incluídos). Ele está definido em `experiments/2026-12-11_h3_sumarizacao/ORCAMENTO.md` e é **obrigatório** para a H2 e as ablações.
 
+## 4c. H2 — ciclo de sono
+
+`src/sono/sleep.py` (`SleepMemory`). Tem três partes:
+- replay priorizado por surpresa, incerteza (por proxy) e detalhe;
+- consolidação em protótipos de episódios semelhantes, mais notas de replay dos episódios prioritários e um grafo episódico (arestas temporais, de similaridade e de entidades);
+- poda homeostática com proveniência.
+
+Roda **exatamente** no orçamento da H3 v2 (4b), verificado por asserção em cada tarefa. O desenho completo e as flags de ablação estão em `experiments/2026-12-11_h2_sono/DESENHO.md`.
+
 ## 5. Métricas registradas em toda execução
 
 - **Acurácia** por benchmark e por tipo de tarefa (métrica oficial de cada benchmark).
