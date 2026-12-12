@@ -1,0 +1,50 @@
+Q: What specific species of flower is shown in the provided image? | gold: Mexican aster | clue: ['D8:21', 'D8:22', 'D8:23', 'D8:24', 'D8:25', 'D11:1', 'D11:2'] ['D11', 'D8']
+  EV D8:21 | [D8:21] (2024-06-24) / user (Ethan): By the way, on the way back from the hike I also saw these flowers. They looked really familiar, so I snapped a picture. Are these Mexican asters? / assistant: Oh, what a lovely bloom! The bright pink petals and the sunny yellow center definitely resemble Mexican aster, also know
+  EV D8:22 | [D8:22] (2024-06-24) / user (Ethan): Here’s another one I found nearby. The white petals looked so clean and elegant in the sunlight. / assistant: This one is beautiful! The pure white petals with that crisp yellow center are also characteristic of Mexican asters. They often come in pink, white, and magenta shades. 
+  EV D8:23 | [D8:23] (2024-06-24) / user (Ethan): I also took this one. The white flower looks slightly different in structure—still Mexican aster? / assistant: Yes, this is still Cosmos bipinnatus! Their petal shapes can vary slightly depending on variety and growing conditions. But the daisy-like form, the feathery foliage, an
+  EV D8:24 | [D8:24] (2024-06-24) / user (Ethan): This pink one caught my eye too—the petals almost glow. I’m pretty sure I saw flowers like this during my Tokyo trip as well. / assistant: You're absolutely right! Mexican asters are common in parks, roadsides, and wildflower gardens across Japan, especially in early autumn. The 
+  EV D8:25 | [D8:25] (2024-06-24) / user (Ethan): And here’s the last one! This shade of deep pink looks even richer. I definitely remember seeing something similar before. / assistant: Yes! This deeper magenta tone is another common color of Cosmos bipinnatus. They’re incredibly adaptable and bloom generously in warm seasons. T
+  EV D11:1 | [D11:1] (2024-08-08) / user (Ethan): I went hiking alone today to look for some landscape design inspiration. The weather was calm, the trail was quiet, and I stumbled upon these flowers again—they looked so familiar from last time! / assistant: It sounds like a wonderful and peaceful solo hike. I’d love to see the 
+  EV D11:2 | [D11:2] (2024-08-08) / user (Ethan): Here’s a closer shot of the same flower. The feathery foliage and the soft lilac petals instantly reminded me of the Mexican asters we talked about when I went hiking with Mia and Jordan. / assistant: Yes! This definitely looks like Mexican aster again—Cosmos bipinnatus. The deli
+-- h2 score 0.00 ans: Cosmos bipinnatus
+  *[10] proto units=D8:8,D8:9,D8:10,D8:11,D8:15,D8:16,D8:17,D8:18,D8:19,D8:20,D8:21,D8:22
+        [proto 10: D8:8 .. D8:22; 12 eps; 2024-06-24]
+        - [D8:21] (2024-06-24) — User identifies flowers as Mexican asters; assistant confirms “Cosmos bipinnatus”; two pink blooms with yellow centers; green foliage and buds; no people/text.
+        - [D8:22] (2024-06-24) — White and purple cosmos flowers; white dominates foreground; purple slightly behind; yellow centers; brick wall on left; lush green stems/leaves; no people/text.
+  *[11] proto units=D8:23,D8:24,D8:25,D8:26,D8:27,D8:28,D9:1,D9:2,D9:3,D10:3,D10:4
+        [proto 11: D8:23 .. D10:4; 11 eps; 2024-06-24..2024-07-21]
+        - **D8:23** (2024-06-24) — White cosmos (Cosmos bipinnatus), petal structure slightly varied, yellow center, blurred pink background, garden setting, no text or numbers, soft lighting.
+        - **D8:24** (2024-06-24) — Pink cosmos, glowing petals, yellow center, no other blooms, blurred green stems, no text or numbers, vibrant color focus.
+        - **D8:25** (2024-06-24) — Deep magenta cosmos, 12–15 petals, yellow-orange center, sharp focus, blurred deep green background, no text or numbers.
+        - **D8:26** (2024-06-24) — [PRIORITY] — User asks for main characteristics of Mexican asters; assistant lists: feathery leaves, daisy-shaped flowers, pink/white/magenta petals, wind-swaying stems, low-maintenance, summer-autumn bloom.
+   [15] proto units=D11:10,D11:11,D11:12,D11:13,D11:14,D11:15,D11:16,D11:17,D11:18,D11:19,D11:20
+        [proto 15: D11:10 .. D11:20; 11 eps; 2024-08-08]
+        - [D11:12] (2024-08-08) — Summer Tanager: prefers open woodlands, edge habitats, tall perches, mixed sun/shade canopy — key for landscape design transitions.
+        - [D11:13] (2024-08-08) — Brown Thrasher: thrives in dense shrubs, leaf-littered ground, layered vegetation — ideal for multi-tiered understory planting.
+        - [D11:17] (2024-08-08) — User proposes wildlife-friendly design: seasonal layers (nectar → berries → seeds) to support insect/fruit-eating birds.
+        - [D11:18] (2024-08-08) — User reflects on natural diversity: flowers, color palettes, canopy, ground textures, bird behavior — all as design feedback.
+        - [D11:19] (2024-08-08) — User plans to sketch: flowing forms (asters) + bold accent colors (tanager) — soft/airy vs. confident visual contrast.
+        - [D11:20] (2024-08-08) — User expresses gratitude; assistant affirms value of detailed observation as design inspiration — “treasure hunt of inspiration” metaphor repeated.
+        Note: All [PRIORITY] episodes contain direct user queries about habitat preferences or design applications — assistant responds with ecological detail and design translation. Routine episodes (e.g., D11:10, 11, 15, 16) are compressed to observation-to-design links or emotional reflections. No invented details — only verb
+-- h3 score 0.67 ans: Mexican aster (Cosmos bipinnatus)
+  *[13]  units=D8:9,D8:10,D8:11,D8:12,D8:13,D8:14,D8:15,D8:16,D8:17,D8:18,D8:19,D8:20,D8:21
+        [memory note D8:9 .. D8:21] (2024-06-24)
+        - D8:IMG_010: Two vibrant pink cosmos flowers in full bloom with bright yellow centers. Set against feathery green foliage and unopened buds. Foreground flower centered; second slightly overlapping to right, angled upward. No people or text.
+        - Ethan said on return, saw same flowers again and took photo; identified as Mexican asters (Cosmos bipinnatus).
+  *[14]  units=D8:22,D8:23,D8:24,D8:25,D8:26,D8:27,D8:28
+        [memory note D8:22 .. D8:28] (2024-06-24)
+        - Assistant: Consolidating floral identification and characteristics of Mexican asters (Cosmos bipinnatus)
+        - Caption: Close-up of two cosmos flowers — large radiant white in foreground, smaller delicate purple to right. White has layered petals, bright yellow center. Purple has subtle pinkish hue, same yellow center. Background: lush green stems/leaves, dark textured brick wall on left.
+        - Caption: Single pristine white cosmos flower centered, delicate ruffled petals radiating from dense golden-yellow center. Background: blurred pink cosmos flowers and green stems. Soft diffused lighting. No text/people.
+        - Caption: Single vibrant pink cosmos flower centered, layered petals radiating from bright yellow center (tiny florets). Background: slender green stems, feathery foliage, softly blurred garden setting. No text/people.
+        - Caption: Macro shot of single vibrant pink cosmos flower centered, overlapping petals radiating from bright yellow-orange center (stamens). Background: softly blurred deep green. Focus: sharp flower. Petal count: ~12–15, symmetrically arranged.
+        - D8:22: Confirmed white petals + yellow center = Mexican aster (Cosmos bipinnatus). Noted color variation: pink, white, magenta.
+        - D8:23: Confirmed again as Cosmos bipinnatus. Noted petal structure varies by variety/conditions. Key traits: daisy-like form, feathery foliage, yellow disk center.
+        - D8:24: Confirmed pink flower as Mexican aster. Noted glowing petals. User recalled Tokyo trip.
+        - D8:25: Confirmed deep pink/magenta as common color. Noted adaptability, warm-season bloom, wavy petals.
+        - D8:26: Listed key characteristics of Mexican asters:
+  *[18]  units=D11:1,D11:2,D11:3,D11:4,D11:5,D11:6,D11:7
+        [memory note D11:1 .. D11:7] (2024-08-08)
+        - Image D11:IMG_001: Close-up of single pink cosmos flower (Cosmos bipinnatus), yellow center, soft petals, lush green background; no text/numbers; naturalistic, centered frame
+        - Image D11:IMG_002: Close-up of single magenta cosmos flower, bright yellow center, layered petals, two unopened buds below; soft-focus background of green and muted earth tones; naturalistic, centered frame
+        - Ethan identifies flowers as Mexican asters (Cosmos bipinnatus) — same species as seen with Mia and Jordan

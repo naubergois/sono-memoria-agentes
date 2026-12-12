@@ -1,0 +1,29 @@
+Q: Which image shows the first burgundy faux fur jacket with black collar? | gold: D9:IMG_001 | clue: ['D9:3'] ['D9']
+  EV D9:3 | [D9:3] (2024-10-10) / user (Chloe): Here’s the first one. / assistant: This jacket has a luxurious deep burgundy tone paired with a black faux fur collar. The combination of textures—smooth leather-like trim and soft fur—gives it a premium look. Gr
+-- h2 score 0.50 ans: D9:3
+   [16] replay units=D1:17,D1:19,D2:18,D2:20,D3:5,D4:9,D4:13,D4:14,D5:3,D5:8,D5:9,D6:16,D7:12,D8:9,D9:1,D9:16
+  *[12] proto units=D9:3,D9:4,D9:5,D9:6,D9:7,D9:8,D9:9,D9:10,D9:14,D9:15
+        [proto 12: D9:3 .. D9:15; 10 eps; 2024-10-10]
+        - D9:3 (2024-10-10) — Burgundy faux fur trench coat; black fur collar, black leather trim; zipped partially; worn with off-white knit top, black pants (ripped left thigh); dark hair in high bun; studio portrait, beige background.
+   [13] proto units=D9:11,D9:12,D9:13,D9:16,D9:18,D9:20,D9:21,D9:22,D9:23,D9:24,D9:25
+        - [D9:18] (2024-10-10): Chloe selects burgundy faux fur jacket and camel cable-knit cowl neck; assistant confirms suitability for autumn/winter.
+-- h3 score 1.00 ans: D9:IMG_001
+   [5]  units=D2:1,D2:2,D2:3,D2:4,D2:5,D2:6,D2:7,D2:8,D2:9,D2:10,D2:11
+        - Selected item: White t-shirt (image D2:IMG_001)
+        - Chloe’s selected jeans style: slim-fit (image D2:IMG_002)
+        - Added accessory: Red baseball cap (image D2:IMG_003)
+        - Selected necklace: Pearl necklace (image D2:IMG_004)
+  *[15]  units=D9:1,D9:2,D9:3,D9:4,D9:5,D9:6,D9:7,D9:8,D9:9,D9:10
+        - D9:IMG_001: Maroon trench coat with plush black fur-lined hood, black leather trim on cuffs and zipper, zipped partially up, worn over textured off-white knit top, paired with black pants (ripped left thigh), dark hair in high bun, neutral gaze, ligh
+        - D9:IMG_002: Tan-and-brown patterned fur coat with high collar, paired with dark blue jeans; split-image: left panel — facing forward, hands in pockets; right panel — turned side, lifting collar to cover face; light gray studio background.
+        - D9:IMG_003: Light gray cropped faux fur jacket, worn over white top and dark blue jeans; reddish-blonde hair, right hand in jeans pocket, neutral gaze, white studio background.
+        - D9:IMG_004: Soft beige/off-white faux fur jacket, worn over white top and patterned mini skirt (black polka dots), paired with white sneakers; concrete floor, white wall background; casual pose, one hand in pocket, looking slightly toward camera.
+        - D9:IMG_005: Camel cable-knit cowl neck sweater, worn with black leggings and black wide-brimmed hat; studio white background, neutral gaze, intricate cable pattern, muted earthy tones.
+        - D9:IMG_006: Light blue textured oversized turtleneck sweater (three-quarter sleeves), worn with distressed blue jeans; long wavy brown hair, gold-toned bracelet on left wrist, silver-toned cuff on right wrist; plain white studio background.
+        - D9:IMG_007: Multicolored chunky knit sweater (high cowl neck, three-quarter sleeves), rainbow gradient (greens, purples, blues, yellows), worn by smiling woman with long wavy brown hair; cozy indoor setting with wooden bookshelves and books; warm, ha
+   [16]  units=D9:11,D9:12,D9:13,D9:14,D9:15,D9:16,D9:17,D9:18,D9:19,D9:20,D9:21,D9:22,D9:23,D9:24
+        - **D9:11** — “Fourth sweater”: Cream-colored cowl-neck sweater. Image ID: D9:IMG_008. Caption: Full-length studio photo of young woman with long blonde hair, wearing cream cowl-neck sweater and red-and-black plaid pants. Neutral expression, left hand 
+        - **D9:12** — “Fifth sweater”: Deep red cable-knit cowl sweater. Image ID: D9:IMG_009. Caption: Full-length studio photo of young woman with long blonde hair, wearing deep red chunky-knit turtleneck sweater (cable patterns), long-sleeved to mid-thigh, 
+        - **D9:13** — “Last sweater”: Beige cowl neck with tassel detailing. Image ID: D9:IMG_010. Caption: Full-length studio photo of young woman against plain white background, wearing beige long-sleeved turtleneck with fringe detailing around neckline, pai
+        - **D9:14** — Chloe asks for recommendation on faux fur jackets. Assistant recommends: “First burgundy jacket” — stylish, warm, not bulky, contrast textures, deep color for winter.
+        - **D9:18** — Chloe chooses: Faux fur jacket = first burgundy one; Sweater = camel cable-knit cowl neck. Assistant: “Excellent choices! Super warm, stylish, perfect for deep autumn/winter.”

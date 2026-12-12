@@ -1,0 +1,2050 @@
+{
+ "task": "Multi-Scene_Visual_Case_Archive_Assistant",
+ "units": [
+  {
+   "uid": "SCENE_S1:R1",
+   "session_id": "SCENE_S1",
+   "date": "2025-05-01",
+   "text": "user: Please help me keep careful track of this office scene. Some important details are small and easy to miss.\nassistant: Understood. I'll rely on the images and keep the notes conservative.",
+   "rendered": "[SCENE_S1:R1] (2025-05-01)\nuser: Please help me keep careful track of this office scene. Some important details are small and easy to miss.\nassistant: Understood. I'll rely on the images and keep the notes conservative."
+  },
+  {
+   "uid": "SCENE_S1:R2",
+   "session_id": "SCENE_S1",
+   "date": "2025-05-01",
+   "text": "user: Here is the first wide image of the workstation.\nassistant: Got it. I'll use this image for later comparison and keep the notes grounded in what is visible.",
+   "rendered": "[SCENE_S1:R2] (2025-05-01)\nuser: Here is the first wide image of the workstation.\nassistant: Got it. I'll use this image for later comparison and keep the notes grounded in what is visible.\nimage:\nimage_id: SCENE_S1:R2:IMG_1\nimage_caption: This is a high-resolution, indoor photograph capturing a neatly organized wooden desk in a home office setting, featuring a silver laptop, a white ceramic mug with a handle, and a black monitor on a stand. Visible objects include a black backpack with a star-shaped zipper pull, a blue umbrella, a red and yellow sticky note pad, a black computer mouse, and a blue notebook with a leather cover. The desk holds a few scattered items like a black tray with pens and a white\n"
+  },
+  {
+   "uid": "SCENE_S1:R3",
+   "session_id": "SCENE_S1",
+   "date": "2025-05-01",
+   "text": "user: Good. Please pay extra attention to the tiny items and the damaged paper details.\nassistant: Understood. I'll keep the small objects and paper defects distinct in memory.",
+   "rendered": "[SCENE_S1:R3] (2025-05-01)\nuser: Good. Please pay extra attention to the tiny items and the damaged paper details.\nassistant: Understood. I'll keep the small objects and paper defects distinct in memory."
+  },
+  {
+   "uid": "SCENE_S1:R4",
+   "session_id": "SCENE_S1",
+   "date": "2025-05-01",
+   "text": "user: Here is a closer image of the front right part of the desk.\nassistant: Got it. I'll use this crop to refine the object level details without assuming anything beyond what is visible.",
+   "rendered": "[SCENE_S1:R4] (2025-05-01)\nuser: Here is a closer image of the front right part of the desk.\nassistant: Got it. I'll use this crop to refine the object level details without assuming anything beyond what is visible.\nimage:\nimage_id: SCENE_S1:R4:IMG_1\nimage_caption: This is a high-resolution, real-world photograph capturing a neatly organized wooden desk corner, featuring a white ceramic mug with brown coffee stains, a navy blue hardcover notebook with a silver clasp, a black computer mouse, a red USB flash drive, and a stack of three colored sticky notes (yellow, green, and light green). No people are visible, and the scene is static, suggesting a quiet, productive workspace. The dominant colors are warm wood tones, navy blue,\n"
+  },
+  {
+   "uid": "SCENE_S1:R5",
+   "session_id": "SCENE_S1",
+   "date": "2025-05-01",
+   "text": "user: Now here is the workstation from later the same afternoon.\nassistant: Got it. I'll compare this against the earlier desk state and avoid merging similar items.",
+   "rendered": "[SCENE_S1:R5] (2025-05-01)\nuser: Now here is the workstation from later the same afternoon.\nassistant: Got it. I'll compare this against the earlier desk state and avoid merging similar items.\nimage:\nimage_id: SCENE_S1:R5:IMG_1\nimage_caption: This is a high-resolution, real-world photograph of a modern, minimalist office desk setup, featuring a dark wood surface with a silver laptop open to a blurred screen, a white ceramic mug filled with coffee, and a black computer mouse. To the right, a beige sticky note is pinned to the wall, while a blue umbrella stands upright in a cardboard box beneath the desk. The scene includes a black monitor on a stand, a stack of yellow sticky notes, and a small orange\n"
+  },
+  {
+   "uid": "SCENE_S1:R6",
+   "session_id": "SCENE_S1",
+   "date": "2025-05-01",
+   "text": "user: Please keep tracking changes conservatively. Missing does not automatically mean lost.\nassistant: Understood. I'll track only visibility and movement, not infer causality.",
+   "rendered": "[SCENE_S1:R6] (2025-05-01)\nuser: Please keep tracking changes conservatively. Missing does not automatically mean lost.\nassistant: Understood. I'll track only visibility and movement, not infer causality."
+  },
+  {
+   "uid": "SCENE_S1:R7",
+   "session_id": "SCENE_S1",
+   "date": "2025-05-01",
+   "text": "user: Here is another crop focused on the monitor stand area.\nassistant: Got it. I'll use this for local comparison and preserve the stack order and nearby small objects.",
+   "rendered": "[SCENE_S1:R7] (2025-05-01)\nuser: Here is another crop focused on the monitor stand area.\nassistant: Got it. I'll use this for local comparison and preserve the stack order and nearby small objects.\nimage:\nimage_id: SCENE_S1:R7:IMG_1\nimage_caption: This is a still-life office desk scene captured in a warm, natural light, featuring a black monitor on a sleek black stand, a wooden desk surface with rich brown grain, and a beige wall with a single beige sticky note pinned near the top right. On the desk, there are two stacked sticky note pads — a bright yellow one atop a pale green one — positioned to the right of the monitor stand, and a black tray to the left containing silver paper clips and a partially\n"
+  },
+  {
+   "uid": "SCENE_S2:R1",
+   "session_id": "SCENE_S2",
+   "date": "2025-05-03",
+   "text": "user: Please continue tracking the scene carefully. I'm moving to nearby areas now.\nassistant: Understood. I'll rely on the images and keep the notes conservative.",
+   "rendered": "[SCENE_S2:R1] (2025-05-03)\nuser: Please continue tracking the scene carefully. I'm moving to nearby areas now.\nassistant: Understood. I'll rely on the images and keep the notes conservative."
+  },
+  {
+   "uid": "SCENE_S2:R2",
+   "session_id": "SCENE_S2",
+   "date": "2025-05-03",
+   "text": "user: Here is the doorway area.\nassistant: Got it. I'll use this image for later comparison and keep the notes grounded in what is visible.",
+   "rendered": "[SCENE_S2:R2] (2025-05-03)\nuser: Here is the doorway area.\nassistant: Got it. I'll use this image for later comparison and keep the notes grounded in what is visible.\nimage:\nimage_id: SCENE_S2:R2:IMG_1\nimage_caption: This is a still-life photograph capturing a quiet, unoccupied corner of an indoor space, likely an office or hallway, featuring a black backpack with a silver star-shaped charm resting beside a navy-blue umbrella and a small cardboard box containing a blue hardcover book. The scene is set on a beige, textured carpet, with a wooden door and a silver door handle visible to the left, and a neutral-toned wall to the right. No people are present, and no text or\n"
+  },
+  {
+   "uid": "SCENE_S2:R3",
+   "session_id": "SCENE_S2",
+   "date": "2025-05-03",
+   "text": "user: Now the meeting room next door.\nassistant: Got it. I'll keep visually similar items separate unless the evidence supports identity.",
+   "rendered": "[SCENE_S2:R3] (2025-05-03)\nuser: Now the meeting room next door.\nassistant: Got it. I'll keep visually similar items separate unless the evidence supports identity.\nimage:\nimage_id: SCENE_S2:R3:IMG_1\nimage_caption: This is a clean, modern still-life photograph capturing a minimalist office desk setup, featuring a light gray tabletop with a white ceramic mug, a black smartphone, a stack of spiral-bound notebooks (one blue, one gray), and a white sheet of paper clipped with a red binder clip and a silver star-shaped clip. No people are visible, emphasizing the objects’ arrangement. The scene is composed with neutral tones—grays, blues, and white—with a single pop of red from\n"
+  },
+  {
+   "uid": "SCENE_S2:R4",
+   "session_id": "SCENE_S2",
+   "date": "2025-05-03",
+   "text": "user: And here is the storage cabinet.\nassistant: Got it. I'll use this image to trace possible reappearances without collapsing similar objects together.",
+   "rendered": "[SCENE_S2:R4] (2025-05-03)\nuser: And here is the storage cabinet.\nassistant: Got it. I'll use this image to trace possible reappearances without collapsing similar objects together.\nimage:\nimage_id: SCENE_S2:R4:IMG_1\nimage_caption: This is a high-resolution, static photograph of a modern, light-gray metal shelving unit with three visible shelves, containing neatly organized office supplies. On the top shelf sits a beige rectangular desk organizer, a gray fabric storage box with a black circular handle, and a yellow roll of tape beside a silver hook. The middle shelf holds a red cylindrical object, likely a lighter or pen, while the bottom shelf contains a clear plastic-wrapped item, possibly a folded cloth or document.\n"
+  },
+  {
+   "uid": "SCENE_S2:R5",
+   "session_id": "SCENE_S2",
+   "date": "2025-05-03",
+   "text": "user: Please keep in mind that some things may be visually similar but not actually the same object.\nassistant: Understood. I'll distinguish items by shape, damage pattern, attachment state, and local context.",
+   "rendered": "[SCENE_S2:R5] (2025-05-03)\nuser: Please keep in mind that some things may be visually similar but not actually the same object.\nassistant: Understood. I'll distinguish items by shape, damage pattern, attachment state, and local context."
+  },
+  {
+   "uid": "SCENE_S2:R6",
+   "session_id": "SCENE_S2",
+   "date": "2025-05-03",
+   "text": "user: Here is a closer image of the middle shelf.\nassistant: Got it. I'll use this close up to anchor the identity of the small items more precisely.",
+   "rendered": "[SCENE_S2:R6] (2025-05-03)\nuser: Here is a closer image of the middle shelf.\nassistant: Got it. I'll use this close up to anchor the identity of the small items more precisely.\nimage:\nimage_id: SCENE_S2:R6:IMG_1\nimage_caption: This is a high-resolution, close-up photograph of a gray metal shelving unit containing a neatly organized storage space. On the top shelf sits a textured gray box with a black circular handle, positioned slightly to the left, while a bright yellow roll of tape rests to its right. Below, on the lower shelf, a vibrant red USB flash drive lies horizontally, its metallic connector facing the viewer. No people are present, and no text or numbers are visible; the image emphasizes functional\n"
+  },
+  {
+   "uid": "SCENE_S2:R7",
+   "session_id": "SCENE_S2",
+   "date": "2025-05-03",
+   "text": "user: Finally, here is a wider view of the hallway outside the office.\nassistant: Got it. I'll treat this as additional context and avoid generalizing too broadly from repeated materials or colors.",
+   "rendered": "[SCENE_S2:R7] (2025-05-03)\nuser: Finally, here is a wider view of the hallway outside the office.\nassistant: Got it. I'll treat this as additional context and avoid generalizing too broadly from repeated materials or colors.\nimage:\nimage_id: SCENE_S2:R7:IMG_1\nimage_caption: This is a high-resolution, indoor photograph capturing a gray commercial-grade cleaning cart positioned in a hallway with beige carpeting and neutral-toned walls. The cart holds a stack of folded white and gray towels, a blue spray bottle with a white nozzle, a large white roll of paper towels, and a yellow plastic bag hanging from the side, while a black handle with a hook is mounted on top. A small, rectangular label with illegible text is affixed to the cart’s\n"
+  },
+  {
+   "uid": "SCENE_S3:R1",
+   "session_id": "SCENE_S3",
+   "date": "2025-05-05",
+   "text": "user: Please continue tracking the scene carefully.\nassistant: Understood. I'll rely on the images and keep the notes conservative.",
+   "rendered": "[SCENE_S3:R1] (2025-05-05)\nuser: Please continue tracking the scene carefully.\nassistant: Understood. I'll rely on the images and keep the notes conservative."
+  },
+  {
+   "uid": "SCENE_S3:R2",
+   "session_id": "SCENE_S3",
+   "date": "2025-05-05",
+   "text": "user: Fair. Here is another close up of the main desk from later on.\nassistant: Got it. I'll use this image for later comparison and keep the notes grounded in what is visible.",
+   "rendered": "[SCENE_S3:R2] (2025-05-05)\nuser: Fair. Here is another close up of the main desk from later on.\nassistant: Got it. I'll use this image for later comparison and keep the notes grounded in what is visible.\nimage:\nimage_id: SCENE_S3:R2:IMG_1\nimage_caption: This is a still-life photograph capturing a neatly arranged desk surface with a warm, medium-brown wood grain finish, positioned against a light beige wall. A white ceramic mug with a blue rim, filled with a dark beverage, sits slightly left of center, next to a small, clear plastic pouch containing a keychain ring and a tiny, possibly transparent, object. In the background, a black laptop is partially visible on the left, while a stack of two lime-green sticky notes\n"
+  },
+  {
+   "uid": "SCENE_S3:R3",
+   "session_id": "SCENE_S3",
+   "date": "2025-05-05",
+   "text": "user: Now here is the doorway area again.\nassistant: Got it. I'll compare this against the earlier doorway view and preserve uncertainty where identity is not guaranteed.",
+   "rendered": "[SCENE_S3:R3] (2025-05-05)\nuser: Now here is the doorway area again.\nassistant: Got it. I'll compare this against the earlier doorway view and preserve uncertainty where identity is not guaranteed.\nimage:\nimage_id: SCENE_S3:R3:IMG_1\nimage_caption: This is a still-life photograph capturing a quiet, indoor corner of an office or hallway, featuring a black backpack with a silver star-shaped zipper pull resting beside a closed navy-blue umbrella and a light brown cardboard box containing a blue-covered book. The scene is set against a warm-toned wooden door on the left and a neutral beige wall to the right, with a textured beige carpet beneath. No people are visible, and no text or numbers appear in the image. The composition suggests\n"
+  },
+  {
+   "uid": "SCENE_S3:R4",
+   "session_id": "SCENE_S3",
+   "date": "2025-05-05",
+   "text": "user: And one more cabinet image.\nassistant: Got it. I'll use it to track the smaller moved objects and their positions precisely.",
+   "rendered": "[SCENE_S3:R4] (2025-05-05)\nuser: And one more cabinet image.\nassistant: Got it. I'll use it to track the smaller moved objects and their positions precisely.\nimage:\nimage_id: SCENE_S3:R4:IMG_1\nimage_caption: This is a high-resolution, static photograph of a modern, gray metal shelving unit with two visible shelves, containing a few neatly arranged objects. On the top shelf sits a gray fabric box with a black circular handle, beside a bright yellow roll of tape, while a small red cylindrical object—possibly a USB drive or tool—rests on the lower shelf. A silver metal hook hangs from the left side of the unit, suggesting a functional, organized storage space. No people\n"
+  },
+  {
+   "uid": "SCENE_S3:R5",
+   "session_id": "SCENE_S3",
+   "date": "2025-05-05",
+   "text": "user: I'm going to ask vaguer questions later, so please keep the small distinguishing details in mind.\nassistant: Understood. I'll retain the small distinguishing distinctions and avoid resolving look alikes too aggressively.",
+   "rendered": "[SCENE_S3:R5] (2025-05-05)\nuser: I'm going to ask vaguer questions later, so please keep the small distinguishing details in mind.\nassistant: Understood. I'll retain the small distinguishing distinctions and avoid resolving look alikes too aggressively."
+  },
+  {
+   "uid": "SCENE_S4:R1",
+   "session_id": "SCENE_S4",
+   "date": "2025-05-08",
+   "text": "user: Please keep careful track of what is visible and where things are across the images.\nassistant: Understood. I'll rely on the images and keep the notes conservative.",
+   "rendered": "[SCENE_S4:R1] (2025-05-08)\nuser: Please keep careful track of what is visible and where things are across the images.\nassistant: Understood. I'll rely on the images and keep the notes conservative."
+  },
+  {
+   "uid": "SCENE_S4:R2",
+   "session_id": "SCENE_S4",
+   "date": "2025-05-08",
+   "text": "user: Here is the first image from the living room.\nassistant: Got it. I'll use this image for later comparison and keep the notes grounded in what is visible.",
+   "rendered": "[SCENE_S4:R2] (2025-05-08)\nuser: Here is the first image from the living room.\nassistant: Got it. I'll use this image for later comparison and keep the notes grounded in what is visible.\nimage:\nimage_id: SCENE_S4:R2:IMG_1\nimage_caption: This is a well-lit, modern living room interior shot, likely from a furnished apartment or hotel suite, featuring neutral tones of beige, gray, and warm wood. A light-colored wooden coffee table sits center stage with a black remote, a brown leather wallet, and a small stack of papers or cards, while a gray armchair with a draped gray sweater sits to the left. In the background, a white door, a small potted plant on a wooden shelf, and\n"
+  },
+  {
+   "uid": "SCENE_S4:R3",
+   "session_id": "SCENE_S4",
+   "date": "2025-05-08",
+   "text": "user: Please continue tracking the scene carefully.\nassistant: Understood. I'll rely on the images and keep the notes conservative.",
+   "rendered": "[SCENE_S4:R3] (2025-05-08)\nuser: Please continue tracking the scene carefully.\nassistant: Understood. I'll rely on the images and keep the notes conservative."
+  },
+  {
+   "uid": "SCENE_S4:R4",
+   "session_id": "SCENE_S4",
+   "date": "2025-05-08",
+   "text": "user: Here is the kitchen counter image taken the same evening.\nassistant: Got it. I'll use this image for later comparison and keep the notes grounded in what is visible.",
+   "rendered": "[SCENE_S4:R4] (2025-05-08)\nuser: Here is the kitchen counter image taken the same evening.\nassistant: Got it. I'll use this image for later comparison and keep the notes grounded in what is visible.\nimage:\nimage_id: SCENE_S4:R4:IMG_1\nimage_caption: This is a high-resolution, real-life photograph capturing a clean, modern kitchen countertop scene with a neutral beige tile backsplash. A stainless steel sink with a curved faucet sits on the left, while a speckled granite countertop holds a navy blue mug, a coiled white charging cable, a black smartphone, and a small brown wallet. To the right, a wooden bowl brims with red and green apples, and a yellow pill bottle sits nearby, suggesting a lived\n"
+  },
+  {
+   "uid": "SCENE_S4:R5",
+   "session_id": "SCENE_S4",
+   "date": "2025-05-08",
+   "text": "user: Please continue tracking the scene carefully.\nassistant: Understood. I'll rely on the images and keep the notes conservative.",
+   "rendered": "[SCENE_S4:R5] (2025-05-08)\nuser: Please continue tracking the scene carefully.\nassistant: Understood. I'll rely on the images and keep the notes conservative."
+  },
+  {
+   "uid": "SCENE_S4:R6",
+   "session_id": "SCENE_S4",
+   "date": "2025-05-08",
+   "text": "user: Now a later living room image from the next morning.\nassistant: Got it. I'll use this image for later comparison and keep the notes grounded in what is visible.",
+   "rendered": "[SCENE_S4:R6] (2025-05-08)\nuser: Now a later living room image from the next morning.\nassistant: Got it. I'll use this image for later comparison and keep the notes grounded in what is visible.\nimage:\nimage_id: SCENE_S4:R6:IMG_1\nimage_caption: This is a well-lit, modern living room interior shot, likely from a furnished apartment or studio, featuring neutral tones with beige carpeting, light wood furniture, and soft gray upholstery on the couches and chair. A wooden coffee table sits center stage with a black remote control and a small printed pamphlet or flyer resting on its surface, while a tall floor lamp with a white shade stands beside a gray armchair to the right. In the background, a white door is\n"
+  },
+  {
+   "uid": "SCENE_S4:R7",
+   "session_id": "SCENE_S4",
+   "date": "2025-05-08",
+   "text": "user: Here is the kitchen from the next morning too.\nassistant: Got it. I'll use this image for later comparison and keep the notes grounded in what is visible.",
+   "rendered": "[SCENE_S4:R7] (2025-05-08)\nuser: Here is the kitchen from the next morning too.\nassistant: Got it. I'll use this image for later comparison and keep the notes grounded in what is visible.\nimage:\nimage_id: SCENE_S4:R7:IMG_1\nimage_caption: This is a still-life photograph capturing a clean, modern kitchen countertop with a speckled beige granite surface, featuring a dark blue ceramic mug centered in the foreground, a stainless steel sink to the left, and a wooden bowl of red and green apples to the right. A small yellow bottle and a green packet labeled “MOROCCAN GREEN TEA” sit nearby, suggesting a moment of quiet domesticity. The backsplash is tiled in a neutral beige tone,\n"
+  },
+  {
+   "uid": "SCENE_S4:R8",
+   "session_id": "SCENE_S4",
+   "date": "2025-05-08",
+   "text": "user: We'll verify the details later using the image notes.\nassistant: Understood. I'll rely on the images and keep the notes conservative.",
+   "rendered": "[SCENE_S4:R8] (2025-05-08)\nuser: We'll verify the details later using the image notes.\nassistant: Understood. I'll rely on the images and keep the notes conservative."
+  },
+  {
+   "uid": "SCENE_S5:R1",
+   "session_id": "SCENE_S5",
+   "date": "2025-05-10",
+   "text": "user: Please continue tracking the scene carefully.\nassistant: Understood. I'll rely on the images and keep the notes conservative.",
+   "rendered": "[SCENE_S5:R1] (2025-05-10)\nuser: Please continue tracking the scene carefully.\nassistant: Understood. I'll rely on the images and keep the notes conservative."
+  },
+  {
+   "uid": "SCENE_S5:R2",
+   "session_id": "SCENE_S5",
+   "date": "2025-05-10",
+   "text": "user: Here is the bedroom desk.\nassistant: Got it. I'll use this image for later comparison and keep the notes grounded in what is visible.",
+   "rendered": "[SCENE_S5:R2] (2025-05-10)\nuser: Here is the bedroom desk.\nassistant: Got it. I'll use this image for later comparison and keep the notes grounded in what is visible.\nimage:\nimage_id: SCENE_S5:R2:IMG_1\nimage_caption: This is a clean, minimalist office or study desk scene captured in a well-lit, modern interior, featuring a light wood desk with a white drawer beneath it, positioned against a neutral-toned wall. On the desk, a black laptop sits open and powered off, flanked by a navy blue ceramic mug to its left and a brown leather wallet to its right; a coiled white earphone cable lies between them. A sleek silver desk lamp with a white conical shade\n"
+  },
+  {
+   "uid": "SCENE_S5:R3",
+   "session_id": "SCENE_S5",
+   "date": "2025-05-10",
+   "text": "user: Please continue tracking the scene carefully.\nassistant: Understood. I'll rely on the images and keep the notes conservative.",
+   "rendered": "[SCENE_S5:R3] (2025-05-10)\nuser: Please continue tracking the scene carefully.\nassistant: Understood. I'll rely on the images and keep the notes conservative."
+  },
+  {
+   "uid": "SCENE_S5:R4",
+   "session_id": "SCENE_S5",
+   "date": "2025-05-10",
+   "text": "user: Now the hallway closet.\nassistant: Got it. I'll use this image for later comparison and keep the notes grounded in what is visible.",
+   "rendered": "[SCENE_S5:R4] (2025-05-10)\nuser: Now the hallway closet.\nassistant: Got it. I'll use this image for later comparison and keep the notes grounded in what is visible.\nimage:\nimage_id: SCENE_S5:R4:IMG_1\nimage_caption: This is a high-resolution photograph of a neatly organized wooden shelving unit inside a closet or storage room, featuring a warm, light-brown wood finish. On the top shelf rests a folded gray sweatshirt, while the middle shelf holds a plaid blanket, a yellow pill bottle, and a small green rectangular object, possibly a coaster or card, with a white coiled cable hanging from a wall-mounted outlet to the left. Below, a gray pouch sits on the bottom shelf\n"
+  },
+  {
+   "uid": "SCENE_S5:R5",
+   "session_id": "SCENE_S5",
+   "date": "2025-05-10",
+   "text": "user: Okay, please keep the notes conservative and grounded in the images.\nassistant: Understood. I'll rely on the images and keep the notes conservative.",
+   "rendered": "[SCENE_S5:R5] (2025-05-10)\nuser: Okay, please keep the notes conservative and grounded in the images.\nassistant: Understood. I'll rely on the images and keep the notes conservative."
+  },
+  {
+   "uid": "SCENE_S5:R6",
+   "session_id": "SCENE_S5",
+   "date": "2025-05-10",
+   "text": "user: Here is a closer image of the closet middle shelf.\nassistant: Got it. I'll use this image for later comparison and keep the notes grounded in what is visible.",
+   "rendered": "[SCENE_S5:R6] (2025-05-10)\nuser: Here is a closer image of the closet middle shelf.\nassistant: Got it. I'll use this image for later comparison and keep the notes grounded in what is visible.\nimage:\nimage_id: SCENE_S5:R6:IMG_1\nimage_caption: This is a still-life photograph capturing a neatly organized wooden shelving unit with a warm, natural wood grain finish. On the top shelf rests a folded plaid blanket in shades of beige, navy, and burgundy, with a small green rectangular object—possibly a phone or wallet—placed to its left. Below, on the bottom shelf, lies a clear plastic bag containing a folded item, likely a face mask or small towel. No people are visible, and no text or\n"
+  },
+  {
+   "uid": "SCENE_S5:R7",
+   "session_id": "SCENE_S5",
+   "date": "2025-05-10",
+   "text": "user: Now a later kitchen image from the afternoon.\nassistant: Got it. I'll use this image for later comparison and keep the notes grounded in what is visible.",
+   "rendered": "[SCENE_S5:R7] (2025-05-10)\nuser: Now a later kitchen image from the afternoon.\nassistant: Got it. I'll use this image for later comparison and keep the notes grounded in what is visible.\nimage:\nimage_id: SCENE_S5:R7:IMG_1\nimage_caption: This is a high-resolution, well-lit photograph of a modern kitchen countertop, featuring a light beige speckled surface with a stainless steel sink on the left and a wooden bowl of mixed red and green apples resting on the right. A small yellow bottle of pills sits near the sink, and beside the fruit bowl is a green and white box labeled “Tazo,” likely a tea product. The background shows a tiled backsplash in a neutral tone, and a window with\n"
+  },
+  {
+   "uid": "SCENE_S5:R8",
+   "session_id": "SCENE_S5",
+   "date": "2025-05-10",
+   "text": "user: We'll verify the details later using the image notes.\nassistant: Understood. I'll rely on the images and keep the notes conservative.",
+   "rendered": "[SCENE_S5:R8] (2025-05-10)\nuser: We'll verify the details later using the image notes.\nassistant: Understood. I'll rely on the images and keep the notes conservative."
+  },
+  {
+   "uid": "SCENE_S6:R1",
+   "session_id": "SCENE_S6",
+   "date": "2025-05-22",
+   "text": "user: Please continue tracking the scene carefully.\nassistant: Understood. I'll rely on the images and keep the notes conservative.",
+   "rendered": "[SCENE_S6:R1] (2025-05-22)\nuser: Please continue tracking the scene carefully.\nassistant: Understood. I'll rely on the images and keep the notes conservative."
+  },
+  {
+   "uid": "SCENE_S6:R2",
+   "session_id": "SCENE_S6",
+   "date": "2025-05-22",
+   "text": "user: Fair. Here is an entryway close up from that evening.\nassistant: Got it. I'll use this image for later comparison and keep the notes grounded in what is visible.",
+   "rendered": "[SCENE_S6:R2] (2025-05-22)\nuser: Fair. Here is an entryway close up from that evening.\nassistant: Got it. I'll use this image for later comparison and keep the notes grounded in what is visible.\nimage:\nimage_id: SCENE_S6:R2:IMG_1\nimage_caption: This is a high-resolution, indoor photograph capturing a minimalist wooden shoe bench with a light gray fabric cushion, positioned against a plain white wall in a well-lit entryway. Beneath the bench, a pair of white sneakers, a pair of brown leather shoes, and a pair of gray suede shoes are neatly arranged on the lower shelf, while a beige canvas tote bag rests on the floor nearby. To the left, a closed navy-blue umbrella stands upright in a black handle holder\n"
+  },
+  {
+   "uid": "SCENE_S6:R3",
+   "session_id": "SCENE_S6",
+   "date": "2025-05-22",
+   "text": "user: Now a later living room image from the same evening.\nassistant: Got it. I'll use this image for later comparison and keep the notes grounded in what is visible.",
+   "rendered": "[SCENE_S6:R3] (2025-05-22)\nuser: Now a later living room image from the same evening.\nassistant: Got it. I'll use this image for later comparison and keep the notes grounded in what is visible.\nimage:\nimage_id: SCENE_S6:R3:IMG_1\nimage_caption: This is a serene, well-lit living room interior photograph capturing a modern, minimalist aesthetic with neutral tones. A light wood coffee table sits in the foreground, holding a black remote control and a white circular coaster, while a beige sofa with two textured throw pillows — one beige and one dark green — occupies the right side of the frame. To the left, a white side table holds a potted plant, a white lamp, and a stack of books, with a woven basket\n"
+  },
+  {
+   "uid": "SCENE_S6:R4",
+   "session_id": "SCENE_S6",
+   "date": "2025-05-22",
+   "text": "user: Later I may refer back to some items indirectly, so keep my notes precise.\nassistant: Understood. I'll rely on the images and keep the notes conservative.",
+   "rendered": "[SCENE_S6:R4] (2025-05-22)\nuser: Later I may refer back to some items indirectly, so keep my notes precise.\nassistant: Understood. I'll rely on the images and keep the notes conservative."
+  },
+  {
+   "uid": "SCENE_S6:R5",
+   "session_id": "SCENE_S6",
+   "date": "2025-05-22",
+   "text": "user: Okay, please keep the notes conservative and grounded in the images.\nassistant: Understood. I'll rely on the images and keep the notes conservative.",
+   "rendered": "[SCENE_S6:R5] (2025-05-22)\nuser: Okay, please keep the notes conservative and grounded in the images.\nassistant: Understood. I'll rely on the images and keep the notes conservative."
+  },
+  {
+   "uid": "SCENE_S6:R6",
+   "session_id": "SCENE_S6",
+   "date": "2025-05-22",
+   "text": "user: Here is a final bedroom image.\nassistant: Got it. I'll use this image for later comparison and keep the notes grounded in what is visible.",
+   "rendered": "[SCENE_S6:R6] (2025-05-22)\nuser: Here is a final bedroom image.\nassistant: Got it. I'll use this image for later comparison and keep the notes grounded in what is visible.\nimage:\nimage_id: SCENE_S6:R6:IMG_1\nimage_caption: This is a clean, minimalist workspace image featuring a silver laptop centered on a light wood desk, flanked by a dark blue ceramic mug and a brown leather wallet to its right. A modern silver lamp with a white cylindrical shade stands on the left, casting soft light over the scene, while a pink sticky note rests beside the laptop. The background is a neutral beige wall, and a gray fabric chair is partially visible in the foreground, suggesting a comfortable, organized environment. No people\n"
+  },
+  {
+   "uid": "SCENE_S6:R7",
+   "session_id": "SCENE_S6",
+   "date": "2025-05-22",
+   "text": "user: I'll ask follow up questions later that require comparing several images.\nassistant: Understood. I'll rely on the images and keep the notes conservative.",
+   "rendered": "[SCENE_S6:R7] (2025-05-22)\nuser: I'll ask follow up questions later that require comparing several images.\nassistant: Understood. I'll rely on the images and keep the notes conservative."
+  },
+  {
+   "uid": "SCENE_S6:R8",
+   "session_id": "SCENE_S6",
+   "date": "2025-05-22",
+   "text": "user: I'll ask follow up questions later that require comparing several images.\nassistant: Understood. I'll rely on the images and keep the notes conservative.",
+   "rendered": "[SCENE_S6:R8] (2025-05-22)\nuser: I'll ask follow up questions later that require comparing several images.\nassistant: Understood. I'll rely on the images and keep the notes conservative."
+  },
+  {
+   "uid": "SCENE_S6:R9",
+   "session_id": "SCENE_S6",
+   "date": "2025-05-22",
+   "text": "user: We'll verify the details later using the image notes.\nassistant: Understood. I'll rely on the images and keep the notes conservative.",
+   "rendered": "[SCENE_S6:R9] (2025-05-22)\nuser: We'll verify the details later using the image notes.\nassistant: Understood. I'll rely on the images and keep the notes conservative."
+  },
+  {
+   "uid": "SCENE_S7:R1",
+   "session_id": "SCENE_S7",
+   "date": "2025-06-20",
+   "text": "user: I need you to help me document a sequence of gallery images. Please pay attention to the small details, because I'll check later whether you can keep them straight.\nassistant: Understood. I'll track object placement, labels, and small distinguishing features across the images.",
+   "rendered": "[SCENE_S7:R1] (2025-06-20)\nuser: I need you to help me document a sequence of gallery images. Please pay attention to the small details, because I'll check later whether you can keep them straight.\nassistant: Understood. I'll track object placement, labels, and small distinguishing features across the images."
+  },
+  {
+   "uid": "SCENE_S7:R2",
+   "session_id": "SCENE_S7",
+   "date": "2025-06-20",
+   "text": "user: This is the first image from the fossil room.\nassistant: Got it. I see a central fossil slab with several small supporting items arranged around it, including a label card and a few portable objects.",
+   "rendered": "[SCENE_S7:R2] (2025-06-20)\nuser: This is the first image from the fossil room.\nassistant: Got it. I see a central fossil slab with several small supporting items arranged around it, including a label card and a few portable objects.\nimage:\nimage_id: SCENE_S7:R2:IMG_1\nimage_caption: This image is a museum display shot featuring a fossilized trilobite embedded in a beige rock, positioned centrally on a dark velvet-lined glass case. To the left, a brass compass with its lid open rests on a black velvet surface, while to the right, a small blue fossilized shell and a black plaque labeled “C-1127” are visible. Below the trilobite, a blank beige paper note lies flat, and a dark green velvet\n"
+  },
+  {
+   "uid": "SCENE_S7:R3",
+   "session_id": "SCENE_S7",
+   "date": "2025-06-20",
+   "text": "user: Good. Don't flatten the small objects together. Some of them are going to be easy to confuse later.\nassistant: Understood. I'll keep the small display items distinct rather than collapsing them into generic categories.",
+   "rendered": "[SCENE_S7:R3] (2025-06-20)\nuser: Good. Don't flatten the small objects together. Some of them are going to be easy to confuse later.\nassistant: Understood. I'll keep the small display items distinct rather than collapsing them into generic categories."
+  },
+  {
+   "uid": "SCENE_S7:R4",
+   "session_id": "SCENE_S7",
+   "date": "2025-06-20",
+   "text": "user: Now here is a closer crop from the lower front area.\nassistant: Got it. The close up confirms that the front label has a distinctive damaged corner, and one of the small blue items is positioned behind it on the right.",
+   "rendered": "[SCENE_S7:R4] (2025-06-20)\nuser: Now here is a closer crop from the lower front area.\nassistant: Got it. The close up confirms that the front label has a distinctive damaged corner, and one of the small blue items is positioned behind it on the right.\nimage:\nimage_id: SCENE_S7:R4:IMG_1\nimage_caption: This is a still-life photograph capturing a curated display of natural history objects on a dark, textured surface, likely a museum or collector’s shelf. In the foreground, a torn, beige rectangular card lies flat, suggesting a placeholder or label, while behind it, a large, light-brown fossilized ammonite shell rests atop a dark gray stone slab. To the right of the shell, a vibrant blue, ridged seashell adds a splash of color and contrast. The\n"
+  },
+  {
+   "uid": "SCENE_S7:R5",
+   "session_id": "SCENE_S7",
+   "date": "2025-06-20",
+   "text": "user: Here is another fossil room image taken later that afternoon.\nassistant: Got it. The fossil room layout is mostly unchanged, but one of the small metal objects that had been on the left is no longer visible.",
+   "rendered": "[SCENE_S7:R5] (2025-06-20)\nuser: Here is another fossil room image taken later that afternoon.\nassistant: Got it. The fossil room layout is mostly unchanged, but one of the small metal objects that had been on the left is no longer visible.\nimage:\nimage_id: SCENE_S7:R5:IMG_1\nimage_caption: This is a museum display image featuring a large, light-brown fossilized trilobite embedded in a beige rock, positioned centrally on a dark gray velvet mat inside a glass case. To the right of the trilobite is a small, vibrant blue sea urchin shell, and a black plaque with the label “C-1127” stands beside it. Below the trilobite is a blank, cream-colored rectangular card, likely for museum\n"
+  },
+  {
+   "uid": "SCENE_S7:R6",
+   "session_id": "SCENE_S7",
+   "date": "2025-06-20",
+   "text": "user: I'm not going to say which one in plain language later, so keep the distinctive cues in mind.\nassistant: Got it. I'll remember the distinguishing visual features rather than just the object category.",
+   "rendered": "[SCENE_S7:R6] (2025-06-20)\nuser: I'm not going to say which one in plain language later, so keep the distinctive cues in mind.\nassistant: Got it. I'll remember the distinguishing visual features rather than just the object category."
+  },
+  {
+   "uid": "SCENE_S7:R7",
+   "session_id": "SCENE_S7",
+   "date": "2025-06-20",
+   "text": "user: Here is a side angle image of the same room.\nassistant: Got it. The side view confirms the pouch and right side tag placement, and the same left side absence remains.",
+   "rendered": "[SCENE_S7:R7] (2025-06-20)\nuser: Here is a side angle image of the same room.\nassistant: Got it. The side view confirms the pouch and right side tag placement, and the same left side absence remains.\nimage:\nimage_id: SCENE_S7:R7:IMG_1\nimage_caption: This is a museum display photograph featuring a large, light-brown fossilized trilobite resting on a textured, dark gray velvet cushion inside a wooden display case. To the right of the trilobite is a smaller, deep blue fossilized shell, and a beige, slightly crumpled paper label lies to the left, both positioned on a dark, plush surface. A dark green velvet pouch with a drawstring sits behind the fossils, and a small black plaque\n"
+  },
+  {
+   "uid": "SCENE_S7:R8",
+   "session_id": "SCENE_S7",
+   "date": "2025-06-20",
+   "text": "user: Quick check: the front paper marker had a unique defect, right?\nassistant: Yes. The front label card had a distinctive physical defect that makes it visually identifiable.",
+   "rendered": "[SCENE_S7:R8] (2025-06-20)\nuser: Quick check: the front paper marker had a unique defect, right?\nassistant: Yes. The front label card had a distinctive physical defect that makes it visually identifiable."
+  },
+  {
+   "uid": "SCENE_S8:R1",
+   "session_id": "SCENE_S8",
+   "date": "2025-06-22",
+   "text": "user: Now I'm moving to the maritime gallery and then the restoration workspace. Some things there may overlap visually with what you already saw.\nassistant: Understood. I'll compare carefully and avoid assuming identity based only on superficial similarity.",
+   "rendered": "[SCENE_S8:R1] (2025-06-22)\nuser: Now I'm moving to the maritime gallery and then the restoration workspace. Some things there may overlap visually with what you already saw.\nassistant: Understood. I'll compare carefully and avoid assuming identity based only on superficial similarity."
+  },
+  {
+   "uid": "SCENE_S8:R2",
+   "session_id": "SCENE_S8",
+   "date": "2025-06-22",
+   "text": "user: First, the maritime gallery case.\nassistant: Got it. This case contains several objects that resemble earlier ones in broad type and color, but their forms and placements differ.",
+   "rendered": "[SCENE_S8:R2] (2025-06-22)\nuser: First, the maritime gallery case.\nassistant: Got it. This case contains several objects that resemble earlier ones in broad type and color, but their forms and placements differ.\nimage:\nimage_id: SCENE_S8:R2:IMG_1\nimage_caption: This is a museum display image, likely from a historical or scientific exhibit, featuring a brass thermometer with a circular dial marked in degrees Celsius and Fahrenheit, positioned centrally on a dark blue velvet surface. To the left of the thermometer sits a small, round brass-rimmed dish, and to the right, a blue ceramic fish figurine, both resting on the same velvet mat. A blank beige rectangular plaque sits beneath the thermometer, suggesting a label or description area, while a dark\n"
+  },
+  {
+   "uid": "SCENE_S8:R3",
+   "session_id": "SCENE_S8",
+   "date": "2025-06-22",
+   "text": "user: Exactly. I care about the differences, not just the overlaps.\nassistant: Understood. I'm tracking the shape, damage pattern, material cues, and exact relative positions.",
+   "rendered": "[SCENE_S8:R3] (2025-06-22)\nuser: Exactly. I care about the differences, not just the overlaps.\nassistant: Understood. I'm tracking the shape, damage pattern, material cues, and exact relative positions."
+  },
+  {
+   "uid": "SCENE_S8:R4",
+   "session_id": "SCENE_S8",
+   "date": "2025-06-22",
+   "text": "user: Now the restoration table.\nassistant: Got it. The restoration table contains a small brass object, a narrow silver tool, a red handled item, a small vial, and a cream card. Some of these may correspond to earlier missing objects, while others may be new.",
+   "rendered": "[SCENE_S8:R4] (2025-06-22)\nuser: Now the restoration table.\nassistant: Got it. The restoration table contains a small brass object, a narrow silver tool, a red handled item, a small vial, and a cream card. Some of these may correspond to earlier missing objects, while others may be new.\nimage:\nimage_id: SCENE_S8:R4:IMG_1\nimage_caption: This is a still-life photograph capturing a vintage, investigative or antique-themed workspace on a textured gray stone surface. Visible objects include a brass compass with a cream-colored face, a red-topped rubber stamp, a small glass jar containing sand or powder with a cork stopper, a pair of metal tweezers, and a blank beige rectangular card, all arranged with deliberate spacing. No people are present, and no text or numbers are legible. The image is a high-resolution\n"
+  },
+  {
+   "uid": "SCENE_S8:R5",
+   "session_id": "SCENE_S8",
+   "date": "2025-06-22",
+   "text": "user: I deliberately didn’t restate the exact cues there. You'll need to use the image details later.\nassistant: Understood. I'll rely on the visual details rather than just the conversational wording.",
+   "rendered": "[SCENE_S8:R5] (2025-06-22)\nuser: I deliberately didn’t restate the exact cues there. You'll need to use the image details later.\nassistant: Understood. I'll rely on the visual details rather than just the conversational wording."
+  },
+  {
+   "uid": "SCENE_S8:R6",
+   "session_id": "SCENE_S8",
+   "date": "2025-06-22",
+   "text": "user: Here is a closer image from the right side of that table.\nassistant: Got it. The right side close up confirms the silver tool’s elongated form, the red handled object beside it, and the intact corner label card.",
+   "rendered": "[SCENE_S8:R6] (2025-06-22)\nuser: Here is a closer image from the right side of that table.\nassistant: Got it. The right side close up confirms the silver tool’s elongated form, the red handled object beside it, and the intact corner label card.\nimage:\nimage_id: SCENE_S8:R6:IMG_1\nimage_caption: This is a still-life photograph capturing a textured, neutral-gray surface scattered with vintage and utilitarian objects: a polished red-brown wooden stamp with a brass base, a pair of metallic tweezers resting diagonally, a brass compass with a cream-colored face, and a blank beige rectangular label. No people are present, and the image contains no visible text or numbers, emphasizing a quiet, organized, and nostalgic aesthetic. The objects are arranged with deliberate spacing, suggesting a curated\n"
+  },
+  {
+   "uid": "SCENE_S8:R7",
+   "session_id": "SCENE_S8",
+   "date": "2025-06-22",
+   "text": "user: Now a storage prep room image.\nassistant: Got it. This room adds more visually similar objects, including a short silver tool, a red elongated item, a small vial, and another green pouch like item.",
+   "rendered": "[SCENE_S8:R7] (2025-06-22)\nuser: Now a storage prep room image.\nassistant: Got it. This room adds more visually similar objects, including a short silver tool, a red elongated item, a small vial, and another green pouch like item.\nimage:\nimage_id: SCENE_S8:R7:IMG_1\nimage_caption: This is a still-life photograph capturing a neatly arranged shelf within a muted, industrial-style interior, likely a kitchen or pantry. On the left, a silver knife rests beside a vibrant red wax seal, while in the center, a small glass jar with a cork stopper contains fine grayish powder, possibly salt or sand. To the right, a plush dark green velvet pouch sits beside a stack of beige, rectangular plastic or metal containers. No people are visible, and no text\n"
+  },
+  {
+   "uid": "SCENE_S8:R8",
+   "session_id": "SCENE_S8",
+   "date": "2025-06-22",
+   "text": "user: Good. Which room so far gives the strongest candidate location for the missing left side object from the fossil case?\nassistant: The restoration table is the strongest candidate, because it includes a small brass item matching the earlier missing one in key structural features rather than only color.",
+   "rendered": "[SCENE_S8:R8] (2025-06-22)\nuser: Good. Which room so far gives the strongest candidate location for the missing left side object from the fossil case?\nassistant: The restoration table is the strongest candidate, because it includes a small brass item matching the earlier missing one in key structural features rather than only color."
+  },
+  {
+   "uid": "SCENE_S9:R1",
+   "session_id": "SCENE_S9",
+   "date": "2025-06-25",
+   "text": "user: I'm going to ask some things in a vague way now. First, though, here's another fossil room shot from the next morning.\nassistant: Got it. The fossil room is stable except for the continued absence of the earlier missing metal object.",
+   "rendered": "[SCENE_S9:R1] (2025-06-25)\nuser: I'm going to ask some things in a vague way now. First, though, here's another fossil room shot from the next morning.\nassistant: Got it. The fossil room is stable except for the continued absence of the earlier missing metal object.\nimage:\nimage_id: SCENE_S9:R1:IMG_1\nimage_caption: This is a museum display image featuring a fossilized trilobite embedded in a beige rock slab, positioned centrally on a dark blue velvet mat inside a glass case. To the right of the fossil is a small, stylized blue fish figurine, and below the fossil is a blank beige rectangular plaque, likely for labeling. Behind the display are two dark green velvet drawstring bags, and in the upper left corner, a black label with the white text “A-2\n"
+  },
+  {
+   "uid": "SCENE_S9:R2",
+   "session_id": "SCENE_S9",
+   "date": "2025-06-25",
+   "text": "user: Now a later restoration room image.\nassistant: Got it. The restoration table still contains the brass object, silver tool, pale filled vial, and intact corner card, while the red handled object is no longer present.",
+   "rendered": "[SCENE_S9:R2] (2025-06-25)\nuser: Now a later restoration room image.\nassistant: Got it. The restoration table still contains the brass object, silver tool, pale filled vial, and intact corner card, while the red handled object is no longer present.\nimage:\nimage_id: SCENE_S9:R2:IMG_1\nimage_caption: This is a still-life photograph capturing a vintage, cluttered workbench or desk surface, dominated by a brass compass with a faded, aged face at the center, flanked by a pair of fine-tipped tweezers to its right and a small glass jar filled with sand or powder to its left. A plain beige rectangular card, possibly a label or placeholder, sits in the upper-left quadrant, while a blurred background hints at tools and glassware, suggesting a scientific or\n"
+  },
+  {
+   "uid": "SCENE_S9:R3",
+   "session_id": "SCENE_S9",
+   "date": "2025-06-25",
+   "text": "user: Here comes a vague question: not the round brass thing without a glass top, but the other brass one that had a directional feature under glass. Which object is that?\nassistant: That refers to the small brass compass with a glass top and a visible needle, not the solid brass medallion in the maritime gallery.",
+   "rendered": "[SCENE_S9:R3] (2025-06-25)\nuser: Here comes a vague question: not the round brass thing without a glass top, but the other brass one that had a directional feature under glass. Which object is that?\nassistant: That refers to the small brass compass with a glass top and a visible needle, not the solid brass medallion in the maritime gallery."
+  },
+  {
+   "uid": "SCENE_S9:R4",
+   "session_id": "SCENE_S9",
+   "date": "2025-06-25",
+   "text": "user: Good. Another one: not the blue thing shaped like an animal. I mean the other blue item with ridges that stayed by the fossil slab. What is it?\nassistant: That is the blue shell shaped token in the fossil room, not the blue fish shaped token in the maritime gallery.",
+   "rendered": "[SCENE_S9:R4] (2025-06-25)\nuser: Good. Another one: not the blue thing shaped like an animal. I mean the other blue item with ridges that stayed by the fossil slab. What is it?\nassistant: That is the blue shell shaped token in the fossil room, not the blue fish shaped token in the maritime gallery."
+  },
+  {
+   "uid": "SCENE_S9:R5",
+   "session_id": "SCENE_S9",
+   "date": "2025-06-25",
+   "text": "user: Now a close up from the storage prep room.\nassistant: Got it. The prep room close up makes the distinctions between these similar items much clearer.",
+   "rendered": "[SCENE_S9:R5] (2025-06-25)\nuser: Now a close up from the storage prep room.\nassistant: Got it. The prep room close up makes the distinctions between these similar items much clearer.\nimage:\nimage_id: SCENE_S9:R5:IMG_1\nimage_caption: This is a still-life photograph capturing a minimalist, utilitarian scene on a textured gray metal shelf, likely from a workshop or storage area. Visible objects include a red-handled metal file, a small glass jar with a cork stopper filled with gray sand or powder, and a folded dark green velvet pouch with fringed edges. No people are present, and no text or numbers are visible. The image is a high-resolution, detailed product or scene photograph emphasizing texture, color contrast\n"
+  },
+  {
+   "uid": "SCENE_S9:R6",
+   "session_id": "SCENE_S9",
+   "date": "2025-06-25",
+   "text": "user: Another vague one: not the short broad silver implement, but the longer narrow one whose tip pointed diagonally. Which is that?\nassistant: That is the thin silver pointer tool from the restoration table, not the short silver spatula from the storage prep room.",
+   "rendered": "[SCENE_S9:R6] (2025-06-25)\nuser: Another vague one: not the short broad silver implement, but the longer narrow one whose tip pointed diagonally. Which is that?\nassistant: That is the thin silver pointer tool from the restoration table, not the short silver spatula from the storage prep room."
+  },
+  {
+   "uid": "SCENE_S9:R7",
+   "session_id": "SCENE_S9",
+   "date": "2025-06-25",
+   "text": "user: Last image: a maritime gallery close up.\nassistant: Got it. The maritime close up confirms intact label edges, the pointed tail blue item, the solid brass object, and a differently placed tag.",
+   "rendered": "[SCENE_S9:R7] (2025-06-25)\nuser: Last image: a maritime gallery close up.\nassistant: Got it. The maritime close up confirms intact label edges, the pointed tail blue item, the solid brass object, and a differently placed tag.\nimage:\nimage_id: SCENE_S9:R7:IMG_1\nimage_caption: This is a high-resolution photograph of a museum or archival display case, labeled “A-209” in a black plaque affixed to the upper left corner of the glass enclosure. Inside the dark gray velvet-lined case, three distinct objects are arranged: a golden circular medallion on the left, a beige rectangular card in the center, and a blue ceramic fish figurine on the right. The display is framed by a polished wooden border, and the lighting highlights the\n"
+  },
+  {
+   "uid": "SCENE_S9:R8",
+   "session_id": "SCENE_S9",
+   "date": "2025-06-25",
+   "text": "user: Final recap: give me two examples where someone could easily answer wrong if they relied only on color or rough category instead of the visual details.\nassistant: One example is the brass compass versus the brass medallion. Another is the blue shell shaped token versus the blue fish shaped token. A third is the torn corner fossil label card versus the intact corner labels in the other rooms. A fourth is the thin silver pointer versus the short silver spatula.",
+   "rendered": "[SCENE_S9:R8] (2025-06-25)\nuser: Final recap: give me two examples where someone could easily answer wrong if they relied only on color or rough category instead of the visual details.\nassistant: One example is the brass compass versus the brass medallion. Another is the blue shell shaped token versus the blue fish shaped token. A third is the torn corner fossil label card versus the intact corner labels in the other rooms. A fourth is the thin silver pointer versus the short silver spatula."
+  },
+  {
+   "uid": "SCENE_S10:R1",
+   "session_id": "SCENE_S10",
+   "date": "2025-06-30",
+   "text": "user: I need help documenting a sample tracking sequence across several lab areas. Please pay attention to the small visual details because I'm going to ask about them later in a vague way.\nassistant: Understood. I'll track sample locations, container identity cues, and any small distinguishing features across the images.",
+   "rendered": "[SCENE_S10:R1] (2025-06-30)\nuser: I need help documenting a sample tracking sequence across several lab areas. Please pay attention to the small visual details because I'm going to ask about them later in a vague way.\nassistant: Understood. I'll track sample locations, container identity cues, and any small distinguishing features across the images."
+  },
+  {
+   "uid": "SCENE_S10:R2",
+   "session_id": "SCENE_S10",
+   "date": "2025-06-30",
+   "text": "user: Here is the first image from the main bench.\nassistant: Got it. The main bench contains a central yellow rack, several small containers, a damaged label freezer box, and a metal tool with a distinct shape cue.",
+   "rendered": "[SCENE_S10:R2] (2025-06-30)\nuser: Here is the first image from the main bench.\nassistant: Got it. The main bench contains a central yellow rack, several small containers, a damaged label freezer box, and a metal tool with a distinct shape cue.\nimage:\nimage_id: SCENE_S10:R2:IMG_1\nimage_caption: This is a high-resolution, top-down photograph of laboratory equipment arranged neatly on a clean, light-gray surface, likely for scientific or medical use. Visible objects include a blue rectangular box with a white label, a yellow plastic rack holding six small test tubes (three with red, blue, and clear caps), a single brown glass bottle with a green cap, a clear plastic multi-well tray with a blue liquid sample, and a pair of metallic tweezers lying flat in the\n"
+  },
+  {
+   "uid": "SCENE_S10:R3",
+   "session_id": "SCENE_S10",
+   "date": "2025-06-30",
+   "text": "user: Good. I care especially about the identity cues, not just the container categories.\nassistant: Understood. I'll keep track of cap color, label markings, sticker damage, liquid appearance, and tool shape.",
+   "rendered": "[SCENE_S10:R3] (2025-06-30)\nuser: Good. I care especially about the identity cues, not just the container categories.\nassistant: Understood. I'll keep track of cap color, label markings, sticker damage, liquid appearance, and tool shape."
+  },
+  {
+   "uid": "SCENE_S10:R4",
+   "session_id": "SCENE_S10",
+   "date": "2025-06-30",
+   "text": "user: Here is a closer crop of the front part of the bench.\nassistant: Got it. The close up confirms the label marking pattern on the front left red capped tube and the shape of the metal tool tip.",
+   "rendered": "[SCENE_S10:R4] (2025-06-30)\nuser: Here is a closer crop of the front part of the bench.\nassistant: Got it. The close up confirms the label marking pattern on the front left red capped tube and the shape of the metal tool tip.\nimage:\nimage_id: SCENE_S10:R4:IMG_1\nimage_caption: This is a clinical or laboratory setting image featuring a bright yellow test tube rack holding four clear plastic test tubes with blue and red caps, each containing a liquid sample; one tube has a white label with a black “W” marking. In the foreground lies a pair of metallic, silver-tipped tweezers resting on a white surface, suggesting precision handling of lab materials. To the right stands a dark brown glass bottle with a green screw-top cap, likely containing a chemical re\n"
+  },
+  {
+   "uid": "SCENE_S10:R5",
+   "session_id": "SCENE_S10",
+   "date": "2025-06-30",
+   "text": "user: Now a later bench image taken after some routine handling.\nassistant: Got it. The bench remains mostly stable, but one front positioned red capped tube is now absent from the rack, and the distinctive metal tool is also no longer in its earlier place.",
+   "rendered": "[SCENE_S10:R5] (2025-06-30)\nuser: Now a later bench image taken after some routine handling.\nassistant: Got it. The bench remains mostly stable, but one front positioned red capped tube is now absent from the rack, and the distinctive metal tool is also no longer in its earlier place.\nimage:\nimage_id: SCENE_S10:R5:IMG_1\nimage_caption: This is a clean, white-surface laboratory image featuring a variety of scientific labware: a blue rectangular box with a white label, a yellow 12-well microtiter plate holding four clear-topped tubes (one with a blue cap), a transparent rack with four small vials (one with a blue cap), and a single amber glass bottle with a green cap. There are no people or text visible, and the objects are arranged neatly in a flat, organized\n"
+  },
+  {
+   "uid": "SCENE_S10:R6",
+   "session_id": "SCENE_S10",
+   "date": "2025-06-30",
+   "text": "user: I'm not going to describe the missing front tube explicitly later, so keep its visual signature in memory.\nassistant: Got it. I'll remember the specific cap and label combination rather than just 'a microtube.'",
+   "rendered": "[SCENE_S10:R6] (2025-06-30)\nuser: I'm not going to describe the missing front tube explicitly later, so keep its visual signature in memory.\nassistant: Got it. I'll remember the specific cap and label combination rather than just 'a microtube.'"
+  },
+  {
+   "uid": "SCENE_S10:R7",
+   "session_id": "SCENE_S10",
+   "date": "2025-06-30",
+   "text": "user: Here is the pipette area image from the same period.\nassistant: Got it. The pipette area introduces visually similar items, including a clipped black tag, a red capped tube with a different label pattern, and a shorter straight tipped metal tool.",
+   "rendered": "[SCENE_S10:R7] (2025-06-30)\nuser: Here is the pipette area image from the same period.\nassistant: Got it. The pipette area introduces visually similar items, including a clipped black tag, a red capped tube with a different label pattern, and a shorter straight tipped metal tool.\nimage:\nimage_id: SCENE_S10:R7:IMG_1\nimage_caption: This is a clinical or laboratory setting image, featuring a white, textured countertop with two pipette holders on the left, each holding a pipette—blue and yellow-tipped—standing upright in a white rack. To the right, a stainless steel tray holds a small red-capped vial, a pair of tweezers, and a black clipboard with a silver clip, all arranged neatly. No people are visible, and no text or numbers appear in the image.\n"
+  },
+  {
+   "uid": "SCENE_S10:R8",
+   "session_id": "SCENE_S10",
+   "date": "2025-06-30",
+   "text": "user: Exactly. Some of these are distractors, so don't merge them just because they look roughly similar.\nassistant: Understood. I'll keep the earlier front rack tube distinct from the similar red capped tube on the staging tray, and I'll separate the two metal tools by tip shape and length.",
+   "rendered": "[SCENE_S10:R8] (2025-06-30)\nuser: Exactly. Some of these are distractors, so don't merge them just because they look roughly similar.\nassistant: Understood. I'll keep the earlier front rack tube distinct from the similar red capped tube on the staging tray, and I'll separate the two metal tools by tip shape and length."
+  },
+  {
+   "uid": "SCENE_S11:R1",
+   "session_id": "SCENE_S11",
+   "date": "2025-08-23",
+   "text": "user: Now I'm moving to the cold room prep shelf. Some earlier missing things may show up there, mixed with similar looking items.\nassistant: Understood. I'll compare carefully and avoid identity claims based only on broad similarity.",
+   "rendered": "[SCENE_S11:R1] (2025-08-23)\nuser: Now I'm moving to the cold room prep shelf. Some earlier missing things may show up there, mixed with similar looking items.\nassistant: Understood. I'll compare carefully and avoid identity claims based only on broad similarity."
+  },
+  {
+   "uid": "SCENE_S11:R2",
+   "session_id": "SCENE_S11",
+   "date": "2025-08-23",
+   "text": "user: Here is the first cold room shelf image.\nassistant: Got it. The cold room shelf includes a strong candidate reappearance of the missing red capped tube, plus several similar but distinct distractors such as a clear green capped vial, a different yellow rack, an intact sticker box, and a loose black label.",
+   "rendered": "[SCENE_S11:R2] (2025-08-23)\nuser: Here is the first cold room shelf image.\nassistant: Got it. The cold room shelf includes a strong candidate reappearance of the missing red capped tube, plus several similar but distinct distractors such as a clear green capped vial, a different yellow rack, an intact sticker box, and a loose black label.\nimage:\nimage_id: SCENE_S11:R2:IMG_1\nimage_caption: This is a high-resolution, sterile laboratory image depicting a metallic shelved storage unit containing scientific labware. Visible objects include a blue rectangular box with a white lid, a yellow tray holding three clear vials with blue and gray caps, a single green-capped vial, a red-capped vial labeled “R” with a white dropper, and a folded white paper towel with a barcode label resting on it. No people are present, and the scene is devoid of\n"
+  },
+  {
+   "uid": "SCENE_S11:R3",
+   "session_id": "SCENE_S11",
+   "date": "2025-08-23",
+   "text": "user: Good. I also care about how the black tag like things differ across areas.\nassistant: Understood. I'm tracking whether a black label is clipped to a tray or lying loose on a shelf.",
+   "rendered": "[SCENE_S11:R3] (2025-08-23)\nuser: Good. I also care about how the black tag like things differ across areas.\nassistant: Understood. I'm tracking whether a black label is clipped to a tray or lying loose on a shelf."
+  },
+  {
+   "uid": "SCENE_S11:R4",
+   "session_id": "SCENE_S11",
+   "date": "2025-08-23",
+   "text": "user: Here is a closer crop of the cold room shelf.\nassistant: Got it. The close up confirms the marking pattern of the red capped tube and the material/color distinction of the green capped vial.",
+   "rendered": "[SCENE_S11:R4] (2025-08-23)\nuser: Here is a closer crop of the cold room shelf.\nassistant: Got it. The close up confirms the marking pattern of the red capped tube and the material/color distinction of the green capped vial.\nimage:\nimage_id: SCENE_S11:R4:IMG_1\nimage_caption: This is a high-resolution, clinical laboratory image capturing a sterile, metallic countertop with several scientific items arranged neatly. In the foreground, a white paper towel holds a small red-capped vial with a black-and-white striped label and a clear, green-capped vial beside it; both appear to contain liquid samples. Behind them, a yellow plastic rack holds three translucent test tubes, and to the left, a blue-lidded storage box sits atop the counter. A\n"
+  },
+  {
+   "uid": "SCENE_S11:R5",
+   "session_id": "SCENE_S11",
+   "date": "2025-08-23",
+   "text": "user: Now a lower shelf image.\nassistant: Got it. The lower shelf contains another reappearance candidate for the earlier metal tool, along with a conical tube and a similar but not identical PCR strip.",
+   "rendered": "[SCENE_S11:R5] (2025-08-23)\nuser: Now a lower shelf image.\nassistant: Got it. The lower shelf contains another reappearance candidate for the earlier metal tool, along with a conical tube and a similar but not identical PCR strip.\nimage:\nimage_id: SCENE_S11:R5:IMG_1\nimage_caption: This is a high-resolution, sterile laboratory image depicting a clean, metallic shelved interior, likely a refrigerator or incubator, with a white foam rack holding a single 16-ml centrifuge tube filled with a pale, opaque liquid and capped with a bright blue lid. To the right, a set of four small, clear plastic microcentrifuge tubes sits in a row, and a pair of metallic tweezers rests diagonally on the shelf, suggesting preparation for\n"
+  },
+  {
+   "uid": "SCENE_S11:R6",
+   "session_id": "SCENE_S11",
+   "date": "2025-08-23",
+   "text": "user: Keep in mind that the strip here is similar but not the same as the one on the main bench.\nassistant: Understood. I'll distinguish them by the liquid pattern rather than just calling both of them PCR strips.",
+   "rendered": "[SCENE_S11:R6] (2025-08-23)\nuser: Keep in mind that the strip here is similar but not the same as the one on the main bench.\nassistant: Understood. I'll distinguish them by the liquid pattern rather than just calling both of them PCR strips."
+  },
+  {
+   "uid": "SCENE_S11:R7",
+   "session_id": "SCENE_S11",
+   "date": "2025-08-23",
+   "text": "user: Here is another cold room image from a slightly wider angle.\nassistant: Got it. The cold room state appears stable across its local views.",
+   "rendered": "[SCENE_S11:R7] (2025-08-23)\nuser: Here is another cold room image from a slightly wider angle.\nassistant: Got it. The cold room state appears stable across its local views.\nimage:\nimage_id: SCENE_S11:R7:IMG_1\nimage_caption: This is a high-resolution photograph of a sterile, stainless-steel laboratory shelving unit containing scientific equipment and reagents. On the top shelf, a blue storage box sits to the left, while a yellow tray holds three small vials with white caps and a white paper label bearing a barcode; a single red-capped vial rests on a white cloth nearby. The middle shelf features a white foam rack holding a single blue-capped vial filled with a cloudy liquid, alongside\n"
+  },
+  {
+   "uid": "SCENE_S11:R8",
+   "session_id": "SCENE_S11",
+   "date": "2025-08-23",
+   "text": "user: Quick recap: which earlier missing objects now have strong candidate matches in the cold room?\nassistant: The strongest cold room matches are the two stripe red capped microtube from the main bench and the bent tip forceps that disappeared from the lower edge of the bench. The other cold room items are mostly confusable distractors rather than clean matches to the earlier bench objects.",
+   "rendered": "[SCENE_S11:R8] (2025-08-23)\nuser: Quick recap: which earlier missing objects now have strong candidate matches in the cold room?\nassistant: The strongest cold room matches are the two stripe red capped microtube from the main bench and the bent tip forceps that disappeared from the lower edge of the bench. The other cold room items are mostly confusable distractors rather than clean matches to the earlier bench objects."
+  },
+  {
+   "uid": "SCENE_S12:R1",
+   "session_id": "SCENE_S12",
+   "date": "2025-08-29",
+   "text": "user: Now I'm showing the centrifuge station. After that I'll start asking vague questions.\nassistant: Understood. I'll keep the earlier identity cues active and compare them with the centrifuge area items.",
+   "rendered": "[SCENE_S12:R1] (2025-08-29)\nuser: Now I'm showing the centrifuge station. After that I'll start asking vague questions.\nassistant: Understood. I'll keep the earlier identity cues active and compare them with the centrifuge area items."
+  },
+  {
+   "uid": "SCENE_S12:R2",
+   "session_id": "SCENE_S12",
+   "date": "2025-08-29",
+   "text": "user: Here is the centrifuge station image.\nassistant: Got it. The centrifuge area includes another green capped vial, another black clipped tag, a PCR strip with a distinctive well pattern, a colored conical tube, and a short straight metal tool.",
+   "rendered": "[SCENE_S12:R2] (2025-08-29)\nuser: Here is the centrifuge station image.\nassistant: Got it. The centrifuge area includes another green capped vial, another black clipped tag, a PCR strip with a distinctive well pattern, a colored conical tube, and a short straight metal tool.\nimage:\nimage_id: SCENE_S12:R2:IMG_1\nimage_caption: This is a high-resolution, clinical laboratory image capturing a clean, gray-tiled countertop with a white centrifuge on the left, its digital display clearly showing “12:00” and “3000RPM.” In the center, a black foam rack holds two test tubes—one with a green cap containing a dark amber liquid and another with a blue cap holding a vibrant pink liquid—both labeled with a black-and-white “SAMPLE” tag featuring a barcode\n"
+  },
+  {
+   "uid": "SCENE_S12:R3",
+   "session_id": "SCENE_S12",
+   "date": "2025-08-29",
+   "text": "user: Good. Notice that some things here match the main bench more closely than the cold room shelf, and others don't.\nassistant: Understood. I'll separate true matches from partial look alikes by liquid color, container opacity, and attachment style.",
+   "rendered": "[SCENE_S12:R3] (2025-08-29)\nuser: Good. Notice that some things here match the main bench more closely than the cold room shelf, and others don't.\nassistant: Understood. I'll separate true matches from partial look alikes by liquid color, container opacity, and attachment style."
+  },
+  {
+   "uid": "SCENE_S12:R4",
+   "session_id": "SCENE_S12",
+   "date": "2025-08-29",
+   "text": "user: Here is a close up of the right side of the centrifuge station.\nassistant: Got it. The close up confirms the well pattern on the strip and the shape distinction between the short tool here and the longer bent tool seen earlier.",
+   "rendered": "[SCENE_S12:R4] (2025-08-29)\nuser: Here is a close up of the right side of the centrifuge station.\nassistant: Got it. The close up confirms the well pattern on the strip and the shape distinction between the short tool here and the longer bent tool seen earlier.\nimage:\nimage_id: SCENE_S12:R4:IMG_1\nimage_caption: This is a high-resolution, static photograph of a laboratory or scientific workspace, featuring a gray textured countertop with a black foam rack holding two pink-capped tubes and a black label marked “SAMPLE” with a barcode. In the foreground, a pair of metallic tweezers rests beside a transparent, multi-compartment plastic tray containing three small, colored vials — one blue and two clear — suggesting a setup for precise sample handling. No people are visible, and the image is\n"
+  },
+  {
+   "uid": "SCENE_S12:R5",
+   "session_id": "SCENE_S12",
+   "date": "2025-08-29",
+   "text": "user: Now a vague question: not the red capped tube with only one stripe. I mean the other red capped one that used to be in the front left rack slot and later turned up on a metal shelf. Which item is that?\nassistant: That is the red capped 1.5 mL microtube with two black diagonal stripes on its white label. It was originally in the front left slot of the main bench yellow rack and later appeared on the cold room prep shelf.",
+   "rendered": "[SCENE_S12:R5] (2025-08-29)\nuser: Now a vague question: not the red capped tube with only one stripe. I mean the other red capped one that used to be in the front left rack slot and later turned up on a metal shelf. Which item is that?\nassistant: That is the red capped 1.5 mL microtube with two black diagonal stripes on its white label. It was originally in the front left slot of the main bench yellow rack and later appeared on the cold room prep shelf."
+  },
+  {
+   "uid": "SCENE_S12:R6",
+   "session_id": "SCENE_S12",
+   "date": "2025-08-29",
+   "text": "user: Good. Another one: not the green capped vial that was fully clear. I mean the other green capped vial that had a darker body. Which is that?\nassistant: That is the amber vial with the green cap, not the fully clear green capped vial from the cold room.",
+   "rendered": "[SCENE_S12:R6] (2025-08-29)\nuser: Good. Another one: not the green capped vial that was fully clear. I mean the other green capped vial that had a darker body. Which is that?\nassistant: That is the amber vial with the green cap, not the fully clear green capped vial from the cold room."
+  },
+  {
+   "uid": "SCENE_S12:R7",
+   "session_id": "SCENE_S12",
+   "date": "2025-08-29",
+   "text": "user: Now another vague one: not the black label lying loose. I mean the black one that was attached to something in the handling area. Which one is that?\nassistant: That refers to the black sample tag clipped to the staging tray in the pipette area, not the loose black barcode label on the cold room shelf.",
+   "rendered": "[SCENE_S12:R7] (2025-08-29)\nuser: Now another vague one: not the black label lying loose. I mean the black one that was attached to something in the handling area. Which one is that?\nassistant: That refers to the black sample tag clipped to the staging tray in the pipette area, not the loose black barcode label on the cold room shelf."
+  },
+  {
+   "uid": "SCENE_S12:R8",
+   "session_id": "SCENE_S12",
+   "date": "2025-08-29",
+   "text": "user: One more image: the main bench late at night.\nassistant: Got it. By late night, the main bench has lost the earlier right side green capped dark vial and no longer shows the earlier patterned strip in its original position.",
+   "rendered": "[SCENE_S12:R8] (2025-08-29)\nuser: One more image: the main bench late at night.\nassistant: Got it. By late night, the main bench has lost the earlier right side green capped dark vial and no longer shows the earlier patterned strip in its original position.\nimage:\nimage_id: SCENE_S12:R8:IMG_1\nimage_caption: This is a dimly lit, industrial-style shelving unit with a dark gray metallic surface, featuring a blue rectangular box with a white lid on the left and a bright yellow plastic rack holding four translucent test tubes on the right. The test tubes are arranged in a row, each with a different colored cap—two blue, one gray, and one clear—suggesting a lab or medical storage environment. No people are visible, and no text or numbers are legible. The\n"
+  },
+  {
+   "uid": "SCENE_S12:R9",
+   "session_id": "SCENE_S12",
+   "date": "2025-08-29",
+   "text": "user: Final recap: give me two examples where someone could easily answer wrong if they relied only on color or container category instead of detailed visual cues.\nassistant: One example is the amber green capped vial versus the clear green capped vial. Another is the two stripe red capped microtube versus the one stripe red capped microtube. A third is the bent tip forceps versus the short straight tip tweezers, and a fourth is the pale blue well PCR strip versus the all clear strip.",
+   "rendered": "[SCENE_S12:R9] (2025-08-29)\nuser: Final recap: give me two examples where someone could easily answer wrong if they relied only on color or container category instead of detailed visual cues.\nassistant: One example is the amber green capped vial versus the clear green capped vial. Another is the two stripe red capped microtube versus the one stripe red capped microtube. A third is the bent tip forceps versus the short straight tip tweezers, and a fourth is the pale blue well PCR strip versus the all clear strip."
+  },
+  {
+   "uid": "SCENE_S13:R1",
+   "session_id": "SCENE_S13",
+   "date": "2025-09-02",
+   "text": "user: I need help documenting several backstage images. Please pay close attention to the small details because I'm going to refer to them later without naming them directly.\nassistant: Understood. I'll track prop locations, identity cues, and any small distinguishing features across the images.",
+   "rendered": "[SCENE_S13:R1] (2025-09-02)\nuser: I need help documenting several backstage images. Please pay close attention to the small details because I'm going to refer to them later without naming them directly.\nassistant: Understood. I'll track prop locations, identity cues, and any small distinguishing features across the images."
+  },
+  {
+   "uid": "SCENE_S13:R2",
+   "session_id": "SCENE_S13",
+   "date": "2025-09-02",
+   "text": "user: Here is the first image from the main prop table.\nassistant: Got it. The prop table contains a central hat, several handheld accessories, a damaged cream card, a blue bottle, a white jewelry item, and a clipped black tag.",
+   "rendered": "[SCENE_S13:R2] (2025-09-02)\nuser: Here is the first image from the main prop table.\nassistant: Got it. The prop table contains a central hat, several handheld accessories, a damaged cream card, a blue bottle, a white jewelry item, and a clipped black tag.\nimage:\nimage_id: SCENE_S13:R2:IMG_1\nimage_caption: This is a richly detailed, atmospheric still-life photograph capturing a vintage, eerie Victorian-era scene on a dark wooden table, featuring a black top hat with a silver band, a human skull, a red-and-black lace fan, a gold pocket watch, and a string of pearl beads. A small black sign with the word “CUE” is affixed to the table’s edge, suggesting a theatrical or cinematic context. The image is filled with warm amber and deep red tones\n"
+  },
+  {
+   "uid": "SCENE_S13:R3",
+   "session_id": "SCENE_S13",
+   "date": "2025-09-02",
+   "text": "user: Good. I care about the identity cues, not just broad categories like hat or bottle.\nassistant: Understood. I'll keep track of band color, trim style, engraved markings, corner damage, and material differences.",
+   "rendered": "[SCENE_S13:R3] (2025-09-02)\nuser: Good. I care about the identity cues, not just broad categories like hat or bottle.\nassistant: Understood. I'll keep track of band color, trim style, engraved markings, corner damage, and material differences."
+  },
+  {
+   "uid": "SCENE_S13:R4",
+   "session_id": "SCENE_S13",
+   "date": "2025-09-02",
+   "text": "user: Here is a closer crop of the left half of the table.\nassistant: Got it. The close up confirms the distinct marking on the gold watch and the specific damage pattern on the cream card.",
+   "rendered": "[SCENE_S13:R4] (2025-09-02)\nuser: Here is a closer crop of the left half of the table.\nassistant: Got it. The close up confirms the distinct marking on the gold watch and the specific damage pattern on the cream card.\nimage:\nimage_id: SCENE_S13:R4:IMG_1\nimage_caption: This is a still-life photograph capturing a nostalgic, vintage scene on a dark, textured wooden surface, likely a table or desk, with a warm, amber-toned lighting that enhances the aged feel. Prominently featured are a brass pocket watch with a star emblem, a delicate pearl necklace coiled in the foreground, and a slightly charred, blank beige card resting near the center, suggesting a forgotten note or memory. To the left, a brass keychain and a partially\n"
+  },
+  {
+   "uid": "SCENE_S13:R5",
+   "session_id": "SCENE_S13",
+   "date": "2025-09-02",
+   "text": "user: Now here is a later image of the same prop table after rehearsal traffic.\nassistant: Got it. Most of the table remains stable, but one distinctive gold accessory that had been on the left is no longer present.",
+   "rendered": "[SCENE_S13:R5] (2025-09-02)\nuser: Now here is a later image of the same prop table after rehearsal traffic.\nassistant: Got it. Most of the table remains stable, but one distinctive gold accessory that had been on the left is no longer present.\nimage:\nimage_id: SCENE_S13:R5:IMG_1\nimage_caption: This is a richly detailed, atmospheric still-life photograph capturing a vintage, theatrical scene on a dark wooden surface, likely evoking a 19th-century detective or cabaret setting. Central to the composition is a black top hat with a silver band, flanked by a red and gold lace fan, a pearl necklace, a lit candle in a brass holder, and a weathered beige note, all arranged with deliberate staging. A small black sign with the word “C\n"
+  },
+  {
+   "uid": "SCENE_S13:R6",
+   "session_id": "SCENE_S13",
+   "date": "2025-09-02",
+   "text": "user: I won't name that missing item directly later, so keep its visual signature in memory.\nassistant: Got it. I'll remember the specific cue on that missing gold item rather than treating it as just another watch.",
+   "rendered": "[SCENE_S13:R6] (2025-09-02)\nuser: I won't name that missing item directly later, so keep its visual signature in memory.\nassistant: Got it. I'll remember the specific cue on that missing gold item rather than treating it as just another watch."
+  },
+  {
+   "uid": "SCENE_S13:R7",
+   "session_id": "SCENE_S13",
+   "date": "2025-09-02",
+   "text": "user: Here is the wings area near stage left.\nassistant: Got it. The wings area includes several visually similar but distinct objects, including a different hat band combination and a black tag that is not attached.",
+   "rendered": "[SCENE_S13:R7] (2025-09-02)\nuser: Here is the wings area near stage left.\nassistant: Got it. The wings area includes several visually similar but distinct objects, including a different hat band combination and a black tag that is not attached.\nimage:\nimage_id: SCENE_S13:R7:IMG_1\nimage_caption: This atmospheric, dimly lit image captures a vintage, moody scene likely from a theater or detective-themed set, featuring a black top hat with a gold band resting on a rustic wooden stool in the foreground. To the left, a long wooden cane leans against a dark, textured backdrop, while a coiled rope and stacked wooden crates add to the cluttered, industrial aesthetic. The floor is a worn, brownish-gray surface littered with scattered debris and a small black object\n"
+  },
+  {
+   "uid": "SCENE_S13:R8",
+   "session_id": "SCENE_S13",
+   "date": "2025-09-02",
+   "text": "user: Exactly. Some of these are distractors. Don't merge them with the main table props just because they share a category or color.\nassistant: Understood. I'll separate the clipped versus loose tags, the different hat band combinations, and the cane by handle material.",
+   "rendered": "[SCENE_S13:R8] (2025-09-02)\nuser: Exactly. Some of these are distractors. Don't merge them with the main table props just because they share a category or color.\nassistant: Understood. I'll separate the clipped versus loose tags, the different hat band combinations, and the cane by handle material."
+  },
+  {
+   "uid": "SCENE_S14:R1",
+   "session_id": "SCENE_S14",
+   "date": "2025-09-10",
+   "text": "user: Now I'm moving to the quick change station and the costume rack area. Some earlier missing things may show up there, mixed with look alikes.\nassistant: Understood. I'll compare carefully and avoid assuming identity from rough similarity alone.",
+   "rendered": "[SCENE_S14:R1] (2025-09-10)\nuser: Now I'm moving to the quick change station and the costume rack area. Some earlier missing things may show up there, mixed with look alikes.\nassistant: Understood. I'll compare carefully and avoid assuming identity from rough similarity alone."
+  },
+  {
+   "uid": "SCENE_S14:R2",
+   "session_id": "SCENE_S14",
+   "date": "2025-09-10",
+   "text": "user: Here is the quick change station.\nassistant: Got it. The quick change station contains a strong candidate match for the missing gold item, plus several similar but clearly distinct objects in bottle, jewelry, card, and cane form.",
+   "rendered": "[SCENE_S14:R2] (2025-09-10)\nuser: Here is the quick change station.\nassistant: Got it. The quick change station contains a strong candidate match for the missing gold item, plus several similar but clearly distinct objects in bottle, jewelry, card, and cane form.\nimage:\nimage_id: SCENE_S14:R2:IMG_1\nimage_caption: This is a warm, vintage-style still life photograph capturing a dimly lit vanity scene, likely from a theater or dressing room, featuring a brass pocket watch with a star emblem nestled beside a small blue glass bottle of perfume and a blank cream-colored card on a worn wooden surface. A classic Hollywood-style mirror with glowing circular bulbs frames the background, reflecting a dark curtain and a glimpse of a wooden chair, while a string of pearls rests on a soft cloth nearby. The dominant colors\n"
+  },
+  {
+   "uid": "SCENE_S14:R3",
+   "session_id": "SCENE_S14",
+   "date": "2025-09-10",
+   "text": "user: Good. Some of those are traps if you pay attention only to color.\nassistant: Understood. I'm tracking engraving, material, coiled versus loose arrangement, corner damage, and handle metal.",
+   "rendered": "[SCENE_S14:R3] (2025-09-10)\nuser: Good. Some of those are traps if you pay attention only to color.\nassistant: Understood. I'm tracking engraving, material, coiled versus loose arrangement, corner damage, and handle metal."
+  },
+  {
+   "uid": "SCENE_S14:R4",
+   "session_id": "SCENE_S14",
+   "date": "2025-09-10",
+   "text": "user: Here is a closer crop of the counter.\nassistant: Got it. The close up confirms the match cue on the gold item and clarifies the material and shape differences of the surrounding objects.",
+   "rendered": "[SCENE_S14:R4] (2025-09-10)\nuser: Here is a closer crop of the counter.\nassistant: Got it. The close up confirms the match cue on the gold item and clarifies the material and shape differences of the surrounding objects.\nimage:\nimage_id: SCENE_S14:R4:IMG_1\nimage_caption: This is a still-life photograph capturing a vintage, atmospheric scene on a dark wooden surface, likely a desk or vanity, illuminated by warm, glowing bulbs in the background. Central to the image is a brass pocket watch with a star emblem, nestled on a textured beige cloth alongside a string of white pearls, a small blue glass bottle, and a blank beige rectangular card. A dark wooden-handled brush or pen rests to the left, and the entire composition is framed by a rustic\n"
+  },
+  {
+   "uid": "SCENE_S14:R5",
+   "session_id": "SCENE_S14",
+   "date": "2025-09-10",
+   "text": "user: Now the costume rack zone.\nassistant: Got it. The costume rack zone introduces both reappearance candidates and close distractors, including a similar hat, a red handheld object with a different finish and trim, a clipped tag, and a blue bottle with potentially matching material.",
+   "rendered": "[SCENE_S14:R5] (2025-09-10)\nuser: Now the costume rack zone.\nassistant: Got it. The costume rack zone introduces both reappearance candidates and close distractors, including a similar hat, a red handheld object with a different finish and trim, a clipped tag, and a blue bottle with potentially matching material.\nimage:\nimage_id: SCENE_S14:R5:IMG_1\nimage_caption: This is a richly detailed, atmospheric image of a vintage or steampunk-themed display shelf, likely from a costume shop or themed bar, featuring a black top hat with a silver band resting on a wooden shelf, alongside a striking red and black fan. A small black sign with the word “CUE” in white capital letters is affixed to the shelf’s edge, suggesting a curated or theatrical setting. Behind the shelf, a rack holds an array of textured, earth\n"
+  },
+  {
+   "uid": "SCENE_S14:R6",
+   "session_id": "SCENE_S14",
+   "date": "2025-09-10",
+   "text": "user: Notice that one red item there is close in color but not in surface or edge detail.\nassistant: Understood. I'll separate the two red foldable props by fabric type and trim structure.",
+   "rendered": "[SCENE_S14:R6] (2025-09-10)\nuser: Notice that one red item there is close in color but not in surface or edge detail.\nassistant: Understood. I'll separate the two red foldable props by fabric type and trim structure."
+  },
+  {
+   "uid": "SCENE_S14:R7",
+   "session_id": "SCENE_S14",
+   "date": "2025-09-10",
+   "text": "user: Here is a wider costume rack image.\nassistant: Got it. The costume rack state appears locally stable and preserves several detailed distinctions from the original prop table arrangement.",
+   "rendered": "[SCENE_S14:R7] (2025-09-10)\nuser: Here is a wider costume rack image.\nassistant: Got it. The costume rack state appears locally stable and preserves several detailed distinctions from the original prop table arrangement.\nimage:\nimage_id: SCENE_S14:R7:IMG_1\nimage_caption: This is a high-resolution, atmospheric still-life photograph capturing a vintage, theatrical backstage or dressing room scene, likely from a performance or film set. A dark wooden shelf holds a black top hat with a silver band, a small blue glass bottle, and a red fan, with a small black sign reading “CUE” placed prominently in front of them. To the left, a rack of hanging garments in rich, textured fabrics—gold, brown, and black—suggests costumes\n"
+  },
+  {
+   "uid": "SCENE_S14:R8",
+   "session_id": "SCENE_S14",
+   "date": "2025-09-10",
+   "text": "user: Quick recap: which missing prop has the strongest reappearance clue so far, and which red item is a look alike rather than a direct match?\nassistant: The strongest reappearance clue is for the missing gold watch with the distinctive lid marking, now at the quick change station. The red look alike is the satin fan with ribbon trim in the costume rack zone, which differs from the earlier fan in material and edge detail.",
+   "rendered": "[SCENE_S14:R8] (2025-09-10)\nuser: Quick recap: which missing prop has the strongest reappearance clue so far, and which red item is a look alike rather than a direct match?\nassistant: The strongest reappearance clue is for the missing gold watch with the distinctive lid marking, now at the quick change station. The red look alike is the satin fan with ribbon trim in the costume rack zone, which differs from the earlier fan in material and edge detail."
+  },
+  {
+   "uid": "SCENE_S15:R1",
+   "session_id": "SCENE_S15",
+   "date": "2025-09-20",
+   "text": "user: Now I'm going to show the storage cage, and then I'll ask some vague questions.\nassistant: Understood. I'll keep the earlier identity cues active and compare them with the storage area items.",
+   "rendered": "[SCENE_S15:R1] (2025-09-20)\nuser: Now I'm going to show the storage cage, and then I'll ask some vague questions.\nassistant: Understood. I'll keep the earlier identity cues active and compare them with the storage area items."
+  },
+  {
+   "uid": "SCENE_S15:R2",
+   "session_id": "SCENE_S15",
+   "date": "2025-09-20",
+   "text": "user: Here is the storage cage image.\nassistant: Got it. The storage cage contains several items that broadly resemble earlier props, but their detailed features differ in important ways.",
+   "rendered": "[SCENE_S15:R2] (2025-09-20)\nuser: Here is the storage cage image.\nassistant: Got it. The storage cage contains several items that broadly resemble earlier props, but their detailed features differ in important ways.\nimage:\nimage_id: SCENE_S15:R2:IMG_1\nimage_caption: This is a still-life photograph capturing a vintage, steampunk-inspired scene inside a metal wire cage, featuring a black top hat with a gold band, a brass pocket watch with a chain, a folded beige cloth, and a dark wooden cane with a gold handle. The cage’s grid-like structure frames the objects, which are arranged on a metal shelf with a small black rectangular object resting on the lower grid. No people are visible, and the dominant colors are dark brown,\n"
+  },
+  {
+   "uid": "SCENE_S15:R3",
+   "session_id": "SCENE_S15",
+   "date": "2025-09-20",
+   "text": "user: Good. Now a vague one: not the gold watch with the plain cover. I mean the other gold one that had a mark on its lid and vanished from the prop table. Which item is that?\nassistant: That is the gold pocket watch with the engraved star on the lid, which disappeared from the prop table and later appeared at the quick change station.",
+   "rendered": "[SCENE_S15:R3] (2025-09-20)\nuser: Good. Now a vague one: not the gold watch with the plain cover. I mean the other gold one that had a mark on its lid and vanished from the prop table. Which item is that?\nassistant: That is the gold pocket watch with the engraved star on the lid, which disappeared from the prop table and later appeared at the quick change station."
+  },
+  {
+   "uid": "SCENE_S15:R4",
+   "session_id": "SCENE_S15",
+   "date": "2025-09-20",
+   "text": "user: Another one: not the red folded prop with the smoother fabric and ribbon like edge. I mean the other red one from the original table. Which is that?\nassistant: That is the red velvet hand fan with black lace trim from the original prop table, not the red satin fan with ribbon trim in the costume rack zone.",
+   "rendered": "[SCENE_S15:R4] (2025-09-20)\nuser: Another one: not the red folded prop with the smoother fabric and ribbon like edge. I mean the other red one from the original table. Which is that?\nassistant: That is the red velvet hand fan with black lace trim from the original prop table, not the red satin fan with ribbon trim in the costume rack zone."
+  },
+  {
+   "uid": "SCENE_S15:R5",
+   "session_id": "SCENE_S15",
+   "date": "2025-09-20",
+   "text": "user: Here is a close up from the costume rack zone.\nassistant: Got it. The close up clarifies the material of the blue bottle, the band color of the hat, and the attachment state of the black tag.",
+   "rendered": "[SCENE_S15:R5] (2025-09-20)\nuser: Here is a close up from the costume rack zone.\nassistant: Got it. The close up clarifies the material of the blue bottle, the band color of the hat, and the attachment state of the black tag.\nimage:\nimage_id: SCENE_S15:R5:IMG_1\nimage_caption: This is a richly textured, atmospheric still-life photograph set in a dimly lit, vintage-style room, likely a theater or costume shop, featuring a black top hat with a silver band resting on a rustic wooden shelf. To the left of the hat lies a vibrant red and black fan, while to the right, a dark fabric drapes over the edge of the shelf, and a small blue glass bottle sits nearby. A black rectangular sign with the word “CUE”\n"
+  },
+  {
+   "uid": "SCENE_S15:R6",
+   "session_id": "SCENE_S15",
+   "date": "2025-09-20",
+   "text": "user: Now a final prop table image taken near curtain call.\nassistant: Got it. By the final table image, the central hat, damaged card, necklace, and clipped tag remain, while the earlier red fan and blue bottle are no longer in their original table positions.",
+   "rendered": "[SCENE_S15:R6] (2025-09-20)\nuser: Now a final prop table image taken near curtain call.\nassistant: Got it. By the final table image, the central hat, damaged card, necklace, and clipped tag remain, while the earlier red fan and blue bottle are no longer in their original table positions.\nimage:\nimage_id: SCENE_S15:R6:IMG_1\nimage_caption: This is a richly detailed, atmospheric still-life photograph capturing a vintage detective or mystery scene on a dark, worn wooden table. Central to the composition is a black top hat with a silver band, flanked by a gold pocket watch with a coiled chain, a string of pearl beads, and a blank, aged parchment note clipped to the table with a metal clip bearing the word “CUE.” In the background, a few bottles, a lit candle in a brass holder\n"
+  },
+  {
+   "uid": "SCENE_S15:R7",
+   "session_id": "SCENE_S15",
+   "date": "2025-09-20",
+   "text": "user: Another vague one: not the loose black tag on the floor or shelf. I mean the black one that stayed attached in the main handling area and later in the rack zone. Which item is that?\nassistant: That is the black cue tag clipped to the prop table and also seen clipped in the costume rack zone, not the loose paper tags seen elsewhere.",
+   "rendered": "[SCENE_S15:R7] (2025-09-20)\nuser: Another vague one: not the loose black tag on the floor or shelf. I mean the black one that stayed attached in the main handling area and later in the rack zone. Which item is that?\nassistant: That is the black cue tag clipped to the prop table and also seen clipped in the costume rack zone, not the loose paper tags seen elsewhere."
+  },
+  {
+   "uid": "SCENE_S15:R8",
+   "session_id": "SCENE_S15",
+   "date": "2025-09-20",
+   "text": "user: Final recap: give me two examples where someone would likely answer incorrectly if they relied only on color or broad object category instead of exact visual cues.\nassistant: One example is the star engraved gold watch versus the plain lid gold watch. Another is the velvet fan with black lace trim versus the satin fan with black ribbon trim. A third is the blue glass perfume bottle versus the blue plastic bottle, and a fourth is the clipped black cue tag versus the loose black paper tag.",
+   "rendered": "[SCENE_S15:R8] (2025-09-20)\nuser: Final recap: give me two examples where someone would likely answer incorrectly if they relied only on color or broad object category instead of exact visual cues.\nassistant: One example is the star engraved gold watch versus the plain lid gold watch. Another is the velvet fan with black lace trim versus the satin fan with black ribbon trim. A third is the blue glass perfume bottle versus the blue plastic bottle, and a fourth is the clipped black cue tag versus the loose black paper tag."
+  }
+ ],
+ "sessions": [
+  "SCENE_S1",
+  "SCENE_S10",
+  "SCENE_S11",
+  "SCENE_S12",
+  "SCENE_S13",
+  "SCENE_S14",
+  "SCENE_S15",
+  "SCENE_S2",
+  "SCENE_S3",
+  "SCENE_S4",
+  "SCENE_S5",
+  "SCENE_S6",
+  "SCENE_S7",
+  "SCENE_S8",
+  "SCENE_S9"
+ ],
+ "h3": [
+  {
+   "text": "[memory note SCENE_S1:R1 .. SCENE_S1:R7] (2025-05-01)\n- Date: 2025-05-01\n- Scene: SCENE_S1\n- Round R1: User requests careful tracking of office scene; assistant confirms reliance on images, conservative note-taking.\n- Round R2: Image SCENE_S1:R2:IMG_1 — wide shot of workstation. Objects: silver laptop, white ceramic mug (with handle), black monitor on stand, black backpack (star-shaped zipper pull), blue umbrella, red/yellow sticky note pad, black mouse, blue leather-bound notebook, black tray with pens, white object (partially visible).\n- Round R3: User requests extra attention to tiny items and damaged paper details; assistant confirms distinct memory of small objects and paper defects.\n- Round R4: Image SCENE_S1:R4:IMG_1 — close-up of desk corner. Objects: white ceramic mug (brown coffee stains), navy blue hardcover notebook (silver clasp), black mouse, red USB flash drive, stack of three sticky notes (yellow, green, light green). Colors: warm wood tones, navy blue.\n- Round R5: Image SCENE_S1:R5:IMG_1 — later afternoon workstation. Objects: dark wood desk, silver laptop (blurred screen), white ceramic mug (filled with coffee), black mouse, beige sticky note pinned to wall, blue umbrella in cardboard box under desk, black monitor on stand, stack of yellow sticky notes, small orange object (partially visible). Note: no people visible.\n- Round R6: User instructs to track changes conservatively; “missing does not mean lost.” Assistant confirms no inference of causality.\n- Round R7: Image SCENE_S1:R7:IMG_1 — crop of monitor stand area. Objects: black monitor on sleek black stand, wooden desk (rich brown grain), beige wall with beige sticky note pinned top right, two stacked sticky note pads (yellow atop pale green) to right of monitor stand, black tray to left with silver paper clips and partially visible object.",
+   "tokens": 452,
+   "units": [
+    "SCENE_S1:R1",
+    "SCENE_S1:R2",
+    "SCENE_S1:R3",
+    "SCENE_S1:R4",
+    "SCENE_S1:R5",
+    "SCENE_S1:R6",
+    "SCENE_S1:R7"
+   ]
+  },
+  {
+   "text": "[memory note SCENE_S2:R1 .. SCENE_S2:R7] (2025-05-03)\n- Date: 2025-05-03\n- Scene: SCENE_S2\n- Round R1: User instructs to continue tracking scene carefully; assistant confirms reliance on images, conservative notes.\n- Round R2: User shows doorway area; assistant notes image for comparison; image ID: SCENE_S2:R2:IMG_1; caption: still-life photo of black backpack (silver star charm), navy-blue umbrella, blue hardcover book in cardboard box, on beige carpet; wooden door with silver handle to left, neutral wall to right; no people, text, or numbers.\n- Round R3: User shows meeting room next door; assistant notes to keep visually similar items separate unless evidence supports identity; image ID: SCENE_S2:R3:IMG_1; caption: minimalist desk with light gray tabletop, white ceramic mug, black smartphone, stack of spiral-bound notebooks (blue, gray), white paper clipped with red binder clip and silver star-shaped clip; neutral tones, one red pop; no people.\n- Round R4: User shows storage cabinet; assistant notes to trace reappearances without collapsing similar objects; image ID: SCENE_S2:R4:IMG_1; caption: light-gray metal shelving unit (3 shelves), top: beige desk organizer, gray fabric box (black circular handle), yellow tape, silver hook; middle: red cylindrical object (likely lighter/pen); bottom: clear plastic-wrapped item (possibly cloth/document).\n- Round R5: User reminds assistant to distinguish visually similar items by shape, damage, attachment state, local context.\n- Round R6: User shows closer image of middle shelf; assistant to anchor identity precisely; image ID: SCENE_S2:R6:IMG_1; caption: close-up of gray metal shelf, top: textured gray box (black circular handle, left), bright yellow tape (right); lower: vibrant red USB flash drive (horizontal, metallic connector facing viewer); no people, text, numbers; emphasizes functional detail.\n- Round R7: User shows wider hallway view; assistant to treat as context, avoid overgeneralizing from repeated materials/colors; image ID: SCENE_S2:R7:IMG_1; caption: gray commercial cleaning cart, beige carpet, neutral walls; holds: folded white-gray towels, blue spray bottle (white nozzle), large white paper towel roll, yellow plastic bag (hanging), black handle with hook on top; small rectangular label (illegible text) on cart.",
+   "tokens": 550,
+   "units": [
+    "SCENE_S2:R1",
+    "SCENE_S2:R2",
+    "SCENE_S2:R3",
+    "SCENE_S2:R4",
+    "SCENE_S2:R5",
+    "SCENE_S2:R6",
+    "SCENE_S2:R7"
+   ]
+  },
+  {
+   "text": "[memory note SCENE_S3:R1 .. SCENE_S3:R5] (2025-05-05)\n- Date: 2025-05-05  \n- Scene: SCENE_S3  \n- Round R1: User requests continued careful tracking. Assistant confirms reliance on images; notes conservative.  \n- Round R2: User provides close-up of main desk. Assistant to use image for comparison; notes grounded in visible.  \n  - Image ID: SCENE_S3:R2:IMG_1  \n  - Caption: Neat desk with medium-brown wood grain, light beige wall. White ceramic mug (blue rim, dark beverage) left of center. Clear plastic pouch (keychain ring + tiny transparent object) beside it. Background: black laptop (left), stack of two lime-green sticky notes.  \n- Round R3: User provides doorway area image. Assistant to compare with earlier doorway view; preserve uncertainty on identity.  \n  - Image ID: SCENE_S3:R3:IMG_1  \n  - Caption: Office/hallway corner. Black backpack (silver star zipper pull) beside closed navy-blue umbrella and light brown cardboard box (blue-covered book). Warm-toned wooden door (left), beige wall (right), textured beige carpet. No people, text, or numbers.  \n- Round R4: User provides cabinet image. Assistant to track moved objects’ positions precisely.  \n  - Image ID: SCENE_S3:R4:IMG_1  \n  - Caption: Gray metal shelving unit (two shelves). Top shelf: gray fabric box (black circular handle), bright yellow tape roll. Lower shelf: small red cylindrical object (USB drive/tool",
+   "tokens": 359,
+   "units": [
+    "SCENE_S3:R1",
+    "SCENE_S3:R2",
+    "SCENE_S3:R3",
+    "SCENE_S3:R4",
+    "SCENE_S3:R5"
+   ]
+  },
+  {
+   "text": "[memory note SCENE_S4:R1 .. SCENE_S4:R8] (2025-05-08)\n- Date: 2025-05-08\n- Scene: SCENE_S4\n- Round/R1: User requests careful tracking of visible elements across images; assistant confirms conservative note-taking.\n- Round/R2: Image captured: SCENE_S4:R2:IMG_1 (living room). Caption: “Well-lit, modern living room… neutral tones… beige, gray, warm wood.” Objects: Light-colored wooden coffee table (center) with black remote, brown leather wallet, small stack of papers/cards. Gray armchair (left) draped with gray sweater. Background: white door, small potted plant on wooden shelf.\n- Round/R3: User requests continued careful tracking; assistant confirms conservative note-taking.\n- Round/R4: Image captured: SCENE_S4:R4:IMG_1 (kitchen counter). Caption: “Clean, modern kitchen… beige tile backsplash.” Objects: Stainless steel sink (left), curved faucet; speckled granite countertop with navy blue mug, coiled white charging cable, black smartphone, small brown wallet. Right: wooden bowl of red/green apples, yellow pill bottle.\n- Round/R5: User requests continued careful tracking; assistant confirms conservative note-taking.\n- Round/R6: Image captured: SCENE_S4:R6:IMG_1 (living room, next morning). Caption: “Well-lit… beige carpeting, light wood furniture, soft gray upholstery.” Objects: Wooden coffee table (center) with black remote, small printed pamphlet/flyer. Tall floor lamp (white shade) beside gray armchair (right). Background: white door.\n- Round/R7: Image captured: SCENE_S4:R7:IMG_1 (kitchen, next morning). Caption: “Clean, modern kitchen… speckled beige granite… dark blue ceramic mug centered.” Objects: Stainless steel sink (left), wooden bowl of red/green apples (right), small yellow bottle, green packet labeled “MOROCCAN GREEN TEA.” Backsplash: neutral beige tile.\n- Round/R8: User: “We’ll verify details later using image notes.” Assistant: Confirms conservative note-taking.",
+   "tokens": 484,
+   "units": [
+    "SCENE_S4:R1",
+    "SCENE_S4:R2",
+    "SCENE_S4:R3",
+    "SCENE_S4:R4",
+    "SCENE_S4:R5",
+    "SCENE_S4:R6",
+    "SCENE_S4:R7",
+    "SCENE_S4:R8"
+   ]
+  },
+  {
+   "text": "[memory note SCENE_S5:R1 .. SCENE_S5:R8] (2025-05-10)\n- Date: 2025-05-10\n- Scene: SCENE_S5\n- Round/R1: User requests continued careful tracking; assistant confirms conservative note-taking.\n- Round/R2: User provides bedroom desk image.\n  - Image ID: SCENE_S5:R2:IMG_1\n  - Caption: Clean, minimalist desk; light wood with white drawer; black laptop (powered off) center; navy blue ceramic mug left; brown leather wallet right; white coiled earphone cable between; silver desk lamp with white conical shade.\n- Round/R3: User requests continued careful tracking; assistant confirms conservative note-taking.\n- Round/R4: User provides hallway closet image.\n  - Image ID: SCENE_S5:R4:IMG_1\n  - Caption: Neatly organized wooden shelving unit (light-brown wood); top shelf: folded gray sweatshirt; middle shelf: plaid blanket, yellow pill bottle, small green rectangular object (possibly coaster/card), white coiled cable from wall outlet left; bottom shelf: gray pouch.\n- Round/R5: User requests conservative, image-grounded notes; assistant confirms.\n- Round/R6: User provides closer image of closet middle shelf.\n  - Image ID: SCENE_S5:R6:IMG_1\n  - Caption: Still-life of wooden shelving (natural grain); top: folded plaid blanket (beige, navy, burgundy); left of it: small green rectangular object (possibly phone/wallet); bottom: clear plastic bag with folded item (likely face mask/towel); no people, text, or other objects visible.\n- Round/R7: User provides kitchen image (afternoon).\n  - Image ID: SCENE_S5:R7:IMG_1\n  - Caption: Modern kitchen countertop (light beige speckled); left: stainless steel sink; right: wooden bowl of mixed red/green apples; near sink: small yellow pill bottle; beside fruit bowl: green/white box labeled “Tazo” (tea product); background: neutral-toned tiled backsplash, window with visible glass panes.\n- Round/R8: User states verification to follow using image notes; assistant confirms conservative note-taking.",
+   "tokens": 495,
+   "units": [
+    "SCENE_S5:R1",
+    "SCENE_S5:R2",
+    "SCENE_S5:R3",
+    "SCENE_S5:R4",
+    "SCENE_S5:R5",
+    "SCENE_S5:R6",
+    "SCENE_S5:R7",
+    "SCENE_S5:R8"
+   ]
+  },
+  {
+   "text": "[memory note SCENE_S6:R1 .. SCENE_S6:R9] (2025-05-22)\n- Date: 2025-05-22\n- Scene: SCENE_S6\n- Round R1: User requests continued careful tracking. Assistant confirms reliance on images, conservative notes.\n- Round R2: User provides entryway image. Assistant notes image for comparison, grounded in visible content.\n  - Image ID: SCENE_S6:R2:IMG_1\n  - Caption: High-res indoor photo of minimalist wooden shoe bench with light gray fabric cushion against plain white wall. Beneath: white sneakers, brown leather shoes, gray suede shoes on lower shelf; beige canvas tote bag on floor. Left: closed navy-blue umbrella in black handle holder.\n- Round R3: User provides living room image. Assistant notes image for comparison, grounded in visible content.\n  - Image ID: SCENE_S6:R3:IMG_1\n  - Caption: Serene, well-lit living room with modern minimalist aesthetic. Foreground: light wood coffee table with black remote, white circular coaster. Right: beige sofa with beige and dark green textured throw pillows. Left: white side table with potted plant, white lamp, stack of books, woven basket.\n- Round R4–R5: User reiterates need for conservative, image-grounded notes. Assistant confirms.\n- Round R6: User provides bedroom image. Assistant notes image for comparison, grounded in visible content.\n  - Image ID: SCENE_S6:R6:IMG_1\n  - Caption: Clean minimalist workspace: silver laptop on light wood desk, flanked by dark blue ceramic mug and brown leather wallet (right). Left: modern silver lamp with white cylindrical shade. Pink sticky note beside laptop. Background: neutral beige wall. Foreground: gray fabric chair partially visible. No people.\n- Round R7–R8: User reiterates need for image comparison in follow-ups. Assistant confirms.\n- Round R9: User confirms future verification via image notes. Assistant confirms conservative, image-based notes.",
+   "tokens": 444,
+   "units": [
+    "SCENE_S6:R1",
+    "SCENE_S6:R2",
+    "SCENE_S6:R3",
+    "SCENE_S6:R4",
+    "SCENE_S6:R5",
+    "SCENE_S6:R6",
+    "SCENE_S6:R7",
+    "SCENE_S6:R8",
+    "SCENE_S6:R9"
+   ]
+  },
+  {
+   "text": "[memory note SCENE_S7:R1 .. SCENE_S7:R8] (2025-06-20)\n- Date: 2025-06-20\n- Scene: S7\n- Round R1: User requests documentation of gallery images with attention to small details; assistant confirms tracking of object placement, labels, and distinguishing features.\n- Round R2: First image from fossil room; assistant notes central fossil slab with supporting items: label card, portable objects.\n  - Image ID: SCENE_S7:R2:IMG_1\n  - Caption: Fossilized trilobite in beige rock, central on dark velvet-lined glass case.\n  - Left: Brass compass (lid open) on black velvet.\n  - Right: Small blue fossilized shell and black plaque labeled “C-1127”.\n  - Below: Blank beige paper note; dark green velvet visible.\n- Round R3: User instructs not to flatten small objects; assistant confirms distinctness preservation.\n- Round R4: Closer crop of lower front area.\n  - Image ID: SCENE_S7:R4:IMG_1\n  - Caption: Curated display on dark textured surface.\n  - Foreground: Torn beige rectangular card (placeholder/label).\n  - Behind: Large light-brown ammonite shell on dark gray stone slab.\n  - Right of shell: Vibrant blue ridged seashell.\n- Round R5: Later afternoon image of fossil room.\n  - Image ID: SCENE_S7:R5:IMG_1\n  - Caption: Central trilobite in beige rock on dark gray velvet mat.\n  - Right: Small vibrant blue sea urchin shell.\n  - Beside: Black plaque “C-1127”.\n  - Below: Blank cream-colored rectangular card.\n- Round R6: User instructs to retain distinctive cues instead of plain object categories; assistant confirms.\n- Round R7: Side angle image of same room.\n  - Image ID: SCENE_S7:R7:IMG_1\n  - Caption: Trilobite on textured dark gray velvet cushion in wooden case.\n  - Right: Smaller deep blue fossilized shell.\n  - Left: Beige slightly crumpled paper label.\n  - Behind: Dark green velvet pouch with drawstring.\n  - Beside: Small black plaque.\n- Round R8: User confirms front paper marker had unique defect; assistant affirms: “Yes. The front label card had a distinctive physical defect that makes it visually identifiable.”",
+   "tokens": 543,
+   "units": [
+    "SCENE_S7:R1",
+    "SCENE_S7:R2",
+    "SCENE_S7:R3",
+    "SCENE_S7:R4",
+    "SCENE_S7:R5",
+    "SCENE_S7:R6",
+    "SCENE_S7:R7",
+    "SCENE_S7:R8"
+   ]
+  },
+  {
+   "text": "[memory note SCENE_S8:R1 .. SCENE_S8:R8] (2025-06-22)\n- Date: 2025-06-22\n- Scene: Maritime Gallery (SCENE_S8:R1–R2)\n  - Assistant response: Understood. Will compare carefully; avoid assuming identity based on superficial similarity.\n  - Image: SCENE_S8:R2:IMG_1\n    - Caption: Museum display image; central brass thermometer (circular dial, marked °C/°F) on dark blue velvet. Left: small round brass-rimmed dish. Right: blue ceramic fish figurine. Beneath: blank beige rectangular plaque (label area). Background: dark.\n- Scene: Restoration Table (SCENE_S8:R3–R4–R6)\n  - Assistant response: Understood. Will track shape, damage pattern, material cues, exact relative positions.\n  - Image: SCENE_S8:R4:IMG_1\n    - Caption: Vintage workspace on textured gray stone. Objects: brass compass (cream face), red-topped rubber stamp, small glass jar (sand/powder, cork stopper), metal tweezers, blank beige card. No text/numbers. High-resolution.\n  - Image: SCENE_S8:R6:IMG_1\n    - Caption: Close-up right side: textured neutral-gray surface. Objects: polished red-brown wooden stamp (brass base), metallic tweezers (diagonal), brass compass (cream face), blank beige label. No text/numbers. Curated, nostalgic aesthetic.\n  - Assistant response: Understood. Will rely on visual details, not conversational cues.\n- Scene: Storage Prep Room (SCENE_S8:R7)\n  - Image: SCENE_S8:R7:IMG_1\n    - Caption: Neatly arranged shelf, muted industrial interior (likely kitchen/pantry). Left: silver knife beside red wax seal. Center: small glass jar (grayish powder, cork stopper). Right: plush dark green velvet pouch beside stack of beige rectangular plastic/metal containers. No people, no text/numbers.\n- Decision: Restoration Table (SCENE_S8:R8) is strongest candidate for missing left-side object from fossil case.\n  - Reason: Contains small brass item matching earlier missing object in key structural features, not just color.",
+   "tokens": 510,
+   "units": [
+    "SCENE_S8:R1",
+    "SCENE_S8:R2",
+    "SCENE_S8:R3",
+    "SCENE_S8:R4",
+    "SCENE_S8:R5",
+    "SCENE_S8:R6",
+    "SCENE_S8:R7",
+    "SCENE_S8:R8"
+   ]
+  },
+  {
+   "text": "[memory note SCENE_S9:R1 .. SCENE_S9:R8] (2025-06-25)\n- Date: 2025-06-25\n- Round/Step ID: SCENE_S9:R1\n  - Image ID: SCENE_S9:R1:IMG_1\n  - Caption: Fossil room display — beige rock slab with fossilized trilobite on dark blue velvet mat; right: stylized blue fish figurine; below: blank beige rectangular plaque; behind: two dark green velvet drawstring bags; upper left: black label with white text “A-2”\n  - Note: Fossil room stable; missing metal object absent.\n\n- Round/Step ID: SCENE_S9:R2\n  - Image ID: SCENE_S9:R2:IMG_1\n  - Caption: Restoration table — brass compass (faded aged face) center; right: fine-tipped tweezers; left: small glass jar with sand/powder; upper-left: plain beige rectangular card; blurred background suggests scientific tools/glassware.\n  - Note: Brass object, silver tool, pale filled vial, intact corner card present; red handled object absent.\n\n- Round/Step ID: SCENE_S9:R3\n  - Query: Identify brass object with directional feature under glass (not the solid brass medallion).\n  - Response: Refers to small brass compass with glass top and visible needle.\n\n- Round/Step ID: SCENE_S9:R4\n  - Query: Identify blue item with ridges by fossil slab (not blue fish).\n  - Response: Blue shell shaped token.\n\n- Round/Step ID: SCENE_S9:R5\n  - Image ID: SCENE_S9:R5:IMG_1\n  - Caption: Storage prep room close-up — textured gray metal shelf; red-handled metal file; small glass jar with cork stopper, gray sand/powder; folded dark green velvet pouch with fringed edges.\n  - Note: No text/numbers; high-res product/scene photo.\n\n- Round/Step ID: SCENE_S9:R6\n  - Query: Identify longer narrow silver implement with diagonally pointed tip (not short broad silver implement).\n  - Response: Thin silver pointer tool.\n\n- Round/Step ID: SCENE_S9:R7\n  - Image ID: SCENE_S9:R7:IMG_1\n  - Caption: Maritime gallery close-up — display case labeled “A-209” (black plaque upper left); inside: golden circular medallion (left), beige rectangular card (center), blue ceramic fish figurine (right); framed by polished wooden border; lighting highlights objects.\n  - Note: Intact label edges, pointed tail blue item, solid brass object, differently placed tag.\n\n- Round/Step ID: SCENE_S9:R8\n  - Query: Provide two examples",
+   "tokens": 627,
+   "units": [
+    "SCENE_S9:R1",
+    "SCENE_S9:R2",
+    "SCENE_S9:R3",
+    "SCENE_S9:R4",
+    "SCENE_S9:R5",
+    "SCENE_S9:R6",
+    "SCENE_S9:R7",
+    "SCENE_S9:R8"
+   ]
+  },
+  {
+   "text": "[memory note SCENE_S10:R1 .. SCENE_S10:R8] (2025-06-30)\n- Date: 2025-06-30\n- Scene: SCENE_S10\n- Round R1: User requests documentation of sample tracking sequence; emphasizes small visual details for later vague queries.\n- Round R2: Image SCENE_S10:R2:IMG_1 — main bench image. Objects: blue rectangular box (white label), yellow plastic rack (6 test tubes: 3 red, 3 blue, 3 clear caps), brown glass bottle (green cap), clear plastic multi-well tray (blue liquid sample), metallic tweezers (flat).\n- Round R3: User specifies interest in identity cues: cap color, label markings, sticker damage, liquid appearance, tool shape.\n- Round R4: Image SCENE_S10:R4:IMG_1 — close crop of front bench. Confirmed: label marking pattern on front left red-capped tube; shape of metal tool tip.\n- Round R5: Image SCENE_S10:R5:IMG_1 — later bench image (after handling). Objects: blue box (white label), yellow 12-well plate (4 tubes: 1 blue cap), transparent rack (4 vials: 1 blue cap), amber bottle (green cap). Missing: front-positioned red-capped tube (from R2/R4) and metal tool (previously present).\n- Round R6: User instructs to retain visual signature of missing front tube (not describe explicitly later) — to be remembered by cap+label combo, not just “microtube.”\n- Round R7: Image SCENE_S10:R7:IMG_1 — pipette area image. Objects: two pipette holders (blue and yellow-tipped pipettes), stainless steel tray (red-capped vial, tweezers, black clipboard with silver clip). Note: red-capped tube on tray is visually similar to earlier one but distinct.\n- Round R8: User clarifies: do not merge visually similar items. Assistant to separate: \n  - Front rack tube (R2/R4) from red-capped tube on tray (R7) — by cap+label+position.\n  - Two metal tools — by tip shape and length (one long, one short/straight-tipped).",
+   "tokens": 508,
+   "units": [
+    "SCENE_S10:R1",
+    "SCENE_S10:R2",
+    "SCENE_S10:R3",
+    "SCENE_S10:R4",
+    "SCENE_S10:R5",
+    "SCENE_S10:R6",
+    "SCENE_S10:R7",
+    "SCENE_S10:R8"
+   ]
+  },
+  {
+   "text": "[memory note SCENE_S11:R1 .. SCENE_S11:R8] (2025-08-23)\n- Date: 2025-08-23\n- Scene: Cold Room Prep Shelf\n- Round R1: User moves to cold room shelf; assistant to compare carefully, avoid identity claims based only on broad similarity.\n- Round R2: User provides image (ID: SCENE_S11:R2:IMG_1); caption: sterile lab image, metallic shelved unit. Objects: blue box (white lid), yellow tray (3 clear vials, blue/gray caps), single green-capped vial, red-capped vial labeled “R” (white dropper), folded white paper towel (barcode label). No people.\n- Round R3: User cares about black tag differences across areas; assistant tracks if black label is clipped to tray or loose on shelf.\n- Round R4: User provides close-up image (ID: SCENE_S11:R4:IMG_1); caption: sterile countertop, foreground: white paper towel (red-capped vial, black-and-white striped label), adjacent green-capped vial; background: yellow rack (3 translucent test tubes), blue-lidded box.\n- Round R5: User provides lower shelf image (ID: SCENE_S11:R5:IMG_1); caption: metallic shelf, white foam rack (16-ml centrifuge tube, pale opaque liquid, bright blue lid), 4 microcentrifuge tubes (clear plastic), metallic tweezers diagonally placed.\n- Round R6: User notes: strip here is similar but not same as one on main bench; assistant to distinguish by liquid pattern, not just “PCR strip” label.\n- Round R7: User provides wider angle image (ID: SCENE_S11:R7:IMG_1); caption: stainless-steel shelving unit, top shelf: blue box (left), yellow tray (3 vials, white caps, white barcode label), red-capped vial on cloth; middle shelf: white foam rack (single blue-capped vial, cloudy liquid).\n- Round R8: User asks for recap of missing objects with strong cold room matches; assistant replies: strongest matches are two stripe red-capped microtubes (from main bench) and bent tip forceps (disappeared from lower edge of bench); other items are confusable distractors, not clean matches.",
+   "tokens": 522,
+   "units": [
+    "SCENE_S11:R1",
+    "SCENE_S11:R2",
+    "SCENE_S11:R3",
+    "SCENE_S11:R4",
+    "SCENE_S11:R5",
+    "SCENE_S11:R6",
+    "SCENE_S11:R7",
+    "SCENE_S11:R8"
+   ]
+  },
+  {
+   "text": "[memory note SCENE_S12:R1 .. SCENE_S12:R9] (2025-08-29)\n- Date: 2025-08-29\n- Scene: SCENE_S12\n- Round R1: User shows centrifuge station; assistant confirms identity cues active, comparing with centrifuge area items.\n- Round R2: User provides image (ID: SCENE_S12:R2:IMG_1); caption: Gray-tiled countertop, white centrifuge (display: “12:00”, “3000RPM”), black foam rack holding two test tubes — one green cap (dark amber liquid), one blue cap (vibrant pink liquid), both labeled with black-and-white “SAMPLE” tag (barcode).\n  - Items noted: green capped vial, black clipped tag, PCR strip (distinctive well pattern), colored conical tube, short straight metal tool.\n- Round R3: User notes some items match main bench more closely than cold room shelf; assistant to separate true matches from partial lookalikes by liquid color, container opacity, attachment style.\n- Round R4: User provides close-up image (ID: SCENE_S12:R4:IMG_1); caption: Gray textured countertop, black foam rack (pink-capped tubes), black “SAMPLE” label (barcode), foreground: metallic tweezers, transparent multi-compartment tray with three vials (one blue, two clear).\n  - Confirmed: well pattern on strip, shape distinction between short tool (tweezers) and longer bent tool (previously seen).\n- Round R5: User asks for red-capped tube not with one stripe — refers to red-capped 1.5 mL microtube with two black diagonal stripes on white label. Originally in front left slot of main bench yellow rack; later on cold room prep shelf.\n- Round R6: User asks for green-capped vial not fully clear — refers to amber vial with green cap (not the fully clear green-capped vial from cold room).\n- Round R7: User asks for black label not lying loose — refers to black sample tag clipped to staging tray in pipette area (not the loose black barcode label on cold room shelf).\n- Round R8: User provides image (ID: SCENE_S12:R8:IMG_1); caption: Dimly lit, industrial shelving unit, blue rectangular box (white lid) on left, yellow plastic rack holding four translucent test tubes (two blue, one gray, one clear) — no text/numbers legible.\n  - Note: Main bench at night — lost earlier right-side green-capped dark vial; no longer shows patterned strip in original position.\n- Round R9: User requests two examples where relying only on color or container category would lead to error.\n  - Example 1: Amber green-capped vial vs. clear green-capped vial.\n  - Example 2: Two-stripe red-capped microtube vs. one-stripe red-capped microtube.\n  - Example 3",
+   "tokens": 655,
+   "units": [
+    "SCENE_S12:R1",
+    "SCENE_S12:R2",
+    "SCENE_S12:R3",
+    "SCENE_S12:R4",
+    "SCENE_S12:R5",
+    "SCENE_S12:R6",
+    "SCENE_S12:R7",
+    "SCENE_S12:R8",
+    "SCENE_S12:R9"
+   ]
+  },
+  {
+   "text": "[memory note SCENE_S13:R1 .. SCENE_S13:R8] (2025-09-02)\n- Date: 2025-09-02\n- Scene: SCENE_S13\n- Round R1: User requests documentation of backstage images with attention to small details; assistant confirms tracking of prop locations, identity cues, and distinguishing features.\n- Round R2: Image ID SCENE_S13:R2:IMG_1 — Prop table contains: central hat (black, silver band), handheld accessories, damaged cream card, blue bottle, white jewelry item, clipped black tag. Caption: “Vintage, eerie Victorian-era scene on dark wooden table; warm amber and deep red tones; includes human skull, red-and-black lace fan, gold pocket watch, string of pearl beads, small black sign with ‘CUE’.”\n- Round R3: User specifies focus on identity cues (e.g., band color, trim style, engraved markings, corner damage, material differences); assistant confirms.\n- Round R4: Image ID SCENE_S13:R4:IMG_1 — Close crop of left half of table; confirms: distinct marking on gold watch (star emblem), specific damage pattern on cream card (slightly charred, blank beige). Caption: “Nostalgic, vintage scene; warm amber lighting; brass pocket watch with star emblem, coiled pearl necklace, slightly charred beige card, brass keychain partially visible.”\n- Round R5: Image ID SCENE_S13:R5:IMG_1 — Later image after rehearsal traffic; caption: “Vintage, theatrical scene; black top hat with silver band, red and gold lace fan, pearl necklace, lit candle in brass holder, weathered beige note, small black sign with ‘C’.” Note: One distinctive gold accessory (from left) is missing.\n- Round R6: User instructs not to name missing item directly later; assistant confirms memory of its visual signature (specific cue on item, not just “watch”).\n- Round R7: Image ID SCENE_S13:R7:IMG_1 — Wings area near stage left; caption: “Dimly lit, moody scene; black top hat with gold band on rustic wooden stool; long wooden cane leaning against dark backdrop; coiled rope, stacked wooden crates; floor: worn brownish-gray, littered with debris and small black object.” Note: Black tag is not attached (vs. clipped one from main table); hat band combination differs from main table.\n- Round R8: User instructs not to merge visually similar objects (e.g., due to category or color); assistant confirms: separate clipped vs. loose tags, different hat band combinations, cane by handle material.",
+   "tokens": 578,
+   "units": [
+    "SCENE_S13:R1",
+    "SCENE_S13:R2",
+    "SCENE_S13:R3",
+    "SCENE_S13:R4",
+    "SCENE_S13:R5",
+    "SCENE_S13:R6",
+    "SCENE_S13:R7",
+    "SCENE_S13:R8"
+   ]
+  },
+  {
+   "text": "[memory note SCENE_S14:R1 .. SCENE_S14:R8] (2025-09-10)\n- Date: 2025-09-10\n- Scene: SCENE_S14\n- Round R1: User moves to quick change station and costume rack area; assistant notes to avoid assuming identity from rough similarity.\n- Round R2: User shows quick change station; assistant identifies strong candidate match for missing gold item (brass pocket watch with star emblem) among similar objects (bottle, jewelry, card, cane). Image ID: SCENE_S14:R2:IMG_1. Caption: Warm, vintage still life; dimly lit vanity; brass watch, blue perfume bottle, blank cream card, Hollywood-style mirror with glowing bulbs, string of pearls on cloth. Dominant colors not specified.\n- Round R3: User warns that some objects are traps if only color is paid attention; assistant tracks engraving, material, coiled vs. loose, corner damage, handle metal.\n- Round R4: User shows closer crop of counter; assistant confirms gold item match cue and clarifies material/shape differences of surrounding objects. Image ID: SCENE_S14:R4:IMG_1. Caption: Vintage atmospheric scene on dark wood; central brass watch with star, beside white pearls, blue bottle, beige card; dark wooden brush/pen to left; rustic frame.\n- Round R5: User shows costume rack zone; assistant notes reappearance candidates and close distractors: similar hat, red handheld object (different finish/trim), clipped tag, blue bottle (potentially matching material). Image ID: SCENE_S14:R5:IMG_1. Caption: Vintage/steampunk display shelf; black top hat with silver band, red/black fan, black sign with “CUE” in white.\n- Round R6: User notes one red item is close in color but not surface/edge detail; assistant will separate red foldable props by fabric type and trim structure.\n- Round R7: User shows wider costume rack image; assistant notes local stability and preserved distinctions from original prop table. Image ID: SCENE_S14:R7:IMG_1. Caption: High-res theatrical backstage scene; dark shelf with black hat, blue bottle, red fan, “CUE” sign; rack of hanging garments (gold, brown, black fabrics).\n- Round R8: User asks for recap: strongest reappearance clue = missing gold watch (distinctive lid marking) at quick change station; red look alike = satin fan with ribbon trim (costume rack) — differs from earlier fan in material and edge detail.",
+   "tokens": 561,
+   "units": [
+    "SCENE_S14:R1",
+    "SCENE_S14:R2",
+    "SCENE_S14:R3",
+    "SCENE_S14:R4",
+    "SCENE_S14:R5",
+    "SCENE_S14:R6",
+    "SCENE_S14:R7",
+    "SCENE_S14:R8"
+   ]
+  },
+  {
+   "text": "[memory note SCENE_S15:R1 .. SCENE_S15:R8] (2025-09-20)\n- Date: 2025-09-20\n- Scene: SCENE_S15\n- Round R1: User indicates intent to show storage cage; assistant confirms active identity cues for comparison with storage items.\n- Round R2: User provides image (ID: SCENE_S15:R2:IMG_1) of storage cage. Caption: vintage steampunk scene; items: black top hat (gold band), brass pocket watch (chain), folded beige cloth, dark wooden cane (gold handle); lower grid holds small black rectangular object; dominant color: dark brown.\n- Round R3: User asks for item not the plain gold watch cover — identifies as gold pocket watch with engraved star lid, vanished from prop table, later at quick change station.\n- Round R4: User asks for item not red satin fan with ribbon trim — identifies as red velvet hand fan with black lace trim, from original prop table.\n- Round R5: User provides close-up image (ID: SCENE_S15:R5:IMG_1) from costume rack zone. Caption: dimly lit room; black top hat (silver band) on wooden shelf; red and black fan to left; dark fabric draped right; blue glass bottle nearby; black sign with “CUE”.\n- Round R6: User provides final prop table image (ID: SCENE_S15:R6:IMG_1) near curtain call. Caption: dark wooden table; central black top hat (silver band); flanked by gold pocket watch (coiled chain), pearl beads, blank parchment note clipped with metal clip labeled “CUE”; background: bottles, lit candle in brass holder.\n- Round R7: User asks for item not loose black tag — identifies as black cue tag clipped to prop table and later in costume rack zone, not loose paper tags.\n- Round R8: User requests two examples of misidentification via color/broad category: \n  1. Star engraved gold watch vs. plain lid gold watch.\n  2. Velvet fan with black lace trim vs. satin fan with black ribbon trim.\n  3. Blue glass perfume bottle vs. blue plastic bottle.\n  4. Clipped black cue tag vs. loose black paper tag.",
+   "tokens": 500,
+   "units": [
+    "SCENE_S15:R1",
+    "SCENE_S15:R2",
+    "SCENE_S15:R3",
+    "SCENE_S15:R4",
+    "SCENE_S15:R5",
+    "SCENE_S15:R6",
+    "SCENE_S15:R7",
+    "SCENE_S15:R8"
+   ]
+  }
+ ],
+ "h2": [
+  {
+   "text": "[proto 0: SCENE_S1:R1 .. SCENE_S2:R5; 12 eps; 2025-05-01..2025-05-03]\nCommon pattern: Conservative, visual-based tracking of office scene objects with emphasis on small details, damage, and spatial context; no inference beyond visible evidence.\n\n- [PRIORITY] [SCENE_S1:R1] (2025-05-01) — User requests careful tracking of small and easily missed details; assistant commits to image-based, conservative note-taking.\n- [PRIORITY] [SCENE_S1:R3] (2025-05-01) — User directs attention to tiny items and damaged paper; assistant to distinguish such items explicitly.\n- [PRIORITY] [SCENE_S1:R6] (2025-05-01) — User instructs to track changes conservatively; “missing ≠ lost”; assistant to record only visibility/movement.\n- [PRIORITY] [SCENE_S2:R5] (2025-05-03) — User cautions against equating visually similar items; assistant to distinguish by shape, damage, attachment, and local context.\n- [routine] [SCENE_S1:R2] (2025-05-01) — First wide image: wooden desk, silver laptop, white mug, black monitor, black backpack (star zipper), blue umbrella, red/yellow sticky note pad, black mouse, blue leather notebook, black tray with pens.\n- [routine] [SCENE_S1:R4] (2025-05-01) — Close-up: mug (brown stains), navy notebook (silver clasp), red USB drive, 3 sticky notes (yellow/green/light green), no people, warm wood tones.\n- [routine] [SCENE_S1:R5] (2025-05-01) — Later afternoon: dark wood desk, silver laptop (blurred screen), white mug (coffee), black mouse, beige sticky note (wall), blue umbrella (cardboard box), black monitor, yellow sticky notes, small orange object (unspecified).\n- [routine] [SCENE_S1:R7] (2025-05-01) — Monitor stand area: black monitor, black stand, beige wall (beige sticky note), two sticky note pads (yellow on top of pale green), black tray (silver paper clips, partially visible item).\n- [routine] [SCENE_S2:R2] (2025-05-03) — Doorway: black backpack (silver star charm), navy umbrella, blue hardcover book (cardboard box), beige carpet, wooden door (silver handle), neutral wall.\n- [routine] [SCENE_S2:R3] (2025-05-03)",
+   "tokens": 631,
+   "units": [
+    "SCENE_S1:R1",
+    "SCENE_S1:R2",
+    "SCENE_S1:R3",
+    "SCENE_S1:R4",
+    "SCENE_S1:R5",
+    "SCENE_S1:R6",
+    "SCENE_S1:R7",
+    "SCENE_S2:R1",
+    "SCENE_S2:R2",
+    "SCENE_S2:R3",
+    "SCENE_S2:R4",
+    "SCENE_S2:R5"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "SCENE_S1:R1",
+     "SCENE_S1:R2",
+     "SCENE_S1:R3",
+     "SCENE_S1:R4",
+     "SCENE_S1:R5",
+     "SCENE_S1:R6",
+     "SCENE_S1:R7",
+     "SCENE_S2:R1",
+     "SCENE_S2:R2",
+     "SCENE_S2:R3",
+     "SCENE_S2:R4",
+     "SCENE_S2:R5"
+    ],
+    "sessions": [
+     "SCENE_S1",
+     "SCENE_S2"
+    ],
+    "dates": [
+     "2025-05-01",
+     "2025-05-03"
+    ]
+   },
+   "priority": 0.26575735211372375,
+   "first": 0,
+   "last": 11
+  },
+  {
+   "text": "[proto 1: SCENE_S2:R6 .. SCENE_S4:R5; 12 eps; 2025-05-03..2025-05-08]\nCommon pattern: Images capture static, indoor scenes with neutral or warm tones, emphasizing object placement, color, and functional context; assistant responds with conservative note-taking and image anchoring.\n\n- [SCENE_S2:R6] 2025-05-03: Gray metal shelf; top shelf holds textured gray box (black circular handle) left of bright yellow tape; lower shelf holds red USB drive (metallic connector facing viewer). No text or people.\n- [SCENE_S2:R7] 2025-05-03: Gray cleaning cart in hallway; holds folded white-gray towels, blue spray bottle (white nozzle), white paper towels, yellow plastic bag, black handle with hook; small illegible label on cart.\n- [SCENE_S3:R3] 2025-05-05: Black backpack (silver star zipper pull) beside navy-blue umbrella and light brown box (blue-covered book); warm-toned wooden door left; beige wall right; beige carpet.\n- [SCENE_S3:R4] 2025-05-05: Gray metal shelving unit; top shelf: gray fabric box (black circular handle) beside yellow tape; lower shelf: red cylindrical object (USB/tool); silver hook on left.\n- [SCENE_S4:R2] 2025-05-08: Living room; beige-gray-warm wood tones; light wooden coffee table with black remote, brown wallet, stack of papers/cards; gray armchair with draped gray sweater; white door, potted plant on wooden shelf background.\n- [SCENE_S4:R4] 2025-05-08: Kitchen counter; beige tile backsplash; stainless sink (curved faucet) left; speckled granite holds navy mug, white charging cable, black smartphone, brown wallet; wooden bowl with red/green apples; yellow pill bottle nearby.",
+   "tokens": 459,
+   "units": [
+    "SCENE_S2:R6",
+    "SCENE_S2:R7",
+    "SCENE_S3:R1",
+    "SCENE_S3:R2",
+    "SCENE_S3:R3",
+    "SCENE_S3:R4",
+    "SCENE_S3:R5",
+    "SCENE_S4:R1",
+    "SCENE_S4:R2",
+    "SCENE_S4:R3",
+    "SCENE_S4:R4",
+    "SCENE_S4:R5"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "SCENE_S2:R6",
+     "SCENE_S2:R7",
+     "SCENE_S3:R1",
+     "SCENE_S3:R2",
+     "SCENE_S3:R3",
+     "SCENE_S3:R4",
+     "SCENE_S3:R5",
+     "SCENE_S4:R1",
+     "SCENE_S4:R2",
+     "SCENE_S4:R3",
+     "SCENE_S4:R4",
+     "SCENE_S4:R5"
+    ],
+    "sessions": [
+     "SCENE_S2",
+     "SCENE_S3",
+     "SCENE_S4"
+    ],
+    "dates": [
+     "2025-05-03",
+     "2025-05-05",
+     "2025-05-08"
+    ]
+   },
+   "priority": -0.566335916519165,
+   "first": 12,
+   "last": 23
+  },
+  {
+   "text": "[proto 2: SCENE_S4:R6 .. SCENE_S6:R3; 13 eps; 2025-05-08..2025-05-22]\nCommon pattern: Images captured for scene documentation, with assistant maintaining conservative, image-grounded notes; no speculative or invented details.\n\n- [SCENE_S4:R6] (2025-05-08) — Living room: beige carpet, light wood furniture, soft gray upholstery, wooden coffee table with black remote and printed pamphlet, tall white-shaded floor lamp beside gray armchair, white door in background.\n- [SCENE_S4:R7] (2025-05-08) — Kitchen: speckled beige granite countertop, dark blue ceramic mug center, stainless steel sink left, wooden bowl of red/green apples right, yellow pill bottle, green packet labeled “MOROCCAN GREEN TEA”, beige tiled backsplash.\n- [SCENE_S5:R2] (2025-05-10) — Bedroom desk: light wood desk, white drawer, black laptop open/off, navy mug left, brown leather wallet right, white earphone cable between, silver desk lamp with white conical shade.\n- [SCENE_S5:R4] (2025-05-10) — Hallway closet: light-brown wooden shelves, top shelf: folded gray sweatshirt, middle: plaid blanket, yellow pill bottle, green rectangular object, bottom: gray pouch, white coiled cable from wall outlet left.\n- [SCENE_S5:R6] (2025-05-10) — Closer closet middle shelf: plaid blanket (beige, navy, burgundy), green rectangular object left of it, clear plastic bag with folded item (likely face mask/towel) on bottom shelf; no text or people.\n- [SCENE_S5:R7] (2025-05-10) — Afternoon kitchen: light beige speckled countertop, stainless steel sink left, wooden bowl of red/green apples right, yellow pill bottle near sink, green/white box labeled “Tazo” beside fruit bowl, window with blinds partially open, neutral tiled backsplash.\n- [SCENE_S6:R3] (2025-05-22) — Evening living room: light wood coffee table with black remote and white circular coaster, beige sofa with beige and dark green throw pillows, white side table with potted plant,",
+   "tokens": 550,
+   "units": [
+    "SCENE_S4:R6",
+    "SCENE_S4:R7",
+    "SCENE_S4:R8",
+    "SCENE_S5:R1",
+    "SCENE_S5:R2",
+    "SCENE_S5:R3",
+    "SCENE_S5:R4",
+    "SCENE_S5:R5",
+    "SCENE_S5:R6",
+    "SCENE_S5:R7",
+    "SCENE_S5:R8",
+    "SCENE_S6:R1",
+    "SCENE_S6:R3"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "SCENE_S4:R6",
+     "SCENE_S4:R7",
+     "SCENE_S4:R8",
+     "SCENE_S5:R1",
+     "SCENE_S5:R2",
+     "SCENE_S5:R3",
+     "SCENE_S5:R4",
+     "SCENE_S5:R5",
+     "SCENE_S5:R6",
+     "SCENE_S5:R7",
+     "SCENE_S5:R8",
+     "SCENE_S6:R1",
+     "SCENE_S6:R3"
+    ],
+    "sessions": [
+     "SCENE_S4",
+     "SCENE_S5",
+     "SCENE_S6"
+    ],
+    "dates": [
+     "2025-05-08",
+     "2025-05-10",
+     "2025-05-22"
+    ]
+   },
+   "priority": -0.8731272220611572,
+   "first": 24,
+   "last": 37
+  },
+  {
+   "text": "[proto 3: SCENE_S6:R2 .. SCENE_S8:R4; 8 eps; 2025-05-22..2025-06-22]\nCommon pattern: User provides image-based scene logs with captions; assistant confirms receipt and notes visual details for later comparison.\n\n- [SCENE_S6:R2] 2025-05-22 — Entryway: minimalist wooden shoe bench with light gray cushion; beneath: white sneakers, brown leather shoes, gray suede shoes; beige canvas tote on floor; navy-blue umbrella in black handle holder; plain white wall; well-lit.\n\n- [SCENE_S6:R6] 2025-05-22 — Bedroom workspace: silver laptop on light wood desk; dark blue ceramic mug and brown leather wallet to right; silver lamp with white cylindrical shade to left; pink sticky note beside laptop; neutral beige wall; gray fabric chair foreground; no people.\n\n- [SCENE_S7:R2] 2025-06-20 — Fossil room: central trilobite in beige rock, dark velvet-lined glass case; left: brass compass (lid open) on black velvet; right: blue fossilized shell and black plaque “C-1127”; below: blank beige paper note; dark green velvet background.\n\n- [SCENE_S7:R4] 2025-06-20 — Fossil room close-up: torn beige card in foreground; behind: light-brown ammonite shell on dark gray stone; right: vibrant blue ridged seashell; no other text or labels visible.\n\n- [SCENE_S7:R5] 2025-06-20 — Fossil room later: central trilobite; right: blue sea urchin shell; black plaque “C-1127”; below: cream-colored card; no left-side metal object visible.\n\n- [SCENE_S7:R7] 2025-06-20 — Side view fossil room: trilobite on dark gray velvet cushion; right: deep blue fossil shell; left: crumpled beige label; behind: dark green velvet pouch with drawstring; black plaque beside fossils.\n\n- [SCENE_S8:R2] 2025-06-22 — Maritime gallery: central brass thermometer (dial in °C/°F); left: round brass-rimmed dish; right: blue ceramic fish figurine; beneath: blank beige plaque; dark blue velvet mat; no text or numbers legible.\n\n- [SCENE_S8:R4] 2025-",
+   "tokens": 577,
+   "units": [
+    "SCENE_S6:R2",
+    "SCENE_S6:R6",
+    "SCENE_S7:R2",
+    "SCENE_S7:R4",
+    "SCENE_S7:R5",
+    "SCENE_S7:R7",
+    "SCENE_S8:R2",
+    "SCENE_S8:R4"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "SCENE_S6:R2",
+     "SCENE_S6:R6",
+     "SCENE_S7:R2",
+     "SCENE_S7:R4",
+     "SCENE_S7:R5",
+     "SCENE_S7:R7",
+     "SCENE_S8:R2",
+     "SCENE_S8:R4"
+    ],
+    "sessions": [
+     "SCENE_S6",
+     "SCENE_S7",
+     "SCENE_S8"
+    ],
+    "dates": [
+     "2025-05-22",
+     "2025-06-20",
+     "2025-06-22"
+    ]
+   },
+   "priority": -0.5564050674438477,
+   "first": 36,
+   "last": 55
+  },
+  {
+   "text": "[proto 4: SCENE_S6:R4 .. SCENE_S9:R2; 16 eps; 2025-05-22..2025-06-25]\nConsolidated memory: Prioritize visual precision, object distinction, and cross-image comparison for later verification.\n\n- [PRIORITY] [SCENE_S7:R3] 2025-06-20: User emphasized avoiding object flattening; assistant to maintain distinctness of small items.\n- [PRIORITY] [SCENE_S8:R3] 2025-06-22: User prioritized differentiating objects by shape, damage, material, and relative position; assistant to track these cues.\n- [PRIORITY] [SCENE_S8:R7] 2025-06-22: Storage room contains: silver knife, red wax seal, small glass jar (gray powder), dark green velvet pouch, beige containers. No text or people.\n- [PRIORITY] [SCENE_S8:R8] 2025-06-22: Restoration table is strongest candidate for missing fossil case object; matches brass item by structural features, not just color.\n- [PRIORITY] [SCENE_S9:R2] 2025-06-25: Restoration table now contains: brass compass (faded face), tweezers (right), vial (sand/powder), beige card (upper-left). Red handled object absent.\n- [PRIORITY] [SCENE_S9:R1] 2025-06-25: Fossil room image: trilobite on beige slab, blue fish figurine (right), beige plaque (below), green bags (behind), black label “A-2” (upper-left). No people, no text.\n- [SCENE_S8:R6] 2025-06-22: Close-up right side: silver tool (elongated), red handled object (beside), intact corner label card. Objects on neutral-gray surface; no text.\n- [SCENE_S8:R7] 2025-06-22: Storage prep room: silver knife, red wax seal, vial (gray powder), green pouch, beige containers. Industrial, muted tones; no text.\n- [routine] [SCENE_S6:R4–R9] 2025-05-22: User repeatedly requested conservative, image-grounded notes; assistant to rely on visual data, avoid assumptions.\n- [routine] [SCENE_S7:R6] 2025-06-20: User withheld verbal cues; assistant to retain visual distinguishing features.\n- [routine] [SCENE_S8:R5] 2025-06-22: User instructed to use image details for later verification; assistant to avoid rephrasing.\n- [routine] [SCENE_S9:R1–R2] 2",
+   "tokens": 655,
+   "units": [
+    "SCENE_S6:R4",
+    "SCENE_S6:R5",
+    "SCENE_S6:R7",
+    "SCENE_S6:R8",
+    "SCENE_S6:R9",
+    "SCENE_S7:R1",
+    "SCENE_S7:R3",
+    "SCENE_S7:R6",
+    "SCENE_S8:R1",
+    "SCENE_S8:R3",
+    "SCENE_S8:R5",
+    "SCENE_S8:R6",
+    "SCENE_S8:R7",
+    "SCENE_S8:R8",
+    "SCENE_S9:R1",
+    "SCENE_S9:R2"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "SCENE_S6:R4",
+     "SCENE_S6:R5",
+     "SCENE_S6:R7",
+     "SCENE_S6:R8",
+     "SCENE_S6:R9",
+     "SCENE_S7:R1",
+     "SCENE_S7:R3",
+     "SCENE_S7:R6",
+     "SCENE_S8:R1",
+     "SCENE_S8:R3",
+     "SCENE_S8:R5",
+     "SCENE_S8:R6",
+     "SCENE_S8:R7",
+     "SCENE_S8:R8",
+     "SCENE_S9:R1",
+     "SCENE_S9:R2"
+    ],
+    "sessions": [
+     "SCENE_S6",
+     "SCENE_S7",
+     "SCENE_S8",
+     "SCENE_S9"
+    ],
+    "dates": [
+     "2025-05-22",
+     "2025-06-20",
+     "2025-06-22",
+     "2025-06-25"
+    ]
+   },
+   "priority": -0.20224903523921967,
+   "first": 38,
+   "last": 61
+  },
+  {
+   "text": "[proto 5: SCENE_S7:R8 .. SCENE_S7:R8; 1 eps; 2025-06-20]\nCommon pattern: User queries specific defect identification.  \n- [PRIORITY] S7:R8 2025-06-20: Front label card defect; visually",
+   "tokens": 75,
+   "units": [
+    "SCENE_S7:R8"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "SCENE_S7:R8"
+    ],
+    "sessions": [
+     "SCENE_S7"
+    ],
+    "dates": [
+     "2025-06-20"
+    ]
+   },
+   "priority": 1.626266360282898,
+   "first": 51,
+   "last": 51
+  },
+  {
+   "text": "[proto 6: SCENE_S9:R3 .. SCENE_S10:R8; 12 eps; 2025-06-25..2025-06-30]\nCommon pattern: User seeks precise identification of visually similar objects by distinguishing fine details (shape, color, position, label, damage, orientation) to avoid misclassification.\n\n- [PRIORITY] [SCENE_S9:R3] (2025-06-25) — Brass compass (glass top, needle visible) vs. brass medallion (solid, maritime gallery).  \n- [PRIORITY] [SCENE_S9:R4] (2025-06-25) — Blue shell token (ridged, fossil slab) vs. blue fish token (fish shape, maritime gallery).  \n- [PRIORITY] [SCENE_S9:R6] (2025-06-25) — Thin silver pointer (diagonal tip) vs. short silver spatula (storage prep room).  \n- [SCENE_S9:R7] (2025-06-25) — Display case “A-209” holds: golden medallion (left), beige card (center), blue ceramic fish (right); intact label edges, wooden frame, velvet lining.  \n- [SCENE_S10:R2] (2025-06-30) — Main bench: yellow rack, test tubes (red/blue/clear caps), brown bottle (green cap), clear tray (blue liquid), tweezers (metallic, silver-tipped).  \n- [PRIORITY] [SCENE_S10:R3] (2025-06-30) — Focus on cap color (red/blue), label markings, sticker damage, liquid appearance, tool shape.  \n- [PRIORITY] [SCENE_S10:R4] (2025-06-30) — Close-up: red-capped tube with white label “W”, silver-tipped tweezers, brown bottle (green cap), yellow rack.  \n- [PRIORITY] [SCENE_S10:R5] (2025-06-30) — Bench after handling: red-capped tube missing from front rack; metal tool absent; amber bottle (green cap) remains; 12-well plate, vials, blue-capped tube.  \n- [SCENE_S10:R6] (2025-06-30) — Remember missing red-capped tube’s visual signature (cap + label) for future reference.  \n- [SCENE_S10:R8] (2025-06-30) — Distinguish distractors: e.g., red-capped tube on rack vs. staging tray; two metal tools by tip shape/length.",
+   "tokens": 625,
+   "units": [
+    "SCENE_S9:R3",
+    "SCENE_S9:R4",
+    "SCENE_S9:R5",
+    "SCENE_S9:R6",
+    "SCENE_S9:R7",
+    "SCENE_S9:R8",
+    "SCENE_S10:R2",
+    "SCENE_S10:R3",
+    "SCENE_S10:R4",
+    "SCENE_S10:R5",
+    "SCENE_S10:R6",
+    "SCENE_S10:R8"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "SCENE_S9:R3",
+     "SCENE_S9:R4",
+     "SCENE_S9:R5",
+     "SCENE_S9:R6",
+     "SCENE_S9:R7",
+     "SCENE_S9:R8",
+     "SCENE_S10:R2",
+     "SCENE_S10:R3",
+     "SCENE_S10:R4",
+     "SCENE_S10:R5",
+     "SCENE_S10:R6",
+     "SCENE_S10:R8"
+    ],
+    "sessions": [
+     "SCENE_S10",
+     "SCENE_S9"
+    ],
+    "dates": [
+     "2025-06-25",
+     "2025-06-30"
+    ]
+   },
+   "priority": 0.2894301116466522,
+   "first": 62,
+   "last": 75
+  },
+  {
+   "text": "[proto 7: SCENE_S10:R1 .. SCENE_S12:R3; 12 eps; 2025-06-30..2025-08-29]\nCommon pattern: Track and distinguish missing lab items across spatially separated areas using visual detail cues (color, label pattern, container type, attachment style) to resolve identity ambiguity.\n\n- [PRIORITY] SCENE_S10:R7 (2025-06-30)  \n  Pipette area: Blue/yellow-tipped pipettes in white rack; red-capped vial on stainless tray; black clipboard with silver clip; tweezers; clipped black tag; red-capped tube with *different* label pattern; short straight-tipped metal tool.\n\n- [PRIORITY] SCENE_S11:R1 (2025-08-23)  \n  Cold room prep shelf: Red-capped tube reappearance candidate; clear green-capped vial; yellow rack; intact sticker box; loose black label.\n\n- [PRIORITY] SCENE_S11:R3 (2025-08-23)  \n  Focus: Black tag distinction — clipped to tray vs. loose on shelf.\n\n- [PRIORITY] SCENE_S11:R4 (2025-08-23)  \n  Close-up: Red-capped vial with *black-and-white striped label*; green-capped vial; yellow rack; blue-lidded box; microcentrifuge tubes; test tubes.\n\n- [PRIORITY] SCENE_S11:R5 (2025-08-23)  \n  Lower shelf: 16-ml centrifuge tube (blue lid); microcentrifuge tubes; *bent tip forceps*; conical tube; PCR strip (not identical to main bench).\n\n- [PRIORITY] SCENE_S11:R7 (2025-08-23)  \n  Wider cold room view: Blue box; yellow tray with white-capped vials; red-capped vial on cloth; blue-capped vial with cloudy liquid.\n\n- [PRIORITY] SCENE_S11:R8 (2025-08-23)  \n  Recap: Strong matches = stripe-red-capped microtube (from main bench), bent tip forceps (from bench edge); others = distractors.\n\n- [PRIORITY] SCENE_S12:R1 (2025-08-29)  \n  Centrifuge station: Compare to main bench vs. cold room shelf; focus on liquid color, container opacity, attachment style.\n\n- [routine] SCENE_S11:R2 (2025-08-23)  \n  Cold room shelf: Blue box; yellow tray (3 vials, blue/gray caps); green-capped vial; red-capped vial labeled “R” with dropper; barcode paper towel.\n\n- [routine] SCENE_S11:R4 (2025-08-23)  \n\n- [routine] SCENE_S11:R5 (2025-08-23)  \n\n- [routine",
+   "tokens": 699,
+   "units": [
+    "SCENE_S10:R1",
+    "SCENE_S10:R7",
+    "SCENE_S11:R1",
+    "SCENE_S11:R2",
+    "SCENE_S11:R3",
+    "SCENE_S11:R4",
+    "SCENE_S11:R5",
+    "SCENE_S11:R6",
+    "SCENE_S11:R7",
+    "SCENE_S11:R8",
+    "SCENE_S12:R1",
+    "SCENE_S12:R3"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "SCENE_S10:R1",
+     "SCENE_S10:R7",
+     "SCENE_S11:R1",
+     "SCENE_S11:R2",
+     "SCENE_S11:R3",
+     "SCENE_S11:R4",
+     "SCENE_S11:R5",
+     "SCENE_S11:R6",
+     "SCENE_S11:R7",
+     "SCENE_S11:R8",
+     "SCENE_S12:R1",
+     "SCENE_S12:R3"
+    ],
+    "sessions": [
+     "SCENE_S10",
+     "SCENE_S11",
+     "SCENE_S12"
+    ],
+    "dates": [
+     "2025-06-30",
+     "2025-08-23",
+     "2025-08-29"
+    ]
+   },
+   "priority": 0.5962255001068115,
+   "first": 68,
+   "last": 86
+  },
+  {
+   "text": "[proto 8: SCENE_S12:R2 .. SCENE_S13:R4; 9 eps; 2025-08-29..2025-09-02]\nCommon pattern: User queries specific lab items via vague descriptors (e.g., “not the X, I mean the Y”), requiring precise visual differentiation.\n\n- [PRIORITY] [SCENE_S12:R5] (2025-08-29) — Red capped 1.5 mL microtube with two black diagonal stripes; originally in front left slot of yellow rack, later on cold room prep shelf.\n- [PRIORITY] [SCENE_S12:R6] (2025-08-29) — Amber vial with green cap (not clear green capped vial); contrasted with clear green capped vial from cold room.\n- [PRIORITY] [SCENE_S12:R7] (2025-08-29) — Black sample tag clipped to staging tray in pipette area (not loose black barcode label on cold room shelf).\n- [SCENE_S12:R8] (2025-08-29) — Late-night main bench: lost right-side green capped dark vial, no longer shows patterned strip in original position.\n- [SCENE_S12:R9] (2025-08-29) — Recap: misidentification risks include: amber vs clear green capped vial; two-stripe vs one-stripe red cap; bent tip forceps vs short straight tweezers; pale blue PCR strip vs all-clear strip.\n- [SCENE_S13:R2] (2025-09-02) — Prop table: central black top hat with silver band, damaged cream card, blue bottle, white jewelry item, clipped black tag.\n- [PRIORITY] [SCENE_S13:R4] (2025-09-02) — Close-up: brass pocket watch with star emblem, charred beige card, pearl necklace, brass keychain partially visible.",
+   "tokens": 462,
+   "units": [
+    "SCENE_S12:R2",
+    "SCENE_S12:R4",
+    "SCENE_S12:R5",
+    "SCENE_S12:R6",
+    "SCENE_S12:R7",
+    "SCENE_S12:R8",
+    "SCENE_S12:R9",
+    "SCENE_S13:R2",
+    "SCENE_S13:R4"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "SCENE_S12:R2",
+     "SCENE_S12:R4",
+     "SCENE_S12:R5",
+     "SCENE_S12:R6",
+     "SCENE_S12:R7",
+     "SCENE_S12:R8",
+     "SCENE_S12:R9",
+     "SCENE_S13:R2",
+     "SCENE_S13:R4"
+    ],
+    "sessions": [
+     "SCENE_S12",
+     "SCENE_S13"
+    ],
+    "dates": [
+     "2025-08-29",
+     "2025-09-02"
+    ]
+   },
+   "priority": -0.32184043526649475,
+   "first": 85,
+   "last": 96
+  },
+  {
+   "text": "[proto 9: SCENE_S13:R1 .. SCENE_S15:R1; 13 eps; 2025-09-02..2025-09-20]\nCommon pattern: User requires granular visual identification of backstage props, emphasizing non-color-based distinguishing features (material, engraving, trim, damage, shape) to avoid misidentification across images and sessions.\n\n- [PRIORITY] [SCENE_S13:R1] (2025-09-02)  \n  User insists on tracking small details for later reference; assistant commits to monitoring prop locations, identity cues, and distinguishing features.\n\n- [PRIORITY] [SCENE_S13:R3] (2025-09-02)  \n  User prioritizes identity cues over broad categories; assistant now logs band color, trim style, engraved markings, corner damage, and material differences.\n\n- [routine] [SCENE_S13:R5] (2025-09-02)  \n  Missing gold accessory absent from prop table; assistant notes its visual signature (not named) and confirms its absence after rehearsal traffic.\n\n- [routine] [SCENE_S13:R6] (2025-09-02)  \n  User avoids naming missing item; assistant remembers its visual cue rather than treating it as a generic watch.\n\n- [SCENE_S13:R7] (2025-09-02)  \n  Wings area contains distinct objects: black top hat with gold band, black tag not attached, long wooden cane, coiled rope, wooden crates.\n\n- [PRIORITY] [SCENE_S13:R8] (2025-09-02)  \n  User warns against merging visually similar items; assistant now separates clipped vs. loose tags, different hat band combos, and cane handle material.\n\n- [PRIORITY] [SCENE_S14:R1] (2025-09-10)  \n  Quick change station and costume rack area introduced; assistant to avoid assuming identity from rough similarity.\n\n- [routine] [SCENE_S14:R2] (2025-09-10)  \n  Quick change station contains brass pocket watch with star emblem, blue perfume bottle, cream card, Hollywood-style mirror, string of pearls.\n\n- [PRIORITY] [SCENE_S14:R3] (2025-09-10)  \n  User cautions against color-only identification; assistant logs engraving, material, coiled/loose arrangement, corner damage, handle metal.\n\n- [routine] [SCENE_S14:R4] (2025-09-10)  \n  Close crop confirms brass watch match and clarifies material/shape differences: watch with star emblem, white pearls, blue bottle, beige card, dark brush/pen.\n\n- [PRIORITY] [SCENE_S14:R5] (2025-09-10)  \n  Costume rack zone: black hat with silver band, red/black fan, black “CUE” sign, red handheld object (different finish/trim), blue bottle (potentially matching material), clipped tag.\n\n- [PRIORITY] [SCENE_S14:R6] (2025-09-10)  \n  User notes red item’s color similarity but distinct surface/edge detail; assistant to separate by fabric type and trim structure.\n\n- [PRIORITY] [SCENE",
+   "tokens": 762,
+   "units": [
+    "SCENE_S13:R1",
+    "SCENE_S13:R3",
+    "SCENE_S13:R5",
+    "SCENE_S13:R6",
+    "SCENE_S13:R7",
+    "SCENE_S13:R8",
+    "SCENE_S14:R1",
+    "SCENE_S14:R2",
+    "SCENE_S14:R3",
+    "SCENE_S14:R4",
+    "SCENE_S14:R5",
+    "SCENE_S14:R6",
+    "SCENE_S15:R1"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "SCENE_S13:R1",
+     "SCENE_S13:R3",
+     "SCENE_S13:R5",
+     "SCENE_S13:R6",
+     "SCENE_S13:R7",
+     "SCENE_S13:R8",
+     "SCENE_S14:R1",
+     "SCENE_S14:R2",
+     "SCENE_S14:R3",
+     "SCENE_S14:R4",
+     "SCENE_S14:R5",
+     "SCENE_S14:R6",
+     "SCENE_S15:R1"
+    ],
+    "sessions": [
+     "SCENE_S13",
+     "SCENE_S14",
+     "SCENE_S15"
+    ],
+    "dates": [
+     "2025-09-02",
+     "2025-09-10",
+     "2025-09-20"
+    ]
+   },
+   "priority": 0.6218582987785339,
+   "first": 93,
+   "last": 109
+  },
+  {
+   "text": "[proto 10: SCENE_S14:R7 .. SCENE_S15:R8; 9 eps; 2025-09-10..2025-09-20]\nCommon pattern: Prop identity is distinguished by precise visual markers (engraving, material, trim, attachment, color variation) rather than broad category or color alone.\n\n- [PRIORITY] [SCENE_S14:R7] (2025-09-10): Costume rack holds black top hat (silver band), blue glass bottle, red fan, and black “CUE” sign; fabrics: gold, brown, black.  \n- [PRIORITY] [SCENE_S14:R8] (2025-09-10): Missing gold watch (star-engraved lid) reappearance at quick change station; red look-alike: satin fan with ribbon trim (vs. velvet fan with lace trim).  \n- [PRIORITY] [SCENE_S15:R3] (2025-09-20): Gold pocket watch with engraved star lid vanished from prop table; reappeared at quick change station.  \n- [PRIORITY] [SCENE_S15:R4] (2025-09-20): Red velvet fan with black lace trim (vs. red satin fan with ribbon trim) — original prop table item.  \n- [PRIORITY] [SCENE_S15:R8] (2025-09-20): Four misidentification examples:  \n  - Star-engraved gold watch vs. plain lid gold watch  \n  - Velvet fan (lace) vs. satin fan (ribbon)  \n  - Blue glass perfume bottle vs. blue plastic bottle  \n  - Clipped black cue tag vs. loose black paper tag  \n- [SCENE_S15:R2] (2025-09-20): Storage cage holds black hat (gold band), brass watch (chain), beige cloth, wooden cane (gold handle), and black rectangular object on lower grid.  \n- [SCENE_S15:R5] (2025-09-20): Close-up confirms: black hat (silver band), red fan (red/black), blue bottle, “CUE” sign.  \n- [SCENE_S15:R6] (2025-09-20): Final prop table: black hat (silver), gold watch (coiled chain), pearl beads, “CUE” clipped tag, damaged card, bottles, candle.  \n- [SCENE_S15:R7] (2025-09-20): Black cue tag clipped to prop table and later in rack zone — not loose paper tags.",
+   "tokens": 598,
+   "units": [
+    "SCENE_S14:R7",
+    "SCENE_S14:R8",
+    "SCENE_S15:R2",
+    "SCENE_S15:R3",
+    "SCENE_S15:R4",
+    "SCENE_S15:R5",
+    "SCENE_S15:R6",
+    "SCENE_S15:R7",
+    "SCENE_S15:R8"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "SCENE_S14:R7",
+     "SCENE_S14:R8",
+     "SCENE_S15:R2",
+     "SCENE_S15:R3",
+     "SCENE_S15:R4",
+     "SCENE_S15:R5",
+     "SCENE_S15:R6",
+     "SCENE_S15:R7",
+     "SCENE_S15:R8"
+    ],
+    "sessions": [
+     "SCENE_S14",
+     "SCENE_S15"
+    ],
+    "dates": [
+     "2025-09-10",
+     "2025-09-20"
+    ]
+   },
+   "priority": 0.5781242251396179,
+   "first": 107,
+   "last": 116
+  },
+  {
+   "text": "[replay 11: SCENE_S1:R1 .. SCENE_S15:R3; 17 eps; 2025-05-01..2025-09-20]\n- **EPISODE_S12:R5 (2025-08-29)**: Red capped 1.5 mL microtube with two black diagonal stripes on white label. Originally in front left slot of main bench yellow rack; later found on cold room prep shelf.\n- **EPISODE_S11:R8 (2025-08-23)**: Two stripe red capped microtube (from main bench) and bent tip forceps (from lower bench) have clean matches in cold room.\n- **EPISODE_S14:R8 (2025-09-10)**: Strongest reappearance clue: gold pocket watch with engraved star on lid, now at quick change station.\n- **EPISODE_S14:R8 (2025-09-10)**: Red look-alike item: satin fan with ribbon trim (costume rack), differs from earlier fan by material and edge detail.\n- **EPISODE_S2:R4 (2025-05-03)**: Storage cabinet (light-gray metal) with three shelves. Top shelf: beige desk organizer, gray fabric box (black circular handle), yellow tape roll, silver hook. Middle shelf: red cylindrical object (likely lighter/pen). Bottom shelf: clear plastic-wrapped item (possibly cloth/document).\n- **EPISODE_S7:R8 (2025-06-20)**: Front paper marker had distinctive physical defect, visually identifiable.\n- **EPISODE_S9:R6 (2025-06-25)**: Thin silver pointer tool (diagonal tip) ≠ short silver spatula (storage prep room).\n- **EPISODE_S13:R8 (2025-09-02)**: Separate clipped vs. loose tags; different hat band combinations; cane by handle material.\n- **EPISODE_S14:R7 (2025-09-10)**: Costume rack image: dark wooden shelf holds black top hat (silver band), small blue glass bottle, red fan, black “CUE” sign. Left: rack of hanging garments (gold, brown, black fabrics).\n- **EPISODE_S14:R6 (2025-09-10)**: Two red foldable props distinguished by fabric type and trim structure.\n- **EPISODE_S1",
+   "tokens": 559,
+   "units": [
+    "SCENE_S1:R1",
+    "SCENE_S1:R3",
+    "SCENE_S1:R6",
+    "SCENE_S2:R4",
+    "SCENE_S7:R3",
+    "SCENE_S7:R8",
+    "SCENE_S9:R6",
+    "SCENE_S10:R3",
+    "SCENE_S11:R8",
+    "SCENE_S12:R1",
+    "SCENE_S12:R5",
+    "SCENE_S13:R8",
+    "SCENE_S14:R3",
+    "SCENE_S14:R6",
+    "SCENE_S14:R7",
+    "SCENE_S14:R8",
+    "SCENE_S15:R3"
+   ],
+   "kind": "replay",
+   "provenance": {
+    "units": [
+     "SCENE_S1:R1",
+     "SCENE_S1:R3",
+     "SCENE_S1:R6",
+     "SCENE_S2:R4",
+     "SCENE_S7:R3",
+     "SCENE_S7:R8",
+     "SCENE_S9:R6",
+     "SCENE_S10:R3",
+     "SCENE_S11:R8",
+     "SCENE_S12:R1",
+     "SCENE_S12:R5",
+     "SCENE_S13:R8",
+     "SCENE_S14:R3",
+     "SCENE_S14:R6",
+     "SCENE_S14:R7",
+     "SCENE_S14:R8",
+     "SCENE_S15:R3"
+    ],
+    "sessions": [
+     "SCENE_S1",
+     "SCENE_S10",
+     "SCENE_S11",
+     "SCENE_S12",
+     "SCENE_S13",
+     "SCENE_S14",
+     "SCENE_S15",
+     "SCENE_S2",
+     "SCENE_S7",
+     "SCENE_S9"
+    ],
+    "dates": [
+     "2025-05-01",
+     "2025-05-03",
+     "2025-06-20",
+     "2025-06-25",
+     "2025-06-30",
+     "2025-08-23",
+     "2025-08-29",
+     "2025-09-02",
+     "2025-09-10",
+     "2025-09-20"
+    ]
+   },
+   "priority": 2.4350531101226807,
+   "first": 0,
+   "last": 111
+  },
+  {
+   "text": "[replay 12: SCENE_S8:R1 .. SCENE_S15:R8; 13 eps; 2025-06-22..2025-09-20]\n- **EPISODE S8:R1 (2025-06-22)**: User moves to maritime gallery and restoration workspace; assistant to avoid assuming identity based on superficial similarity.\n- **EPISODE S8:R2 (2025-06-22)**: Image (SCENE_S8:R2:IMG_1) shows museum display:  \n  - Central: brass thermometer with circular dial marked in °C and °F, on dark blue velvet.  \n  - Left: small round brass-rimmed dish, on same velvet.  \n  - Right: blue ceramic fish figurine, on same velvet.  \n  - Beneath thermometer: blank beige rectangular plaque (label area).  \n  - Background: dark surface (partial view).  \n- **EPISODE S9:R3 (2025-06-25)**: User queries brass object with directional feature under glass → assistant identifies as small brass compass with glass top and visible needle (not solid brass medallion).\n- **EPISODE S10:R1 (2025-06-30)**: User requests sample tracking across lab areas; assistant to track container identity cues and small distinguishing features.\n- **EPISODE S10:R8 (2025-06-30)**: User notes distractors; assistant to separate:  \n  - Front rack tube (distinct) from red-capped tube on staging tray.  \n  - Two metal tools: distinguish by tip shape and length.\n- **EPISODE S11:R5 (2025-08-23)**: Image (SCENE_S11:R5:IMG_1) shows lab shelf:  \n  - 16-ml centrifuge tube, pale opaque liquid, bright blue lid.  \n  - Right: four clear plastic microcentrifuge tubes in row.  \n  - Diagonal metallic tweezers resting on shelf.\n- **EPISODE S11:R6 (2025-08-23)**",
+   "tokens": 486,
+   "units": [
+    "SCENE_S8:R1",
+    "SCENE_S8:R2",
+    "SCENE_S8:R3",
+    "SCENE_S9:R3",
+    "SCENE_S10:R1",
+    "SCENE_S10:R8",
+    "SCENE_S11:R5",
+    "SCENE_S11:R6",
+    "SCENE_S12:R6",
+    "SCENE_S13:R1",
+    "SCENE_S13:R3",
+    "SCENE_S13:R4",
+    "SCENE_S15:R8"
+   ],
+   "kind": "replay",
+   "provenance": {
+    "units": [
+     "SCENE_S8:R1",
+     "SCENE_S8:R2",
+     "SCENE_S8:R3",
+     "SCENE_S9:R3",
+     "SCENE_S10:R1",
+     "SCENE_S10:R8",
+     "SCENE_S11:R5",
+     "SCENE_S11:R6",
+     "SCENE_S12:R6",
+     "SCENE_S13:R1",
+     "SCENE_S13:R3",
+     "SCENE_S13:R4",
+     "SCENE_S15:R8"
+    ],
+    "sessions": [
+     "SCENE_S10",
+     "SCENE_S11",
+     "SCENE_S12",
+     "SCENE_S13",
+     "SCENE_S15",
+     "SCENE_S8",
+     "SCENE_S9"
+    ],
+    "dates": [
+     "2025-06-22",
+     "2025-06-25",
+     "2025-06-30",
+     "2025-08-23",
+     "2025-08-29",
+     "2025-09-02",
+     "2025-09-20"
+    ]
+   },
+   "priority": 1.1925981044769287,
+   "first": 52,
+   "last": 116
+  },
+  {
+   "text": "[replay 13: SCENE_S2:R5 .. SCENE_S15:R4; 14 eps; 2025-05-03..2025-09-20]\n- **EPISODE_S5:R6 (2025-05-10**): Closet middle shelf — wooden shelving unit, warm natural wood grain. Top shelf: folded plaid blanket (beige, navy, burgundy); to its left: small green rectangular object (likely phone/wallet). Bottom shelf: clear plastic bag containing folded item (likely face mask/towel). No text, no people.  \n- **EPISODE_S8:R7 (2025-06-22**): Storage prep room — industrial-style interior. Left: silver knife beside red wax seal. Center: small glass jar with cork stopper, containing fine grayish powder (likely salt/sand). Right: plush dark green velvet pouch beside stack of beige rectangular plastic/metal containers. No text, no people.  \n- **EPISODE_S8:R8 (2025-06-22**): Restoration table is strongest candidate for missing left-side object from fossil case — matches via structural features (not just color) — small brass item.  \n- **EPISODE_S9:R4 (2025-06-25**): Blue shell-shaped token (not fish-shaped) — located by fossil slab. Distinguishes from blue fish token in maritime gallery.  \n- **EPISODE_S11:R1 (2025-08-23**): Cold room prep shelf — earlier missing items may appear here, mixed with look-alikes.  \n- **EPISODE_S11:R3 (2025-08-23**): Track black tag variations — clipped to tray vs. lying loose on shelf.  \n- **EPISODE_S11:R7 (2025-08-23**): Cold room shelf — high-res photo. Top shelf: blue storage box (left), yellow tray with 3 white-capped vials + white barcode label, and 1 red-capped vial on white cloth. Middle shelf: white foam rack holding",
+   "tokens": 480,
+   "units": [
+    "SCENE_S2:R5",
+    "SCENE_S5:R6",
+    "SCENE_S7:R1",
+    "SCENE_S8:R7",
+    "SCENE_S8:R8",
+    "SCENE_S9:R4",
+    "SCENE_S11:R1",
+    "SCENE_S11:R3",
+    "SCENE_S11:R7",
+    "SCENE_S12:R3",
+    "SCENE_S14:R1",
+    "SCENE_S14:R5",
+    "SCENE_S15:R1",
+    "SCENE_S15:R4"
+   ],
+   "kind": "replay",
+   "provenance": {
+    "units": [
+     "SCENE_S2:R5",
+     "SCENE_S5:R6",
+     "SCENE_S7:R1",
+     "SCENE_S8:R7",
+     "SCENE_S8:R8",
+     "SCENE_S9:R4",
+     "SCENE_S11:R1",
+     "SCENE_S11:R3",
+     "SCENE_S11:R7",
+     "SCENE_S12:R3",
+     "SCENE_S14:R1",
+     "SCENE_S14:R5",
+     "SCENE_S15:R1",
+     "SCENE_S15:R4"
+    ],
+    "sessions": [
+     "SCENE_S11",
+     "SCENE_S12",
+     "SCENE_S14",
+     "SCENE_S15",
+     "SCENE_S2",
+     "SCENE_S5",
+     "SCENE_S7",
+     "SCENE_S8",
+     "SCENE_S9"
+    ],
+    "dates": [
+     "2025-05-03",
+     "2025-05-10",
+     "2025-06-20",
+     "2025-06-22",
+     "2025-06-25",
+     "2025-08-23",
+     "2025-08-29",
+     "2025-09-10",
+     "2025-09-20"
+    ]
+   },
+   "priority": 0.6577128171920776,
+   "first": 11,
+   "last": 112
+  },
+  {
+   "text": "[replay 14: SCENE_S2:R1 .. SCENE_S13:R7; 15 eps; 2025-05-03..2025-09-02]\n- **SCENE_S2:R2 (2025-05-03)**: Black backpack with silver star-shaped charm; navy-blue umbrella; blue hardcover book in cardboard box; beige carpet; wooden door with silver handle; neutral wall; no text or people.\n- **SCENE_S3:R2 (2025-05-05)**: Medium-brown wooden desk; white ceramic mug with blue rim; clear plastic pouch with keychain ring and transparent object; black laptop partially visible; two lime-green sticky notes stacked.\n- **SCENE_S3:R3 (2025-05-05)**: Black backpack with silver star-shaped zipper pull; closed navy-blue umbrella; light brown cardboard box with blue-covered book; warm-toned wooden door; neutral beige wall; textured beige carpet; no text or people.\n- **SCENE_S7:R2 (2025-06-20)**: Fossilized trilobite in beige rock; brass compass (lid open) on black velvet; blue fossilized shell; black plaque labeled “C-1127”; blank beige paper note; dark green velvet lining.\n- **SCENE_S13:R7 (2025-09-02)**: Black top hat with gold band on rustic wooden stool; long wooden cane leaning left; coiled rope; stacked wooden crates; worn brownish-gray floor; scattered debris; small black object.",
+   "tokens": 363,
+   "units": [
+    "SCENE_S2:R1",
+    "SCENE_S2:R2",
+    "SCENE_S3:R1",
+    "SCENE_S3:R2",
+    "SCENE_S3:R3",
+    "SCENE_S4:R3",
+    "SCENE_S4:R5",
+    "SCENE_S5:R1",
+    "SCENE_S5:R5",
+    "SCENE_S6:R1",
+    "SCENE_S6:R4",
+    "SCENE_S7:R2",
+    "SCENE_S9:R8",
+    "SCENE_S10:R6",
+    "SCENE_S13:R7"
+   ],
+   "kind": "replay",
+   "provenance": {
+    "units": [
+     "SCENE_S2:R1",
+     "SCENE_S2:R2",
+     "SCENE_S3:R1",
+     "SCENE_S3:R2",
+     "SCENE_S3:R3",
+     "SCENE_S4:R3",
+     "SCENE_S4:R5",
+     "SCENE_S5:R1",
+     "SCENE_S5:R5",
+     "SCENE_S6:R1",
+     "SCENE_S6:R4",
+     "SCENE_S7:R2",
+     "SCENE_S9:R8",
+     "SCENE_S10:R6",
+     "SCENE_S13:R7"
+    ],
+    "sessions": [
+     "SCENE_S10",
+     "SCENE_S13",
+     "SCENE_S2",
+     "SCENE_S3",
+     "SCENE_S4",
+     "SCENE_S5",
+     "SCENE_S6",
+     "SCENE_S7",
+     "SCENE_S9"
+    ],
+    "dates": [
+     "2025-05-03",
+     "2025-05-05",
+     "2025-05-08",
+     "2025-05-10",
+     "2025-05-22",
+     "2025-06-20",
+     "2025-06-25",
+     "2025-06-30",
+     "2025-09-02"
+    ]
+   },
+   "priority": -0.03939449414610863,
+   "first": 7,
+   "last": 99
+  }
+ ],
+ "h2_adj": [
+  {
+   "1": 1.5,
+   "3": 0.5,
+   "4": 1.1378111243247986,
+   "5": 0.5,
+   "6": 0.5,
+   "7": 0.5,
+   "8": 0.5,
+   "9": 1.2453005909919739,
+   "10": 0.5,
+   "11": 1.0,
+   "13": 1.0,
+   "14": 1.0
+  },
+  {
+   "0": 1.5,
+   "2": 2.2894484996795654,
+   "7": 0.5,
+   "14": 2.262763738632202
+  },
+  {
+   "1": 2.2894484996795654,
+   "3": 2.277505576610565,
+   "4": 1.0,
+   "13": 1.0,
+   "14": 1.0
+  },
+  {
+   "0": 0.5,
+   "2": 2.277505576610565,
+   "4": 0.5,
+   "5": 0.5,
+   "8": 0.5,
+   "12": 1.0,
+   "14": 1.8198546171188354
+  },
+  {
+   "0": 0.5,
+   "2": 1.0,
+   "3": 0.5,
+   "5": 0.5,
+   "6": 2.246742844581604,
+   "8": 0.5,
+   "9": 0.5,
+   "10": 0.5,
+   "11": 1.5,
+   "12": 1.5,
+   "13": 2.2600712180137634,
+   "14": 1.0
+  },
+  {
+   "0": 0.5,
+   "3": 0.5,
+   "4": 0.5,
+   "6": 0.5,
+   "7": 0.5682488679885864,
+   "8": 1.0680705904960632,
+   "9": 0.5,
+   "11": 1.0,
+   "12": 1.0
+  },
+  {
+   "0": 0.5,
+   "4": 2.246742844581604,
+   "5": 0.5,
+   "7": 1.2069724798202515,
+   "8": 0.5,
+   "9": 0.5,
+   "10": 0.5,
+   "11": 1.0,
+   "12": 1.5,
+   "13": 1.0,
+   "14": 1.0
+  },
+  {
+   "0": 0.5,
+   "1": 0.5,
+   "6": 1.2069724798202515,
+   "8": 2.325508713722229,
+   "9": 0.5,
+   "10": 0.5,
+   "11": 1.0,
+   "12": 1.5,
+   "13": 1.5
+  },
+  {
+   "0": 0.5,
+   "3": 0.5,
+   "4": 0.5,
+   "5": 0.5,
+   "6": 0.5,
+   "7": 2.325508713722229,
+   "9": 0.5,
+   "10": 0.5,
+   "11": 2.2040460109710693,
+   "12": 1.0
+  },
+  {
+   "0": 1.2453005909919739,
+   "4": 0.5,
+   "5": 0.5,
+   "6": 0.5,
+   "7": 0.5,
+   "8": 0.5,
+   "10": 1.1954472661018372,
+   "11": 1.5,
+   "12": 1.0,
+   "13": 1.0,
+   "14": 1.0
+  },
+  {
+   "0": 0.5,
+   "4": 0.5,
+   "6": 0.5,
+   "7": 0.5,
+   "8": 0.5,
+   "9": 1.1954472661018372,
+   "11": 2.225285053253174,
+   "12": 1.0,
+   "13": 1.0
+  },
+  {
+   "0": 1.0,
+   "4": 1.5,
+   "5": 1.0,
+   "6": 1.0,
+   "7": 1.0,
+   "8": 2.2040460109710693,
+   "9": 1.5,
+   "10": 2.225285053253174,
+   "12": 0.5,
+   "13": 0.5,
+   "14": 0.5
+  },
+  {
+   "3": 1.0,
+   "4": 1.5,
+   "5": 1.0,
+   "6": 2.1847103238105774,
+   "7": 1.5,
+   "8": 1.0,
+   "9": 1.0,
+   "10": 1.0,
+   "11": 1.1291235089302063,
+   "13": 0.5
+  },
+  {
+   "0": 1.0,
+   "2": 1.0,
+   "3": 0.7437566518783569,
+   "4": 2.2600712180137634,
+   "6": 1.0,
+   "7": 1.5,
+   "9": 1.0,
+   "10": 1.0,
+   "11": 0.5,
+   "12": 0.5
+  },
+  {
+   "0": 1.0,
+   "1": 2.262763738632202,
+   "2": 1.0,
+   "3": 1.8198546171188354,
+   "4": 1.0,
+   "6": 1.0,
+   "9": 1.0,
+   "11": 0.5
+  }
+ ],
+ "h2_offline": {
+  "n_caption_calls": 57,
+  "caption_gen_tokens_cap": 5472,
+  "caption_s": 117.18780487699951,
+  "n_caption_cached": 57,
+  "n_consolidation_calls": 15,
+  "consolidation_prompt_tokens": 22779,
+  "consolidation_gen_tokens": 7386,
+  "consolidation_gen_tokens_cap": 7629,
+  "consolidation_s": 162.38608112499787,
+  "n_summary_cached": 15,
+  "full_tokens": 13965,
+  "store_token_ceiling": 8379,
+  "header_tokens": 742,
+  "n_notes_trimmed": 0,
+  "budget_version": "v2",
+  "n_prototype_calls": 11,
+  "n_replay_calls": 4,
+  "h3_calls_budget": 15,
+  "h3_gen_tokens_budget": 7897,
+  "n_lines_pruned": 3,
+  "n_graph_edges": 69,
+  "cluster_tau": 0.4,
+  "budget_ok": true,
+  "budget": {
+   "store_ratio": 0.6,
+   "chunk_input_tokens": 1500,
+   "min_new_tokens": 32,
+   "version": "v2"
+  },
+  "stored_tokens": 7981,
+  "sleep_cfg": {
+   "prioritize": true,
+   "graph": true,
+   "prune": "priority",
+   "replay_frac": 0.25,
+   "replay_gain": 0.5,
+   "window": 20,
+   "taus": [
+    0.8,
+    0.7,
+    0.6,
+    0.5,
+    0.4,
+    0.3,
+    0.2,
+    0.0,
+    -1.0
+   ],
+   "min_note_tokens": 16,
+   "seed": 0,
+   "version": "h2v1"
+  },
+  "n_prototypes": 11,
+  "n_replay_notes": 4
+ },
+ "h3_offline": {
+  "n_caption_calls": 57,
+  "caption_gen_tokens_cap": 5472,
+  "caption_s": 117.18780487699951,
+  "n_caption_cached": 57,
+  "n_consolidation_calls": 15,
+  "consolidation_prompt_tokens": 16427,
+  "consolidation_gen_tokens": 7323,
+  "consolidation_gen_tokens_cap": 7897,
+  "consolidation_s": 154.41416770900832,
+  "n_summary_cached": 15,
+  "full_tokens": 13965,
+  "store_token_ceiling": 8379,
+  "header_tokens": 477,
+  "n_notes_trimmed": 0,
+  "budget_version": "v2",
+  "budget": {
+   "store_ratio": 0.6,
+   "chunk_input_tokens": 1500,
+   "min_new_tokens": 32,
+   "version": "v2"
+  },
+  "stored_tokens": 7788
+ }
+}

@@ -1,0 +1,23 @@
+Q: Across the 5 Coca-Cola ads, how many showed a person's FACE in the frame? | gold: 3 | clue: ['BRAND_S1:R1', 'BRAND_S9:R1', 'BRAND_S17:R1', 'BRAND_S26:R1', 'BRAND_S34:R1'] ['BRAND_S1', 'BRAND_S17', 'BRAND_S26', 'BRAND_S34', 'BRA
+  EV BRAND_S1:R1 | [BRAND_S1:R1] (2024-01-05) / user: I'm adding a Coca-Cola co branded sponsorship piece to my reference deck. How does sponsorship visual language differ from a standalone brand ad? / assistant: Sponsorship ads s
+  EV BRAND_S9:R1 | [BRAND_S9:R1] (2024-02-02) / user: Continuing the cola thread, this is the Share a Coke personalization campaign. What do you make of name personalization as a marketing mechanic? / assistant: Name personalizati
+  EV BRAND_S17:R1 | [BRAND_S17:R1] (2024-03-01) / user: This is a lifestyle Coke ad. How does it compare to the Share a Coke approach we just discussed? / assistant: It is the inverse mode. Share a Coke was personalization driven;
+  EV BRAND_S26:R1 | [BRAND_S26:R1] (2024-04-01) / user: Here is another Coke piece. The format choice signals a different consumption occasion compared with the previous ones. / assistant: Different package formats tend to live in
+  EV BRAND_S34:R1 | [BRAND_S34:R1] (2024-05-02) / user: This is the last Coke piece, the variant lineup ad. Does this approach actually help variant recall, or does it dilute the master brand? / assistant: Variant lineups lean int
+-- h2 score 0.00 ans: 1 | 2
+  *[32] replay units=BRAND_S1:R2,BRAND_S4:R2,BRAND_S10:R2,BRAND_S11:R2,BRAND_S13:R1,BRAND_S17:R2,BRAND_S19:R2,BRAND_S24:R1,BRAND_S26:R2,BRAND_S29:R1,BRAND_S33:R1
+        - **BRAND_S34:R1** (2024-05-02): Coke variant lineup ad, red bg, white text “Good things come in fours.” Four bottles: Coke Classic, Zero, Light, Diet Coke. Staggered, labeled.
+   [34] replay units=BRAND_S6:R1,BRAND_S12:R1,BRAND_S15:R1,BRAND_S18:R2,BRAND_S19:R1,BRAND_S20:R1,BRAND_S28:R2,BRAND_S30:R2,BRAND_S39:R1,BRAND_S40:R1,BRAND_S41:R
+  *[15] proto units=BRAND_S26:R1,BRAND_S26:R2,BRAND_S34:R1,BRAND_S39:R1,BRAND_S39:R2,BRAND_S40:R2
+        [proto 15: BRAND_S26:R1 .. BRAND_S40:R2; 6 eps; 2024-04-01..2024-05-22]
+        - [BRAND_S26:R1] 2024-04-01: Coke ad features chilled bottle, red background, “perfection”/“perfección helada” text; woman with dark hair, left-center position.
+        - [BRAND_S34:R1] 2024-05-02: Minimalist ad, “Good things come in fours” slogan; four bottles in row, labeled Coke Classic, Zero, Light, Diet Coke.
+-- h3 score 0.25 ans: 2 | 3 | 4
+  *[0]  units=BRAND_S1:R1,BRAND_S1:R2
+        [memory note BRAND_S1:R1 .. BRAND_S1:R2] (2024-01-05)
+        - 2024-01-05, R1: User adds Coca-Cola co-branded sponsorship to reference deck. Assistant explains sponsorship visual language trades visual dominance for distribution reach, positioning Coca-Cola as one signal among sever
+        - Image CC1:IMG_001 shows Citi’s “Celebrate the game with Coca-Cola” ad: soccer player in blue jersey leaping, blurred stadium crowd, bright lights; right side: bold blue background with white/yellow text promoting fuel sa
+   [5]  units=BRAND_S6:R1,BRAND_S6:R2
+  *[16]  units=BRAND_S17:R1,BRAND_S17:R2
+        [memory note BRAND_S17:R1 .. BRAND_S17:R2] (2024-03-01)
+        - Image CC3:IMG_001: Vibrant red ad, Indian couple (man left, woman right) holding Coke bottles, smiling at each other. Background: bold red with white bubbles. Top right: Coca-Cola logo + #openhappiness. Below: “happiness

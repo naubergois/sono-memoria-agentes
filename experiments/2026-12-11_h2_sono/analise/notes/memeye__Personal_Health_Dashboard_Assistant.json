@@ -1,0 +1,1697 @@
+{
+ "task": "Personal_Health_Dashboard_Assistant",
+ "units": [
+  {
+   "uid": "HEALTH_S1:R1",
+   "session_id": "HEALTH_S1",
+   "date": "2025-04-01",
+   "text": "user: Please keep track of what I upload across these sessions.\nassistant: Okay, I'll keep track as we go.",
+   "rendered": "[HEALTH_S1:R1] (2025-04-01)\nuser: Please keep track of what I upload across these sessions.\nassistant: Okay, I'll keep track as we go."
+  },
+  {
+   "uid": "HEALTH_S1:R2",
+   "session_id": "HEALTH_S1",
+   "date": "2025-04-01",
+   "text": "user: Here's the first item from today.\nassistant: Got it, I've got this one.",
+   "rendered": "[HEALTH_S1:R2] (2025-04-01)\nuser: Here's the first item from today.\nassistant: Got it, I've got this one.\nimage:\nimage_id: HEALTH_S1:R2:IMG_1\nimage_caption: This is a digital health dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 1, 2025, displaying comprehensive glucose metrics against a dark blue background. Key indicators include 82% of glucose readings within the target range, 19 points of meal variability, and an evening drift of 2.8 hours, with a stable recovery note highlighted in purple. The dashboard features a line graph showing a stable glucose trend, alongside three circular\n"
+  },
+  {
+   "uid": "HEALTH_S1:R3",
+   "session_id": "HEALTH_S1",
+   "date": "2025-04-01",
+   "text": "user: Here's another screen from today.\nassistant: Okay, I've got this too.",
+   "rendered": "[HEALTH_S1:R3] (2025-04-01)\nuser: Here's another screen from today.\nassistant: Okay, I've got this too.\nimage:\nimage_id: HEALTH_S1:R3:IMG_1\nimage_caption: This is a digital health dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 1, 2025, displaying key metrics for glucose management. The interface features a dark blue background with multiple widgets showing data like 80% Time in Range, 16 pts Meal Variability, and 4.3h Evening Drift, each with distinct colored indicators (green, blue, orange). Below, a line graph illustrates the Glucose Trend\n"
+  },
+  {
+   "uid": "HEALTH_S1:R4",
+   "session_id": "HEALTH_S1",
+   "date": "2025-04-01",
+   "text": "user: This is my baseline week. I mostly want to watch the pattern.\nassistant: Got it, I'll keep that in context.",
+   "rendered": "[HEALTH_S1:R4] (2025-04-01)\nuser: This is my baseline week. I mostly want to watch the pattern.\nassistant: Got it, I'll keep that in context."
+  },
+  {
+   "uid": "HEALTH_S1:R5",
+   "session_id": "HEALTH_S1",
+   "date": "2025-04-01",
+   "text": "user: Here's another item from today.\nassistant: Got it.",
+   "rendered": "[HEALTH_S1:R5] (2025-04-01)\nuser: Here's another item from today.\nassistant: Got it.\nimage:\nimage_id: HEALTH_S1:R5:IMG_1\nimage_caption: This is a digital screenshot of a health portal interface titled “Northline Health Portal” dated April 1, 2025, displaying a message thread from Dr. Elena Ramirez. The interface features a clean, modern design with a dominant blue header and light gray background, containing a single message with a “reviewed” status and a note to continue pairing carbs with protein or fiber. The message is part of a 4-thread conversation, with this being Thread 3\n"
+  },
+  {
+   "uid": "HEALTH_S1:R6",
+   "session_id": "HEALTH_S1",
+   "date": "2025-04-01",
+   "text": "user: Here's the evening dashboard card view.\nassistant: Okay, I'll keep this with the rest.",
+   "rendered": "[HEALTH_S1:R6] (2025-04-01)\nuser: Here's the evening dashboard card view.\nassistant: Okay, I'll keep this with the rest.\nimage:\nimage_id: HEALTH_S1:R6:IMG_1\nimage_caption: This is a dark-themed digital dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 1, 2025, displaying key metrics related to blood sugar management. The screen features three primary boxes at the top showing “Time in Range” at 92%, “Meal Variability” at 12 pts, and “Evening Drift” at 2.1h, each with a colored dot (green, blue, orange respectively).\n"
+  },
+  {
+   "uid": "HEALTH_S1:R7",
+   "session_id": "HEALTH_S1",
+   "date": "2025-04-01",
+   "text": "user: Today's note felt more specific than the earlier guidance.\nassistant: Got it, I'll keep it with today's context.",
+   "rendered": "[HEALTH_S1:R7] (2025-04-01)\nuser: Today's note felt more specific than the earlier guidance.\nassistant: Got it, I'll keep it with today's context."
+  },
+  {
+   "uid": "HEALTH_S2:R1",
+   "session_id": "HEALTH_S2",
+   "date": "2025-04-03",
+   "text": "user: Keep the visual record precise while I start logging meals.\nassistant: Okay, I'll keep track as we go.",
+   "rendered": "[HEALTH_S2:R1] (2025-04-03)\nuser: Keep the visual record precise while I start logging meals.\nassistant: Okay, I'll keep track as we go."
+  },
+  {
+   "uid": "HEALTH_S2:R2",
+   "session_id": "HEALTH_S2",
+   "date": "2025-04-03",
+   "text": "user: I'm logging breakfast.\nassistant: Got it, I've got this one.",
+   "rendered": "[HEALTH_S2:R2] (2025-04-03)\nuser: I'm logging breakfast.\nassistant: Got it, I've got this one.\nimage:\nimage_id: HEALTH_S2:R2:IMG_1\nimage_caption: This is a top-down, high-resolution food photograph capturing a vibrant, health-focused yogurt bowl resting on a neutral beige surface, with a gleaming silver spoon positioned to the upper right. The bowl contains creamy white yogurt as a base, topped with a generous scattering of deep blueberries, plump red raspberries, sliced yellow bananas, and a mound of golden-brown granola, all arranged in a visually balanced, appetizing composition. No people or text are visible, and\n"
+  },
+  {
+   "uid": "HEALTH_S2:R3",
+   "session_id": "HEALTH_S2",
+   "date": "2025-04-03",
+   "text": "user: I'm logging lunch.\nassistant: Okay, I've got this too.",
+   "rendered": "[HEALTH_S2:R3] (2025-04-03)\nuser: I'm logging lunch.\nassistant: Okay, I've got this too.\nimage:\nimage_id: HEALTH_S2:R3:IMG_1\nimage_caption: This is a top-down photograph of a neatly arranged meal in a white ceramic bowl, placed on a light wood table beside a silver fork. The bowl contains grilled chicken slices, white rice, fresh green cucumber rounds, leafy arugula, and a small glass jar of creamy yellow sauce. No people are visible, and there is no visible text or numbers. The image captures a clean, healthy, and appetizing meal with a focus on vibrant greens and golden-brown chicken\n"
+  },
+  {
+   "uid": "HEALTH_S2:R4",
+   "session_id": "HEALTH_S2",
+   "date": "2025-04-03",
+   "text": "user: I also took a short walk after lunch, so I want to remember that with the dashboard.\nassistant: Got it, I'll keep that in context.",
+   "rendered": "[HEALTH_S2:R4] (2025-04-03)\nuser: I also took a short walk after lunch, so I want to remember that with the dashboard.\nassistant: Got it, I'll keep that in context."
+  },
+  {
+   "uid": "HEALTH_S2:R5",
+   "session_id": "HEALTH_S2",
+   "date": "2025-04-03",
+   "text": "user: Here's the post-lunch dashboard card.\nassistant: Got it.",
+   "rendered": "[HEALTH_S2:R5] (2025-04-03)\nuser: Here's the post-lunch dashboard card.\nassistant: Got it.\nimage:\nimage_id: HEALTH_S2:R5:IMG_1\nimage_caption: This is a digital dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 3, 2025, displaying key metrics related to blood sugar management. The interface features a dark blue background with glowing white and colored text, including three primary indicators: 80% Time in Range (green), 10 pts Meal Variability (blue), and 4.9h Evening Drift (orange). Below, a line graph shows a “Gl\n"
+  },
+  {
+   "uid": "HEALTH_S2:R6",
+   "session_id": "HEALTH_S2",
+   "date": "2025-04-03",
+   "text": "user: And here's the evening trend.\nassistant: Okay, I'll keep this with the rest.",
+   "rendered": "[HEALTH_S2:R6] (2025-04-03)\nuser: And here's the evening trend.\nassistant: Okay, I'll keep this with the rest.\nimage:\nimage_id: HEALTH_S2:R6:IMG_1\nimage_caption: This is a dark-themed digital dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 3, 2025, displaying key metrics related to blood sugar management. The screen features several data boxes: “Time In Range” at 88%, “Meal Variability” at 28 pts, and “Evening Drift” at 2.1h, each with a colored indicator dot (green, blue, orange respectively). Below,\n"
+  },
+  {
+   "uid": "HEALTH_S2:R7",
+   "session_id": "HEALTH_S2",
+   "date": "2025-04-03",
+   "text": "user: This is the activity summary.\nassistant: Got it, I'll keep it with today's context.",
+   "rendered": "[HEALTH_S2:R7] (2025-04-03)\nuser: This is the activity summary.\nassistant: Got it, I'll keep it with today's context.\nimage:\nimage_id: HEALTH_S2:R7:IMG_1\nimage_caption: This is a digital dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 3, 2025, displaying key metrics related to blood sugar management. The interface features a dark blue background with glowing white and colored text, including a line graph showing a stable glucose trend, and three circular progress indicators for Morning Response (84%), Movement Goal (66%), and Late Window (57%). Key numerical data points include 79% Time in\n"
+  },
+  {
+   "uid": "HEALTH_S2:R8",
+   "session_id": "HEALTH_S2",
+   "date": "2025-04-03",
+   "text": "user: Still early, but I want to remember which meals felt steadier.\nassistant: Okay, I'll keep that in mind.",
+   "rendered": "[HEALTH_S2:R8] (2025-04-03)\nuser: Still early, but I want to remember which meals felt steadier.\nassistant: Okay, I'll keep that in mind."
+  },
+  {
+   "uid": "HEALTH_S3:R1",
+   "session_id": "HEALTH_S3",
+   "date": "2025-04-05",
+   "text": "user: Please keep the record image-grounded.\nassistant: Okay, I'll keep track as we go.",
+   "rendered": "[HEALTH_S3:R1] (2025-04-05)\nuser: Please keep the record image-grounded.\nassistant: Okay, I'll keep track as we go."
+  },
+  {
+   "uid": "HEALTH_S3:R2",
+   "session_id": "HEALTH_S3",
+   "date": "2025-04-05",
+   "text": "user: Here's the message inbox.\nassistant: Got it, I've got this one.",
+   "rendered": "[HEALTH_S3:R2] (2025-04-05)\nuser: Here's the message inbox.\nassistant: Got it, I've got this one.\nimage:\nimage_id: HEALTH_S3:R2:IMG_1\nimage_caption: This is a digital screenshot of the Northline Health Portal’s message interface, dated April 5, 2025, displaying a message thread from Dr. Elena Ramirez with a subject of “follow-up check-in.” The interface features a clean, modern design with a dark blue header and light gray background, containing a single message with a “Reviewed” status and a note advising to “Continue pairing carbs with protein or fiber.” The message is part of a 4-thread\n"
+  },
+  {
+   "uid": "HEALTH_S3:R3",
+   "session_id": "HEALTH_S3",
+   "date": "2025-04-05",
+   "text": "user: I'm opening the message detail.\nassistant: Okay, I've got this too.",
+   "rendered": "[HEALTH_S3:R3] (2025-04-05)\nuser: I'm opening the message detail.\nassistant: Okay, I've got this too.\nimage:\nimage_id: HEALTH_S3:R3:IMG_1\nimage_caption: This is a digital screenshot of the Northline Health Portal’s message interface, dated April 5, 2025, displaying a message thread from Dr. Elena Ramirez with a subject of “follow-up check-in.” The interface features a clean, modern design with a dark blue header and light gray background, containing a single message with a “Reviewed” status and a note advising to “Continue pairing carbs with protein or fiber.” The message is part of a 4-thread\n"
+  },
+  {
+   "uid": "HEALTH_S3:R4",
+   "session_id": "HEALTH_S3",
+   "date": "2025-04-05",
+   "text": "user: Dr. Elena Ramirez sent guidance I want to keep with these screens.\nassistant: Got it, I'll keep that in context.",
+   "rendered": "[HEALTH_S3:R4] (2025-04-05)\nuser: Dr. Elena Ramirez sent guidance I want to keep with these screens.\nassistant: Got it, I'll keep that in context."
+  },
+  {
+   "uid": "HEALTH_S3:R5",
+   "session_id": "HEALTH_S3",
+   "date": "2025-04-05",
+   "text": "user: Here's the related trend screen.\nassistant: Got it.",
+   "rendered": "[HEALTH_S3:R5] (2025-04-05)\nuser: Here's the related trend screen.\nassistant: Got it.\nimage:\nimage_id: HEALTH_S3:R5:IMG_1\nimage_caption: This is a digital dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 4, 2025, displaying key metrics for glucose management. The interface features a dark blue background with multiple widgets showing percentages like 84% Time in Range, 11 pts Meal Variability, and 1.9h Evening Drift, each with distinct colored indicators (green, blue, orange). Below, a line graph labeled “Glucose Trend”\n"
+  },
+  {
+   "uid": "HEALTH_S3:R6",
+   "session_id": "HEALTH_S3",
+   "date": "2025-04-05",
+   "text": "user: This was that breakfast.\nassistant: Okay, I'll keep this with the rest.",
+   "rendered": "[HEALTH_S3:R6] (2025-04-05)\nuser: This was that breakfast.\nassistant: Okay, I'll keep this with the rest.\nimage:\nimage_id: HEALTH_S3:R6:IMG_1\nimage_caption: This is a top-down, overhead photograph of a white ceramic bowl filled with a vibrant, healthy breakfast parfait. The bowl contains creamy white yogurt as the base, topped with a generous scattering of dark blueberries, bright orange slices, sliced bananas, and a mound of golden-brown granola. The colors are vivid and contrasting — deep blues, juicy oranges, creamy whites, and warm yellows — arranged in a visually balanced, appetizing composition. There are no people or text\n"
+  },
+  {
+   "uid": "HEALTH_S3:R7",
+   "session_id": "HEALTH_S3",
+   "date": "2025-04-05",
+   "text": "user: Here's the nightly summary.\nassistant: Got it, I'll keep it with today's context.",
+   "rendered": "[HEALTH_S3:R7] (2025-04-05)\nuser: Here's the nightly summary.\nassistant: Got it, I'll keep it with today's context.\nimage:\nimage_id: HEALTH_S3:R7:IMG_1\nimage_caption: This is a digital health dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 5, 2025, displaying key metrics related to blood sugar management. The interface features a dark blue background with glowing white and colored text, including a line graph showing a stable glucose trend, and three circular progress indicators for Morning Response (84%), Movement Goal (66%), and Late Window (57%). Key numerical data points include 84% time\n"
+  },
+  {
+   "uid": "HEALTH_S3:R8",
+   "session_id": "HEALTH_S3",
+   "date": "2025-04-05",
+   "text": "user: I want to remember this note with the screenshots.\nassistant: Okay, I'll keep that in mind.",
+   "rendered": "[HEALTH_S3:R8] (2025-04-05)\nuser: I want to remember this note with the screenshots.\nassistant: Okay, I'll keep that in mind."
+  },
+  {
+   "uid": "HEALTH_S4:R1",
+   "session_id": "HEALTH_S4",
+   "date": "2025-04-08",
+   "text": "user: Workout day today. Keep the snack and timing with the dashboard.\nassistant: Okay, I'll keep track as we go.",
+   "rendered": "[HEALTH_S4:R1] (2025-04-08)\nuser: Workout day today. Keep the snack and timing with the dashboard.\nassistant: Okay, I'll keep track as we go."
+  },
+  {
+   "uid": "HEALTH_S4:R2",
+   "session_id": "HEALTH_S4",
+   "date": "2025-04-08",
+   "text": "user: Here's the pre-workout dashboard.\nassistant: Got it, I've got this one.",
+   "rendered": "[HEALTH_S4:R2] (2025-04-08)\nuser: Here's the pre-workout dashboard.\nassistant: Got it, I've got this one.\nimage:\nimage_id: HEALTH_S4:R2:IMG_1\nimage_caption: This is a digital dashboard titled “Daily Glucose Dashboard” dated April 8, 2025, belonging to Maya Patel, displaying a comprehensive overview of her glucose management. The interface features a dark blue background with multiple widgets showing key metrics: 85% Time in Range, 26 pts Meal Variability, and 4.3h Evening Drift, each with distinct colored indicators (green, blue, orange). Below, a line graph illustrates the\n"
+  },
+  {
+   "uid": "HEALTH_S4:R3",
+   "session_id": "HEALTH_S4",
+   "date": "2025-04-08",
+   "text": "user: And the post-workout dashboard.\nassistant: Okay, I've got this too.",
+   "rendered": "[HEALTH_S4:R3] (2025-04-08)\nuser: And the post-workout dashboard.\nassistant: Okay, I've got this too.\nimage:\nimage_id: HEALTH_S4:R3:IMG_1\nimage_caption: This is a digital dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 8, 2025, displaying key metrics related to blood sugar management. The interface features a dark blue background with light-colored text and charts, including a line graph showing a “Glucose Trend” that remains mostly stable with a slight upward curve. Key statistics are presented in boxes: 80% Time in Range (green), 27 pts Meal Variability (\n"
+  },
+  {
+   "uid": "HEALTH_S4:R4",
+   "session_id": "HEALTH_S4",
+   "date": "2025-04-08",
+   "text": "user: This is the movement card.\nassistant: Got it, I'll keep that in context.",
+   "rendered": "[HEALTH_S4:R4] (2025-04-08)\nuser: This is the movement card.\nassistant: Got it, I'll keep that in context.\nimage:\nimage_id: HEALTH_S4:R4:IMG_1\nimage_caption: This is a digital health dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 8, 2025, displaying key metrics related to blood sugar management. The interface features a dark blue background with multiple widgets showing vital statistics: 88% of the day’s glucose levels were in range, meal variability was 26 points, and evening drift was 2.0 hours. Below, a line graph illustrates the glucose trend over the day,\n"
+  },
+  {
+   "uid": "HEALTH_S4:R5",
+   "session_id": "HEALTH_S4",
+   "date": "2025-04-08",
+   "text": "user: I'm not sure whether the snack helped or whether I'm overreading one day.\nassistant: Got it.",
+   "rendered": "[HEALTH_S4:R5] (2025-04-08)\nuser: I'm not sure whether the snack helped or whether I'm overreading one day.\nassistant: Got it."
+  },
+  {
+   "uid": "HEALTH_S4:R6",
+   "session_id": "HEALTH_S4",
+   "date": "2025-04-08",
+   "text": "user: I'm logging the pre-workout snack.\nassistant: Okay, I'll keep this with the rest.",
+   "rendered": "[HEALTH_S4:R6] (2025-04-08)\nuser: I'm logging the pre-workout snack.\nassistant: Okay, I'll keep this with the rest.\nimage:\nimage_id: HEALTH_S4:R6:IMG_1\nimage_caption: This is a top-down, high-resolution still-life photograph capturing a neatly arranged snack meal on a black textured lunch bag. A single ripe yellow banana curves diagonally across the frame, resting beside a small white packet of peanut butter and a stack of four square, light-brown saltine crackers. The bag’s zipper and fabric weave are visible, suggesting a practical, everyday item, while the neutral beige background emphasizes the snack’s simplicity and appeal. No text or numbers are visible,\n"
+  },
+  {
+   "uid": "HEALTH_S4:R7",
+   "session_id": "HEALTH_S4",
+   "date": "2025-04-08",
+   "text": "user: Here's the end-of-day trend.\nassistant: Got it, I'll keep it with today's context.",
+   "rendered": "[HEALTH_S4:R7] (2025-04-08)\nuser: Here's the end-of-day trend.\nassistant: Got it, I'll keep it with today's context.\nimage:\nimage_id: HEALTH_S4:R7:IMG_1\nimage_caption: This is a digital dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 8, 2025, displaying key metrics related to blood sugar management. The interface features a dark blue background with glowing white and colored text, including a line graph showing a “Glucose Trend” that remains mostly stable with minor fluctuations. Key statistics are presented in boxes: 89% Time in Range, 17 pts Meal Variability, and 3.\n"
+  },
+  {
+   "uid": "HEALTH_S4:R8",
+   "session_id": "HEALTH_S4",
+   "date": "2025-04-08",
+   "text": "user: Please keep this open for later.\nassistant: Okay, I'll keep that in mind.",
+   "rendered": "[HEALTH_S4:R8] (2025-04-08)\nuser: Please keep this open for later.\nassistant: Okay, I'll keep that in mind."
+  },
+  {
+   "uid": "HEALTH_S5:R1",
+   "session_id": "HEALTH_S5",
+   "date": "2025-04-10",
+   "text": "user: I want to compare these lunches with the earlier screens.\nassistant: Okay, I'll keep track as we go.",
+   "rendered": "[HEALTH_S5:R1] (2025-04-10)\nuser: I want to compare these lunches with the earlier screens.\nassistant: Okay, I'll keep track as we go."
+  },
+  {
+   "uid": "HEALTH_S5:R2",
+   "session_id": "HEALTH_S5",
+   "date": "2025-04-10",
+   "text": "user: Here's the first lunch option.\nassistant: Got it, I've got this one.",
+   "rendered": "[HEALTH_S5:R2] (2025-04-10)\nuser: Here's the first lunch option.\nassistant: Got it, I've got this one.\nimage:\nimage_id: HEALTH_S5:R2:IMG_1\nimage_caption: This is a top-down photograph of a neatly arranged meal on a light beige ceramic plate resting on a warm-toned wooden table. The plate holds two triangular halves of toasted sandwich bread, filled with what appears to be turkey and lettuce, alongside a fresh green salad composed of mixed leafy greens, cherry tomatoes, and purple lettuce leaves. No people are visible, and no text or numbers appear in the image. The composition is balanced, with the sandwich halves positioned diagonally opposite each\n"
+  },
+  {
+   "uid": "HEALTH_S5:R3",
+   "session_id": "HEALTH_S5",
+   "date": "2025-04-10",
+   "text": "user: Here's the second lunch option.\nassistant: Okay, I've got this too.",
+   "rendered": "[HEALTH_S5:R3] (2025-04-10)\nuser: Here's the second lunch option.\nassistant: Okay, I've got this too.\nimage:\nimage_id: HEALTH_S5:R3:IMG_1\nimage_caption: This is a top-down photograph of a healthy meal served on a light beige speckled plate, resting on a wooden surface. A single tortilla wrap filled with leafy greens, carrots, and purple cabbage sits on the left side of the plate, while a neat pile of sliced cucumbers occupies the right. The greens are vibrant green and purple, contrasting with the pale green of the cucumber slices and the beige tortilla. There is no visible text or numbers, and\n"
+  },
+  {
+   "uid": "HEALTH_S5:R4",
+   "session_id": "HEALTH_S5",
+   "date": "2025-04-10",
+   "text": "user: Here's the comparison card.\nassistant: Got it, I'll keep that in context.",
+   "rendered": "[HEALTH_S5:R4] (2025-04-10)\nuser: Here's the comparison card.\nassistant: Got it, I'll keep that in context.\nimage:\nimage_id: HEALTH_S5:R4:IMG_1\nimage_caption: This is a digital dashboard titled “Daily Glucose Dashboard” dated April 10, 2025, belonging to Maya Patel, displaying real-time glucose metrics against a dark navy background. Key indicators include 87% of time in range, 13 points of meal variability, and a 2.3-hour evening drift, each with distinct colored icons (green, blue, orange). Below, a line graph shows a stable glucose trend over time, while\n"
+  },
+  {
+   "uid": "HEALTH_S5:R5",
+   "session_id": "HEALTH_S5",
+   "date": "2025-04-10",
+   "text": "user: I mainly want to remember which one looked calmer later.\nassistant: Got it.",
+   "rendered": "[HEALTH_S5:R5] (2025-04-10)\nuser: I mainly want to remember which one looked calmer later.\nassistant: Got it."
+  },
+  {
+   "uid": "HEALTH_S5:R6",
+   "session_id": "HEALTH_S5",
+   "date": "2025-04-10",
+   "text": "user: And the follow-up trend.\nassistant: Okay, I'll keep this with the rest.",
+   "rendered": "[HEALTH_S5:R6] (2025-04-10)\nuser: And the follow-up trend.\nassistant: Okay, I'll keep this with the rest.\nimage:\nimage_id: HEALTH_S5:R6:IMG_1\nimage_caption: This is a digital dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated May 10, 2025, displaying key metrics related to blood sugar management. The interface features a dark blue background with three primary data boxes showing “Time In Range” at 82%, “Meal Variability” at 10 pts, and “Evening Drift” at 3.6h, each with a colored dot (green, blue, orange\n"
+  },
+  {
+   "uid": "HEALTH_S5:R7",
+   "session_id": "HEALTH_S5",
+   "date": "2025-04-10",
+   "text": "user: This is the recap dashboard.\nassistant: Got it, I'll keep it with today's context.",
+   "rendered": "[HEALTH_S5:R7] (2025-04-10)\nuser: This is the recap dashboard.\nassistant: Got it, I'll keep it with today's context.\nimage:\nimage_id: HEALTH_S5:R7:IMG_1\nimage_caption: This is a digital health dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 10, 2025, displaying key metrics like 79% Time in Range, 12 pts Meal Variability, and 4.9h Evening Drift, each in a distinct colored box (green, blue, orange). Below, a line graph labeled “Glucose Trend” shows a relatively stable glucose line over time, with a small blue\n"
+  },
+  {
+   "uid": "HEALTH_S6:R1",
+   "session_id": "HEALTH_S6",
+   "date": "2025-04-12",
+   "text": "user: There's a new note today. Please keep it with the earlier one.\nassistant: Okay, I'll keep track as we go.",
+   "rendered": "[HEALTH_S6:R1] (2025-04-12)\nuser: There's a new note today. Please keep it with the earlier one.\nassistant: Okay, I'll keep track as we go."
+  },
+  {
+   "uid": "HEALTH_S6:R2",
+   "session_id": "HEALTH_S6",
+   "date": "2025-04-12",
+   "text": "user: This is the updated message.\nassistant: Got it, I've got this one.",
+   "rendered": "[HEALTH_S6:R2] (2025-04-12)\nuser: This is the updated message.\nassistant: Got it, I've got this one.\nimage:\nimage_id: HEALTH_S6:R2:IMG_1\nimage_caption: This is a digital screenshot of a health portal interface titled “Northline Health Portal” dated April 12, 2025, displaying a message thread labeled “Messages” with a “Priority: follow-up” tag. The message, from Dr. Elena Ramirez, is a reviewed follow-up check-in advising that “small paired carbs can fit before planned workouts,” and includes a note to keep it separate for later evening snack decisions. The interface features a clean, modern\n"
+  },
+  {
+   "uid": "HEALTH_S6:R3",
+   "session_id": "HEALTH_S6",
+   "date": "2025-04-12",
+   "text": "user: The note feels a little different, so I want to be careful with it.\nassistant: Okay, I've got this too.",
+   "rendered": "[HEALTH_S6:R3] (2025-04-12)\nuser: The note feels a little different, so I want to be careful with it.\nassistant: Okay, I've got this too."
+  },
+  {
+   "uid": "HEALTH_S6:R4",
+   "session_id": "HEALTH_S6",
+   "date": "2025-04-12",
+   "text": "user: Here's the supporting trend.\nassistant: Got it, I'll keep that in context.",
+   "rendered": "[HEALTH_S6:R4] (2025-04-12)\nuser: Here's the supporting trend.\nassistant: Got it, I'll keep that in context.\nimage:\nimage_id: HEALTH_S6:R4:IMG_1\nimage_caption: This is a digital dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 12, 2025, displaying a summary of her glucose monitoring data. The interface features a dark blue background with light-colored text and charts, including key metrics like 81% Time in Range, 15 pts Activity Match, 2.4h Recovery Pace, and 3.8h Evening Drift. Below, a line graph labeled “Gl\n"
+  },
+  {
+   "uid": "HEALTH_S6:R5",
+   "session_id": "HEALTH_S6",
+   "date": "2025-04-12",
+   "text": "user: This is the daily card grid.\nassistant: Got it.",
+   "rendered": "[HEALTH_S6:R5] (2025-04-12)\nuser: This is the daily card grid.\nassistant: Got it.\nimage:\nimage_id: HEALTH_S6:R5:IMG_1\nimage_caption: This is a digital dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 12, 2025, displaying key metrics for glucose management. The interface features a dark blue background with light-colored text and graphical elements, including a line graph showing a stable glucose trend, three circular progress indicators (Morning Response 84%, Movement Goal 66%, Late Window 57%), and three summary boxes showing 90% Time in Range,\n"
+  },
+  {
+   "uid": "HEALTH_S6:R6",
+   "session_id": "HEALTH_S6",
+   "date": "2025-04-12",
+   "text": "user: This was the snack from that day.\nassistant: Okay, I'll keep this with the rest.",
+   "rendered": "[HEALTH_S6:R6] (2025-04-12)\nuser: This was the snack from that day.\nassistant: Okay, I'll keep this with the rest.\nimage:\nimage_id: HEALTH_S6:R6:IMG_1\nimage_caption: This is a top-down, flat-lay photograph capturing a single ripe banana with brown speckles and a slightly curved peel, positioned diagonally on a light gray speckled countertop, alongside a square white plastic container of creamy white yogurt. The banana is partially peeled, revealing its pale yellow flesh, and the yogurt container sits to the right, slightly offset, with a smooth, swirled surface visible inside. There are no people or text visible in the image,\n"
+  },
+  {
+   "uid": "HEALTH_S6:R7",
+   "session_id": "HEALTH_S6",
+   "date": "2025-04-12",
+   "text": "user: And here's the later-night trend.\nassistant: Got it, I'll keep it with today's context.",
+   "rendered": "[HEALTH_S6:R7] (2025-04-12)\nuser: And here's the later-night trend.\nassistant: Got it, I'll keep it with today's context.\nimage:\nimage_id: HEALTH_S6:R7:IMG_1\nimage_caption: This is a digital health dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 12, 2025, displaying key metrics related to blood sugar management. The interface features a dark blue background with glowing white and colored text, including three primary indicators: “Time In Range” at 85%, “Meal Variability” at 24 points, and “Evening Drift” at 4.5 hours. Below, a line\n"
+  },
+  {
+   "uid": "HEALTH_S6:R8",
+   "session_id": "HEALTH_S6",
+   "date": "2025-04-12",
+   "text": "user: Please keep this with today's screens.\nassistant: Okay, I'll keep that in mind.",
+   "rendered": "[HEALTH_S6:R8] (2025-04-12)\nuser: Please keep this with today's screens.\nassistant: Okay, I'll keep that in mind."
+  },
+  {
+   "uid": "HEALTH_S7:R1",
+   "session_id": "HEALTH_S7",
+   "date": "2025-04-15",
+   "text": "user: Weekly comparison time. These screens are easy to confuse.\nassistant: Okay, I'll keep track as we go.",
+   "rendered": "[HEALTH_S7:R1] (2025-04-15)\nuser: Weekly comparison time. These screens are easy to confuse.\nassistant: Okay, I'll keep track as we go."
+  },
+  {
+   "uid": "HEALTH_S7:R2",
+   "session_id": "HEALTH_S7",
+   "date": "2025-04-15",
+   "text": "user: Here's the weekly overview.\nassistant: Got it, I've got this one.",
+   "rendered": "[HEALTH_S7:R2] (2025-04-15)\nuser: Here's the weekly overview.\nassistant: Got it, I've got this one.\nimage:\nimage_id: HEALTH_S7:R2:IMG_1\nimage_caption: This is a digital dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 15, 2025, displaying key metrics for glucose management. The interface features a dark theme with teal, blue, and orange highlights, showing that 86% of the day’s glucose levels were in range, with 25 points of meal variability and an evening drift of 3.3 hours. Below, a line graph illustrates the glucose trend, while\n"
+  },
+  {
+   "uid": "HEALTH_S7:R3",
+   "session_id": "HEALTH_S7",
+   "date": "2025-04-15",
+   "text": "user: Here's the comparison trend plot.\nassistant: Okay, I've got this too.",
+   "rendered": "[HEALTH_S7:R3] (2025-04-15)\nuser: Here's the comparison trend plot.\nassistant: Okay, I've got this too.\nimage:\nimage_id: HEALTH_S7:R3:IMG_1\nimage_caption: This is a digital health dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 15, 2025, displaying key metrics related to blood sugar management. The interface features a dark blue background with a central line graph showing a “Glucose Trend” that remains mostly stable, hovering just above 100 mg/dL, with a recent update timestamp. Key statistics include 87% of glucose levels in range, 11 points\n"
+  },
+  {
+   "uid": "HEALTH_S7:R4",
+   "session_id": "HEALTH_S7",
+   "date": "2025-04-15",
+   "text": "user: This is the ring summary.\nassistant: Got it, I'll keep that in context.",
+   "rendered": "[HEALTH_S7:R4] (2025-04-15)\nuser: This is the ring summary.\nassistant: Got it, I'll keep that in context.\nimage:\nimage_id: HEALTH_S7:R4:IMG_1\nimage_caption: This is a digital health dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 15, 2025, displaying key metrics related to blood sugar management. The interface features a dark blue background with multiple widgets showing percentages and time-based data: 81% of the day’s glucose was in range, meal variability was 15 points, and evening drift was 4.5 hours. Below, a line graph illustrates the glucose trend over\n"
+  },
+  {
+   "uid": "HEALTH_S7:R5",
+   "session_id": "HEALTH_S7",
+   "date": "2025-04-15",
+   "text": "user: This weekend breakfast felt closer to what I've been trying to do.\nassistant: Got it.",
+   "rendered": "[HEALTH_S7:R5] (2025-04-15)\nuser: This weekend breakfast felt closer to what I've been trying to do.\nassistant: Got it."
+  },
+  {
+   "uid": "HEALTH_S7:R6",
+   "session_id": "HEALTH_S7",
+   "date": "2025-04-15",
+   "text": "user: Here's the weekend breakfast.\nassistant: Okay, I'll keep this with the rest.",
+   "rendered": "[HEALTH_S7:R6] (2025-04-15)\nuser: Here's the weekend breakfast.\nassistant: Okay, I'll keep this with the rest.\nimage:\nimage_id: HEALTH_S7:R6:IMG_1\nimage_caption: This is a top-down, overhead photograph of a neatly arranged breakfast on a beige linen tablecloth, featuring two sunny-side-up eggs, two slices of toasted bread, a colorful assortment of fresh berries and melon cubes, a white ceramic mug filled with coffee, and a silver fork resting to the left. The scene is warm and inviting, with dominant earthy tones of brown, beige, and the vibrant reds, blues, and yellows of the fruit. No people are\n"
+  },
+  {
+   "uid": "HEALTH_S7:R7",
+   "session_id": "HEALTH_S7",
+   "date": "2025-04-15",
+   "text": "user: Here's the weekend dashboard.\nassistant: Got it, I'll keep it with today's context.",
+   "rendered": "[HEALTH_S7:R7] (2025-04-15)\nuser: Here's the weekend dashboard.\nassistant: Got it, I'll keep it with today's context.\nimage:\nimage_id: HEALTH_S7:R7:IMG_1\nimage_caption: This is a dark-themed digital dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 15, 2025, displaying key metrics for glucose management. The screen features three primary boxes at the top showing “Time In Range” at 84%, “Meal Variability” at 18 pts, and “Evening Drift” at 2.6h, each with a colored dot (green, blue, orange respectively). Below\n"
+  },
+  {
+   "uid": "HEALTH_S7:R8",
+   "session_id": "HEALTH_S7",
+   "date": "2025-04-15",
+   "text": "user: And the weekly scorecard.\nassistant: Okay, I'll keep that in mind.",
+   "rendered": "[HEALTH_S7:R8] (2025-04-15)\nuser: And the weekly scorecard.\nassistant: Okay, I'll keep that in mind.\nimage:\nimage_id: HEALTH_S7:R8:IMG_1\nimage_caption: This is a digital dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 15, 2025, displaying key metrics against a dark navy background with glowing blue, green, and orange highlights. The screen shows three primary indicators: 79% Time in Range, 20 pts Meal Variability, and 3.6h Evening Drift, each in a distinct colored box. Below, a line graph labeled “Glucose Trend\n"
+  },
+  {
+   "uid": "HEALTH_S7:R9",
+   "session_id": "HEALTH_S7",
+   "date": "2025-04-15",
+   "text": "user: I mostly want to remember which weekly screen had which layout.\nassistant: Got it, I've got this one too.",
+   "rendered": "[HEALTH_S7:R9] (2025-04-15)\nuser: I mostly want to remember which weekly screen had which layout.\nassistant: Got it, I've got this one too."
+  },
+  {
+   "uid": "HEALTH_S8:R1",
+   "session_id": "HEALTH_S8",
+   "date": "2025-04-17",
+   "text": "user: Busy day. I thought this snack might fit, but I'm not fully sure.\nassistant: Okay, I'll keep track as we go.",
+   "rendered": "[HEALTH_S8:R1] (2025-04-17)\nuser: Busy day. I thought this snack might fit, but I'm not fully sure.\nassistant: Okay, I'll keep track as we go."
+  },
+  {
+   "uid": "HEALTH_S8:R2",
+   "session_id": "HEALTH_S8",
+   "date": "2025-04-17",
+   "text": "user: This is what I grabbed that day.\nassistant: Got it, I've got this one.",
+   "rendered": "[HEALTH_S8:R2] (2025-04-17)\nuser: This is what I grabbed that day.\nassistant: Got it, I've got this one.\nimage:\nimage_id: HEALTH_S8:R2:IMG_1\nimage_caption: This is a top-down, flat-lay photograph of two snack items resting on a light beige, textured surface. On the left, a single, rectangular granola bar wrapped in a silver and brown foil wrapper lies horizontally, while to its right, a clear plastic cup filled with orange-colored fruit pieces—likely peach or mango—sits slightly tilted. The granola bar’s wrapper has a serrated edge and a small, unreadable logo or text near the top. No\n"
+  },
+  {
+   "uid": "HEALTH_S8:R3",
+   "session_id": "HEALTH_S8",
+   "date": "2025-04-17",
+   "text": "user: Here's the same-day dashboard.\nassistant: Okay, I've got this too.",
+   "rendered": "[HEALTH_S8:R3] (2025-04-17)\nuser: Here's the same-day dashboard.\nassistant: Okay, I've got this too.\nimage:\nimage_id: HEALTH_S8:R3:IMG_1\nimage_caption: This is a digital health dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 17, 2025, displaying key metrics for glucose management. The interface features a dark blue background with glowing white and colored text, including a central line graph showing a stable glucose trend over time, with a recent update timestamp. Key statistics are presented in boxes: 78% of glucose levels were in range, meal variability was 17 points, and\n"
+  },
+  {
+   "uid": "HEALTH_S8:R4",
+   "session_id": "HEALTH_S8",
+   "date": "2025-04-17",
+   "text": "user: I was being a little looser today because of the earlier note.\nassistant: Got it, I'll keep that in context.",
+   "rendered": "[HEALTH_S8:R4] (2025-04-17)\nuser: I was being a little looser today because of the earlier note.\nassistant: Got it, I'll keep that in context."
+  },
+  {
+   "uid": "HEALTH_S8:R5",
+   "session_id": "HEALTH_S8",
+   "date": "2025-04-17",
+   "text": "user: Here's the current trend screen.\nassistant: Got it.",
+   "rendered": "[HEALTH_S8:R5] (2025-04-17)\nuser: Here's the current trend screen.\nassistant: Got it.\nimage:\nimage_id: HEALTH_S8:R5:IMG_1\nimage_caption: This is a dark-themed digital dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 17, 2025, displaying real-time glucose metrics. The screen features key statistics including 90% time in range, 16 points of meal variability, and an evening drift of 2.1 hours, each with corresponding colored indicators (green, blue, orange). Below, a line graph labeled “Glucose Trend” shows a relatively stable\n"
+  },
+  {
+   "uid": "HEALTH_S8:R6",
+   "session_id": "HEALTH_S8",
+   "date": "2025-04-17",
+   "text": "user: This is the summary card.\nassistant: Okay, I'll keep this with the rest.",
+   "rendered": "[HEALTH_S8:R6] (2025-04-17)\nuser: This is the summary card.\nassistant: Okay, I'll keep this with the rest.\nimage:\nimage_id: HEALTH_S8:R6:IMG_1\nimage_caption: This is a sleek, dark-themed digital dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 17, 2025, displaying key metrics for glucose management. The interface features several data boxes: “Time in Range” at 91%, “Meal Variability” at 17 pts, and “Evening Drift” at 4.3h, each with corresponding colored indicators (green, blue, orange). Below, a\n"
+  },
+  {
+   "uid": "HEALTH_S8:R7",
+   "session_id": "HEALTH_S8",
+   "date": "2025-04-17",
+   "text": "user: And here's the nightly recap.\nassistant: Got it, I'll keep it with today's context.",
+   "rendered": "[HEALTH_S8:R7] (2025-04-17)\nuser: And here's the nightly recap.\nassistant: Got it, I'll keep it with today's context.\nimage:\nimage_id: HEALTH_S8:R7:IMG_1\nimage_caption: This is a dark-themed digital dashboard titled “Daily Glucose Dashboard” dated April 17, 2025, belonging to Maya Patel. The interface displays key metrics including 90% Time in Range, 28 points of Meal Variability, and a 3.6-hour Evening Drift, each in a distinct colored box (green, blue, orange). Below, a line graph shows a stable glucose trend over time, while three circular charts at\n"
+  },
+  {
+   "uid": "HEALTH_S8:R8",
+   "session_id": "HEALTH_S8",
+   "date": "2025-04-17",
+   "text": "user: Please keep this separate from the longer-term note.\nassistant: Okay, I'll keep that in mind.",
+   "rendered": "[HEALTH_S8:R8] (2025-04-17)\nuser: Please keep this separate from the longer-term note.\nassistant: Okay, I'll keep that in mind."
+  },
+  {
+   "uid": "HEALTH_S9:R1",
+   "session_id": "HEALTH_S9",
+   "date": "2025-04-19",
+   "text": "user: The later screens make yesterday look a little different.\nassistant: Okay, I'll keep track as we go.",
+   "rendered": "[HEALTH_S9:R1] (2025-04-19)\nuser: The later screens make yesterday look a little different.\nassistant: Okay, I'll keep track as we go."
+  },
+  {
+   "uid": "HEALTH_S9:R2",
+   "session_id": "HEALTH_S9",
+   "date": "2025-04-19",
+   "text": "user: Here's the later dashboard.\nassistant: Got it, I've got this one.",
+   "rendered": "[HEALTH_S9:R2] (2025-04-19)\nuser: Here's the later dashboard.\nassistant: Got it, I've got this one.\nimage:\nimage_id: HEALTH_S9:R2:IMG_1\nimage_caption: This is a digital health dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 19, 2025, displaying key metrics related to blood sugar management. The interface features a dark blue background with light-colored text and graphs, including a line chart labeled “Glucose Trend” showing a relatively stable glucose level over time. Key statistics are presented in boxes: 86% of the time in range, 26 points of meal variability,\n"
+  },
+  {
+   "uid": "HEALTH_S9:R3",
+   "session_id": "HEALTH_S9",
+   "date": "2025-04-19",
+   "text": "user: And the comparison trend after that.\nassistant: Okay, I've got this too.",
+   "rendered": "[HEALTH_S9:R3] (2025-04-19)\nuser: And the comparison trend after that.\nassistant: Okay, I've got this too.\nimage:\nimage_id: HEALTH_S9:R3:IMG_1\nimage_caption: This is a digital dashboard titled “Daily Glucose Dashboard” dated April 19, 2025, for Maya Patel, displaying key metrics related to blood sugar management. The interface features a dark blue background with glowing light blue and green elements, including a line graph showing a stable glucose trend over time, and three circular gauges indicating “Morning Response” (84%), “Movement Goal” (66%), and “Late Window” (57%). Key\n"
+  },
+  {
+   "uid": "HEALTH_S9:R4",
+   "session_id": "HEALTH_S9",
+   "date": "2025-04-19",
+   "text": "user: Yesterday's read may have been a little loose once I compare it with the later screens.\nassistant: Got it, I'll keep that in context.",
+   "rendered": "[HEALTH_S9:R4] (2025-04-19)\nuser: Yesterday's read may have been a little loose once I compare it with the later screens.\nassistant: Got it, I'll keep that in context."
+  },
+  {
+   "uid": "HEALTH_S9:R5",
+   "session_id": "HEALTH_S9",
+   "date": "2025-04-19",
+   "text": "user: This was the breakfast that went with it.\nassistant: Got it.",
+   "rendered": "[HEALTH_S9:R5] (2025-04-19)\nuser: This was the breakfast that went with it.\nassistant: Got it.\nimage:\nimage_id: HEALTH_S9:R5:IMG_1\nimage_caption: This is a top-down, overhead photograph of a white ceramic bowl filled with creamy yogurt topped with vibrant red strawberries, deep blueberries, and sliced yellow bananas, arranged neatly in a circular pattern. To the right of the bowl rests a sleek, metallic spoon, both placed on a smooth, neutral beige surface that provides a soft, minimalist backdrop. There are no people or text visible in the image, and the composition emphasizes the natural colors and textures of the fresh fruit and yogurt,\n"
+  },
+  {
+   "uid": "HEALTH_S9:R6",
+   "session_id": "HEALTH_S9",
+   "date": "2025-04-19",
+   "text": "user: This is the summary card from that day.\nassistant: Okay, I'll keep this with the rest.",
+   "rendered": "[HEALTH_S9:R6] (2025-04-19)\nuser: This is the summary card from that day.\nassistant: Okay, I'll keep this with the rest.\nimage:\nimage_id: HEALTH_S9:R6:IMG_1\nimage_caption: This is a digital dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 19, 2025, displaying key metrics related to blood sugar management. The interface features a dark blue background with glowing white and colored text, including a line graph showing a stable glucose trend, and three circular progress indicators for Morning Response (84%), Movement Goal (66%), and Late Window (57%). Key numerical data points include 82% Time\n"
+  },
+  {
+   "uid": "HEALTH_S9:R7",
+   "session_id": "HEALTH_S9",
+   "date": "2025-04-19",
+   "text": "user: Here's the evening glucose screen.\nassistant: Got it, I'll keep it with today's context.",
+   "rendered": "[HEALTH_S9:R7] (2025-04-19)\nuser: Here's the evening glucose screen.\nassistant: Got it, I'll keep it with today's context.\nimage:\nimage_id: HEALTH_S9:R7:IMG_1\nimage_caption: This is a digital dashboard titled “Daily Glucose Dashboard” dated April 19, 2025, belonging to Maya Patel, displaying real-time glucose metrics on a dark blue background with light-colored text and graphs. Key metrics include 91% Time in Range, 15 points of Meal Variability, and 1.8 hours of Evening Drift, each in a distinct colored box (green, blue, orange). Below, a line graph shows\n"
+  },
+  {
+   "uid": "HEALTH_S9:R8",
+   "session_id": "HEALTH_S9",
+   "date": "2025-04-19",
+   "text": "user: Please keep this with yesterday, but not as the same takeaway.\nassistant: Okay, I'll keep that in mind.",
+   "rendered": "[HEALTH_S9:R8] (2025-04-19)\nuser: Please keep this with yesterday, but not as the same takeaway.\nassistant: Okay, I'll keep that in mind."
+  },
+  {
+   "uid": "HEALTH_S10:R1",
+   "session_id": "HEALTH_S10",
+   "date": "2025-04-22",
+   "text": "user: I had to make another real-world decision today. Please keep these options with the earlier notes.\nassistant: Okay, I'll keep track as we go.",
+   "rendered": "[HEALTH_S10:R1] (2025-04-22)\nuser: I had to make another real-world decision today. Please keep these options with the earlier notes.\nassistant: Okay, I'll keep track as we go."
+  },
+  {
+   "uid": "HEALTH_S10:R2",
+   "session_id": "HEALTH_S10",
+   "date": "2025-04-22",
+   "text": "user: This is one snack option.\nassistant: Got it, I've got this one.",
+   "rendered": "[HEALTH_S10:R2] (2025-04-22)\nuser: This is one snack option.\nassistant: Got it, I've got this one.\nimage:\nimage_id: HEALTH_S10:R2:IMG_1\nimage_caption: This is a top-down photograph of two items resting on a light beige, speckled countertop. On the left is a clear, resealable plastic wrapper containing a rectangular granola bar studded with visible nuts and seeds, primarily sunflower seeds and peanuts. To the right is a transparent plastic bottle with a white screw-top cap, filled with a golden-brown liquid, likely honey or a similar sweet beverage. No text, numbers, or people are visible in\n"
+  },
+  {
+   "uid": "HEALTH_S10:R3",
+   "session_id": "HEALTH_S10",
+   "date": "2025-04-22",
+   "text": "user: This is the dinner option.\nassistant: Okay, I've got this too.",
+   "rendered": "[HEALTH_S10:R3] (2025-04-22)\nuser: This is the dinner option.\nassistant: Okay, I've got this too.\nimage:\nimage_id: HEALTH_S10:R3:IMG_1\nimage_caption: This is a top-down photograph of a plated meal on a wooden table, featuring a beige ceramic plate with a grilled chicken breast, a scoop of creamy mashed potatoes, and a serving of steamed broccoli florets. To the right of the plate lies a black-handled knife, and above the plate, a silver fork rests on a folded beige napkin. The lighting is warm, casting soft shadows, and the image captures a cozy, home-cooked meal with no visible text\n"
+  },
+  {
+   "uid": "HEALTH_S10:R4",
+   "session_id": "HEALTH_S10",
+   "date": "2025-04-22",
+   "text": "user: I'm trying to remember which option fits better with the earlier context.\nassistant: Got it, I'll keep that in context.",
+   "rendered": "[HEALTH_S10:R4] (2025-04-22)\nuser: I'm trying to remember which option fits better with the earlier context.\nassistant: Got it, I'll keep that in context."
+  },
+  {
+   "uid": "HEALTH_S10:R5",
+   "session_id": "HEALTH_S10",
+   "date": "2025-04-22",
+   "text": "user: Here's the dashboard after the snack.\nassistant: Got it.",
+   "rendered": "[HEALTH_S10:R5] (2025-04-22)\nuser: Here's the dashboard after the snack.\nassistant: Got it.\nimage:\nimage_id: HEALTH_S10:R5:IMG_1\nimage_caption: This is a dark-themed digital dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 22, 2025, displaying key metrics like 90% Time in Range, 28 pts Meal Variability, and 1.5h Evening Drift. The dashboard features a line graph showing a stable glucose trend over time, alongside three circular charts indicating Morning Response (84%), Movement Goal (66%), and Late Window (5\n"
+  },
+  {
+   "uid": "HEALTH_S10:R6",
+   "session_id": "HEALTH_S10",
+   "date": "2025-04-22",
+   "text": "user: Here's the dashboard after dinner.\nassistant: Okay, I'll keep this with the rest.",
+   "rendered": "[HEALTH_S10:R6] (2025-04-22)\nuser: Here's the dashboard after dinner.\nassistant: Okay, I'll keep this with the rest.\nimage:\nimage_id: HEALTH_S10:R6:IMG_1\nimage_caption: This is a dark-themed digital dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 22, 2025, displaying key metrics related to blood sugar management. The screen features several widgets: a 78% “Time In Range” indicator, a 27-point “Meal Variability” score, and a 3.3-hour “Evening Drift” metric, each with distinct colored icons (green, blue, orange).\n"
+  },
+  {
+   "uid": "HEALTH_S10:R7",
+   "session_id": "HEALTH_S10",
+   "date": "2025-04-22",
+   "text": "user: This is the choice comparison card.\nassistant: Got it, I'll keep it with today's context.",
+   "rendered": "[HEALTH_S10:R7] (2025-04-22)\nuser: This is the choice comparison card.\nassistant: Got it, I'll keep it with today's context.\nimage:\nimage_id: HEALTH_S10:R7:IMG_1\nimage_caption: This is a digital health dashboard titled “Daily Glucose Dashboard” dated April 22, 2025, belonging to Maya Patel, displaying key metrics for glucose management. The interface features a dark blue background with three primary boxes at the top showing “Time in Range” at 79%, “Meal Variability” at 17 pts, and “Evening Drift” at 4.9h. Below, a line graph illustrates the “Gl\n"
+  },
+  {
+   "uid": "HEALTH_S10:R8",
+   "session_id": "HEALTH_S10",
+   "date": "2025-04-22",
+   "text": "user: Please keep this with the earlier notes and screens.\nassistant: Okay, I'll keep that in mind.",
+   "rendered": "[HEALTH_S10:R8] (2025-04-22)\nuser: Please keep this with the earlier notes and screens.\nassistant: Okay, I'll keep that in mind."
+  },
+  {
+   "uid": "HEALTH_S11:R1",
+   "session_id": "HEALTH_S11",
+   "date": "2025-04-24",
+   "text": "user: There's another follow-up today. Please keep it with the recent notes.\nassistant: Okay, I'll keep track as we go.",
+   "rendered": "[HEALTH_S11:R1] (2025-04-24)\nuser: There's another follow-up today. Please keep it with the recent notes.\nassistant: Okay, I'll keep track as we go."
+  },
+  {
+   "uid": "HEALTH_S11:R2",
+   "session_id": "HEALTH_S11",
+   "date": "2025-04-24",
+   "text": "user: Here's the follow-up message inbox.\nassistant: Got it, I've got this one.",
+   "rendered": "[HEALTH_S11:R2] (2025-04-24)\nuser: Here's the follow-up message inbox.\nassistant: Got it, I've got this one.\nimage:\nimage_id: HEALTH_S11:R2:IMG_1\nimage_caption: This is a digital screenshot of the Northline Health Portal’s message interface, dated April 24, 2025, displaying a message thread labeled “Thread 3 of 4” with a D11 identifier at the bottom right. The message, from Dr. Elena Ramirez, is a follow-up check-in with a “reviewed” status, advising to “Continue pairing carbs with protein or fiber,” and notes that it will be compared with later dashboard checks\n"
+  },
+  {
+   "uid": "HEALTH_S11:R3",
+   "session_id": "HEALTH_S11",
+   "date": "2025-04-24",
+   "text": "user: I'm opening the follow-up note.\nassistant: Okay, I've got this too.",
+   "rendered": "[HEALTH_S11:R3] (2025-04-24)\nuser: I'm opening the follow-up note.\nassistant: Okay, I've got this too.\nimage:\nimage_id: HEALTH_S11:R3:IMG_1\nimage_caption: This is a digital screenshot of the Northline Health Portal’s message interface, dated April 24, 2025, displaying a message thread labeled “Thread 3 of 4” with a D11 identifier at the bottom right. The message, from Dr. Elena Ramirez, is a follow-up check-in with a “reviewed” status, advising to “Continue pairing carbs with protein or fiber,” and notes that it will be compared with later dashboard checks\n"
+  },
+  {
+   "uid": "HEALTH_S11:R4",
+   "session_id": "HEALTH_S11",
+   "date": "2025-04-24",
+   "text": "user: There's another follow-up note, and I want to remember it with the earlier one.\nassistant: Got it, I'll keep that in context.",
+   "rendered": "[HEALTH_S11:R4] (2025-04-24)\nuser: There's another follow-up note, and I want to remember it with the earlier one.\nassistant: Got it, I'll keep that in context."
+  },
+  {
+   "uid": "HEALTH_S11:R5",
+   "session_id": "HEALTH_S11",
+   "date": "2025-04-24",
+   "text": "user: Here's the follow-up dashboard.\nassistant: Got it.",
+   "rendered": "[HEALTH_S11:R5] (2025-04-24)\nuser: Here's the follow-up dashboard.\nassistant: Got it.\nimage:\nimage_id: HEALTH_S11:R5:IMG_1\nimage_caption: This is a digital dashboard titled “Daily Glucose Dashboard” dated April 24, 2025, belonging to Maya Patel, displaying comprehensive metrics for glucose management. The interface features a dark blue background with light-colored text and charts, including a line graph showing a stable glucose trend, three circular progress indicators (Morning Response 84%, Movement Goal 66%, Late Window 57%), and three key metrics boxes showing 81% Time in Range\n"
+  },
+  {
+   "uid": "HEALTH_S11:R6",
+   "session_id": "HEALTH_S11",
+   "date": "2025-04-24",
+   "text": "user: This is the compact summary screen.\nassistant: Okay, I'll keep this with the rest.",
+   "rendered": "[HEALTH_S11:R6] (2025-04-24)\nuser: This is the compact summary screen.\nassistant: Okay, I'll keep this with the rest.\nimage:\nimage_id: HEALTH_S11:R6:IMG_1\nimage_caption: This is a digital dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 24, 2025, displaying a comprehensive overview of her glucose management metrics. The interface features a dark blue background with multiple widgets showing key data points: 81% of her time was in the glucose range, meal variability was 24 points, and evening drift was 3.3 hours. Below, a line graph illustrates the glucose trend over the day\n"
+  },
+  {
+   "uid": "HEALTH_S11:R7",
+   "session_id": "HEALTH_S11",
+   "date": "2025-04-24",
+   "text": "user: I'm logging the latest snack.\nassistant: Got it, I'll keep it with today's context.",
+   "rendered": "[HEALTH_S11:R7] (2025-04-24)\nuser: I'm logging the latest snack.\nassistant: Got it, I'll keep it with today's context.\nimage:\nimage_id: HEALTH_S11:R7:IMG_1\nimage_caption: This is a warm, close-up photograph of a small ceramic bowl filled with creamy white yogurt, generously topped with a vibrant mix of fresh berries — including red raspberries, dark blueberries, and a few blackberries — arranged in a circular pattern atop the yogurt. A metallic spoon rests diagonally inside the bowl, its handle extending toward the upper right corner. The bowl sits on a speckled brown and beige countertop, bathed in soft, directional lighting that casts a\n"
+  },
+  {
+   "uid": "HEALTH_S11:R8",
+   "session_id": "HEALTH_S11",
+   "date": "2025-04-24",
+   "text": "user: Please keep this with the follow-up note.\nassistant: Okay, I'll keep that in mind.",
+   "rendered": "[HEALTH_S11:R8] (2025-04-24)\nuser: Please keep this with the follow-up note.\nassistant: Okay, I'll keep that in mind."
+  },
+  {
+   "uid": "HEALTH_S12:R1",
+   "session_id": "HEALTH_S12",
+   "date": "2025-04-28",
+   "text": "user: This is the month wrap-up. Please keep it with the newer notes and screens.\nassistant: Okay, I'll keep track as we go.",
+   "rendered": "[HEALTH_S12:R1] (2025-04-28)\nuser: This is the month wrap-up. Please keep it with the newer notes and screens.\nassistant: Okay, I'll keep track as we go."
+  },
+  {
+   "uid": "HEALTH_S12:R2",
+   "session_id": "HEALTH_S12",
+   "date": "2025-04-28",
+   "text": "user: Here's the month summary dashboard.\nassistant: Got it, I've got this one.",
+   "rendered": "[HEALTH_S12:R2] (2025-04-28)\nuser: Here's the month summary dashboard.\nassistant: Got it, I've got this one.\nimage:\nimage_id: HEALTH_S12:R2:IMG_1\nimage_caption: This is a digital dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 28, 2025, displaying key metrics related to blood sugar management. The interface features a dark blue background with glowing white and colored text, including three primary indicators: 86% Time in Range (green), 17 pts Meal Variability (blue), and 1.8h Evening Drift (orange). Below, a line graph labeled “Gl\n"
+  },
+  {
+   "uid": "HEALTH_S12:R3",
+   "session_id": "HEALTH_S12",
+   "date": "2025-04-28",
+   "text": "user: This is the multi-day comparison trend.\nassistant: Okay, I've got this too.",
+   "rendered": "[HEALTH_S12:R3] (2025-04-28)\nuser: This is the multi-day comparison trend.\nassistant: Okay, I've got this too.\nimage:\nimage_id: HEALTH_S12:R3:IMG_1\nimage_caption: This is a dark-themed digital dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 28, 2025, displaying comprehensive glucose monitoring metrics. The screen features key statistics including 88% Time in Range, 20 pts Meal Variability, and 1.6h Evening Drift, each with distinct colored indicators (green, blue, orange). Below, a line graph illustrates the Glucose Trend with a light blue line hovering\n"
+  },
+  {
+   "uid": "HEALTH_S12:R4",
+   "session_id": "HEALTH_S12",
+   "date": "2025-04-28",
+   "text": "user: Here's the metric panel grid.\nassistant: Got it, I'll keep that in context.",
+   "rendered": "[HEALTH_S12:R4] (2025-04-28)\nuser: Here's the metric panel grid.\nassistant: Got it, I'll keep that in context.\nimage:\nimage_id: HEALTH_S12:R4:IMG_1\nimage_caption: This is a digital dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 28, 2025, displaying comprehensive glucose metrics against a dark blue background. Key indicators include 82% Time in Range, 10 points of Meal Variability, and a 4.3-hour Evening Drift, each with distinct colored icons (green, blue, orange). Below, a line graph shows the Glucose Trend, while three circular charts\n"
+  },
+  {
+   "uid": "HEALTH_S12:R5",
+   "session_id": "HEALTH_S12",
+   "date": "2025-04-28",
+   "text": "user: I want the final summary to reflect what still seems current.\nassistant: Got it.",
+   "rendered": "[HEALTH_S12:R5] (2025-04-28)\nuser: I want the final summary to reflect what still seems current.\nassistant: Got it."
+  },
+  {
+   "uid": "HEALTH_S12:R6",
+   "session_id": "HEALTH_S12",
+   "date": "2025-04-28",
+   "text": "user: This is the callback lunch.\nassistant: Okay, I'll keep this with the rest.",
+   "rendered": "[HEALTH_S12:R6] (2025-04-28)\nuser: This is the callback lunch.\nassistant: Okay, I'll keep this with the rest.\nimage:\nimage_id: HEALTH_S12:R6:IMG_1\nimage_caption: This is a top-down, high-resolution food photograph capturing a balanced meal in a white ceramic bowl, resting on a neutral beige surface. The bowl contains four distinct sections: seasoned grilled chicken breast slices (three pieces) on the upper right, a mound of brown rice occupying the lower right, a cluster of bright orange baby carrots (eight individual pieces) in the lower left, and a mix of green broccoli florets (approximately six pieces) in the upper left. There are no\n"
+  },
+  {
+   "uid": "HEALTH_S12:R7",
+   "session_id": "HEALTH_S12",
+   "date": "2025-04-28",
+   "text": "user: Here's the final overview screen.\nassistant: Got it, I'll keep it with today's context.",
+   "rendered": "[HEALTH_S12:R7] (2025-04-28)\nuser: Here's the final overview screen.\nassistant: Got it, I'll keep it with today's context.\nimage:\nimage_id: HEALTH_S12:R7:IMG_1\nimage_caption: This is a digital dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 28, 2025, displaying comprehensive glucose metrics against a dark blue background. Key indicators include 79% of time in range, 19 points of meal variability, and an 2.8-hour evening drift, each with distinct colored status icons (green, blue, orange). Below, a line graph labeled “Glucose Trend” shows a relatively stable\n"
+  },
+  {
+   "uid": "HEALTH_S12:R8",
+   "session_id": "HEALTH_S12",
+   "date": "2025-04-28",
+   "text": "user: This is the timeline summary.\nassistant: Okay, I'll keep that in mind.",
+   "rendered": "[HEALTH_S12:R8] (2025-04-28)\nuser: This is the timeline summary.\nassistant: Okay, I'll keep that in mind.\nimage:\nimage_id: HEALTH_S12:R8:IMG_1\nimage_caption: This is a dark-themed digital dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 28, 2025, displaying real-time glucose metrics. The screen features key statistics including 82% Time in Range, 19 points of Meal Variability, and a 1.3-hour Evening Drift, each with distinct colored indicators (green, blue, orange). Below, a line graph shows a Glucose Trend with a steady,\n"
+  },
+  {
+   "uid": "HEALTH_S12:R9",
+   "session_id": "HEALTH_S12",
+   "date": "2025-04-28",
+   "text": "user: And the final ring/card screen.\nassistant: Got it, I've got this one too.",
+   "rendered": "[HEALTH_S12:R9] (2025-04-28)\nuser: And the final ring/card screen.\nassistant: Got it, I've got this one too.\nimage:\nimage_id: HEALTH_S12:R9:IMG_1\nimage_caption: This is a digital health dashboard titled “Daily Glucose Dashboard” dated April 28, 2025, for a user named Maya Patel, displaying key metrics related to blood sugar management. The interface features a dark blue background with light-colored text and charts, including a line graph showing a “Glucose Trend” with a steady, slightly fluctuating line over time. Key statistics are presented in boxes: 81% of glucose levels were in range, meal\n"
+  },
+  {
+   "uid": "HEALTH_S12:R10",
+   "session_id": "HEALTH_S12",
+   "date": "2025-04-28",
+   "text": "user: This should help tie things together.\nassistant: That makes sense. I'll keep it tied together.",
+   "rendered": "[HEALTH_S12:R10] (2025-04-28)\nuser: This should help tie things together.\nassistant: That makes sense. I'll keep it tied together."
+  }
+ ],
+ "sessions": [
+  "HEALTH_S1",
+  "HEALTH_S10",
+  "HEALTH_S11",
+  "HEALTH_S12",
+  "HEALTH_S2",
+  "HEALTH_S3",
+  "HEALTH_S4",
+  "HEALTH_S5",
+  "HEALTH_S6",
+  "HEALTH_S7",
+  "HEALTH_S8",
+  "HEALTH_S9"
+ ],
+ "h3": [
+  {
+   "text": "[memory note HEALTH_S1:R1 .. HEALTH_S1:R7] (2025-04-01)\n- Session: HEALTH_S1\n- Date: 2025-04-01\n- R1: User instructed assistant to keep track of uploaded items across sessions.\n- R2: User uploaded image HEALTH_S1:R2:IMG_1 — digital health dashboard titled “Daily Glucose Dashboard” for Maya Patel, April 1, 2025. Dark blue background. Metrics: 82% glucose readings in target range, 19 pts meal variability, 2.8h evening drift. Stable recovery note in purple. Line graph shows stable trend. Three circular widgets visible.\n- R3: User uploaded image HEALTH_S1:R3:IMG_1 — same dashboard for Maya Patel, April 1, 2025. Dark blue background. Metrics: 80% Time in Range, 16 pts Meal Variability, 4.3h Evening Drift. Colored indicators: green, blue, orange. Line graph shows Glucose Trend.\n- R4: User uploaded baseline week data; stated preference: “mostly want to watch the pattern.”\n- R5: User uploaded image HEALTH_S1:R5:IMG_1 — screenshot of “Northline Health Portal” dated April 1, 2025. Clean, modern design, blue header, light gray background. Message thread from Dr. Elena Ramirez, Thread 3 of 4. Message status: “reviewed.” Note: “continue pairing carbs with protein or fiber.”\n- R6: User uploaded image HEALTH_S1:R6:IMG_1 — dark-themed dashboard titled “Daily Glucose Dashboard” for Maya Patel, April 1, 2025. Top three boxes: “Time in Range” 92% (green dot), “Meal Variability” 12 pts (blue dot), “Evening Drift” 2.1h (orange dot).\n- R7: User noted today’s note felt more specific than earlier guidance; assistant acknowledged and kept it with today’s context.",
+   "tokens": 455,
+   "units": [
+    "HEALTH_S1:R1",
+    "HEALTH_S1:R2",
+    "HEALTH_S1:R3",
+    "HEALTH_S1:R4",
+    "HEALTH_S1:R5",
+    "HEALTH_S1:R6",
+    "HEALTH_S1:R7"
+   ]
+  },
+  {
+   "text": "[memory note HEALTH_S2:R1 .. HEALTH_S2:R8] (2025-04-03)\n- Date: 2025-04-03\n- Session ID: HEALTH_S2\n- Round R1: User requests precise visual record for meal logging; assistant confirms tracking.\n- Round R2: User logs breakfast; assistant confirms.  \n  Image: HEALTH_S2:R2:IMG_1  \n  Caption: Top-down, high-res photo of yogurt bowl on beige surface. Silver spoon upper right. Contents: creamy white yogurt, deep blueberries, plump red raspberries, sliced yellow bananas, golden-brown granola. No people, text, or numbers visible.\n- Round R3: User logs lunch; assistant confirms.  \n  Image: HEALTH_S2:R3:IMG_1  \n  Caption: Top-down photo of meal in white ceramic bowl on light wood table beside silver fork. Contents: grilled chicken slices, white rice, green cucumber rounds, leafy arugula, small glass jar of creamy yellow sauce. No people, text, or numbers visible.\n- Round R4: User notes short walk after lunch; assistant confirms to remember with dashboard.\n- Round R5: User provides post-lunch dashboard card.  \n  Image: HEALTH_S2:R5:IMG_1  \n  Caption: Digital dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 3, 2025. Dark blue background, glowing white/colored text. Metrics: 80% Time in Range (green), 10 pts Meal Variability (blue), 4.9h Evening Drift (orange). Below: line graph showing “Gl” (partial).\n- Round R6: User provides evening trend.  \n  Image: HEALTH_S2:R6:IMG_1  \n  Caption: Dark-themed dashboard for Maya Patel, April 3, 2025. Metrics: “Time In Range” 88% (green dot), “Meal Variability” 28 pts (blue dot), “Evening Drift” 2.1h (orange dot).\n- Round R7: User provides activity summary.  \n  Image: HEALTH_S2:R7:IMG_1  \n  Caption: Dashboard for Maya Patel, April 3, 2025. Dark blue background, glowing text. Metrics: line graph of stable glucose trend; circular indicators: Morning Response 84%, Movement Goal 66%, Late Window 57%. Numerical: 79% Time in Range (partial).\n- Round R8: User notes desire to remember which meals felt steadier; assistant confirms to keep in mind.",
+   "tokens": 569,
+   "units": [
+    "HEALTH_S2:R1",
+    "HEALTH_S2:R2",
+    "HEALTH_S2:R3",
+    "HEALTH_S2:R4",
+    "HEALTH_S2:R5",
+    "HEALTH_S2:R6",
+    "HEALTH_S2:R7",
+    "HEALTH_S2:R8"
+   ]
+  },
+  {
+   "text": "[memory note HEALTH_S3:R1 .. HEALTH_S3:R8] (2025-04-05)\n- Date: 2025-04-05  \n- Session ID: HEALTH_S3  \n- Round R1: User requests image-grounded record keeping. Assistant confirms: “Okay, I'll keep track as we go.”  \n- Round R2: User provides message inbox screenshot.  \n  - Image ID: HEALTH_S3:R2:IMG_1  \n  - Caption: Northline Health Portal message interface, April 5, 2025.  \n  - Message: From Dr. Elena Ramirez, subject “follow-up check-in.”  \n  - Status: “Reviewed.”  \n  - Note: “Continue pairing carbs with protein or fiber.”  \n  - Thread count: 4-thread.  \n  - Design: Dark blue header, light gray background.  \n- Round R3: User opens message detail.  \n  - Image ID: HEALTH_S3:R3:IMG_1  \n  - Caption: Same as R2 — identical screenshot of message thread from Dr. Elena Ramirez.  \n- Round R4: User states: “Dr. Elena Ramirez sent guidance I want to keep with these screens.”  \n  - Assistant: “Got it, I'll keep that in context.”  \n- Round R5: User provides trend screen.  \n  - Image ID: HEALTH_S3:R5:IMG_1  \n  - Caption: “Daily Glucose Dashboard” for Maya Patel, April 4, 2025.  \n  - Metrics:  \n    - 84% Time in Range (green indicator)  \n    - 11 pts Meal Variability (blue indicator)  \n    - 1.9h Evening Drift (orange indicator)  \n  - Graph: “Glucose Trend” line graph.  \n  - Background: Dark blue.  \n- Round R6: User provides breakfast photo.  \n  - Image ID: HEALTH_S3:R6:IMG_1  \n  - Caption: Top-down photograph of white ceramic bowl.  \n  - Contents:  \n    - Creamy white yogurt (base)  \n    - Dark blueberries  \n    - Bright orange slices  \n    - Sliced bananas  \n    - Golden-brown granola  \n  - Colors: Deep blues, juicy oranges, creamy whites, warm yellows.  \n  - No people or text visible.  \n- Round R7: User provides nightly summary.  \n  - Image ID: HEALTH_S3:R7:IMG_1  \n  - Caption: “Daily Glucose Dashboard” for Maya Patel, April 5, 2025.  \n  - Metrics:  \n    - 84% Time in Range (glowing white text)  \n    - 66% Movement Goal (circular indicator)  \n    - 57% Late Window (circular indicator)  \n  - Graph: Stable glucose trend line.  \n  - Background: Dark blue.  \n- Round R8: User: “I want to remember this note with the screenshots.”  \n  - Assistant: “Okay, I'll keep that in mind.”",
+   "tokens": 662,
+   "units": [
+    "HEALTH_S3:R1",
+    "HEALTH_S3:R2",
+    "HEALTH_S3:R3",
+    "HEALTH_S3:R4",
+    "HEALTH_S3:R5",
+    "HEALTH_S3:R6",
+    "HEALTH_S3:R7",
+    "HEALTH_S3:R8"
+   ]
+  },
+  {
+   "text": "[memory note HEALTH_S4:R1 .. HEALTH_S4:R8] (2025-04-08)\n- Date: 2025-04-08\n- User: Maya Patel\n- Session ID: HEALTH_S4\n- Round R1: User indicates workout day; requests snack and timing synced with dashboard. Assistant confirms tracking.\n- Round R2: User provides pre-workout dashboard. Assistant acknowledges receipt.\n  - Image ID: HEALTH_S4:R2:IMG_1\n  - Caption: “Daily Glucose Dashboard” for Maya Patel, April 8, 2025. Dark blue background. Metrics: 85% Time in Range (green), 26 pts Meal Variability (blue), 4.3h Evening Drift (orange). Line graph below.\n- Round R3: User provides post-workout dashboard. Assistant acknowledges.\n  - Image ID: HEALTH_S4:R3:IMG_1\n  - Caption: “Daily Glucose Dashboard” for Maya Patel, April 8, 2025. Dark blue background. Metrics: 80% Time in Range (green), 27 pts Meal Variability (not fully visible). Line graph: Glucose Trend stable with slight upward curve.\n- Round R4: User provides movement card. Assistant acknowledges.\n  - Image ID: HEALTH_S4:R4:IMG_1\n  - Caption: “Daily Glucose Dashboard” for Maya Patel, April 8, 2025. Dark blue background. Metrics: 88% glucose in range, 26 pts meal variability, 2.0h evening drift. Line graph: glucose trend over day.\n- Round R5: User expresses uncertainty about snack effect or overreading one day. Assistant acknowledges.\n- Round R6: User logs pre-workout snack. Assistant acknowledges.\n  - Image ID: HEALTH_S4:R6:IMG_1\n  - Caption: Top-down photograph of snack on black textured lunch bag. Items: one ripe yellow banana, one small white peanut butter packet, four square light-brown saltine crackers. Background: neutral beige. No text/numbers visible.\n- Round R7: User provides end-of-day trend. Assistant acknowledges.\n  - Image ID: HEALTH_S4:R7:IMG_1\n  - Caption: “Daily Glucose Dashboard” for Maya Patel, April 8, 2025. Dark blue background. Metrics: 89% Time in Range, 17 pts Meal Variability, 3.0h Evening Drift (partial). Line graph: Glucose Trend stable with minor fluctuations.\n- Round R8: User requests to keep current context open for later. Assistant acknowledges.",
+   "tokens": 579,
+   "units": [
+    "HEALTH_S4:R1",
+    "HEALTH_S4:R2",
+    "HEALTH_S4:R3",
+    "HEALTH_S4:R4",
+    "HEALTH_S4:R5",
+    "HEALTH_S4:R6",
+    "HEALTH_S4:R7",
+    "HEALTH_S4:R8"
+   ]
+  },
+  {
+   "text": "[memory note HEALTH_S5:R1 .. HEALTH_S5:R7] (2025-04-10)\n- Date: 2025-04-10  \n- Session ID: HEALTH_S5  \n- Round R1: User requests comparison of lunches with earlier screens. Assistant confirms tracking.  \n- Round R2: User provides first lunch option. Assistant acknowledges.  \n  - Image ID: HEALTH_S5:R2:IMG_1  \n  - Caption: Top-down photo of meal on light beige ceramic plate on warm-toned wooden table. Contains two toasted sandwich halves (turkey/lettuce) and fresh green salad (mixed greens, cherry tomatoes, purple lettuce). No text/numbers. Balanced composition, no people.  \n- Round R3: User provides second lunch option. Assistant acknowledges.  \n  - Image ID: HEALTH_S5:R3:IMG_1  \n  - Caption: Top-down photo of meal on light beige speckled plate on wooden surface. Left: tortilla wrap (leafy greens, carrots, purple cabbage). Right: pile of sliced cucumbers. Greens vibrant green/purple; cucumbers pale green; tortilla beige. No text/numbers.  \n- Round R4: User provides comparison card. Assistant acknowledges.  \n  - Image ID: HEALTH_S5:R4:IMG_1  \n  - Caption: Digital dashboard “Daily Glucose Dashboard” dated April 10, 2025, for Maya Patel. Dark navy background. Metrics: 87% Time in Range, 13 pts Meal Variability, 2.3h Evening Drift. Icons: green, blue, orange. Line graph below shows stable glucose trend.  \n- Round R5: User requests to remember which lunch looked calmer later. Assistant acknowledges.  \n- Round R6: User provides follow-up trend. Assistant acknowledges.  \n  - Image ID: HEALTH_S5:R6:IMG_1  \n  - Caption: Digital dashboard “Daily Glucose Dashboard” for Maya Patel, dated May 10, 2025. Dark blue background. Metrics: 82% Time in Range, 10 pts Meal Variability, 3.6h Evening Drift. Icons: green, blue, orange.  \n- Round R7: User provides recap dashboard. Assistant acknowledges.  \n  - Image ID: HEALTH_S5:R7:IMG_1  \n  - Caption: Digital dashboard “Daily Glucose Dashboard” for Maya Patel, dated April 10, 2025. Metrics: 79% Time in Range, 12 pts Meal Variability, 4.9h Evening Drift. Icons: green, blue, orange. Line graph labeled “Glucose Trend” shows stable line with small blue marker.  \n- All images are digital dashboards or top-down food photos.  \n- User’s focus: comparing lunch visuals and tracking glucose trends over time (April 10 and May 10, 2025).  \n- Subject: Maya",
+   "tokens": 643,
+   "units": [
+    "HEALTH_S5:R1",
+    "HEALTH_S5:R2",
+    "HEALTH_S5:R3",
+    "HEALTH_S5:R4",
+    "HEALTH_S5:R5",
+    "HEALTH_S5:R6",
+    "HEALTH_S5:R7"
+   ]
+  },
+  {
+   "text": "[memory note HEALTH_S6:R1 .. HEALTH_S6:R8] (2025-04-12)\n- Date: 2025-04-12\n- Session ID: HEALTH_S6\n- Round R1: User sends new note; assistant confirms: “Okay, I'll keep track as we go.”\n- Round R2: User sends updated message; assistant confirms: “Got it, I've got this one.”\n  - Image: HEALTH_S6:R2:IMG_1\n  - Caption: Digital screenshot of “Northline Health Portal” dated April 12, 2025. Message thread labeled “Messages” with “Priority: follow-up” tag. Message from Dr. Elena Ramirez: “small paired carbs can fit before planned workouts”; note to keep separate for later evening snack decisions. Interface: clean, modern.\n- Round R3: User notes message feels different; assistant confirms: “Okay, I've got this too.”\n- Round R4: User sends supporting trend; assistant confirms: “Got it, I'll keep that in context.”\n  - Image: HEALTH_S6:R4:IMG_1\n  - Caption: Digital dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 12, 2025. Dark blue background, light text/charts. Metrics: 81% Time in Range, 15 pts Activity Match, 2.4h Recovery Pace, 3.8h Evening Drift. Line graph labeled “Gl…” (incomplete).\n- Round R5: User sends daily card grid; assistant confirms: “Got it.”\n  - Image: HEALTH_S6:R5:IMG_1\n  - Caption: Digital dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 12, 2025. Dark blue background, light text/graphical elements. Metrics: line graph (stable trend), circular indicators: Morning Response 84%, Movement Goal 66%, Late Window 57%. Summary boxes: 90% Time in Range, 85% Time in Range (possibly duplicate or misrendered), 24 pts Meal Variability, 4.5h Evening Drift.\n- Round R6: User sends snack photo; assistant confirms: “Okay, I'll keep this with the rest.”\n  - Image: HEALTH_S6:R6:IMG_1\n  - Caption: Top-down flat-lay photo: single ripe banana (brown speckles, curved peel, partially peeled, pale yellow flesh) on light gray speckled countertop; square white plastic container of creamy white yogurt to right, slightly offset, swirled surface visible. No people or text.\n- Round R7: User sends later-night trend; assistant confirms: “Got it, I'll keep it with today's context.”\n  - Image: HEALTH_S6:R7:IMG_1\n  - Caption: Digital health dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 12, 2025. Dark blue background, glowing white/colored text. Indicators: “Time In Range” 85%, “Meal",
+   "tokens": 675,
+   "units": [
+    "HEALTH_S6:R1",
+    "HEALTH_S6:R2",
+    "HEALTH_S6:R3",
+    "HEALTH_S6:R4",
+    "HEALTH_S6:R5",
+    "HEALTH_S6:R6",
+    "HEALTH_S6:R7",
+    "HEALTH_S6:R8"
+   ]
+  },
+  {
+   "text": "[memory note HEALTH_S7:R1 .. HEALTH_S7:R9] (2025-04-15)\n- Date: 2025-04-15\n- Session ID: HEALTH_S7\n- Round R1: User requests weekly comparison; assistant confirms tracking.\n- Round R2: User uploads image HEALTH_S7:R2:IMG_1 — digital dashboard titled “Daily Glucose Dashboard” for Maya Patel, April 15, 2025. Dark theme; teal, blue, orange highlights. Metrics: 86% time in range, 25 pts meal variability, 3.3h evening drift. Line graph below.\n- Round R3: User uploads image HEALTH_S7:R3:IMG_1 — same dashboard, dark blue background. Line graph shows “Glucose Trend” hovering just above 100 mg/dL. Metrics: 87% time in range, 11 pts meal variability (partial text cut off).\n- Round R4: User uploads image HEALTH_S7:R4:IMG_1 — same dashboard, dark blue background. Metrics: 81% time in range, 15 pts meal variability, 4.5h evening drift. Line graph below.\n- Round R5: User states: “This weekend breakfast felt closer to what I've been trying to do.” Assistant acknowledges.\n- Round R6: User uploads image HEALTH_S7:R6:IMG_1 — top-down photo of breakfast on beige linen. Items: two sunny-side-up eggs, two toasted bread slices, assorted berries/melon cubes, white ceramic mug with coffee, silver fork to left. Tones: earthy browns/beige, vibrant reds/blues/yellows. No people visible.\n- Round R7: User uploads image HEALTH_S7:R7:IMG_1 — dark-themed dashboard. Top boxes: “Time In Range” 84%, “Meal Variability” 18 pts, “Evening Drift” 2.6h. Colored dots: green, blue, orange. Line graph below.\n- Round R8: User uploads image HEALTH_S7:R8:IMG_1 — dark navy background, glowing blue/green/orange highlights. Metrics: 79% Time In Range, 20 pts Meal Variability, 3.6h Evening Drift. Line graph labeled “Glucose Trend” below.\n- Round R9: User requests: “I mostly want to remember which weekly screen had which layout.” Assistant confirms tracking.",
+   "tokens": 541,
+   "units": [
+    "HEALTH_S7:R1",
+    "HEALTH_S7:R2",
+    "HEALTH_S7:R3",
+    "HEALTH_S7:R4",
+    "HEALTH_S7:R5",
+    "HEALTH_S7:R6",
+    "HEALTH_S7:R7",
+    "HEALTH_S7:R8",
+    "HEALTH_S7:R9"
+   ]
+  },
+  {
+   "text": "[memory note HEALTH_S8:R1 .. HEALTH_S8:R8] (2025-04-17)\n- Date: 2025-04-17\n- Session ID: HEALTH_S8\n- Round R1: User notes “Busy day. I thought this snack might fit, but I'm not fully sure.” Assistant responds: “Okay, I'll keep track as we go.”\n- Round R2: User uploads image (ID: HEALTH_S8:R2:IMG_1) caption: “Top-down, flat-lay photograph of two snack items on light beige textured surface. Left: single rectangular granola bar in silver and brown foil wrapper, horizontally oriented, serrated edge, unreadable logo/text near top. Right: clear plastic cup filled with orange-colored fruit pieces (likely peach or mango), slightly tilted. No other text or labels visible.”\n- Round R3: User uploads image (ID: HEALTH_S8:R3:IMG_1) caption: “Digital health dashboard titled ‘Daily Glucose Dashboard’ for Maya Patel, dated April 17, 2025. Dark blue background, glowing white/colored text. Central line graph shows stable glucose trend. Key stats: 78% glucose levels in range, meal variability 17 points.”\n- Round R4: User: “I was being a little looser today because of the earlier note.” Assistant: “Got it, I'll keep that in context.”\n- Round R5: User uploads image (ID: HEALTH_S8:R5:IMG_1) caption: “Dark-themed digital dashboard titled ‘Daily Glucose Dashboard’ for Maya Patel, dated April 17, 2025. Key stats: 90% time in range, 16 points meal variability, evening drift 2.1 hours. Line graph labeled ‘Glucose Trend’ shows relatively stable trend.”\n- Round R6: User uploads image (ID: HEALTH_S8:R6:IMG_1) caption: “Sleek dark-themed dashboard titled ‘Daily Glucose Dashboard’ for Maya Patel, dated April 17, 2025. Data boxes: ‘Time in Range’ 91%, ‘Meal Variability’ 17 pts, ‘Evening Drift’ 4.3h. Colored indicators: green, blue, orange.”\n- Round R7: User uploads image (ID: HEALTH_S8:R7:IMG_1) caption: “Dark-themed dashboard titled ‘Daily Glucose Dashboard’ dated April 17, 2025, for Maya Patel. Key metrics: 90% Time in Range, 28 points Meal Variability, 3.6-hour Evening Drift (green, blue, orange boxes). Line graph shows stable trend. Three circular charts below.”\n- Round R8: User: “Please keep this separate from the longer-term note.” Assistant: “Okay, I'll keep that in mind.”",
+   "tokens": 628,
+   "units": [
+    "HEALTH_S8:R1",
+    "HEALTH_S8:R2",
+    "HEALTH_S8:R3",
+    "HEALTH_S8:R4",
+    "HEALTH_S8:R5",
+    "HEALTH_S8:R6",
+    "HEALTH_S8:R7",
+    "HEALTH_S8:R8"
+   ]
+  },
+  {
+   "text": "[memory note HEALTH_S9:R1 .. HEALTH_S9:R8] (2025-04-19)\n- Date: 2025-04-19\n- Session ID: HEALTH_S9\n- Round R1: User notes later screens make yesterday look different. Assistant acknowledges.\n- Round R2: User provides dashboard image.\n  - Image ID: HEALTH_S9:R2:IMG_1\n  - Caption: “Daily Glucose Dashboard” for Maya Patel, April 19, 2025.\n  - Background: dark blue, light text/graphs.\n  - Metrics: 86% time in range, 26 points meal variability.\n- Round R3: User provides comparison trend image.\n  - Image ID: HEALTH_S9:R3:IMG_1\n  - Caption: “Daily Glucose Dashboard” for Maya Patel, April 19, 2025.\n  - Background: dark blue, glowing light blue/green elements.\n  - Gauges: Morning Response 84%, Movement Goal 66%, Late Window 57%.\n- Round R4: User notes yesterday’s read may have been looser compared to later screens. Assistant acknowledges.\n- Round R5: User provides breakfast photo.\n  - Image ID: HEALTH_S9:R5:IMG_1\n  - Caption: Top-down photo of white ceramic bowl with creamy yogurt topped with red strawberries, blueberries, and yellow bananas arranged in circle. Metallic spoon to right. Neutral beige surface. No people or text. Emphasizes fruit/yogurt textures and colors.\n- Round R6: User provides summary card image.\n  - Image ID: HEALTH_S9:R6:IMG_1\n  - Caption: “Daily Glucose Dashboard” for Maya Patel, April 19, 2025.\n  - Background: dark blue, glowing white/colored text.\n  - Metrics: 82% time in range (partial data visible).\n- Round R7: User provides evening glucose screen.\n  - Image ID: HEALTH_S9:R7:IMG_1\n  - Caption: “Daily Glucose Dashboard” for Maya Patel, April 19, 2025.\n  - Background: dark blue, light text/graphs.\n  - Metrics: 91% time in range, 15 points meal variability, 1.8 hours evening drift (green/blue/orange boxes).\n  - Graph: line graph below metrics.\n- Round R8: User requests to keep this (evening screen) with yesterday, but not as same takeaway. Assistant acknowledges.",
+   "tokens": 559,
+   "units": [
+    "HEALTH_S9:R1",
+    "HEALTH_S9:R2",
+    "HEALTH_S9:R3",
+    "HEALTH_S9:R4",
+    "HEALTH_S9:R5",
+    "HEALTH_S9:R6",
+    "HEALTH_S9:R7",
+    "HEALTH_S9:R8"
+   ]
+  },
+  {
+   "text": "[memory note HEALTH_S10:R1 .. HEALTH_S10:R8] (2025-04-22)\n- Date: 2025-04-22\n- Session ID: HEALTH_S10\n- Round R1: User indicates need to keep snack options with earlier notes. Assistant confirms retention.\n- Round R2: User presents snack option. Assistant confirms receipt.\n  - Image: HEALTH_S10:R2:IMG_1\n  - Caption: Top-down photo of two items on light beige speckled countertop.\n    - Left: Clear resealable plastic wrapper containing rectangular granola bar with visible nuts/seeds (sunflower seeds, peanuts).\n    - Right: Transparent plastic bottle with white screw-top cap, filled with golden-brown liquid (likely honey or similar sweet beverage).\n    - No text, numbers, or people visible.\n- Round R3: User presents dinner option. Assistant confirms receipt.\n  - Image: HEALTH_S10:R3:IMG_1\n  - Caption: Top-down photo of plated meal on wooden table.\n    - Beige ceramic plate: grilled chicken breast, scoop of creamy mashed potatoes, serving of steamed broccoli florets.\n    - Right of plate: black-handled knife.\n    - Above plate: silver fork resting on folded beige napkin.\n    - Warm lighting, cozy home-cooked meal, no visible text.\n- Round R4: User seeks to recall which option aligns with earlier context. Assistant confirms retention.\n- Round R5: User presents dashboard after snack.\n  - Image: HEALTH_S10:R5:IMG_1\n  - Caption: Dark-themed digital dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 22, 2025.\n    - Metrics: 90% Time in Range, 28 pts Meal Variability, 1.5h Evening Drift.\n    - Line graph: stable glucose trend over time.\n    - Circular charts: Morning Response (84%), Movement Goal (66%), Late Window (5…).\n- Round R6: User presents dashboard after dinner.\n  - Image: HEALTH_S10:R6:IMG_1\n  - Caption: Dark-themed digital dashboard titled “Daily Glucose Dashboard” for Maya Patel, dated April 22, 2025.\n    - Metrics: 78% Time in Range, 27 pts Meal Variability, 3.3h Evening Drift.\n    - Icons: green, blue, orange.\n- Round R7: User presents choice comparison card.\n  - Image: HEALTH_S10:R7:IMG_1\n  - Caption: Digital health dashboard titled “Daily Glucose Dashboard” dated April 22, 2025, for Maya Patel.\n    - Dark blue background.\n    - Top three boxes: “Time in Range” 79%, “Meal Variability” 17 pts, “Evening Drift” 4.9h.\n    - Below: line graph illustrating “Glucose…” (incomplete caption).\n- Round R8: User requests retention of this with earlier notes/screens. Assistant confirms retention.",
+   "tokens": 673,
+   "units": [
+    "HEALTH_S10:R1",
+    "HEALTH_S10:R2",
+    "HEALTH_S10:R3",
+    "HEALTH_S10:R4",
+    "HEALTH_S10:R5",
+    "HEALTH_S10:R6",
+    "HEALTH_S10:R7",
+    "HEALTH_S10:R8"
+   ]
+  },
+  {
+   "text": "[memory note HEALTH_S11:R1 .. HEALTH_S11:R8] (2025-04-24)\n- Date: 2025-04-24\n- Session ID: HEALTH_S11\n- Round R1: User requests to keep follow-up note with recent notes. Assistant confirms: “Okay, I'll keep track as we go.”\n- Round R2: User provides follow-up message inbox. Assistant: “Got it, I've got this one.”  \n  - Image: HEALTH_S11:R2:IMG_1  \n  - Caption: Screenshot of Northline Health Portal’s message interface, dated April 24, 2025.  \n  - Thread: “Thread 3 of 4”  \n  - Identifier: D11 (bottom right)  \n  - Sender: Dr. Elena Ramirez  \n  - Message: Follow-up check-in, status: “reviewed”  \n  - Advice: “Continue pairing carbs with protein or fiber”  \n  - Note: “Will be compared with later dashboard checks”\n- Round R3: User opens follow-up note. Assistant: “Okay, I've got this too.”  \n  - Image: HEALTH_S11:R3:IMG_1  \n  - Same as R2: Screenshot of Northline Health Portal’s message interface, dated April 24, 2025.  \n  - Thread: “Thread 3 of 4”  \n  - Identifier: D11 (bottom right)  \n  - Sender: Dr. Elena Ramirez  \n  - Message: Follow-up check-in, status: “reviewed”  \n  - Advice: “Continue pairing carbs with protein or fiber”  \n  - Note: “Will be compared with later dashboard checks”\n- Round R4: User: “There’s another follow-up note, and I want to remember it with the earlier one.” Assistant: “Got it, I'll keep that in context.”\n- Round R5: User: “Here’s the follow-up dashboard.” Assistant: “Got it.”  \n  - Image: HEALTH_S11:R5:IMG_1  \n  - Caption: “Daily Glucose Dashboard” dated April 24, 2025, for Maya Patel.  \n  - Background: Dark blue  \n  - Text: Light-colored  \n  - Metrics:  \n    - Line graph: Stable glucose trend  \n    - Circular indicators:  \n      - Morning Response: 84%  \n      - Movement Goal: 66%  \n      - Late Window: 57%  \n    - Key metric box: 81% Time in Range\n- Round R6: User: “This is the compact summary screen.” Assistant: “Okay, I'll keep this with the rest.”  \n  - Image: HEALTH_S11:R6:IMG_1  \n  - Caption: “Daily Glucose Dashboard” for Maya Patel, dated April 24, 2025.  \n  - Background: Dark blue  \n  - Metrics:  \n    - 81% Time in Range  \n    - Meal variability: 24 points  \n    - Evening drift: 3.3 hours  \n    - Line graph: Glucose",
+   "tokens": 682,
+   "units": [
+    "HEALTH_S11:R1",
+    "HEALTH_S11:R2",
+    "HEALTH_S11:R3",
+    "HEALTH_S11:R4",
+    "HEALTH_S11:R5",
+    "HEALTH_S11:R6",
+    "HEALTH_S11:R7",
+    "HEALTH_S11:R8"
+   ]
+  },
+  {
+   "text": "[memory note HEALTH_S12:R1 .. HEALTH_S12:R10] (2025-04-28)\n- Date: 2025-04-28\n- Session ID: HEALTH_S12\n- Round R1: User instructs to keep month wrap-up with newer notes/screens. Assistant confirms: “Okay, I'll keep track as we go.”\n- Round R2: User provides month summary dashboard. Assistant: “Got it, I've got this one.”  \n  → Image: HEALTH_S12:R2:IMG_1  \n  → Caption: “Daily Glucose Dashboard” for Maya Patel, April 28, 2025.  \n  → Dark blue background.  \n  → Metrics:  \n    - 86% Time in Range (green)  \n    - 17 pts Meal Variability (blue)  \n    - 1.8h Evening Drift (orange)  \n  → Below: Line graph labeled “Glucose Trend” (partial text visible: “Gl”)\n\n- Round R3: User provides multi-day comparison trend. Assistant: “Okay, I've got this too.”  \n  → Image: HEALTH_S12:R3:IMG_1  \n  → Caption: “Daily Glucose Dashboard” for Maya Patel, April 28, 2025.  \n  → Dark theme.  \n  → Metrics:  \n    - 88% Time in Range (green)  \n    - 20 pts Meal Variability (blue)  \n    - 1.6h Evening Drift (orange)  \n  → Below: Line graph labeled “Glucose Trend” with light blue line.\n\n- Round R4: User provides metric panel grid. Assistant: “Got it, I'll keep that in context.”  \n  → Image: HEALTH_S12:R4:IMG_1  \n  → Caption: “Daily Glucose Dashboard” for Maya Patel, April 28, 2025.  \n  → Dark blue background.  \n  → Metrics:  \n    - 82% Time in Range (green)  \n    - 10 pts Meal Variability (blue)  \n    - 4.3h Evening Drift (orange)  \n  → Below: Line graph + three circular charts.\n\n- Round R5: User: “I want the final summary to reflect what still seems current.” Assistant: “Got it.”\n\n- Round R6: User provides callback lunch image. Assistant: “Okay, I'll keep this with the rest.”  \n  → Image: HEALTH_S12:R6:IMG_1  \n  → Caption: Top-down photo of meal in white ceramic bowl on beige surface.  \n  → Contents:  \n    - 3 seasoned grilled chicken breast slices (upper right)  \n    - Brown rice (lower right)  \n    - 8 baby carrots (lower left)  \n    - 6 broccoli florets (upper left)  \n  → No other visible text or objects.\n\n- Round R7: User provides final overview screen. Assistant: “Got it, I'll keep it with today's context.”  \n  → Image: HEALTH_S12:R7:IMG_1  \n  → Caption: “Daily Glucose Dashboard” for Maya Patel, April 28, 2025.  \n  → Dark blue background.  \n  → Metrics:  \n    - 79% Time in Range (green)  \n    - 19 pts Meal Variability (blue)  \n    - 2.8h Evening Drift (orange)  \n  → Below: Line graph labeled “Glucose Trend” — stable trend.\n\n- Round R8: User provides timeline summary. Assistant: “Okay, I'll keep that in mind.”  \n  → Image: HEALTH_S12:R8:IMG_1  \n  → Caption: “Daily Glucose Dashboard” for Maya Patel, April 28, 2025.  \n  → Dark theme.  \n  → Metrics:  \n    - 82% Time in Range (green)  \n    - 19 pts Meal Variability (blue)  \n    - 1.3h Evening Drift (orange)  \n  → Below: Line graph labeled “Glucose Trend” — steady line.\n\n- Round R9: User provides final ring/card screen.",
+   "tokens": 917,
+   "units": [
+    "HEALTH_S12:R1",
+    "HEALTH_S12:R2",
+    "HEALTH_S12:R3",
+    "HEALTH_S12:R4",
+    "HEALTH_S12:R5",
+    "HEALTH_S12:R6",
+    "HEALTH_S12:R7",
+    "HEALTH_S12:R8",
+    "HEALTH_S12:R9",
+    "HEALTH_S12:R10"
+   ]
+  }
+ ],
+ "h2": [
+  {
+   "text": "[proto 0: HEALTH_S1:R1 .. HEALTH_S4:R8; 18 eps; 2025-04-01..2025-04-08]\nUser consistently requests visual and contextual anchoring of health data across sessions, with emphasis on image-grounded records and dashboard correlation. Key identifiers include: user name “Maya Patel”, system “Northline Health Portal”, and recurring dashboard title “Daily Glucose Dashboard” with dark blue UI, light text, and colored metric indicators (green, blue, orange). Dates span April 1–8, 2025, with sessions grouped by day (S1–S4). \n\n- [PRIORITY] HEALTH_S1:R1 (2025-04-01) — User directs assistant to track uploaded content; no visual or image data provided.\n- [PRIORITY] HEALTH_S2:R8 (2025-04-03) — User seeks to remember which meals felt “steadier”; no visual data.\n- [PRIORITY] HEALTH_S3:R1 (2025-04-05) — Explicit request for image-grounded record; no visual data.\n- [PRIORITY] HEALTH_S4:R5 (2025-04-08) — User uncertain about snack impact; no visual data.\n- HEALTH_S3:R2–R3 — Screenshots of Northline Health Portal message thread from Dr. Elena Ramirez (April 5, 2025), subject “follow-up check-in”, status “Reviewed”, advice: “Continue pairing carbs with protein or fiber”. Interface: dark blue header, light gray background, 4-thread message. No visual data for R2–R3 beyond screenshot.\n- HEALTH_S3:R5–R7 — Glucose Dashboard for Maya Patel (April 5–8, 2025), dark blue background, key metrics: 84%–85% Time in Range, 11–27 pts Meal Variability, 1.9–4.3h Evening Drift. Graphs show stable glucose trend with minor fluctuations. R7 includes circular progress indicators: Morning Response (84%), Movement Goal (66%), Late Window (57%). R5 includes line graph with “Glucose Trend” label.\n- HEALTH_S4:R2–R3 — Post-workout dashboard (April 8, 2025), same UI style, metrics: 85% Time in Range, 26 pts Meal Variability, 4.3h Evening Drift. Graphs show stable trend with slight upward curve. R3 includes 80% Time in Range, 27 pts Meal Variability, and 4.3h Evening Drift.\n- Routine sessions (e.g., HEALTH_S2:R4, HEALTH_S3:R7, HEALTH_S4:R8) involve minimal action: walk logging, nightly summary, or “keep open for later” — no unique visual or contextual markers beyond dashboard reference.\n\nNo new user names, dates, or visual elements beyond those listed. No changes to system behavior or interface design noted.",
+   "tokens": 676,
+   "units": [
+    "HEALTH_S1:R1",
+    "HEALTH_S1:R4",
+    "HEALTH_S1:R7",
+    "HEALTH_S2:R1",
+    "HEALTH_S2:R4",
+    "HEALTH_S2:R8",
+    "HEALTH_S3:R1",
+    "HEALTH_S3:R2",
+    "HEALTH_S3:R3",
+    "HEALTH_S3:R4",
+    "HEALTH_S3:R5",
+    "HEALTH_S3:R7",
+    "HEALTH_S3:R8",
+    "HEALTH_S4:R1",
+    "HEALTH_S4:R2",
+    "HEALTH_S4:R3",
+    "HEALTH_S4:R5",
+    "HEALTH_S4:R8"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "HEALTH_S1:R1",
+     "HEALTH_S1:R4",
+     "HEALTH_S1:R7",
+     "HEALTH_S2:R1",
+     "HEALTH_S2:R4",
+     "HEALTH_S2:R8",
+     "HEALTH_S3:R1",
+     "HEALTH_S3:R2",
+     "HEALTH_S3:R3",
+     "HEALTH_S3:R4",
+     "HEALTH_S3:R5",
+     "HEALTH_S3:R7",
+     "HEALTH_S3:R8",
+     "HEALTH_S4:R1",
+     "HEALTH_S4:R2",
+     "HEALTH_S4:R3",
+     "HEALTH_S4:R5",
+     "HEALTH_S4:R8"
+    ],
+    "sessions": [
+     "HEALTH_S1",
+     "HEALTH_S2",
+     "HEALTH_S3",
+     "HEALTH_S4"
+    ],
+    "dates": [
+     "2025-04-01",
+     "2025-04-03",
+     "2025-04-05",
+     "2025-04-08"
+    ]
+   },
+   "priority": 0.32422417402267456,
+   "first": 0,
+   "last": 30
+  },
+  {
+   "text": "[proto 1: HEALTH_S1:R2 .. HEALTH_S5:R5; 11 eps; 2025-04-01..2025-04-10]\nDaily health dashboard entries for Maya Patel, consolidated across sessions, with consistent interface design (dark blue background, glowing text, circular progress indicators, line graph trend) and recurring metrics: Time in Range, Meal Variability, Evening Drift. Key numerical values vary by date and session.\n\n- **[PRIORITY] HEALTH_S1:R2 (2025-04-01)**: Dashboard for Maya Patel; 82% Time in Range, 19 pts Meal Variability, 2.8h Evening Drift; stable trend line; purple “stable recovery” note; dark blue background; three circular indicators (no color labels visible).\n- **[PRIORITY] HEALTH_S1:R3 (2025-04-01)**: Same user; 80% Time in Range, 16 pts Meal Variability, 4.3h Evening Drift; green/blue/orange indicators; line graph below; dark blue background.\n- **[PRIORITY] HEALTH_S1:R5 (2025-04-01)**: Northline Health Portal screenshot; message from Dr. Elena Ramirez; “reviewed” status; 4-thread conversation; Thread 3; light gray background; blue header; no visible text beyond message.\n- **[PRIORITY] HEALTH_S1:R6 (2025-04-01)**: Dashboard for Maya Patel; 92% Time in Range, 12 pts Meal Variability, 2.1h Evening Drift; green/blue/orange dots; dark theme.\n- **HEALTH_S2:R2 (2025-04-03)**: Breakfast photo; yogurt bowl with blueberries, raspberries, bananas, granola; silver spoon upper right; beige surface; no text or people; top-down view.\n- **[routine] HEALTH_S2:R3 (2025-04-03)**: Lunch photo; white ceramic bowl; grilled chicken, rice, cucumber, arugula, yellow sauce jar; silver fork beside; light wood table; no text or numbers.\n- **HEALTH_S2:R5 (2025-04-03)**: Dashboard for Maya Patel; 80% Time in Range (green), 10 pts Meal Variability (blue), 4.9h Evening Drift (orange); dark blue background; line graph below.\n- **HEALTH_S2:R6 (2025-04-03)**: Dashboard for Maya Patel; 88% Time in Range, 28 pts Meal Variability, 2.1h Evening Drift; green/blue/orange dots; dark theme; line graph below.\n- **HEALTH_S2:R7 (2025-04-03)**: Activity summary dashboard; 84% Morning Response, 66% Movement Goal, 57% Late Window; 79% Time in Range; dark blue background; glowing text; line graph.\n- **HEALTH_S5:R1 (2025-04-10)**: User requests comparison of lunches with earlier screens; no visual data provided.\n- **HEALTH_S5:R5 (2025-04-10)**: User asks to remember which lunch looked “calmer” later; no visual data provided.\n\nAll dashboards for Maya Patel use dark blue background, circular indicators, and line graphs; numerical values for Time in Range, Meal Variability, and Evening Drift vary by session; color coding for indicators is consistent (green, blue, orange) but values differ; activity summary adds movement and response metrics; only one non-dash snapshot (HEALTH_S2:R2) is a food photo; only one non-dash screenshot (HEALTH_S1:R5) is a portal message thread.",
+   "tokens": 870,
+   "units": [
+    "HEALTH_S1:R2",
+    "HEALTH_S1:R3",
+    "HEALTH_S1:R5",
+    "HEALTH_S1:R6",
+    "HEALTH_S2:R2",
+    "HEALTH_S2:R3",
+    "HEALTH_S2:R5",
+    "HEALTH_S2:R6",
+    "HEALTH_S2:R7",
+    "HEALTH_S5:R1",
+    "HEALTH_S5:R5"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "HEALTH_S1:R2",
+     "HEALTH_S1:R3",
+     "HEALTH_S1:R5",
+     "HEALTH_S1:R6",
+     "HEALTH_S2:R2",
+     "HEALTH_S2:R3",
+     "HEALTH_S2:R5",
+     "HEALTH_S2:R6",
+     "HEALTH_S2:R7",
+     "HEALTH_S5:R1",
+     "HEALTH_S5:R5"
+    ],
+    "sessions": [
+     "HEALTH_S1",
+     "HEALTH_S2",
+     "HEALTH_S5"
+    ],
+    "dates": [
+     "2025-04-01",
+     "2025-04-03",
+     "2025-04-10"
+    ]
+   },
+   "priority": 0.13272437453269958,
+   "first": 1,
+   "last": 35
+  },
+  {
+   "text": "[proto 2: HEALTH_S3:R6 .. HEALTH_S8:R7; 10 eps; 2025-04-05..2025-04-17]\nCommon pattern: User logs health-related meals/snacks or updates, assistant records image and context for long-term memory consolidation.\n\n- [HEALTH_S3:R6] 2025-04-05: Breakfast parfait in white ceramic bowl; base: creamy white yogurt; toppings: dark blueberries, bright orange slices, sliced bananas, golden-brown granola; vivid color contrast; no text or people; overhead shot.\n- [HEALTH_S4:R6] 2025-04-08: Pre-workout snack on black textured lunch bag; single ripe yellow banana, white peanut butter packet, four light-brown saltine crackers; neutral beige background; no text or numbers.\n- [HEALTH_S5:R2] 2025-04-10: Lunch on light beige ceramic plate; two toasted sandwich halves (turkey/lettuce), green salad (mixed greens, cherry tomatoes, purple lettuce); wooden table; no text or numbers.\n- [HEALTH_S5:R3] 2025-04-10: Lunch on speckled beige plate; tortilla wrap (greens, carrots, purple cabbage) on left; sliced cucumbers on right; no text or numbers.\n- [HEALTH_S6:R2] 2025-04-12: Digital screenshot of “Northline Health Portal” (April 12, 2025); message from Dr. Elena Ramirez; “Priority: follow-up” tag; advises “small paired carbs before planned workouts”; note to keep separate for evening snack; clean modern UI.\n- [HEALTH_S6:R6] 2025-04-12: Snack flat-lay; single ripe banana (brown speckles, curved peel, partially peeled); square white plastic yogurt container (creamy white, swirled surface); light gray speckled countertop; no text or people.\n- [HEALTH_S7:R6] 2025-04-15: Weekend breakfast on beige linen; two sunny-side-up eggs, two toasted bread slices, fresh berries/melon cubes, white ceramic mug of coffee, silver fork; warm earthy tones; no text or people.\n- [HEALTH_S8:R1] 2025-04-17: User uncertain about snack fit; no image or details provided.\n- [HEALTH_S8:R2] 2025-04-17: Flat-lay snack items on textured beige surface; left: granola bar (silver/brown foil wrapper, serrated edge, unreadable logo); right: clear cup of orange fruit pieces (likely peach/mango); no text or people.\n- [HEALTH_S8:R7] 2025-04-17: Dark-themed “Daily Glucose Dashboard” for Maya Patel; metrics: 90% Time in Range (green), 28 points Meal Variability (blue), 3.6-hour Evening Drift (orange); line graph; three circular charts; dated April 17, 2025.",
+   "tokens": 717,
+   "units": [
+    "HEALTH_S3:R6",
+    "HEALTH_S4:R6",
+    "HEALTH_S5:R2",
+    "HEALTH_S5:R3",
+    "HEALTH_S6:R2",
+    "HEALTH_S6:R6",
+    "HEALTH_S7:R6",
+    "HEALTH_S8:R1",
+    "HEALTH_S8:R2",
+    "HEALTH_S8:R7"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "HEALTH_S3:R6",
+     "HEALTH_S4:R6",
+     "HEALTH_S5:R2",
+     "HEALTH_S5:R3",
+     "HEALTH_S6:R2",
+     "HEALTH_S6:R6",
+     "HEALTH_S7:R6",
+     "HEALTH_S8:R1",
+     "HEALTH_S8:R2",
+     "HEALTH_S8:R7"
+    ],
+    "sessions": [
+     "HEALTH_S3",
+     "HEALTH_S4",
+     "HEALTH_S5",
+     "HEALTH_S6",
+     "HEALTH_S7",
+     "HEALTH_S8"
+    ],
+    "dates": [
+     "2025-04-05",
+     "2025-04-08",
+     "2025-04-10",
+     "2025-04-12",
+     "2025-04-15",
+     "2025-04-17"
+    ]
+   },
+   "priority": 0.7294684052467346,
+   "first": 20,
+   "last": 61
+  },
+  {
+   "text": "[proto 3: HEALTH_S4:R4 .. HEALTH_S9:R1; 10 eps; 2025-04-08..2025-04-19]\nCommon pattern: Daily Glucose Dashboard for Maya Patel, dark-themed interface, with line graph and key metrics displayed in colored boxes or indicators.\n\n- [HEALTH_S4:R4] 2025-04-08: 88% Time in Range, 26 pts Meal Variability, 2.0h Evening Drift; dark blue background, glowing white/colored text; line graph shows stable trend.\n- [HEALTH_S4:R7] 2025-04-08: 89% Time in Range, 17 pts Meal Variability, 3.0h Evening Drift; dark blue background, glowing white/colored text; line graph stable with minor fluctuations.\n- [HEALTH_S5:R4] 2025-04-10: 87% Time in Range, 13 pts Meal Variability, 2.3h Evening Drift; dark navy background, green/blue/orange icons; stable line graph.\n- [HEALTH_S5:R6] 2025-04-10: 82% Time in Range, 10 pts Meal Variability, 3.6h Evening Drift; dark blue background, green/blue/orange dots; line graph not detailed.\n- [HEALTH_S5:R7] 2025-04-10: 79% Time in Range, 12 pts Meal Variability, 4.9h Evening Drift; dark blue background, green/blue/orange boxes; line graph stable with small blue marker.\n- [PRIORITY] [HEALTH_S6:R4] 2025-04-12: 81% Time in Range, 15 pts Activity Match, 2.4h Recovery Pace, 3.8h Evening Drift; dark blue background, light text; line graph labeled “Glucose Trend”.\n- [PRIORITY] [HEALTH_S6:R5] 2025-04-12: 90% Time in Range, 84% Morning Response, 66% Movement Goal, 57% Late Window; dark blue background, light text; circular progress indicators + three summary boxes.\n- [PRIORITY] [HEALTH_S6:R7] 2025-04-12: 85% Time in Range, 24 pts Meal Variability, 4.5h Evening Drift; dark blue background, glowing white/colored text; line graph not detailed.\n- [HEALTH_S7:R2] 2025-04-15: 86% Time in Range, 25 pts Meal Variability, 3.3h Evening Drift; dark theme with teal/blue/orange highlights; line graph shows glucose trend.",
+   "tokens": 665,
+   "units": [
+    "HEALTH_S4:R4",
+    "HEALTH_S4:R7",
+    "HEALTH_S5:R4",
+    "HEALTH_S5:R6",
+    "HEALTH_S5:R7",
+    "HEALTH_S6:R4",
+    "HEALTH_S6:R5",
+    "HEALTH_S6:R7",
+    "HEALTH_S7:R2",
+    "HEALTH_S9:R1"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "HEALTH_S4:R4",
+     "HEALTH_S4:R7",
+     "HEALTH_S5:R4",
+     "HEALTH_S5:R6",
+     "HEALTH_S5:R7",
+     "HEALTH_S6:R4",
+     "HEALTH_S6:R5",
+     "HEALTH_S6:R7",
+     "HEALTH_S7:R2",
+     "HEALTH_S9:R1"
+    ],
+    "sessions": [
+     "HEALTH_S4",
+     "HEALTH_S5",
+     "HEALTH_S6",
+     "HEALTH_S7",
+     "HEALTH_S9"
+    ],
+    "dates": [
+     "2025-04-08",
+     "2025-04-10",
+     "2025-04-12",
+     "2025-04-15",
+     "2025-04-19"
+    ]
+   },
+   "priority": -0.2700243890285492,
+   "first": 26,
+   "last": 63
+  },
+  {
+   "text": "[proto 4: HEALTH_S6:R1 .. HEALTH_S8:R8; 15 eps; 2025-04-12..2025-04-17]\nCommon pattern: User consistently references “Daily Glucose Dashboard” for Maya Patel, with dark-themed interfaces, recurring metrics (Time in Range, Meal Variability, Evening Drift), and visual emphasis on line graphs and colored indicators.\n\n- [PRIORITY] [HEALTH_S7:R1] (2025-04-15) — Weekly comparison noted; user expresses caution due to potential confusion. No visual data provided.\n- [HEALTH_S7:R3] (2025-04-15) — Dashboard for Maya Patel, dark blue background; 87% Time in Range, 11 pts variability, 4.5h drift; line graph shows stable glucose trend.\n- [HEALTH_S7:R4] (2025-04-15) — Ring summary; 81% Time in Range, 15 pts variability, 4.5h drift; line graph continues.\n- [HEALTH_S7:R7] (2025-04-15) — Three top boxes: 84% Time in Range, 18 pts variability, 2.6h drift; colored dots: green, blue, orange.\n- [HEALTH_S7:R8] (2025-04-15) — Weekly scorecard; 79% Time in Range, 20 pts variability, 3.6h drift; navy background, glowing blue/green/orange highlights.\n- [HEALTH_S8:R3] (2025-04-17) — Same-day dashboard; 78% Time in Range, 17 pts variability; dark blue with glowing white/colored text.\n- [HEALTH_S8:R5] (2025-04-17) — Current trend screen; 90% Time in Range, 16 pts variability, 2.1h drift; colored indicators: green, blue, orange.\n- [PRIORITY] [HEALTH_S8:R6] (2025-04-17) — Summary card; 91% Time in Range, 17 pts variability, 4.3h drift; dark theme, colored indicators.\n- [HEALTH_S8:R8] (2025-04-17) — User requests separation from long-term note; no visual data provided.\n\nNote: All dashboards are for Maya Patel, dated April 15 or 17, 2025. User consistently refers to “this” or “the” dashboard, implying a single interface type. Visuals are dark-themed, with color-coded metrics and line graphs. No other users or entities mentioned.",
+   "tokens": 631,
+   "units": [
+    "HEALTH_S6:R1",
+    "HEALTH_S6:R3",
+    "HEALTH_S6:R8",
+    "HEALTH_S7:R1",
+    "HEALTH_S7:R3",
+    "HEALTH_S7:R4",
+    "HEALTH_S7:R5",
+    "HEALTH_S7:R7",
+    "HEALTH_S7:R8",
+    "HEALTH_S7:R9",
+    "HEALTH_S8:R3",
+    "HEALTH_S8:R4",
+    "HEALTH_S8:R5",
+    "HEALTH_S8:R6",
+    "HEALTH_S8:R8"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "HEALTH_S6:R1",
+     "HEALTH_S6:R3",
+     "HEALTH_S6:R8",
+     "HEALTH_S7:R1",
+     "HEALTH_S7:R3",
+     "HEALTH_S7:R4",
+     "HEALTH_S7:R5",
+     "HEALTH_S7:R7",
+     "HEALTH_S7:R8",
+     "HEALTH_S7:R9",
+     "HEALTH_S8:R3",
+     "HEALTH_S8:R4",
+     "HEALTH_S8:R5",
+     "HEALTH_S8:R6",
+     "HEALTH_S8:R8"
+    ],
+    "sessions": [
+     "HEALTH_S6",
+     "HEALTH_S7",
+     "HEALTH_S8"
+    ],
+    "dates": [
+     "2025-04-12",
+     "2025-04-15",
+     "2025-04-17"
+    ]
+   },
+   "priority": -0.4727509915828705,
+   "first": 38,
+   "last": 62
+  },
+  {
+   "text": "[proto 5: HEALTH_S9:R2 .. HEALTH_S11:R4; 14 eps; 2025-04-19..2025-04-24]\nCommon pattern: Daily Glucose Dashboard for Maya Patel, dark-themed interface, showing time in range, meal variability, evening drift, and trend graphs.\n\n- [HEALTH_S9:R2] (2025-04-19) — 86% Time in Range, 26 pts Meal Variability; dark blue background, light text; line chart labeled “Glucose Trend”; no gauges or icons.\n- [HEALTH_S9:R3] (2025-04-19) — 84% Morning Response, 66% Movement Goal, 57% Late Window; glowing light blue/green elements; line graph stable trend; no numerical meal drift.\n- [HEALTH_S9:R4] (2025-04-19) — no visual data; contextual note only.\n- [HEALTH_S9:R6] (2025-04-19) — 82% Time in Range; glowing white/colored text; 84% Morning Response, 66% Movement Goal, 57% Late Window; no meal drift value.\n- [HEALTH_S9:R7] (2025-04-19) — 91% Time in Range, 15 pts Meal Variability, 1.8h Evening Drift; green/blue/orange boxes; line graph with drift annotation.\n- [HEALTH_S10:R1] (2025-04-22) — no visual data; contextual note only.\n- [HEALTH_S10:R5] (2025-04-22) — 90% Time in Range, 28 pts Meal Variability, 1.5h Evening Drift; line graph stable; 84% Morning Response, 66% Movement Goal, 57% Late Window.\n- [HEALTH_S10:R6] (2025-04-22) — 78% Time in Range, 27 pts Meal Variability, 3.3h Evening Drift; green/blue/orange icons; no gauges.\n- [HEALTH_S10:R7] (2025-04-22) — 79% Time in Range, 17 pts Meal Variability, 4.9h Evening Drift; line graph with “Glucose Trend” label; dark blue background.\n- [HEALTH_S11:R1] (2025-04-24) — no visual data; contextual note only.",
+   "tokens": 614,
+   "units": [
+    "HEALTH_S9:R2",
+    "HEALTH_S9:R3",
+    "HEALTH_S9:R4",
+    "HEALTH_S9:R6",
+    "HEALTH_S9:R7",
+    "HEALTH_S9:R8",
+    "HEALTH_S10:R1",
+    "HEALTH_S10:R4",
+    "HEALTH_S10:R5",
+    "HEALTH_S10:R6",
+    "HEALTH_S10:R7",
+    "HEALTH_S10:R8",
+    "HEALTH_S11:R1",
+    "HEALTH_S11:R4"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "HEALTH_S9:R2",
+     "HEALTH_S9:R3",
+     "HEALTH_S9:R4",
+     "HEALTH_S9:R6",
+     "HEALTH_S9:R7",
+     "HEALTH_S9:R8",
+     "HEALTH_S10:R1",
+     "HEALTH_S10:R4",
+     "HEALTH_S10:R5",
+     "HEALTH_S10:R6",
+     "HEALTH_S10:R7",
+     "HEALTH_S10:R8",
+     "HEALTH_S11:R1",
+     "HEALTH_S11:R4"
+    ],
+    "sessions": [
+     "HEALTH_S10",
+     "HEALTH_S11",
+     "HEALTH_S9"
+    ],
+    "dates": [
+     "2025-04-19",
+     "2025-04-22",
+     "2025-04-24"
+    ]
+   },
+   "priority": -0.427841454744339,
+   "first": 64,
+   "last": 82
+  },
+  {
+   "text": "[proto 6: HEALTH_S9:R5 .. HEALTH_S12:R6; 5 eps; 2025-04-19..2025-04-28]\nCommon pattern: User logs health-related meals/snacks with accompanying images; assistant confirms receipt and categorizes.\n\n- [HEALTH_S9:R5] 2025-04-19: Breakfast — white ceramic bowl with creamy yogurt topped with red strawberries, blueberries, yellow bananas; metallic spoon to right; neutral beige surface; no text/people.\n- [HEALTH_S10:R2] 2025-04-22 [PRIORITY]: Snack — clear plastic wrapper with granola bar (nuts/seeds: sunflower, peanuts) + transparent bottle with golden-brown liquid (likely honey); light beige speckled countertop; no text/people.\n- [HEALTH_S10:R3] 2025-04-22: Dinner — beige ceramic plate with grilled chicken, mashed potatoes, steamed broccoli; black-handled knife to right; silver fork on folded beige napkin; warm lighting; no text.\n- [HEALTH_S11:R7] 2025-04-24 [routine]: Snack — small ceramic bowl with white yogurt topped with raspberries, blueberries, blackberries; metallic spoon diagonally inside; speckled brown/beige countertop; soft directional lighting.\n- [HEALTH_S12:R6] 2025-04-28 [PRIORITY]: Lunch — white ceramic bowl divided into four sections: 3 grilled chicken slices (upper right), brown rice (lower right), 8 baby carrots (lower left), 6 broccoli florets (upper left); neutral beige surface; no text/people.",
+   "tokens": 392,
+   "units": [
+    "HEALTH_S9:R5",
+    "HEALTH_S10:R2",
+    "HEALTH_S10:R3",
+    "HEALTH_S11:R7",
+    "HEALTH_S12:R6"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "HEALTH_S9:R5",
+     "HEALTH_S10:R2",
+     "HEALTH_S10:R3",
+     "HEALTH_S11:R7",
+     "HEALTH_S12:R6"
+    ],
+    "sessions": [
+     "HEALTH_S10",
+     "HEALTH_S11",
+     "HEALTH_S12",
+     "HEALTH_S9"
+    ],
+    "dates": [
+     "2025-04-19",
+     "2025-04-22",
+     "2025-04-24",
+     "2025-04-28"
+    ]
+   },
+   "priority": -0.19828777015209198,
+   "first": 67,
+   "last": 92
+  },
+  {
+   "text": "[proto 7: HEALTH_S11:R2 .. HEALTH_S12:R10; 12 eps; 2025-04-24..2025-04-28]\nCommon pattern: User consistently provides health-related digital dashboards and follow-up messages from Northline Health Portal, all pertaining to glucose monitoring for Maya Patel, with dates spanning April 24–28, 2025. All interfaces share a dark blue background, consistent metric layout, and line graph for glucose trend. Key data points include % Time in Range, Meal Variability (in points), and Evening Drift (in hours), each with color-coded indicators (green, blue, orange).\n\n- [PRIORITY] [HEALTH_S11:R2] (2025-04-24): Message thread “Thread 3 of 4” with D11 ID; sender Dr. Elena Ramirez; reviewed status; advice: “Continue pairing carbs with protein or fiber”; will be compared with later dashboard checks.\n- [PRIORITY] [HEALTH_S12:R5] (2025-04-28): Final summary request to reflect current state; no visual data provided.\n- [HEALTH_S11:R3] (2025-04-24): Repeats R2’s message thread; no new data; identical to R2.\n- [HEALTH_S11:R5] (2025-04-24): Dashboard titled “Daily Glucose Dashboard”; 81% Time in Range; 84% Morning Response; 66% Movement Goal; 57% Late Window; 24-point meal variability; 3.3-hour evening drift.\n- [HEALTH_S11:R6] (2025-04-24): Compact summary; 81% Time in Range; 24-point meal variability; 3.3-hour evening drift; line graph.\n- [HEALTH_S12:R2] (2025-04-28): 86% Time in Range (green); 17 pts Meal Variability (blue); 1.8h Evening Drift (orange); line graph labeled “Glucose Trend”.\n- [HEALTH_S12:R3] (2025-04-28): Multi-day comparison; 88% Time in Range; 20 pts Meal Variability; 1.6h Evening Drift; light blue trend line.\n- [HEALTH_S12:R4] (2025-04-28): Metric grid; 82% Time in Range; 10 pts Meal Variability; 4.3h Evening Drift; three circular charts below line graph.\n- [HEALTH_S12:R7] (2025-04-28): Final overview; 79% Time in Range; 19 pts Meal Variability; 2.8h Evening Drift; stable trend line.\n- [HEALTH_S12:R10] (2025-04-28): No visual data; user request to tie together; no new metrics or visuals.\n- [HEALTH_S11:R8] (2025-04-24): Instruction to keep with follow-up note; no visual or data provided.\n- [HEALTH_S12:R1] (2025-04-28): Month wrap-up; no visual or data provided; assistant to keep with newer notes.",
+   "tokens": 780,
+   "units": [
+    "HEALTH_S11:R2",
+    "HEALTH_S11:R3",
+    "HEALTH_S11:R5",
+    "HEALTH_S11:R6",
+    "HEALTH_S11:R8",
+    "HEALTH_S12:R1",
+    "HEALTH_S12:R2",
+    "HEALTH_S12:R3",
+    "HEALTH_S12:R4",
+    "HEALTH_S12:R5",
+    "HEALTH_S12:R7",
+    "HEALTH_S12:R10"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "HEALTH_S11:R2",
+     "HEALTH_S11:R3",
+     "HEALTH_S11:R5",
+     "HEALTH_S11:R6",
+     "HEALTH_S11:R8",
+     "HEALTH_S12:R1",
+     "HEALTH_S12:R2",
+     "HEALTH_S12:R3",
+     "HEALTH_S12:R4",
+     "HEALTH_S12:R5",
+     "HEALTH_S12:R7",
+     "HEALTH_S12:R10"
+    ],
+    "sessions": [
+     "HEALTH_S11",
+     "HEALTH_S12"
+    ],
+    "dates": [
+     "2025-04-24",
+     "2025-04-28"
+    ]
+   },
+   "priority": 0.27693089842796326,
+   "first": 80,
+   "last": 96
+  },
+  {
+   "text": "[proto 8: HEALTH_S12:R8 .. HEALTH_S12:R9; 2 eps; 2025-04-28]\nCommon pattern: Daily Glucose Dashboard for Maya Patel, dark-themed UI, April 28, 2025.\n\n- [HEALTH_S12:R8] — 82% Time in Range, 19 Meal Variability points, 1.3-hour Evening Drift; green/blue/orange indicators.\n- [HEALTH_S12:R9] — 81% Time in Range; steady, slightly fluctuating Glucose Trend line; dark blue background, light text.",
+   "tokens": 143,
+   "units": [
+    "HEALTH_S12:R8",
+    "HEALTH_S12:R9"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "HEALTH_S12:R8",
+     "HEALTH_S12:R9"
+    ],
+    "sessions": [
+     "HEALTH_S12"
+    ],
+    "dates": [
+     "2025-04-28"
+    ]
+   },
+   "priority": -0.5705791115760803,
+   "first": 94,
+   "last": 95
+  },
+  {
+   "text": "[replay 9: HEALTH_S1:R1 .. HEALTH_S12:R6; 13 eps; 2025-04-01..2025-04-28]\n- **EPISODE: HEALTH_S1:R2 (2025-04-01)**  \n  - Image ID: HEALTH_S1:R2:IMG_1  \n  - Caption: “Daily Glucose Dashboard” for Maya Patel, April 1, 2025, dark blue background.  \n  - Metrics: 82% glucose readings in target range, 19 pts meal variability, 2.8h evening drift.  \n  - Highlighted: “Stable recovery” in purple.  \n  - Graph: Stable glucose trend line.  \n  - Circular charts: Not detailed beyond presence.\n\n- **EPISODE: HEALTH_S1:R5 (2025-04-01)**  \n  - Image ID: HEALTH_S1:R5:IMG_1  \n  - Caption: “Northline Health Portal” dated April 1, 2025.  \n  - Design: Blue header, light gray background.  \n  - Message thread: Thread 3 of 4.  \n  - Message: “reviewed” status.  \n  - Content: “Continue pairing carbs with protein or fiber.”\n\n- **EPISODE: HEALTH_S5:R2 (2025-04-10)**  \n  - Image ID: HEALTH_S5:R2:IMG_1  \n  - Caption: Top-down photo of meal on light beige ceramic plate on warm-toned wooden table.  \n  - Contents: Two triangular toasted sandwich halves (turkey/lettuce), mixed salad (greens, cherry tomatoes, purple lettuce).  \n  - No people, text, or numbers visible.\n\n- **EPISODE: HEALTH_S6:R2 (2025-04-12)**  \n  - Image ID: HEALTH_S6:R2:IMG_1  \n  - Caption: “Northline Health Portal” dated April 12, 2025.  \n  - Message thread: “Messages” with “Priority: follow-up” tag.  \n  - Sender: Dr. Elena Ramirez.  \n  - Content: “Small paired carbs can fit before planned workouts.”  \n  - Note: “Keep it separate for later evening snack decisions.”\n\n- **EPISODE: HEALTH_S6:R6 (2025-04-12)**  \n  - Image ID: HEALTH_S6:R6:IMG_1  \n  - Caption: Top-down flat-lay photo.  \n  - Items: Single ripe banana (brown speckles, curved peel, partially peeled), square white plastic yogurt container (creamy white, swirled surface).  \n  - Surface: Light gray speckled countertop.  \n  - No people or text.\n\n- **EPISODE: HEALTH_S10:R5 (2025-04-22)**  \n  -",
+   "tokens": 648,
+   "units": [
+    "HEALTH_S1:R1",
+    "HEALTH_S1:R2",
+    "HEALTH_S1:R5",
+    "HEALTH_S4:R5",
+    "HEALTH_S5:R2",
+    "HEALTH_S6:R2",
+    "HEALTH_S6:R6",
+    "HEALTH_S7:R1",
+    "HEALTH_S8:R1",
+    "HEALTH_S8:R2",
+    "HEALTH_S10:R5",
+    "HEALTH_S12:R5",
+    "HEALTH_S12:R6"
+   ],
+   "kind": "replay",
+   "provenance": {
+    "units": [
+     "HEALTH_S1:R1",
+     "HEALTH_S1:R2",
+     "HEALTH_S1:R5",
+     "HEALTH_S4:R5",
+     "HEALTH_S5:R2",
+     "HEALTH_S6:R2",
+     "HEALTH_S6:R6",
+     "HEALTH_S7:R1",
+     "HEALTH_S8:R1",
+     "HEALTH_S8:R2",
+     "HEALTH_S10:R5",
+     "HEALTH_S12:R5",
+     "HEALTH_S12:R6"
+    ],
+    "sessions": [
+     "HEALTH_S1",
+     "HEALTH_S10",
+     "HEALTH_S12",
+     "HEALTH_S4",
+     "HEALTH_S5",
+     "HEALTH_S6",
+     "HEALTH_S7",
+     "HEALTH_S8"
+    ],
+    "dates": [
+     "2025-04-01",
+     "2025-04-08",
+     "2025-04-10",
+     "2025-04-12",
+     "2025-04-15",
+     "2025-04-17",
+     "2025-04-22",
+     "2025-04-28"
+    ]
+   },
+   "priority": 2.3655214309692383,
+   "first": 0,
+   "last": 92
+  },
+  {
+   "text": "[replay 10: HEALTH_S2:R1 .. HEALTH_S12:R3; 12 eps; 2025-04-03..2025-04-28]\n- **EPISODE HEALTH_S6:R4 (2025-04-12)**  \n  Image: “Daily Glucose Dashboard” for Maya Patel, April 12, 2025.  \n  - Dark blue background, light text.  \n  - Metrics: 81% Time in Range, 15 pts Activity Match, 2.4h Recovery Pace, 3.8h Evening Drift.  \n  - Line graph labeled “Glucose Trend” partially visible.\n\n- **EPISODE HEALTH_S6:R5 (2025-04-12)**  \n  - Metrics: 90% Time in Range, 84% Morning Response, 66% Movement Goal, 57% Late Window.  \n\n- **EPISODE HEALTH_S8:R6 (2025-04-17)**  \n  - Dark theme, green/blue/orange indicators.  \n  - Metrics: 91% Time in Range, 17 pts Meal Variability, 4.3h Evening Drift.  \n  - Line graph partially visible.\n\n- **EPISODE HEALTH_S10:R2 (2025-04-22)**  \n  Image: Top-down photo of snack items on beige speckled countertop.  \n  - Left: Clear resealable plastic wrapper with granola bar (visible nuts/seeds: sunflower seeds, peanuts).  \n  - Right: Transparent plastic bottle with white screw-top cap, golden-brown liquid (likely honey or similar).  \n\n- **EPISODE HEALTH_S10:R6 (2025-04-22)**  \n  - Dark theme.  \n  - Metrics: 78% Time in Range, 27 pts Meal Variability, 3.3h Evening Drift.  \n  - Icons: green, blue, orange.\n\n- **EPISODE HEALTH_S10:",
+   "tokens": 460,
+   "units": [
+    "HEALTH_S2:R1",
+    "HEALTH_S2:R8",
+    "HEALTH_S3:R1",
+    "HEALTH_S4:R1",
+    "HEALTH_S6:R4",
+    "HEALTH_S6:R5",
+    "HEALTH_S8:R6",
+    "HEALTH_S10:R2",
+    "HEALTH_S10:R6",
+    "HEALTH_S10:R7",
+    "HEALTH_S11:R2",
+    "HEALTH_S12:R3"
+   ],
+   "kind": "replay",
+   "provenance": {
+    "units": [
+     "HEALTH_S2:R1",
+     "HEALTH_S2:R8",
+     "HEALTH_S3:R1",
+     "HEALTH_S4:R1",
+     "HEALTH_S6:R4",
+     "HEALTH_S6:R5",
+     "HEALTH_S8:R6",
+     "HEALTH_S10:R2",
+     "HEALTH_S10:R6",
+     "HEALTH_S10:R7",
+     "HEALTH_S11:R2",
+     "HEALTH_S12:R3"
+    ],
+    "sessions": [
+     "HEALTH_S10",
+     "HEALTH_S11",
+     "HEALTH_S12",
+     "HEALTH_S2",
+     "HEALTH_S3",
+     "HEALTH_S4",
+     "HEALTH_S6",
+     "HEALTH_S8"
+    ],
+    "dates": [
+     "2025-04-03",
+     "2025-04-05",
+     "2025-04-08",
+     "2025-04-12",
+     "2025-04-17",
+     "2025-04-22",
+     "2025-04-24",
+     "2025-04-28"
+    ]
+   },
+   "priority": 0.5991542935371399,
+   "first": 7,
+   "last": 89
+  },
+  {
+   "text": "[replay 11: HEALTH_S1:R3 .. HEALTH_S12:R8; 11 eps; 2025-04-01..2025-04-28]\n- **EPISODE HEALTH_S1:R3 (2025-04-01)**  \n  - User: Maya Patel  \n  - Dashboard: “Daily Glucose Dashboard”  \n  - Date: April 1, 2025  \n  - Background: Dark blue  \n  - Metrics:  \n    - 80% Time in Range (green indicator)  \n    - 16 pts Meal Variability (blue indicator)  \n    - 4.3h Evening Drift (orange indicator)  \n  - Below: Line graph labeled “Glucose Trend”  \n\n- **EPISODE HEALTH_S1:R6 (2025-04-01)**  \n  - User: Maya Patel  \n  - Dashboard: “Daily Glucose Dashboard”  \n  - Background: Dark-themed  \n  - Metrics:  \n    - 92% Time in Range (green dot)  \n    - 12 pts Meal Variability (blue dot)  \n    - 2.1h Evening Drift (orange dot)  \n\n- **EPISODE HEALTH_S2:R5 (2025-04-03)**  \n  - User: Maya Patel  \n  - Dashboard: “Daily Glucose Dashboard”  \n  - Date: April 3, 2025  \n  - Background: Dark blue  \n  - Metrics:  \n    - 10 pts Meal Variability (blue)  \n    - 4.9h Evening Drift (orange)  \n\n- **EPISODE HEALTH_S3:R5 (2025-04-05)**  \n  - User: Maya Patel  \n  - Dashboard: “Daily Glucose Dashboard”  \n  - Date: April 4, 2025  \n  - Background: Dark blue  \n  - Metrics:  \n    - 84% Time in Range (green)  \n    - 11 pts Meal Variability (blue)  \n    - 1.9h Evening Drift (orange)  \n\n- **EPISODE HEALTH_S5:R7 (",
+   "tokens": 481,
+   "units": [
+    "HEALTH_S1:R3",
+    "HEALTH_S1:R4",
+    "HEALTH_S1:R6",
+    "HEALTH_S2:R5",
+    "HEALTH_S3:R5",
+    "HEALTH_S5:R1",
+    "HEALTH_S5:R7",
+    "HEALTH_S7:R8",
+    "HEALTH_S11:R5",
+    "HEALTH_S12:R4",
+    "HEALTH_S12:R8"
+   ],
+   "kind": "replay",
+   "provenance": {
+    "units": [
+     "HEALTH_S1:R3",
+     "HEALTH_S1:R4",
+     "HEALTH_S1:R6",
+     "HEALTH_S2:R5",
+     "HEALTH_S3:R5",
+     "HEALTH_S5:R1",
+     "HEALTH_S5:R7",
+     "HEALTH_S7:R8",
+     "HEALTH_S11:R5",
+     "HEALTH_S12:R4",
+     "HEALTH_S12:R8"
+    ],
+    "sessions": [
+     "HEALTH_S1",
+     "HEALTH_S11",
+     "HEALTH_S12",
+     "HEALTH_S2",
+     "HEALTH_S3",
+     "HEALTH_S5",
+     "HEALTH_S7"
+    ],
+    "dates": [
+     "2025-04-01",
+     "2025-04-03",
+     "2025-04-05",
+     "2025-04-10",
+     "2025-04-15",
+     "2025-04-24",
+     "2025-04-28"
+    ]
+   },
+   "priority": 0.23831042647361755,
+   "first": 2,
+   "last": 94
+  }
+ ],
+ "h2_adj": [
+  {
+   "1": 1.2240920662879944,
+   "2": 0.5,
+   "3": 0.5,
+   "4": 0.5,
+   "5": 0.5,
+   "6": 0.5,
+   "7": 0.5,
+   "8": 0.5,
+   "9": 1.5,
+   "10": 1.5,
+   "11": 2.2105045318603516
+  },
+  {
+   "0": 0.5,
+   "2": 0.5,
+   "3": 1.4057238698005676,
+   "4": 0.5,
+   "5": 1.382162868976593,
+   "6": 0.5,
+   "7": 0.5,
+   "8": 0.5,
+   "9": 1.5,
+   "10": 0.5,
+   "11": 1.5
+  },
+  {
+   "0": 1.1173489093780518,
+   "1": 0.5,
+   "3": 0.5,
+   "4": 0.5,
+   "5": 0.5,
+   "6": 1.3777427673339844,
+   "7": 0.5,
+   "8": 0.5,
+   "9": 1.5,
+   "10": 0.5,
+   "11": 0.5
+  },
+  {
+   "0": 0.5,
+   "1": 0.5,
+   "2": 0.5,
+   "4": 1.4343761205673218,
+   "5": 2.437149703502655,
+   "6": 0.5,
+   "7": 0.5,
+   "8": 0.5,
+   "9": 0.5,
+   "10": 1.5,
+   "11": 1.5
+  },
+  {
+   "0": 0.5,
+   "1": 0.5,
+   "2": 0.5,
+   "3": 1.4343761205673218,
+   "5": 1.4203714728355408,
+   "6": 0.5,
+   "7": 0.5,
+   "8": 0.5,
+   "9": 1.5,
+   "10": 1.5,
+   "11": 1.5
+  },
+  {
+   "0": 0.5,
+   "1": 0.5,
+   "2": 0.5,
+   "3": 2.437149703502655,
+   "4": 1.4203714728355408,
+   "6": 0.5,
+   "7": 0.5,
+   "8": 0.5,
+   "9": 1.5,
+   "10": 1.5,
+   "11": 0.5
+  },
+  {
+   "0": 0.5,
+   "1": 0.5,
+   "2": 1.3777427673339844,
+   "3": 0.5,
+   "4": 0.5,
+   "5": 1.0934256315231323,
+   "7": 0.5,
+   "8": 0.5,
+   "9": 1.0,
+   "10": 1.0
+  },
+  {
+   "0": 0.5,
+   "1": 0.5,
+   "2": 0.5,
+   "3": 0.5,
+   "4": 0.5,
+   "5": 1.389380156993866,
+   "6": 0.5,
+   "8": 0.5,
+   "9": 2.408919394016266,
+   "10": 1.5,
+   "11": 1.5
+  },
+  {
+   "0": 0.5,
+   "1": 0.5,
+   "2": 0.5,
+   "3": 0.5,
+   "4": 1.38119238615036,
+   "5": 1.3846781253814697,
+   "6": 0.5,
+   "7": 0.5,
+   "9": 0.5,
+   "10": 0.5,
+   "11": 1.5
+  },
+  {
+   "0": 1.5,
+   "1": 1.5,
+   "2": 1.5,
+   "3": 0.5,
+   "4": 1.5,
+   "5": 1.5,
+   "6": 1.0,
+   "7": 2.408919394016266,
+   "8": 0.5,
+   "10": 1.3376940488815308,
+   "11": 0.5
+  },
+  {
+   "0": 1.5,
+   "1": 0.5,
+   "2": 0.5,
+   "3": 1.5,
+   "4": 1.5,
+   "5": 2.4044256806373596,
+   "6": 1.0,
+   "7": 1.5,
+   "8": 0.5,
+   "9": 0.5,
+   "11": 1.4195980429649353
+  },
+  {
+   "0": 1.5,
+   "1": 1.5,
+   "2": 0.5,
+   "3": 1.5,
+   "4": 1.5,
+   "5": 1.3826894760131836,
+   "7": 1.5,
+   "8": 1.5,
+   "9": 0.5,
+   "10": 1.4195980429649353
+  }
+ ],
+ "h2_offline": {
+  "n_caption_calls": 62,
+  "caption_gen_tokens_cap": 5952,
+  "caption_s": 133.9480931229973,
+  "n_caption_cached": 62,
+  "n_consolidation_calls": 12,
+  "consolidation_prompt_tokens": 17856,
+  "consolidation_gen_tokens": 6805,
+  "consolidation_gen_tokens_cap": 7748,
+  "consolidation_s": 145.70196154198493,
+  "n_summary_cached": 12,
+  "full_tokens": 13867,
+  "store_token_ceiling": 8320,
+  "header_tokens": 566,
+  "n_notes_trimmed": 0,
+  "budget_version": "v2",
+  "n_prototype_calls": 9,
+  "n_replay_calls": 3,
+  "h3_calls_budget": 12,
+  "h3_gen_tokens_budget": 7961,
+  "n_lines_pruned": 14,
+  "n_graph_edges": 65,
+  "cluster_tau": 0.5,
+  "budget_ok": true,
+  "budget": {
+   "store_ratio": 0.6,
+   "chunk_input_tokens": 1500,
+   "min_new_tokens": 32,
+   "version": "v2"
+  },
+  "stored_tokens": 7077,
+  "sleep_cfg": {
+   "prioritize": true,
+   "graph": true,
+   "prune": "priority",
+   "replay_frac": 0.25,
+   "replay_gain": 0.5,
+   "window": 20,
+   "taus": [
+    0.8,
+    0.7,
+    0.6,
+    0.5,
+    0.4,
+    0.3,
+    0.2,
+    0.0,
+    -1.0
+   ],
+   "min_note_tokens": 16,
+   "seed": 0,
+   "version": "h2v1"
+  },
+  "n_prototypes": 9,
+  "n_replay_notes": 3
+ },
+ "h3_offline": {
+  "n_caption_calls": 62,
+  "caption_gen_tokens_cap": 5952,
+  "caption_s": 133.9480931229973,
+  "n_caption_cached": 62,
+  "n_consolidation_calls": 12,
+  "consolidation_prompt_tokens": 12977,
+  "consolidation_gen_tokens": 7236,
+  "consolidation_gen_tokens_cap": 7961,
+  "consolidation_s": 152.22549825097667,
+  "n_summary_cached": 12,
+  "full_tokens": 13867,
+  "store_token_ceiling": 8320,
+  "header_tokens": 355,
+  "n_notes_trimmed": 0,
+  "budget_version": "v2",
+  "budget": {
+   "store_ratio": 0.6,
+   "chunk_input_tokens": 1500,
+   "min_new_tokens": 32,
+   "version": "v2"
+  },
+  "stored_tokens": 7583
+ }
+}

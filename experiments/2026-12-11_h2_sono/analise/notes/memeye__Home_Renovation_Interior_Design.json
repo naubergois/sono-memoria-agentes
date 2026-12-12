@@ -1,0 +1,1926 @@
+{
+ "task": "Home_Renovation_Interior_Design",
+ "units": [
+  {
+   "uid": "HOME_S1:R1",
+   "session_id": "HOME_S1",
+   "date": "2025-03-01",
+   "text": "user: I just bought a new apartment! I want you to help me while I design my new home!\nassistant: Congratulations! I'd be happy to help you keep track of the renovation and design decisions as they come together.",
+   "rendered": "[HOME_S1:R1] (2025-03-01)\nuser: I just bought a new apartment! I want you to help me while I design my new home!\nassistant: Congratulations! I'd be happy to help you keep track of the renovation and design decisions as they come together."
+  },
+  {
+   "uid": "HOME_S1:R2",
+   "session_id": "HOME_S1",
+   "date": "2025-03-01",
+   "text": "user: Got the keys today. Here is the first room.\nassistant: This looks like a great space to work with!",
+   "rendered": "[HOME_S1:R2] (2025-03-01)\nuser: Got the keys today. Here is the first room.\nassistant: This looks like a great space to work with!\nimage:\nimage_id: HOME_S1:R2:IMG_1\nimage_caption: This is a high-resolution photograph of an empty, minimalist living room with a clean, modern aesthetic, featuring light oak hardwood flooring and pristine white walls and ceiling. A set of double sliding glass doors occupies the left wall, offering a view of greenery outside and allowing ample natural light to flood the space; the doors are currently closed. No people or text are visible, and the room contains no furniture or decorative items, emphasizing its uncluttered, neutral-toned environment with\n"
+  },
+  {
+   "uid": "HOME_S1:R3",
+   "session_id": "HOME_S1",
+   "date": "2025-03-01",
+   "text": "user: This is the next room.\nassistant: Looks clean!",
+   "rendered": "[HOME_S1:R3] (2025-03-01)\nuser: This is the next room.\nassistant: Looks clean!\nimage:\nimage_id: HOME_S1:R3:IMG_1\nimage_caption: This is a well-lit, neutral-toned kitchen photographed from a slightly elevated angle, showcasing a cohesive design with warm brown wooden cabinets, beige tiled flooring, and a white electric stove and refrigerator. The room features a stainless steel sink with a curved faucet on the left, a white dishwasher beneath it, and a white range hood above the stove, all set against a beige herringbone-patterned backsplash. There are no people present, and the image contains no visible text\n"
+  },
+  {
+   "uid": "HOME_S1:R4",
+   "session_id": "HOME_S1",
+   "date": "2025-03-01",
+   "text": "user: Here is the next. I just want to keep track of the current state of each room before I start demo and design.\nassistant: Got it!",
+   "rendered": "[HOME_S1:R4] (2025-03-01)\nuser: Here is the next. I just want to keep track of the current state of each room before I start demo and design.\nassistant: Got it!\nimage:\nimage_id: HOME_S1:R4:IMG_1\nimage_caption: This is a clean, minimalist bedroom with light beige walls, a warm-toned hardwood floor, and a single ceiling-mounted light fixture emitting a soft glow. A large, multi-paned window with sheer white curtains is centered on the back wall, allowing natural light to fill the room, while a set of white louvered closet doors occupies the right wall. There are no people or visible text or numbers in the image, and the room appears empty and uncluttered\n"
+  },
+  {
+   "uid": "HOME_S1:R5",
+   "session_id": "HOME_S1",
+   "date": "2025-03-01",
+   "text": "user: This smaller room. I am planning to use it as a workspace eventually.\nassistant: Got you! This looks like a great spot for a home office.",
+   "rendered": "[HOME_S1:R5] (2025-03-01)\nuser: This smaller room. I am planning to use it as a workspace eventually.\nassistant: Got you! This looks like a great spot for a home office.\nimage:\nimage_id: HOME_S1:R5:IMG_1\nimage_caption: This is a clean, minimalist room with light beige walls, a warm-toned hardwood floor, and a central ceiling fan with a glowing bulb above. On the left, a pair of white louvered closet doors stands closed, while a single window with white blinds sits on the right wall, allowing soft natural light to filter in. No people are present, and there’s no visible text or numbers; the image captures a serene, unoccupied space with neutral tones and a sense\n"
+  },
+  {
+   "uid": "HOME_S1:R6",
+   "session_id": "HOME_S1",
+   "date": "2025-03-01",
+   "text": "user: And this one.\nassistant: Got it.",
+   "rendered": "[HOME_S1:R6] (2025-03-01)\nuser: And this one.\nassistant: Got it.\nimage:\nimage_id: HOME_S1:R6:IMG_1\nimage_caption: This is a well-lit, beige-toned bathroom photographed from a slightly angled perspective, likely for a real estate or interior design log. The room features a white pedestal sink with a chrome faucet, a white toilet with a visible water tank, and a glass-enclosed shower stall with a chrome showerhead and a grab bar, all set against beige tiled walls and a matching tile floor. A white-framed mirror with a three-bulb vanity light fixture above it hangs\n"
+  },
+  {
+   "uid": "HOME_S1:R7",
+   "session_id": "HOME_S1",
+   "date": "2025-03-01",
+   "text": "user: This is the hallway connecting everything.\nassistant: This looks bright.",
+   "rendered": "[HOME_S1:R7] (2025-03-01)\nuser: This is the hallway connecting everything.\nassistant: This looks bright.\nimage:\nimage_id: HOME_S1:R7:IMG_1\nimage_caption: This is a clean, modern interior hallway photograph featuring light beige walls, warm-toned hardwood flooring, and a series of white paneled doors leading to bathrooms or rooms on either side. A single ceiling-mounted round light fixture illuminates the space evenly, while a glimpse of a bathroom with a bathtub is visible through an open doorway on the left. No people are present, and the image contains no visible text or numbers, emphasizing its minimalist, uncluttered design. The hallway\n"
+  },
+  {
+   "uid": "HOME_S1:R8",
+   "session_id": "HOME_S1",
+   "date": "2025-03-01",
+   "text": "user: My total budget is $30K.\nassistant: Great budget! We can plan from here.",
+   "rendered": "[HOME_S1:R8] (2025-03-01)\nuser: My total budget is $30K.\nassistant: Great budget! We can plan from here."
+  },
+  {
+   "uid": "HOME_S1:R9",
+   "session_id": "HOME_S1",
+   "date": "2025-03-01",
+   "text": "user: We'll compare these later.\nassistant: Great! Looking forward to it.",
+   "rendered": "[HOME_S1:R9] (2025-03-01)\nuser: We'll compare these later.\nassistant: Great! Looking forward to it."
+  },
+  {
+   "uid": "HOME_S1:R10",
+   "session_id": "HOME_S1",
+   "date": "2025-03-01",
+   "text": "user: Another angle of the future living room.\nassistant: Great to see different perspectives.",
+   "rendered": "[HOME_S1:R10] (2025-03-01)\nuser: Another angle of the future living room.\nassistant: Great to see different perspectives.\nimage:\nimage_id: HOME_S1:R10:IMG_1\nimage_caption: This is a high-resolution photograph of an empty, minimalist room with unadorned beige textured walls and a light brown wooden floor, capturing a sense of quiet potential. A single window with white frames sits centered on the back wall, allowing natural light to illuminate the space, while a rolled-up white radiator cover lies on the floor to the left, and a small white rectangular object—possibly a label or sticker—rests near the bottom right corner. There are no people present\n"
+  },
+  {
+   "uid": "HOME_S1:R11",
+   "session_id": "HOME_S1",
+   "date": "2025-03-01",
+   "text": "user: Closer view of that room from the window side.\nassistant: This will be helpful for tracking the design progress.",
+   "rendered": "[HOME_S1:R11] (2025-03-01)\nuser: Closer view of that room from the window side.\nassistant: This will be helpful for tracking the design progress.\nimage:\nimage_id: HOME_S1:R11:IMG_1\nimage_caption: This is a clean, empty, and well-lit interior room with beige walls, white baseboards, and a warm-toned hardwood floor. A single double-hung window on the left wall offers a view of a neighboring building, while a white-framed doorway to the right leads into a hallway or adjacent room, with a visible doorframe and a glimpse of a second room beyond. There are no people or text visible, and the room contains only minimal fixtures: a single\n"
+  },
+  {
+   "uid": "HOME_S2:R1",
+   "session_id": "HOME_S2",
+   "date": "2025-03-10",
+   "text": "user: I have new updates and design options.\nassistant: I am excited to see them!",
+   "rendered": "[HOME_S2:R1] (2025-03-10)\nuser: I have new updates and design options.\nassistant: I am excited to see them!"
+  },
+  {
+   "uid": "HOME_S2:R2",
+   "session_id": "HOME_S2",
+   "date": "2025-03-10",
+   "text": "user: Here is the first option.\nassistant: Looks great!",
+   "rendered": "[HOME_S2:R2] (2025-03-10)\nuser: Here is the first option.\nassistant: Looks great!\nimage:\nimage_id: HOME_S2:R2:IMG_1\nimage_caption: This is a high-resolution, interior design photograph capturing a modern, light blue upholstered sofa with wooden legs positioned centrally on a textured beige rug in a bright, minimalist living room. The sofa features two plush side cushions and is flanked by a wooden side table to the left and a dining area with chairs and a table in the background, while a second sofa is visible further back under warm lighting. The room is accented with neutral tones—beige walls, wooden furniture,\n"
+  },
+  {
+   "uid": "HOME_S2:R3",
+   "session_id": "HOME_S2",
+   "date": "2025-03-10",
+   "text": "user: Second option.\nassistant: It is a different style.",
+   "rendered": "[HOME_S2:R3] (2025-03-10)\nuser: Second option.\nassistant: It is a different style.\nimage:\nimage_id: HOME_S2:R3:IMG_1\nimage_caption: This is a minimalist, modern interior photograph featuring a large, dark gray L-shaped sectional sofa with a chaise lounge on the right, positioned against a plain off-white wall in a spacious, uncluttered room with light gray concrete flooring. The sofa is adorned with multiple throw pillows — including two white ones and several dark gray ones — arranged neatly across the back and sides. There are no people or visible text or numbers in the image, and the lighting is soft and even\n"
+  },
+  {
+   "uid": "HOME_S2:R4",
+   "session_id": "HOME_S2",
+   "date": "2025-03-10",
+   "text": "user: Third one.\nassistant: We got a row of different choices here.",
+   "rendered": "[HOME_S2:R4] (2025-03-10)\nuser: Third one.\nassistant: We got a row of different choices here.\nimage:\nimage_id: HOME_S2:R4:IMG_1\nimage_caption: This is a high-resolution, professionally lit product photograph of a modern, tan-brown leather sofa with wooden frame, positioned centrally on a light wood floor in a minimalist, bright showroom environment. The sofa features three seat cushions, two matching throw pillows, and a clean, contemporary design with visible stitching; it is the sole focus, with blurred background elements like other furniture and ceiling lights suggesting a spacious retail or design studio. No people or text are visible, and the image emphasizes warm\n"
+  },
+  {
+   "uid": "HOME_S2:R5",
+   "session_id": "HOME_S2",
+   "date": "2025-03-10",
+   "text": "user: Fourth.\nassistant: Great collection.",
+   "rendered": "[HOME_S2:R5] (2025-03-10)\nuser: Fourth.\nassistant: Great collection.\nimage:\nimage_id: HOME_S2:R5:IMG_1\nimage_caption: This is a high-resolution, minimalist interior photograph featuring a modern two-seater sofa in a muted sage green, positioned centrally on a light beige tiled floor. The sofa has plush, square cushions, including a contrasting off-white throw pillow on the right, and is flanked by two identical green pillows on the left. In the softly lit background, a second, lighter-colored sofa is visible against a neutral-toned wall, suggesting a contemporary living space with no people present. The image\n"
+  },
+  {
+   "uid": "HOME_S2:R6",
+   "session_id": "HOME_S2",
+   "date": "2025-03-10",
+   "text": "user: And the last one.\nassistant: We got a diverse set of options here.",
+   "rendered": "[HOME_S2:R6] (2025-03-10)\nuser: And the last one.\nassistant: We got a diverse set of options here.\nimage:\nimage_id: HOME_S2:R6:IMG_1\nimage_caption: This is a high-resolution, interior design photograph capturing a modern, navy-blue velvet sofa with tufted backrest and wooden legs, positioned centrally on a light beige tiled floor in a bright, minimalist living room. The sofa is adorned with two dark navy throw pillows and one mustard-yellow accent pillow, creating a warm contrast against the cool blue. In the background, a white-framed glass door, a gray armchair, and a dark gray sideboard are visible, while no\n"
+  },
+  {
+   "uid": "HOME_S2:R7",
+   "session_id": "HOME_S2",
+   "date": "2025-03-10",
+   "text": "user: I may want to come back later for these choices.\nassistant: No problem! I'll keep track of all the options for you.",
+   "rendered": "[HOME_S2:R7] (2025-03-10)\nuser: I may want to come back later for these choices.\nassistant: No problem! I'll keep track of all the options for you."
+  },
+  {
+   "uid": "HOME_S2:R8",
+   "session_id": "HOME_S2",
+   "date": "2025-03-10",
+   "text": "user: Another sectional option from the showroom.\nassistant: This looks great too.",
+   "rendered": "[HOME_S2:R8] (2025-03-10)\nuser: Another sectional option from the showroom.\nassistant: This looks great too.\nimage:\nimage_id: HOME_S2:R8:IMG_1\nimage_caption: This is a high-resolution, professionally lit interior photograph of a modern, cream-colored sectional sofa with a matching ottoman, positioned in a spacious, minimalist showroom with polished concrete floors and recessed ceiling lights. The sofa, which has at least six visible cushions and a right-hand facing L-shape, is accompanied by a square ottoman in the foreground, both upholstered in a soft, neutral fabric. No people are visible in the image, and there are no visible texts or\n"
+  },
+  {
+   "uid": "HOME_S2:R9",
+   "session_id": "HOME_S2",
+   "date": "2025-03-10",
+   "text": "user: Here are the options to pair with.\nassistant: Got it.",
+   "rendered": "[HOME_S2:R9] (2025-03-10)\nuser: Here are the options to pair with.\nassistant: Got it.\nimage:\nimage_id: HOME_S2:R9:IMG_1\nimage_caption: This is a modern, minimalist interior design image showcasing a collection of wooden furniture pieces on a large, light-gray tiled floor. In the foreground, a round, light-toned wooden coffee table sits centrally, flanked by a rectangular light-wood side table to its left and an oval dark-wood table to its right. In the background, a beige sofa rests against a white pillar, while a dark-wood cabinet and a small side table are positioned near a neutral-toned\n"
+  },
+  {
+   "uid": "HOME_S3:R1",
+   "session_id": "HOME_S3",
+   "date": "2025-03-20",
+   "text": "user: I have got more updates!\nassistant: Can't wait to see them.",
+   "rendered": "[HOME_S3:R1] (2025-03-20)\nuser: I have got more updates!\nassistant: Can't wait to see them."
+  },
+  {
+   "uid": "HOME_S3:R2",
+   "session_id": "HOME_S3",
+   "date": "2025-03-20",
+   "text": "user: Found this living room inspiration.\nassistant: This looks great.",
+   "rendered": "[HOME_S3:R2] (2025-03-20)\nuser: Found this living room inspiration.\nassistant: This looks great.\nimage:\nimage_id: HOME_S3:R2:IMG_1\nimage_caption: This is a serene, minimalist living room interior with muted sage green walls, a cream-colored sofa centered against the back wall, and a round wooden coffee table in the foreground holding a stack of white books, a small orange candle, and a beige ceramic vase with dried botanicals. A single black floor lamp stands to the left of the sofa, while a framed abstract artwork featuring a warm-toned sun over layered earthy bands hangs above the sofa. No people are present, and\n"
+  },
+  {
+   "uid": "HOME_S3:R3",
+   "session_id": "HOME_S3",
+   "date": "2025-03-20",
+   "text": "user: I have picked up this first swatch card!\nassistant: This is a nice color choice.",
+   "rendered": "[HOME_S3:R3] (2025-03-20)\nuser: I have picked up this first swatch card!\nassistant: This is a nice color choice.\nimage:\nimage_id: HOME_S3:R3:IMG_1\nimage_caption: A hand gently holds a rectangular color swatch card featuring six vertical stripes of varying green hues, ranging from deep forest green on the left to pale mint green on the right, with a small dark green circular dot near the center-left. The card is positioned slightly angled, with a beige background and a partially visible off-white paper beneath it, suggesting a design or painting reference. No text or numbers are visible, and the image is a clean, minimalist product-style photograph emphasizing color gradients\n"
+  },
+  {
+   "uid": "HOME_S3:R4",
+   "session_id": "HOME_S3",
+   "date": "2025-03-20",
+   "text": "user: Tested it on the wall.\nassistant: Looks good.",
+   "rendered": "[HOME_S3:R4] (2025-03-20)\nuser: Tested it on the wall.\nassistant: Looks good.\nimage:\nimage_id: HOME_S3:R4:IMG_1\nimage_caption: This is a clean, minimalist interior photograph of an empty, well-lit living room with light beige walls and a warm-toned hardwood floor. A large sliding glass door on the left leads to a backyard with a wooden fence, allowing natural light to flood the space, while a single square green canvas hangs on the back wall, centered and unframed. No people are present, and there are no visible texts or numbers; the image captures a serene, unoccupied, modern\n"
+  },
+  {
+   "uid": "HOME_S3:R5",
+   "session_id": "HOME_S3",
+   "date": "2025-03-20",
+   "text": "user: Here is a close-up of the first paint test in daylight.\nassistant: It is always good to see the color in different lighting conditions.",
+   "rendered": "[HOME_S3:R5] (2025-03-20)\nuser: Here is a close-up of the first paint test in daylight.\nassistant: It is always good to see the color in different lighting conditions.\nimage:\nimage_id: HOME_S3:R5:IMG_1\nimage_caption: This is a staged, minimalist interior design image featuring a freshly painted square swatch of muted sage green on a light beige wall, bordered by a crisp white baseboard. In the foreground, a black plastic paint tray with a wet, textured surface sits on a warm-toned wooden floor beside a roll of vibrant blue painter’s tape, suggesting recent or ongoing painting activity. A wooden ladder leans against the wall to the left, adding a rustic element to the scene. No people or\n"
+  },
+  {
+   "uid": "HOME_S3:R6",
+   "session_id": "HOME_S3",
+   "date": "2025-03-20",
+   "text": "user: Same spot under evening light from a slightly different angle.\nassistant: This is useful for comparison.",
+   "rendered": "[HOME_S3:R6] (2025-03-20)\nuser: Same spot under evening light from a slightly different angle.\nassistant: This is useful for comparison.\nimage:\nimage_id: HOME_S3:R6:IMG_1\nimage_caption: This is a still-life photograph capturing a paint-splattered scene in a warmly lit room, featuring a black paint tray with a beige roller resting inside, positioned on a wooden floor beside a roll of blue painter’s tape. A square swatch of dark olive-green paint is taped to a beige wall, above a white baseboard, suggesting a recent or ongoing painting project. No people are visible, and the image contains no text or numbers, emphasizing the quiet, methodical nature\n"
+  },
+  {
+   "uid": "HOME_S3:R7",
+   "session_id": "HOME_S3",
+   "date": "2025-03-20",
+   "text": "user: I will have more updates!\nassistant: Got it!",
+   "rendered": "[HOME_S3:R7] (2025-03-20)\nuser: I will have more updates!\nassistant: Got it!"
+  },
+  {
+   "uid": "HOME_S3:R8",
+   "session_id": "HOME_S3",
+   "date": "2025-03-20",
+   "text": "user: I got one more wider shot of the first paint setup.\nassistant: This gives a good context for the test.",
+   "rendered": "[HOME_S3:R8] (2025-03-20)\nuser: I got one more wider shot of the first paint setup.\nassistant: This gives a good context for the test.\nimage:\nimage_id: HOME_S3:R8:IMG_1\nimage_caption: This is a staged, realistic photograph of a painting project in progress, featuring a silver aluminum ladder leaning against a beige wall with a large, square swatch of muted sage green paint affixed to it. On a white drop cloth spread over a wooden floor, a black paint tray holds a white roller, a folded beige cloth, and a small square sample of the same green paint. The scene is devoid of people, emphasizing the tools and materials for a DIY home improvement task,\n"
+  },
+  {
+   "uid": "HOME_S3:R9",
+   "session_id": "HOME_S3",
+   "date": "2025-03-20",
+   "text": "user: I have also got another close-up after I set the tray back down.\nassistant: Great details.",
+   "rendered": "[HOME_S3:R9] (2025-03-20)\nuser: I have also got another close-up after I set the tray back down.\nassistant: Great details.\nimage:\nimage_id: HOME_S3:R9:IMG_1\nimage_caption: This is a still-life photograph capturing a painting setup on a warm-toned wooden floor, featuring a black plastic paint tray filled with creamy off-white paint, a wooden-handled paintbrush with a silver metal ferrule, and three small square paint swatches resting beside the tray and brush. The scene is set against a plain white wall and baseboard, suggesting a clean, organized workspace, with no people present. The dominant color is the soft, neutral off-white of the paint\n"
+  },
+  {
+   "uid": "HOME_S4:R1",
+   "session_id": "HOME_S4",
+   "date": "2025-04-05",
+   "text": "user: I want to compare these later.\nassistant: Sure, I'll keep them together.",
+   "rendered": "[HOME_S4:R1] (2025-04-05)\nuser: I want to compare these later.\nassistant: Sure, I'll keep them together."
+  },
+  {
+   "uid": "HOME_S4:R2",
+   "session_id": "HOME_S4",
+   "date": "2025-04-05",
+   "text": "user: This is the direction I really don't want.\nassistant: Got it, that's helpful to know.",
+   "rendered": "[HOME_S4:R2] (2025-04-05)\nuser: This is the direction I really don't want.\nassistant: Got it, that's helpful to know.\nimage:\nimage_id: HOME_S4:R2:IMG_1\nimage_caption: This is a high-resolution, warmly lit interior photograph of an elegant, traditional living room featuring rich mahogany wood paneling, a plush brown leather armchair, and a matching sofa with tufted upholstery. Three lamps with beige shades cast a soft glow across the space, illuminating a large ornate rug with gold and burgundy patterns that covers most of the hardwood floor. No people are visible, and the only text is a framed landscape painting on the wall, though no\n"
+  },
+  {
+   "uid": "HOME_S4:R3",
+   "session_id": "HOME_S4",
+   "date": "2025-04-05",
+   "text": "user: This is much closer to the direction I have in mind.\nassistant: That makes sense.",
+   "rendered": "[HOME_S4:R3] (2025-04-05)\nuser: This is much closer to the direction I have in mind.\nassistant: That makes sense.\nimage:\nimage_id: HOME_S4:R3:IMG_1\nimage_caption: This is a minimalist, bright interior photograph of a modern living room with neutral tones, featuring a white sofa positioned to the left, a light wood coffee table centered in front of it, and a tall green potted plant in the corner to the right. The room has light wood flooring, white walls, and two tall windows—one on the left wall and one on the back wall—allowing ample natural light to flood the space. There are no people or visible text or numbers\n"
+  },
+  {
+   "uid": "HOME_S4:R4",
+   "session_id": "HOME_S4",
+   "date": "2025-04-05",
+   "text": "user: I picked up a few samples today.\nassistant: Nice, I'll keep track of them.",
+   "rendered": "[HOME_S4:R4] (2025-04-05)\nuser: I picked up a few samples today.\nassistant: Nice, I'll keep track of them.\nimage:\nimage_id: HOME_S4:R4:IMG_1\nimage_caption: This image is a minimalist product display featuring four vertically aligned wooden planks arranged side-by-side against a plain, light gray background. The planks showcase a spectrum of wood tones—from pale, light-colored birch on the far left to a deep, rich dark brown on the far right—each with distinct natural grain patterns. There are no people, text, or numbers visible, and the composition is static, emphasizing the texture and color variation of the wood samples. The image is\n"
+  },
+  {
+   "uid": "HOME_S4:R5",
+   "session_id": "HOME_S4",
+   "date": "2025-04-05",
+   "text": "user: I also grabbed these.\nassistant: Got it, adding them to the same set.",
+   "rendered": "[HOME_S4:R5] (2025-04-05)\nuser: I also grabbed these.\nassistant: Got it, adding them to the same set.\nimage:\nimage_id: HOME_S4:R5:IMG_1\nimage_caption: This is a minimalist product photograph featuring three square marble swatches arranged horizontally against a plain, off-white background. From left to right, the swatches display pure white marble, a striking black-and-white veined marble, and a soft beige-yellow marble with subtle golden veins. There are no people, text, or numbers visible in the image, and the objects are evenly spaced with clean, sharp edges, suggesting a professional, high-resolution product shot for design or material selection purposes.\n"
+  },
+  {
+   "uid": "HOME_S4:R6",
+   "session_id": "HOME_S4",
+   "date": "2025-04-05",
+   "text": "user: Demo has started. Here's where things are now.\nassistant: Got it, I'll keep track of the progress.",
+   "rendered": "[HOME_S4:R6] (2025-04-05)\nuser: Demo has started. Here's where things are now.\nassistant: Got it, I'll keep track of the progress.\nimage:\nimage_id: HOME_S4:R6:IMG_1\nimage_caption: This is a wide-angle photograph of an empty, sunlit room undergoing flooring renovation, with a large sliding glass door on the left revealing a green lawn and wooden fence beyond. The floor is partially stripped, exposing a grid of light-brown plywood subflooring beneath a removed hardwood layer, and a single black pry bar lies on the exposed wood. A faint green paint smudge marks the upper right wall, suggesting recent or pending painting work, while the room’s walls are a\n"
+  },
+  {
+   "uid": "HOME_S4:R7",
+   "session_id": "HOME_S4",
+   "date": "2025-04-05",
+   "text": "user: Ryan is going to chip in $4K for the renovation since he is moving in. Budget is now $34K.\nassistant: Updated. I'll use $34K going forward.",
+   "rendered": "[HOME_S4:R7] (2025-04-05)\nuser: Ryan is going to chip in $4K for the renovation since he is moving in. Budget is now $34K.\nassistant: Updated. I'll use $34K going forward."
+  },
+  {
+   "uid": "HOME_S4:R8",
+   "session_id": "HOME_S4",
+   "date": "2025-04-05",
+   "text": "user: Please keep the details precise.\nassistant: Will do. I'll stay careful with the details.",
+   "rendered": "[HOME_S4:R8] (2025-04-05)\nuser: Please keep the details precise.\nassistant: Will do. I'll stay careful with the details."
+  },
+  {
+   "uid": "HOME_S4:R9",
+   "session_id": "HOME_S4",
+   "date": "2025-04-05",
+   "text": "user: Here's another update from today.\nassistant: Got it, I'll keep it with this stage.",
+   "rendered": "[HOME_S4:R9] (2025-04-05)\nuser: Here's another update from today.\nassistant: Got it, I'll keep it with this stage.\nimage:\nimage_id: HOME_S4:R9:IMG_1\nimage_caption: This is a still-life photograph capturing a construction or renovation scene inside a room with peeling, off-white walls and a concrete floor. In the foreground, two stacks of new, wood-veneer floor planks lie neatly arranged, while a black and red tool bag rests against the left wall, suggesting recent or upcoming work. A single gray tile leans against the wall to the right, contrasting with the warm brown tones of the planks. No people are visible, and no\n"
+  },
+  {
+   "uid": "HOME_S4:R10",
+   "session_id": "HOME_S4",
+   "date": "2025-04-05",
+   "text": "user: Same area from another angle.\nassistant: Thanks, that helps for comparison later.",
+   "rendered": "[HOME_S4:R10] (2025-04-05)\nuser: Same area from another angle.\nassistant: Thanks, that helps for comparison later.\nimage:\nimage_id: HOME_S4:R10:IMG_1\nimage_caption: This is a still photograph capturing a dimly lit, abandoned room viewed through a slightly ajar door, with peeling beige and brown walls and a small, bright window letting in natural light. A vibrant red and black tool bag rests on a worn wooden floor near the center, positioned in front of a stack of light-colored wooden planks leaning against the wall. No people are present, and no text or numbers are visible; the image conveys a sense of quiet neglect and\n"
+  },
+  {
+   "uid": "HOME_S5:R1",
+   "session_id": "HOME_S5",
+   "date": "2025-04-15",
+   "text": "user: I have more kitchen updates today.\nassistant: Great, send them over.",
+   "rendered": "[HOME_S5:R1] (2025-04-15)\nuser: I have more kitchen updates today.\nassistant: Great, send them over."
+  },
+  {
+   "uid": "HOME_S5:R2",
+   "session_id": "HOME_S5",
+   "date": "2025-04-15",
+   "text": "user: Here are three options to compare.\nassistant: Got it, I'll keep them together.",
+   "rendered": "[HOME_S5:R2] (2025-04-15)\nuser: Here are three options to compare.\nassistant: Got it, I'll keep them together.\nimage:\nimage_id: HOME_S5:R2:IMG_1\nimage_caption: This is a product display image featuring three cabinet door samples arranged side-by-side on a light wood floor against a neutral off-white wall. From left to right, there’s a white cabinet (labeled “A”), a natural oak-toned one (labeled “B”), and a sage green one (labeled “C”), each with a classic raised-panel design. A small gold-colored object, possibly a hardware piece or decorative item, rests on the floor in front of the\n"
+  },
+  {
+   "uid": "HOME_S5:R3",
+   "session_id": "HOME_S5",
+   "date": "2025-04-15",
+   "text": "user: Here's a closer look.\nassistant: Thanks, that will help later.",
+   "rendered": "[HOME_S5:R3] (2025-04-15)\nuser: Here's a closer look.\nassistant: Thanks, that will help later.\nimage:\nimage_id: HOME_S5:R3:IMG_1\nimage_caption: This is a minimalist product display image featuring three rectangular panels arranged horizontally against a plain, off-white background. From left to right, the panels are: a smooth matte white surface, a natural light oak wood grain panel with vertical grain lines, and a solid muted sage green panel with a subtle textured finish. There are no people, text, or numbers visible in the image, and the composition is clean and evenly spaced, suggesting a design or interior furnishing context. The image type\n"
+  },
+  {
+   "uid": "HOME_S5:R4",
+   "session_id": "HOME_S5",
+   "date": "2025-04-15",
+   "text": "user: Here are the hardware samples.\nassistant: Got it, I'll keep these in the set.",
+   "rendered": "[HOME_S5:R4] (2025-04-15)\nuser: Here are the hardware samples.\nassistant: Got it, I'll keep these in the set.\nimage:\nimage_id: HOME_S5:R4:IMG_1\nimage_caption: This is a product display image featuring four distinct hardware fixtures arranged neatly on a textured beige canvas background. From left to right, there’s a black bar pull, a gold knob, a black T-bar pull, and a brushed metallic cup pull, each labeled with a white rectangular tag beneath it. The visible text labels read “Bar Pull,” “Knob,” “Bar Pull,” and “Cup Pull,” indicating the type of each fixture. The image is a clean, minimalist\n"
+  },
+  {
+   "uid": "HOME_S5:R5",
+   "session_id": "HOME_S5",
+   "date": "2025-04-15",
+   "text": "user: The work is underway now.\nassistant: Got it, I'll track this stage.",
+   "rendered": "[HOME_S5:R5] (2025-04-15)\nuser: The work is underway now.\nassistant: Got it, I'll track this stage.\nimage:\nimage_id: HOME_S5:R5:IMG_1\nimage_caption: This is a photograph of an unfinished, empty kitchen with bare, patchy walls showing signs of plasterwork and exposed studs, suggesting recent or ongoing renovation. On the left stands a white electric stove with black control knobs and oven door, while on the right sits a white dishwasher and top-loading washing machine side by side, both appearing unused and slightly dusty. The floor is concrete, stained and wet in places, with a single window at the back letting in natural light, and a\n"
+  },
+  {
+   "uid": "HOME_S5:R6",
+   "session_id": "HOME_S5",
+   "date": "2025-04-15",
+   "text": "user: Here are the counter samples.\nassistant: Thanks, I'll keep these for comparison.",
+   "rendered": "[HOME_S5:R6] (2025-04-15)\nuser: Here are the counter samples.\nassistant: Thanks, I'll keep these for comparison.\nimage:\nimage_id: HOME_S5:R6:IMG_1\nimage_caption: This is a flat-lay product photograph featuring three rectangular marble-like notebooks or notepads arranged side-by-side on a neutral beige surface. The leftmost is a solid white, the middle one has a subtle gray veining and is clipped with a bright yellow metal binder clip, while the rightmost displays bold black and gray marbling. There are no people or text visible in the image, and the composition emphasizes texture, color contrast, and minimalist design. The image is a\n"
+  },
+  {
+   "uid": "HOME_S5:R7",
+   "session_id": "HOME_S5",
+   "date": "2025-04-15",
+   "text": "user: And here are the tile options.\nassistant: Got it, adding those too.",
+   "rendered": "[HOME_S5:R7] (2025-04-15)\nuser: And here are the tile options.\nassistant: Got it, adding those too.\nimage:\nimage_id: HOME_S5:R7:IMG_1\nimage_caption: This is a product photograph showcasing three rectangular ceramic tile samples arranged side-by-side on a neutral beige surface. Each sample is mounted on a light brown cardboard backing and features a different tile pattern: the left displays a classic white subway tile layout, the center shows a uniform cream-colored square tile design, and the right presents a gray herringbone pattern. There are no people or text visible in the image, and the focus is entirely on the textures, colors, and arrangements of the\n"
+  },
+  {
+   "uid": "HOME_S5:R8",
+   "session_id": "HOME_S5",
+   "date": "2025-04-15",
+   "text": "user: Please keep this grounded. I'll ask about details later.\nassistant: Understood. I'll stick to what is shown.",
+   "rendered": "[HOME_S5:R8] (2025-04-15)\nuser: Please keep this grounded. I'll ask about details later.\nassistant: Understood. I'll stick to what is shown."
+  },
+  {
+   "uid": "HOME_S5:R9",
+   "session_id": "HOME_S5",
+   "date": "2025-04-15",
+   "text": "user: Here's another planning detail.\nassistant: Got it, I'll keep it with the kitchen notes.",
+   "rendered": "[HOME_S5:R9] (2025-04-15)\nuser: Here's another planning detail.\nassistant: Got it, I'll keep it with the kitchen notes.\nimage:\nimage_id: HOME_S5:R9:IMG_1\nimage_caption: This is a top-down photograph of a light-colored wooden organizer box divided into six compartments, each labeled with black text on a white background. The box contains various hardware items: two black bags labeled “SCREWS” (one in the top-left, one in the bottom-right), a gold-colored brass piece in the lower-left, a cluster of gray plastic anchors in the top-center, and a set of metal hardware pieces (including bolts and a bracket) in the top-right\n"
+  },
+  {
+   "uid": "HOME_S5:R10",
+   "session_id": "HOME_S5",
+   "date": "2025-04-15",
+   "text": "user: This is for the counter decision too.\nassistant: Thanks, I'll keep it with the rest.",
+   "rendered": "[HOME_S5:R10] (2025-04-15)\nuser: This is for the counter decision too.\nassistant: Thanks, I'll keep it with the rest.\nimage:\nimage_id: HOME_S5:R10:IMG_1\nimage_caption: This is a product demonstration image showcasing three beige-colored rectangular samples of edge profiles—labeled “Rounded,” “Beveled,” and “Squared”—arranged side-by-side on a light wood surface. A silver metal paper clip holds a white label reading “Edge Profiles” above the rightmost sample, which is labeled “Squared.” The image is a clean, flat-lay product photograph with neutral tones, emphasizing the texture and form of the samples. No people are present,\n"
+  },
+  {
+   "uid": "HOME_S6:R1",
+   "session_id": "HOME_S6",
+   "date": "2025-04-28",
+   "text": "user: I have another round of updates.\nassistant: I'm ready.",
+   "rendered": "[HOME_S6:R1] (2025-04-28)\nuser: I have another round of updates.\nassistant: I'm ready."
+  },
+  {
+   "uid": "HOME_S6:R2",
+   "session_id": "HOME_S6",
+   "date": "2025-04-28",
+   "text": "user: Here's new inspiration after the color pivot.\nassistant: Got it, this marks the new direction.",
+   "rendered": "[HOME_S6:R2] (2025-04-28)\nuser: Here's new inspiration after the color pivot.\nassistant: Got it, this marks the new direction.\nimage:\nimage_id: HOME_S6:R2:IMG_1\nimage_caption: This is a serene, modern living room interior with a warm terracotta-red wall, featuring two framed botanical prints above a plush off-white sofa adorned with two earth-toned throw pillows. A wooden coffee table with a terracotta vase, a stack of books, and a small orange cup sits centrally, while a woven wicker chair rests to the left and a tall green potted plant stands to the right. No people are present, and the scene is bathed in\n"
+  },
+  {
+   "uid": "HOME_S6:R3",
+   "session_id": "HOME_S6",
+   "date": "2025-04-28",
+   "text": "user: Here are the warmer options.\nassistant: Thanks, I'll keep these together.",
+   "rendered": "[HOME_S6:R3] (2025-04-28)\nuser: Here are the warmer options.\nassistant: Thanks, I'll keep these together.\nimage:\nimage_id: HOME_S6:R3:IMG_1\nimage_caption: This is a minimalist, flat-lay style image featuring a rectangular color swatch panel with six horizontal bands of varying warm tones—ranging from deep reddish-brown to lighter terracotta-orange—set against a neutral beige background. A single square, pale yellow sticky note is affixed to the lower-right quadrant of the swatch panel, slightly overlapping the bottom two bands. There are no people, text, or numbers visible, and the composition is static, emphasizing color\n"
+  },
+  {
+   "uid": "HOME_S6:R4",
+   "session_id": "HOME_S6",
+   "date": "2025-04-28",
+   "text": "user: Here's where the space stands now.\nassistant: Thanks, I'll keep this as the current state.",
+   "rendered": "[HOME_S6:R4] (2025-04-28)\nuser: Here's where the space stands now.\nassistant: Thanks, I'll keep this as the current state.\nimage:\nimage_id: HOME_S6:R4:IMG_1\nimage_caption: This is a clean, minimalist interior photograph of an empty, unoccupied room with light beige walls and a wide expanse of light oak hardwood flooring that stretches across the foreground. A large sliding glass door on the left side opens to a backyard with a wooden fence, allowing natural light to flood the space, while the right side and back wall remain unadorned, emphasizing the room’s spaciousness. There are no people or visible text or numbers in the image, and the\n"
+  },
+  {
+   "uid": "HOME_S6:R5",
+   "session_id": "HOME_S6",
+   "date": "2025-04-28",
+   "text": "user: I'm testing the new direction.\nassistant: That helps. I'll keep this for comparison.",
+   "rendered": "[HOME_S6:R5] (2025-04-28)\nuser: I'm testing the new direction.\nassistant: That helps. I'll keep this for comparison.\nimage:\nimage_id: HOME_S6:R5:IMG_1\nimage_caption: This is a staged, product-focused image showing a square swatch of warm terracotta-orange paint taped to a light beige wall, with a blue painter’s tape edge on the left, suggesting a test or sample application. Below the wall, a wooden floor holds a small, matching paint chip and a beige paint tray containing a rolled-up orange paintbrush and a partially used roller, indicating recent or ongoing painting activity. No people are present, and no text or numbers are visible\n"
+  },
+  {
+   "uid": "HOME_S6:R6",
+   "session_id": "HOME_S6",
+   "date": "2025-04-28",
+   "text": "user: I'm checking how this choice works with the floor.\nassistant: Got it, I'll keep track of that.",
+   "rendered": "[HOME_S6:R6] (2025-04-28)\nuser: I'm checking how this choice works with the floor.\nassistant: Got it, I'll keep track of that.\nimage:\nimage_id: HOME_S6:R6:IMG_1\nimage_caption: This is a top-down photograph of a light oak wood cabinet door resting on a matching light wood floor, with a white baseboard visible at the top edge of the frame. To the left of the cabinet door lies a yellow measuring tape, its black markings and numbers clearly visible, while to the right stands a yellow pencil with a black eraser tip. No people are present in the image, and the scene is static, suggesting a woodworking or DIY project setup. The dominant colors\n"
+  },
+  {
+   "uid": "HOME_S6:R7",
+   "session_id": "HOME_S6",
+   "date": "2025-04-28",
+   "text": "user: We'll compare these later too.\nassistant: No problem, I'll keep them organized.",
+   "rendered": "[HOME_S6:R7] (2025-04-28)\nuser: We'll compare these later too.\nassistant: No problem, I'll keep them organized."
+  },
+  {
+   "uid": "HOME_S6:R8",
+   "session_id": "HOME_S6",
+   "date": "2025-04-28",
+   "text": "user: Here's a wider view of the same test.\nassistant: Thanks, that gives more context.",
+   "rendered": "[HOME_S6:R8] (2025-04-28)\nuser: Here's a wider view of the same test.\nassistant: Thanks, that gives more context.\nimage:\nimage_id: HOME_S6:R8:IMG_1\nimage_caption: This is a minimalist, studio-style product photograph showcasing a warm terracotta-orange paint swatch applied to a plain beige wall, with a small wooden stool holding a matching solid block of the same color to its right. In the foreground, a black plastic tray contains a paintbrush resting on a dollop of the same paint, positioned on a light wood floor beside a dark wood baseboard. No people are present, and no text or numbers are visible; the image focuses on\n"
+  },
+  {
+   "uid": "HOME_S6:R9",
+   "session_id": "HOME_S6",
+   "date": "2025-04-28",
+   "text": "user: Here's another comparison.\nassistant: Thanks, I'll keep this comparison too.",
+   "rendered": "[HOME_S6:R9] (2025-04-28)\nuser: Here's another comparison.\nassistant: Thanks, I'll keep this comparison too.\nimage:\nimage_id: HOME_S6:R9:IMG_1\nimage_caption: This is a still-life photograph capturing a minimalist scene on a light brown hardwood floor, featuring a rectangular wooden cabinet door lying flat, a white square eraser, a textured gray eraser, and a yellow pencil resting beside them. No people are present, and the image is devoid of text or numbers, emphasizing the quiet arrangement of objects. The background shows a neutral beige wall with a crisp white baseboard and a faint circular outline, possibly a cable or a ring, near the\n"
+  },
+  {
+   "uid": "HOME_S7:R1",
+   "session_id": "HOME_S7",
+   "date": "2025-06-06",
+   "text": "user: Ryan and I are figuring out the shared workspace now.\nassistant: Got it. I'll track the options.",
+   "rendered": "[HOME_S7:R1] (2025-06-06)\nuser: Ryan and I are figuring out the shared workspace now.\nassistant: Got it. I'll track the options."
+  },
+  {
+   "uid": "HOME_S7:R2",
+   "session_id": "HOME_S7",
+   "date": "2025-06-06",
+   "text": "user: Here's the first option.\nassistant: Thanks, I'll keep it in the set.",
+   "rendered": "[HOME_S7:R2] (2025-06-06)\nuser: Here's the first option.\nassistant: Thanks, I'll keep it in the set.\nimage:\nimage_id: HOME_S7:R2:IMG_1\nimage_caption: This is a minimalist interior photograph featuring two floating wooden shelves mounted on a smooth, off-white wall, with the lower shelf positioned closer to the floor and the upper one higher up, creating a staggered visual effect. The shelves are crafted from a rich, dark brown wood with a visible grain pattern, contrasting against the neutral-toned wall and light-colored hardwood flooring below. There are no people or text visible in the image, and the composition emphasizes clean lines and modern design. The\n"
+  },
+  {
+   "uid": "HOME_S7:R3",
+   "session_id": "HOME_S7",
+   "date": "2025-06-06",
+   "text": "user: Second option.\nassistant: Thanks, I'll keep the second option too.",
+   "rendered": "[HOME_S7:R3] (2025-06-06)\nuser: Second option.\nassistant: Thanks, I'll keep the second option too.\nimage:\nimage_id: HOME_S7:R3:IMG_1\nimage_caption: This is a professional, minimalist office environment featuring a modern white L-shaped desk with sleek silver metal legs, positioned centrally on a light gray wood-grain floor. In the background, a matching white desk and a dark brown wooden filing cabinet are visible, suggesting a cohesive, contemporary workspace. No people are present, and no text or numbers are visible in the image. The lighting is bright and even, emphasizing the clean lines and neutral color palette of white, gray, and brown tones\n"
+  },
+  {
+   "uid": "HOME_S7:R4",
+   "session_id": "HOME_S7",
+   "date": "2025-06-06",
+   "text": "user: Here's another divider option.\nassistant: Thanks, adding it to the comparison.",
+   "rendered": "[HOME_S7:R4] (2025-06-06)\nuser: Here's another divider option.\nassistant: Thanks, adding it to the comparison.\nimage:\nimage_id: HOME_S7:R4:IMG_1\nimage_caption: This is a minimalist, studio-style photograph of a light oak-colored, nine-shelf bookcase standing against a plain off-white wall on a neutral gray floor. The bookcase features a grid of three columns and three rows, with a small white rectangular box resting on the top-left shelf, a potted green plant in a white ceramic pot on the top-right, and a stack of five white and beige hardcover books on the middle-right shelf. No people or text are visible\n"
+  },
+  {
+   "uid": "HOME_S7:R5",
+   "session_id": "HOME_S7",
+   "date": "2025-06-06",
+   "text": "user: And another divider option.\nassistant: Thanks, I'll add this one to the divider options.",
+   "rendered": "[HOME_S7:R5] (2025-06-06)\nuser: And another divider option.\nassistant: Thanks, I'll add this one to the divider options.\nimage:\nimage_id: HOME_S7:R5:IMG_1\nimage_caption: This is a high-resolution product photograph of a three-panel room divider with a dark brown wooden frame and beige fabric panels, standing upright on a light wood floor against a plain off-white wall. The divider is positioned centrally in the frame, with a simple beige canvas tote bag resting beside its rightmost panel, suggesting a minimalist, modern interior design context. There are no people or visible text or numbers in the image, and the composition emphasizes clean lines, neutral tones, and functional elegance\n"
+  },
+  {
+   "uid": "HOME_S7:R6",
+   "session_id": "HOME_S7",
+   "date": "2025-06-06",
+   "text": "user: I tested the setup with both workstations in place.\nassistant: That helps. I'll remember this layout.",
+   "rendered": "[HOME_S7:R6] (2025-06-06)\nuser: I tested the setup with both workstations in place.\nassistant: That helps. I'll remember this layout.\nimage:\nimage_id: HOME_S7:R6:IMG_1\nimage_caption: This is a well-lit, minimalist office or study room with neutral beige walls and a soft beige carpet, featuring a wooden desk with a black office chair, a second desk with a black computer monitor, and a tall wooden bookshelf filled with books. A white-framed window with a beige blind lets in natural light, positioned above the desk, while a tall black speaker stands beside the closet. The room contains a long wooden desk on the right with a black laptop, and\n"
+  },
+  {
+   "uid": "HOME_S7:R7",
+   "session_id": "HOME_S7",
+   "date": "2025-06-06",
+   "text": "user: I'll probably ask you to recall the small details later.\nassistant: No problem. I'll pay attention to the details.",
+   "rendered": "[HOME_S7:R7] (2025-06-06)\nuser: I'll probably ask you to recall the small details later.\nassistant: No problem. I'll pay attention to the details."
+  },
+  {
+   "uid": "HOME_S7:R8",
+   "session_id": "HOME_S7",
+   "date": "2025-06-06",
+   "text": "user: Same test from another corner.\nassistant: Thanks, that helps for comparison.",
+   "rendered": "[HOME_S7:R8] (2025-06-06)\nuser: Same test from another corner.\nassistant: Thanks, that helps for comparison.\nimage:\nimage_id: HOME_S7:R8:IMG_1\nimage_caption: This is a well-lit, modern home office or study room with beige walls and a large window offering a view of a neighboring house. Two black office chairs with five-star bases sit at separate wooden desks, each equipped with a monitor, keyboard, and mouse; one desk also holds a laptop. A tall wooden bookshelf to the left contains neatly arranged books and a pair of black over-ear headphones hanging on the side. The room features neutral tones—beige walls,\n"
+  },
+  {
+   "uid": "HOME_S8:R1",
+   "session_id": "HOME_S8",
+   "date": "2025-06-18",
+   "text": "user: The kitchen is finally coming together.\nassistant: Great, I'll keep tracking the finished updates.",
+   "rendered": "[HOME_S8:R1] (2025-06-18)\nuser: The kitchen is finally coming together.\nassistant: Great, I'll keep tracking the finished updates."
+  },
+  {
+   "uid": "HOME_S8:R2",
+   "session_id": "HOME_S8",
+   "date": "2025-06-18",
+   "text": "user: Here's the first full update.\nassistant: Thanks, I'll keep this first full update.",
+   "rendered": "[HOME_S8:R2] (2025-06-18)\nuser: Here's the first full update.\nassistant: Thanks, I'll keep this first full update.\nimage:\nimage_id: HOME_S8:R2:IMG_1\nimage_caption: This is a high-resolution, well-lit photograph of a modern, minimalist kitchen featuring warm-toned light wood cabinetry, a stainless steel microwave and gas stove, and a sleek silver refrigerator. The countertop holds a small potted plant, a bottle of soap, and a white bowl, while a striped towel hangs from the oven handle, suggesting recent use. There are no people visible, and the scene is devoid of clutter, emphasizing clean lines and neutral tones—predomin\n"
+  },
+  {
+   "uid": "HOME_S8:R3",
+   "session_id": "HOME_S8",
+   "date": "2025-06-18",
+   "text": "user: Here's a detail from that same area.\nassistant: Thanks, I'll keep it with the set.",
+   "rendered": "[HOME_S8:R3] (2025-06-18)\nuser: Here's a detail from that same area.\nassistant: Thanks, I'll keep it with the set.\nimage:\nimage_id: HOME_S8:R3:IMG_1\nimage_caption: This is a high-resolution, interior photograph of a well-organized pantry with a wooden shelving unit set against a muted gray cabinet door, suggesting a modern, minimalist kitchen design. The shelves hold several glass jars with metal lids containing pasta, grains, and a small jar of what appears to be sugar or salt, alongside a brown paper bag and a white ceramic container, all arranged neatly in a top-to-bottom order. A single loaf of bread rests on the bottom shelf, and\n"
+  },
+  {
+   "uid": "HOME_S8:R4",
+   "session_id": "HOME_S8",
+   "date": "2025-06-18",
+   "text": "user: Another detail shot.\nassistant: Thanks, I'll keep this detail shot too.",
+   "rendered": "[HOME_S8:R4] (2025-06-18)\nuser: Another detail shot.\nassistant: Thanks, I'll keep this detail shot too.\nimage:\nimage_id: HOME_S8:R4:IMG_1\nimage_caption: This is a high-resolution, staged product photograph of a modern kitchen sink area, featuring a sleek, curved chrome faucet with a single-lever handle, positioned above a stainless steel sink inset into a warm-toned wooden countertop. To the left of the faucet sits a gray rectangular soap dish holding a bright yellow sponge, while to the right stands a dark amber glass soap dispenser with a black pump top. No people are present, and no text or numbers are visible; the image\n"
+  },
+  {
+   "uid": "HOME_S8:R5",
+   "session_id": "HOME_S8",
+   "date": "2025-06-18",
+   "text": "user: Here's a closer look.\nassistant: Thanks, that will help later.",
+   "rendered": "[HOME_S8:R5] (2025-06-18)\nuser: Here's a closer look.\nassistant: Thanks, that will help later.\nimage:\nimage_id: HOME_S8:R5:IMG_1\nimage_caption: This is a high-resolution, close-up photograph of a modern kitchen countertop, likely made of white marble or quartz with subtle gray veining, set against a backdrop of crisp white subway tiles. The countertop is positioned atop a white cabinetry base, with the edge sharply defined and clean, suggesting a minimalist design. No people or text are visible, and the image focuses entirely on the materials and textures, emphasizing a bright, sterile, and contemporary aesthetic. The lighting is even\n"
+  },
+  {
+   "uid": "HOME_S8:R6",
+   "session_id": "HOME_S8",
+   "date": "2025-06-18",
+   "text": "user: Here's the fixture update.\nassistant: Thanks, I'll keep this fixture update.",
+   "rendered": "[HOME_S8:R6] (2025-06-18)\nuser: Here's the fixture update.\nassistant: Thanks, I'll keep this fixture update.\nimage:\nimage_id: HOME_S8:R6:IMG_1\nimage_caption: This is a high-resolution, indoor photograph capturing a modern, cylindrical brass pendant light suspended from a black cord above a kitchen counter, illuminating a white subway-tiled backsplash. Behind the light, warm-toned wooden cabinets with recessed handles line the wall, and to the right, a sleek chrome faucet is partially visible, suggesting a contemporary kitchen setting. The image features no people or text, emphasizing clean lines, warm metallics, and neutral tones with a soft, ambient\n"
+  },
+  {
+   "uid": "HOME_S8:R7",
+   "session_id": "HOME_S8",
+   "date": "2025-06-18",
+   "text": "user: Same finished area from the opposite side.\nassistant: Thanks, I'll keep this angle too.",
+   "rendered": "[HOME_S8:R7] (2025-06-18)\nuser: Same finished area from the opposite side.\nassistant: Thanks, I'll keep this angle too.\nimage:\nimage_id: HOME_S8:R7:IMG_1\nimage_caption: This is a well-lit, modern kitchen image featuring light brown wooden cabinets, a stainless steel stove with a towel hanging on its handle, and a white refrigerator with a small paper note stuck to its upper door. A sink with a chrome faucet sits beneath a window with a view of greenery outside, and a black toaster sits on the countertop to the left. The floor is tiled in neutral beige, and no people are visible in the scene. The image is a realistic\n"
+  },
+  {
+   "uid": "HOME_S8:R8",
+   "session_id": "HOME_S8",
+   "date": "2025-06-18",
+   "text": "user: Please keep track of what you see across these images.\nassistant: Understood. I'll keep track carefully.",
+   "rendered": "[HOME_S8:R8] (2025-06-18)\nuser: Please keep track of what you see across these images.\nassistant: Understood. I'll keep track carefully."
+  },
+  {
+   "uid": "HOME_S8:R9",
+   "session_id": "HOME_S8",
+   "date": "2025-06-18",
+   "text": "user: One more angle of the finished area.\nassistant: Thanks, I'll keep this final angle too.",
+   "rendered": "[HOME_S8:R9] (2025-06-18)\nuser: One more angle of the finished area.\nassistant: Thanks, I'll keep this final angle too.\nimage:\nimage_id: HOME_S8:R9:IMG_1\nimage_caption: This is a high-resolution, realistic photograph of a modern, well-lit kitchen featuring warm-toned wooden cabinets, a white subway tile backsplash, and a stainless steel sink with a contemporary faucet positioned beneath a bright, multi-paned window. A stainless steel dishwasher sits to the right of the sink, while a white ceramic bowl filled with assorted fruits rests on the countertop to the left, near a small yellow sticky note on the wall. The scene is devoid of people\n"
+  },
+  {
+   "uid": "HOME_S9:R1",
+   "session_id": "HOME_S9",
+   "date": "2025-07-18",
+   "text": "user: I have a few more progress updates to compare later.\nassistant: Sounds good. I'll keep them organized.",
+   "rendered": "[HOME_S9:R1] (2025-07-18)\nuser: I have a few more progress updates to compare later.\nassistant: Sounds good. I'll keep them organized."
+  },
+  {
+   "uid": "HOME_S9:R2",
+   "session_id": "HOME_S9",
+   "date": "2025-07-18",
+   "text": "user: Here's a progress update.\nassistant: Thanks, I'll keep this progress update.",
+   "rendered": "[HOME_S9:R2] (2025-07-18)\nuser: Here's a progress update.\nassistant: Thanks, I'll keep this progress update.\nimage:\nimage_id: HOME_S9:R2:IMG_1\nimage_caption: This is a monochrome photograph of a clean, modern bathroom featuring a white pedestal sink with chrome fixtures, a toilet with a closed lid, and a white bathtub with a shower curtain rod visible on the right. The floor is covered in a striking marble-patterned tile with dark veining, and the walls are painted a neutral tone. A white medicine cabinet with a mirrored door is mounted above the sink, and a showerhead is visible on the wall above the tub. There are\n"
+  },
+  {
+   "uid": "HOME_S9:R3",
+   "session_id": "HOME_S9",
+   "date": "2025-07-18",
+   "text": "user: I'm shopping for a new fixture. Option A.\nassistant: Thanks, I'll keep option A in the set.",
+   "rendered": "[HOME_S9:R3] (2025-07-18)\nuser: I'm shopping for a new fixture. Option A.\nassistant: Thanks, I'll keep option A in the set.\nimage:\nimage_id: HOME_S9:R3:IMG_1\nimage_caption: This is a minimalist bathroom vanity image featuring a light oak two-drawer cabinet with black round knobs, topped with a white countertop and a white ceramic bowl sink. A sleek black faucet stands to the right of the sink, beneath a large round black-framed mirror mounted on a pale beige wall. The floor is tiled in neutral gray, and no people or text are visible. The image is a clean, modern product photograph with a focus on neutral tones and geometric simplicity.\n"
+  },
+  {
+   "uid": "HOME_S9:R4",
+   "session_id": "HOME_S9",
+   "date": "2025-07-18",
+   "text": "user: Option B.\nassistant: Got it, option B too.",
+   "rendered": "[HOME_S9:R4] (2025-07-18)\nuser: Option B.\nassistant: Got it, option B too.\nimage:\nimage_id: HOME_S9:R4:IMG_1\nimage_caption: This is a modern, minimalist bathroom vanity image featuring a sleek, white floating cabinet with a single drawer and a chrome handle, positioned beneath a rectangular mirror with integrated LED lighting above it. The sink is a white, rectangular basin with a contemporary chrome faucet centered on the countertop. The room has neutral tones—light gray walls and beige tiled flooring—creating a clean, uncluttered aesthetic. No people are present, and no text or numbers are visible; the focus is\n"
+  },
+  {
+   "uid": "HOME_S9:R5",
+   "session_id": "HOME_S9",
+   "date": "2025-07-18",
+   "text": "user: Another update, this time for a different space.\nassistant: Thanks, I'll keep that separate.",
+   "rendered": "[HOME_S9:R5] (2025-07-18)\nuser: Another update, this time for a different space.\nassistant: Thanks, I'll keep that separate.\nimage:\nimage_id: HOME_S9:R5:IMG_1\nimage_caption: This is a clean, minimalist interior photograph of an empty, unoccupied room with a warm, inviting ambiance. The room features a light oak hardwood floor, a large orange accent wall on the right, and neutral beige walls on the left and back, all framed by crisp white baseboards and ceiling trim. A tall, narrow sliding glass door or window on the left side lets in natural light and offers a glimpse of greenery outside, while a single white electrical outlet is visible on\n"
+  },
+  {
+   "uid": "HOME_S9:R6",
+   "session_id": "HOME_S9",
+   "date": "2025-07-18",
+   "text": "user: I placed the furniture to see how it feels.\nassistant: Got it, this helps with the comparison.",
+   "rendered": "[HOME_S9:R6] (2025-07-18)\nuser: I placed the furniture to see how it feels.\nassistant: Got it, this helps with the comparison.\nimage:\nimage_id: HOME_S9:R6:IMG_1\nimage_caption: This is a minimalist, modern interior photograph capturing a cozy living room with a warm, terracotta-orange accent wall and a sleek, light-brown leather sofa positioned centrally against it. The room features light-toned hardwood flooring and a large sliding glass door to the left, allowing natural sunlight to stream in and cast soft shadows across the floor. No people or text are visible, and the scene is devoid of clutter, emphasizing clean lines and a tranquil, earthy color palette dominated\n"
+  },
+  {
+   "uid": "HOME_S9:R7",
+   "session_id": "HOME_S9",
+   "date": "2025-07-18",
+   "text": "user: Here's the update after installation.\nassistant: Thanks, I'll keep this as the later state.",
+   "rendered": "[HOME_S9:R7] (2025-07-18)\nuser: Here's the update after installation.\nassistant: Thanks, I'll keep this as the later state.\nimage:\nimage_id: HOME_S9:R7:IMG_1\nimage_caption: This is a clean, modern bathroom image featuring a sleek white floating vanity with a rectangular sink, flanked by two identical cylindrical wall sconces emitting warm light. Above the vanity hangs a large, frameless rectangular mirror centered on the wall, reflecting the symmetry of the space. Below the sink, a woven wicker basket sits on the floor, and a chrome faucet is centered on the sink’s surface, with a white ceramic cup and a white pump dispenser placed on either side\n"
+  },
+  {
+   "uid": "HOME_S9:R8",
+   "session_id": "HOME_S9",
+   "date": "2025-07-18",
+   "text": "user: Please keep the details precise here too.\nassistant: Will do.",
+   "rendered": "[HOME_S9:R8] (2025-07-18)\nuser: Please keep the details precise here too.\nassistant: Will do."
+  },
+  {
+   "uid": "HOME_S9:R9",
+   "session_id": "HOME_S9",
+   "date": "2025-07-18",
+   "text": "user: Here's the styling before the final cleanup.\nassistant: Thanks, I'll keep this pre-cleanup update.",
+   "rendered": "[HOME_S9:R9] (2025-07-18)\nuser: Here's the styling before the final cleanup.\nassistant: Thanks, I'll keep this pre-cleanup update.\nimage:\nimage_id: HOME_S9:R9:IMG_1\nimage_caption: This is a minimalist, high-end bathroom scene captured in a neutral-toned, textured stone or concrete niche, featuring a tall amber glass soap dispenser with a black pump top centered on a stack of folded beige towels. To the right sits a small white-rimmed glass jar, likely containing a candle or small bath product, while a plain beige rectangular object—perhaps a soap bar or a small box—stands to the left. The image is a still life with no people,\n"
+  },
+  {
+   "uid": "HOME_S10:R1",
+   "session_id": "HOME_S10",
+   "date": "2025-08-10",
+   "text": "user: I have some final-room updates now.\nassistant: Great, I'm ready.",
+   "rendered": "[HOME_S10:R1] (2025-08-10)\nuser: I have some final-room updates now.\nassistant: Great, I'm ready."
+  },
+  {
+   "uid": "HOME_S10:R2",
+   "session_id": "HOME_S10",
+   "date": "2025-08-10",
+   "text": "user: Here's the finished room after furnishing.\nassistant: Thanks, I'll keep this finished-room update.",
+   "rendered": "[HOME_S10:R2] (2025-08-10)\nuser: Here's the finished room after furnishing.\nassistant: Thanks, I'll keep this finished-room update.\nimage:\nimage_id: HOME_S10:R2:IMG_1\nimage_caption: This is a high-resolution, modern interior photograph of a cozy living room with warm, earthy tones. The dominant wall is a rich terracotta brown, contrasting with cream-colored furniture including a plush sofa, a wooden coffee table with a vase of greenery, and a woven armchair with black legs. A tall black floor lamp stands to the left of the sofa, while a white table lamp sits on a side table to the right, both illuminating the space under natural\n"
+  },
+  {
+   "uid": "HOME_S10:R3",
+   "session_id": "HOME_S10",
+   "date": "2025-08-10",
+   "text": "user: Option A for the next piece.\nassistant: Thanks, I'll keep option A.",
+   "rendered": "[HOME_S10:R3] (2025-08-10)\nuser: Option A for the next piece.\nassistant: Thanks, I'll keep option A.\nimage:\nimage_id: HOME_S10:R3:IMG_1\nimage_caption: This is a high-resolution product photograph of a minimalist, round wooden coffee table with four tapered legs, positioned centrally on a light beige tiled floor. The table features a warm, medium-brown wood finish with visible grain patterns and a slightly raised edge, while the legs splay outward slightly from the center. In the background, a neutral-toned room with white walls and a white baseboard is visible, suggesting a clean, modern interior. There are no people or text visible in\n"
+  },
+  {
+   "uid": "HOME_S10:R4",
+   "session_id": "HOME_S10",
+   "date": "2025-08-10",
+   "text": "user: Option B.\nassistant: Got it, option B too.",
+   "rendered": "[HOME_S10:R4] (2025-08-10)\nuser: Option B.\nassistant: Got it, option B too.\nimage:\nimage_id: HOME_S10:R4:IMG_1\nimage_caption: This is a minimalist, modern coffee table photographed in a neutral, well-lit studio setting with a clean beige floor and a plain off-white wall in the background. The table features a dark wood top and a lower shelf, both with a matte finish, supported by a sleek black metal frame with thin, angular legs and a lower shelf bracket. There are no people or text visible in the image, and the composition emphasizes the table’s geometric lines and functional design. The image is\n"
+  },
+  {
+   "uid": "HOME_S10:R5",
+   "session_id": "HOME_S10",
+   "date": "2025-08-10",
+   "text": "user: Option C.\nassistant: And option C as well.",
+   "rendered": "[HOME_S10:R5] (2025-08-10)\nuser: Option C.\nassistant: And option C as well.\nimage:\nimage_id: HOME_S10:R5:IMG_1\nimage_caption: This is a high-resolution, modern interior photograph capturing a sleek, round coffee table with a white marble top and a polished gold-toned tulip base, positioned centrally on a light beige tiled floor. In the background, two upholstered armchairs in a neutral gray tone are partially visible, suggesting a contemporary living room or lounge setting. No people are present, and no text or numbers are visible in the image. The lighting is soft and even, emphasizing the table’s elegant\n"
+  },
+  {
+   "uid": "HOME_S10:R6",
+   "session_id": "HOME_S10",
+   "date": "2025-08-10",
+   "text": "user: Here's the shared office after move-in.\nassistant: Thanks, I'll keep this move-in update.",
+   "rendered": "[HOME_S10:R6] (2025-08-10)\nuser: Here's the shared office after move-in.\nassistant: Thanks, I'll keep this move-in update.\nimage:\nimage_id: HOME_S10:R6:IMG_1\nimage_caption: This is a well-lit, modern home office with warm beige walls, a light wood floor, and a large window letting in natural light. Two black ergonomic office chairs sit at a white desk, one facing a black monitor, while the other is positioned at a second desk with a black lamp and a tablet resting on it. To the left, a tall dark brown bookshelf holds numerous books, a potted plant on top, and a woven basket at the bottom, with\n"
+  },
+  {
+   "uid": "HOME_S10:R7",
+   "session_id": "HOME_S10",
+   "date": "2025-08-10",
+   "text": "user: And the last room is finally furnished.\nassistant: Nice, I'll keep this as the finished update.",
+   "rendered": "[HOME_S10:R7] (2025-08-10)\nuser: And the last room is finally furnished.\nassistant: Nice, I'll keep this as the finished update.\nimage:\nimage_id: HOME_S10:R7:IMG_1\nimage_caption: This is a serene, minimalist bedroom image featuring a light wood bed with a white duvet and two rust-orange throw pillows centered against a white wall, flanked by sheer white curtains framing a bright window. To the right stands a tall white louvered closet with three doors, while a small wooden nightstand with a beige lamp sits beside the bed. The room has warm-toned hardwood floors, a beige woven rug beneath the bed, and a ceiling light fixture above; no\n"
+  },
+  {
+   "uid": "HOME_S10:R8",
+   "session_id": "HOME_S10",
+   "date": "2025-08-10",
+   "text": "user: Please keep this grounded for later comparisons.\nassistant: Understood. I'll stay precise.",
+   "rendered": "[HOME_S10:R8] (2025-08-10)\nuser: Please keep this grounded for later comparisons.\nassistant: Understood. I'll stay precise."
+  },
+  {
+   "uid": "HOME_S10:R9",
+   "session_id": "HOME_S10",
+   "date": "2025-08-10",
+   "text": "user: The bedroom is finally furnished too.\nassistant: Thanks, I'll keep this bedroom update.",
+   "rendered": "[HOME_S10:R9] (2025-08-10)\nuser: The bedroom is finally furnished too.\nassistant: Thanks, I'll keep this bedroom update.\nimage:\nimage_id: HOME_S10:R9:IMG_1\nimage_caption: This is a minimalist, serene bedroom image featuring a neutral-toned bed with a beige upholstered headboard and matching duvet, centered against a plain off-white wall. Two identical black-limbed table lamps with cream shades sit symmetrically on wooden nightstands flanking the bed, while a single window on the right lets in soft natural light. The room contains no people, and the dominant colors are beige, cream, and warm wood tones, with a single black-and-white\n"
+  },
+  {
+   "uid": "HOME_S11:R1",
+   "session_id": "HOME_S11",
+   "date": "2025-08-28",
+   "text": "user: I'm focusing on the kitchen and dining area today.\nassistant: Got it. I'll keep those updates together.",
+   "rendered": "[HOME_S11:R1] (2025-08-28)\nuser: I'm focusing on the kitchen and dining area today.\nassistant: Got it. I'll keep those updates together."
+  },
+  {
+   "uid": "HOME_S11:R2",
+   "session_id": "HOME_S11",
+   "date": "2025-08-28",
+   "text": "user: Here's the morning setup.\nassistant: Thanks, I'll keep it for comparison.",
+   "rendered": "[HOME_S11:R2] (2025-08-28)\nuser: Here's the morning setup.\nassistant: Thanks, I'll keep it for comparison.\nimage:\nimage_id: HOME_S11:R2:IMG_1\nimage_caption: This is a warm, sunlit interior photograph capturing a cozy, minimalist dining nook with a round wooden table, two woven-strap chairs, and a bowl of fresh fruit—bananas, apples, and oranges—centered on the table beside a ceramic mug. The scene is bathed in golden afternoon light streaming through a white-framed window, illuminating a beige wall and a small white napkin resting on the table’s edge. No people are present, emphasizing still\n"
+  },
+  {
+   "uid": "HOME_S11:R3",
+   "session_id": "HOME_S11",
+   "date": "2025-08-28",
+   "text": "user: Same area later from the other side.\nassistant: Thanks, I'll keep this later view too.",
+   "rendered": "[HOME_S11:R3] (2025-08-28)\nuser: Same area later from the other side.\nassistant: Thanks, I'll keep this later view too.\nimage:\nimage_id: HOME_S11:R3:IMG_1\nimage_caption: This is a warm, atmospheric still-life photograph capturing a quiet, sunlit dining corner at sunset, featuring two wooden ladder-back chairs flanking a round wooden table, which holds a white bowl filled with several bright orange fruits. The scene is bathed in golden-orange light streaming through a window, casting long shadows and highlighting the rich, amber tones of the wood and walls, while the outside view reveals a soft, hazy sunset sky. No people are present, and no text\n"
+  },
+  {
+   "uid": "HOME_S11:R4",
+   "session_id": "HOME_S11",
+   "date": "2025-08-28",
+   "text": "user: Here's another styling update.\nassistant: Thanks, I'll keep it with this set.",
+   "rendered": "[HOME_S11:R4] (2025-08-28)\nuser: Here's another styling update.\nassistant: Thanks, I'll keep it with this set.\nimage:\nimage_id: HOME_S11:R4:IMG_1\nimage_caption: This is a still-life photograph capturing a cozy coffee preparation scene on a beige countertop against a white subway-tiled backsplash. Central to the image is a sleek black and transparent electric coffee grinder filled with roasted beans, flanked by two beige ceramic mugs, a glass jar brimming with coffee beans, and a small metal measuring spoon. A single metal clip holds a few handwritten notes on the wall above the grinder, adding a personal touch. The image is brightly lit,\n"
+  },
+  {
+   "uid": "HOME_S11:R5",
+   "session_id": "HOME_S11",
+   "date": "2025-08-28",
+   "text": "user: Here's the update after the grocery run.\nassistant: Thanks, I'll keep this grocery-run update.",
+   "rendered": "[HOME_S11:R5] (2025-08-28)\nuser: Here's the update after the grocery run.\nassistant: Thanks, I'll keep this grocery-run update.\nimage:\nimage_id: HOME_S11:R5:IMG_1\nimage_caption: This is a high-resolution, well-lit photograph of a neatly organized pantry shelf, featuring clear glass jars and white plastic containers holding dry goods. Visible text labels include “OATS,” “CHICKPEAS,” “PASTA,” and “LENTILS,” each affixed to their respective containers, indicating a methodical storage system. The image contains four labeled containers on the top shelf (two jars and two bins) and one unlabeled jar on the far left\n"
+  },
+  {
+   "uid": "HOME_S11:R6",
+   "session_id": "HOME_S11",
+   "date": "2025-08-28",
+   "text": "user: Here are two fabric options side by side.\nassistant: Thanks, I'll keep both options.",
+   "rendered": "[HOME_S11:R6] (2025-08-28)\nuser: Here are two fabric options side by side.\nassistant: Thanks, I'll keep both options.\nimage:\nimage_id: HOME_S11:R6:IMG_1\nimage_caption: This is a high-resolution product photograph featuring two identical, modern dining chairs positioned side-by-side on a neutral-toned carpet, with a minimalist background including a wooden cabinet and a dark metal rack. The chairs have tall, upholstered backs in a light beige textured fabric, dark brown wooden legs, and a subtle contrast stitching along the seat edges; the right chair holds a small, square beige notepad with a silver pin on top. No people are visible, and no text or\n"
+  },
+  {
+   "uid": "HOME_S11:R7",
+   "session_id": "HOME_S11",
+   "date": "2025-08-28",
+   "text": "user: Here's the corner after we installed everything.\nassistant: Got it, I'll treat this as the installed state.",
+   "rendered": "[HOME_S11:R7] (2025-08-28)\nuser: Here's the corner after we installed everything.\nassistant: Got it, I'll treat this as the installed state.\nimage:\nimage_id: HOME_S11:R7:IMG_1\nimage_caption: This is a serene, minimalist dining nook featuring a round wooden table with two matching wooden chairs, each with upholstered seats in a neutral beige tone. A sleek, white pendant lamp hangs above the table, casting soft light over the scene, while a large window with white frames lets in natural daylight, revealing greenery outside. The room’s walls and built-in bench are painted in a warm, creamy beige, creating a cohesive and calming atmosphere. There are no people present,\n"
+  },
+  {
+   "uid": "HOME_S11:R8",
+   "session_id": "HOME_S11",
+   "date": "2025-08-28",
+   "text": "user: My parents may stay over sometimes, so I need this area flexible.\nassistant: That makes sense. I'll keep that in mind.",
+   "rendered": "[HOME_S11:R8] (2025-08-28)\nuser: My parents may stay over sometimes, so I need this area flexible.\nassistant: That makes sense. I'll keep that in mind."
+  },
+  {
+   "uid": "HOME_S11:R9",
+   "session_id": "HOME_S11",
+   "date": "2025-08-28",
+   "text": "user: I'll probably quiz you on the little details later.\nassistant: Understood. I'll pay attention to the small stuff.",
+   "rendered": "[HOME_S11:R9] (2025-08-28)\nuser: I'll probably quiz you on the little details later.\nassistant: Understood. I'll pay attention to the small stuff."
+  },
+  {
+   "uid": "HOME_S12:R1",
+   "session_id": "HOME_S12",
+   "date": "2025-09-12",
+   "text": "user: Now I'm sorting out the bedroom and entry.\nassistant: Got it. I'll track both areas.",
+   "rendered": "[HOME_S12:R1] (2025-09-12)\nuser: Now I'm sorting out the bedroom and entry.\nassistant: Got it. I'll track both areas."
+  },
+  {
+   "uid": "HOME_S12:R2",
+   "session_id": "HOME_S12",
+   "date": "2025-09-12",
+   "text": "user: Bed option A.\nassistant: Thanks, I'll keep option A.",
+   "rendered": "[HOME_S12:R2] (2025-09-12)\nuser: Bed option A.\nassistant: Thanks, I'll keep option A.\nimage:\nimage_id: HOME_S12:R2:IMG_1\nimage_caption: This is a minimalist, modern bedroom image featuring a large, upholstered bed with a neutral beige headboard, dressed in crisp white linens and two matching pillows. Flanking the bed are two identical wooden nightstands, each holding a black gooseneck lamp and a small white vase; the right nightstand also holds a taller, cream-colored ceramic vase. A light wood bench sits at the foot of the bed, centered in the foreground, and the entire room is bath\n"
+  },
+  {
+   "uid": "HOME_S12:R3",
+   "session_id": "HOME_S12",
+   "date": "2025-09-12",
+   "text": "user: Bed option B.\nassistant: Got it, option B too.",
+   "rendered": "[HOME_S12:R3] (2025-09-12)\nuser: Bed option B.\nassistant: Got it, option B too.\nimage:\nimage_id: HOME_S12:R3:IMG_1\nimage_caption: This is a high-resolution, staged interior photograph of a serene, minimalist bedroom featuring a neutral-toned upholstered bed with a tufted headboard centered against a light beige wall. Two framed botanical and landscape prints hang symmetrically above the bed, flanked by identical beige ceramic table lamps on matching wooden nightstands — one on each side — each with a single drawer and a small potted plant on the right nightstand. The room’s color palette is composed of soft beige\n"
+  },
+  {
+   "uid": "HOME_S12:R4",
+   "session_id": "HOME_S12",
+   "date": "2025-09-12",
+   "text": "user: Here's a styling test.\nassistant: Thanks, I'll keep this for later.",
+   "rendered": "[HOME_S12:R4] (2025-09-12)\nuser: Here's a styling test.\nassistant: Thanks, I'll keep this for later.\nimage:\nimage_id: HOME_S12:R4:IMG_1\nimage_caption: This is a warm, softly lit still-life photograph capturing a cozy bedside scene featuring a wooden nightstand with a brass-finished table lamp, a pair of black-rimmed glasses resting atop a beige hardcover book, a coiled white charging cable, and a small off-white ceramic bowl. The lamp’s cream shade casts a gentle glow over the objects, while a portion of a beige upholstered bed is visible to the left. No people are present, and no text or\n"
+  },
+  {
+   "uid": "HOME_S12:R5",
+   "session_id": "HOME_S12",
+   "date": "2025-09-12",
+   "text": "user: Here's the entry setup.\nassistant: Thanks, I'll keep this entry setup.",
+   "rendered": "[HOME_S12:R5] (2025-09-12)\nuser: Here's the entry setup.\nassistant: Thanks, I'll keep this entry setup.\nimage:\nimage_id: HOME_S12:R5:IMG_1\nimage_caption: This is a clean, minimalist interior image of a wooden console table in a hallway or entryway, featuring a warm brown leather tote hanging from a black wall-mounted hook above the table. On the table sits a dark gray bowl and a white rectangular object, likely a notepad or card, while two woven wicker baskets labeled “BASKETS” sit neatly on the lower shelf beneath the table. A round, dark-framed mirror hangs on the wall above the table, and\n"
+  },
+  {
+   "uid": "HOME_S12:R6",
+   "session_id": "HOME_S12",
+   "date": "2025-09-12",
+   "text": "user: Here's the bedroom after the larger pieces arrived.\nassistant: Thanks, I'll keep this as the later state.",
+   "rendered": "[HOME_S12:R6] (2025-09-12)\nuser: Here's the bedroom after the larger pieces arrived.\nassistant: Thanks, I'll keep this as the later state.\nimage:\nimage_id: HOME_S12:R6:IMG_1\nimage_caption: This is a serene, minimalist bedroom image featuring a neatly made bed with white linens and a striped throw blanket, positioned centrally against a beige wall. Two wooden nightstands flank the bed, each holding a white lamp with a cylindrical base, while a tall green leafy plant stands beside the right nightstand near a large window with white frames and sheer curtains. The room has neutral tones—beige walls, light brown wood furniture, and a soft beige carpet—creating a calm\n"
+  },
+  {
+   "uid": "HOME_S12:R7",
+   "session_id": "HOME_S12",
+   "date": "2025-09-12",
+   "text": "user: Here's the entry area after move-in.\nassistant: Thanks, I'll keep this move-in version.",
+   "rendered": "[HOME_S12:R7] (2025-09-12)\nuser: Here's the entry area after move-in.\nassistant: Thanks, I'll keep this move-in version.\nimage:\nimage_id: HOME_S12:R7:IMG_1\nimage_caption: This is a well-lit, minimalist entryway console table image, featuring a black metal frame with a warm wood top and a lower black shelf, holding a pair of brown suede shoes. Above the table, five wooden hooks hold a beige cap, a set of keys, a gray scarf, and two tan leather handbags, with a black umbrella resting against the wall to the right. The scene is accented by a potted green plant in a white ceramic pot and a\n"
+  },
+  {
+   "uid": "HOME_S12:R8",
+   "session_id": "HOME_S12",
+   "date": "2025-09-12",
+   "text": "user: I still lose track of tiny things by the door.\nassistant: Understandable. I'll keep an eye on those details.",
+   "rendered": "[HOME_S12:R8] (2025-09-12)\nuser: I still lose track of tiny things by the door.\nassistant: Understandable. I'll keep an eye on those details."
+  },
+  {
+   "uid": "HOME_S12:R9",
+   "session_id": "HOME_S12",
+   "date": "2025-09-12",
+   "text": "user: Please remember the visual details, not just the broad furniture.\nassistant: Understood. I'll focus on the specifics too.",
+   "rendered": "[HOME_S12:R9] (2025-09-12)\nuser: Please remember the visual details, not just the broad furniture.\nassistant: Understood. I'll focus on the specifics too."
+  },
+  {
+   "uid": "HOME_S13:R1",
+   "session_id": "HOME_S13",
+   "date": "2025-10-05",
+   "text": "user: Final revisit after living here a bit.\nassistant: Got it. I'll treat this as a later-state update.",
+   "rendered": "[HOME_S13:R1] (2025-10-05)\nuser: Final revisit after living here a bit.\nassistant: Got it. I'll treat this as a later-state update."
+  },
+  {
+   "uid": "HOME_S13:R2",
+   "session_id": "HOME_S13",
+   "date": "2025-10-05",
+   "text": "user: Here's the desk after a week of actual use.\nassistant: Thanks, I'll keep this current version.",
+   "rendered": "[HOME_S13:R2] (2025-10-05)\nuser: Here's the desk after a week of actual use.\nassistant: Thanks, I'll keep this current version.\nimage:\nimage_id: HOME_S13:R2:IMG_1\nimage_caption: This is a well-lit, modern office desk scene featuring a wooden surface with a black monitor, a laptop, a pair of black-rimmed glasses, a beige coffee cup, and an open notebook with a black pen resting on it. The desk holds scattered papers, a black keyboard, a mouse, a small crumpled paper ball, and a pen holder filled with pens and pencils, all positioned against a white brick wall and a large window showing a red-brick\n"
+  },
+  {
+   "uid": "HOME_S13:R3",
+   "session_id": "HOME_S13",
+   "date": "2025-10-05",
+   "text": "user: Same room from the other side.\nassistant: Thanks, I'll keep the other side too.",
+   "rendered": "[HOME_S13:R3] (2025-10-05)\nuser: Same room from the other side.\nassistant: Thanks, I'll keep the other side too.\nimage:\nimage_id: HOME_S13:R3:IMG_1\nimage_caption: This is a modern, well-lit office or home workspace featuring two black ergonomic office chairs positioned at separate light wood desks, each with a monitor, keyboard, and mouse; one desk also holds a mug and a small potted plant. A tall, black-framed bookshelf with multiple shelves spans the left wall, filled with books, decorative vases, and a few potted plants, while a large window on the right reveals a cityscape with beige and brown buildings.\n"
+  },
+  {
+   "uid": "HOME_S13:R4",
+   "session_id": "HOME_S13",
+   "date": "2025-10-05",
+   "text": "user: Here's the shelf after I restyled it.\nassistant: Thanks, I'll keep this update.",
+   "rendered": "[HOME_S13:R4] (2025-10-05)\nuser: Here's the shelf after I restyled it.\nassistant: Thanks, I'll keep this update.\nimage:\nimage_id: HOME_S13:R4:IMG_1\nimage_caption: This is a minimalist, neatly arranged bathroom shelf scene featuring neutral beige tones and natural materials. Visible objects include a folded beige knitted towel, a dark amber glass jar with a black lid, a white pump soap dispenser, a small wooden-lid jar, a beige ceramic mug holding a wooden toothbrush, and a small white card with the word “SOAP” printed in black. There are no people present, and the composition is static, suggesting a curated, clean, and functional\n"
+  },
+  {
+   "uid": "HOME_S13:R5",
+   "session_id": "HOME_S13",
+   "date": "2025-10-05",
+   "text": "user: Here's the living room with a few seasonal swaps.\nassistant: Thanks, I'll keep this seasonal update.",
+   "rendered": "[HOME_S13:R5] (2025-10-05)\nuser: Here's the living room with a few seasonal swaps.\nassistant: Thanks, I'll keep this seasonal update.\nimage:\nimage_id: HOME_S13:R5:IMG_1\nimage_caption: This is a serene, well-lit living room interior featuring a beige sofa with two throw pillows — one burnt orange and one green leaf-patterned — positioned against a pale wall beneath a framed landscape painting. A tall, leafy green fiddle-leaf fig stands to the right of the sofa, beside a wooden side table holding a white lamp and a small potted plant. In front of the sofa sits a wooden coffee table with a woven tray holding a terracotta vase\n"
+  },
+  {
+   "uid": "HOME_S13:R6",
+   "session_id": "HOME_S13",
+   "date": "2025-10-05",
+   "text": "user: Same living room from the side.\nassistant: Thanks, that helps for comparison.",
+   "rendered": "[HOME_S13:R6] (2025-10-05)\nuser: Same living room from the side.\nassistant: Thanks, that helps for comparison.\nimage:\nimage_id: HOME_S13:R6:IMG_1\nimage_caption: This is a cozy, warmly lit living room scene featuring a beige armchair draped with a red, orange, and brown plaid throw blanket, positioned to the left of a large window. To the right, a beige sofa with two beige and one orange throw pillow sits beneath a decorative garland of autumn leaves strung across the wall. A wooden coffee table holds a small orange pumpkin and orange leaves in a black bowl, while a beige lamp with a ceramic base rests on a\n"
+  },
+  {
+   "uid": "HOME_S13:R7",
+   "session_id": "HOME_S13",
+   "date": "2025-10-05",
+   "text": "user: Here's the catch-all area after a maintenance run.\nassistant: Thanks, I'll keep this maintenance-run update.",
+   "rendered": "[HOME_S13:R7] (2025-10-05)\nuser: Here's the catch-all area after a maintenance run.\nassistant: Thanks, I'll keep this maintenance-run update.\nimage:\nimage_id: HOME_S13:R7:IMG_1\nimage_caption: This is a still-life photograph capturing a cluttered, functional workspace, likely a cleaning or maintenance station, with a beige countertop holding various tools and items. Visible objects include a red-handled wrench, a pair of orange-and-white work gloves, a black leather wallet, a set of keys with a blue keychain, a small black pouch, a yellow roll of tape, and a clear spray bottle with a white nozzle. A stack of white envelopes rests on the edge of\n"
+  },
+  {
+   "uid": "HOME_S13:R8",
+   "session_id": "HOME_S13",
+   "date": "2025-10-05",
+   "text": "user: Nothing major changed structurally.\nassistant: Got it, so this is mainly about the smaller changes.",
+   "rendered": "[HOME_S13:R8] (2025-10-05)\nuser: Nothing major changed structurally.\nassistant: Got it, so this is mainly about the smaller changes."
+  },
+  {
+   "uid": "HOME_S13:R9",
+   "session_id": "HOME_S13",
+   "date": "2025-10-05",
+   "text": "user: I mainly care about what moved, what is hidden, and what is actually gone.\nassistant: Understood. I'll track those visibility changes carefully.",
+   "rendered": "[HOME_S13:R9] (2025-10-05)\nuser: I mainly care about what moved, what is hidden, and what is actually gone.\nassistant: Understood. I'll track those visibility changes carefully."
+  }
+ ],
+ "sessions": [
+  "HOME_S1",
+  "HOME_S10",
+  "HOME_S11",
+  "HOME_S12",
+  "HOME_S13",
+  "HOME_S2",
+  "HOME_S3",
+  "HOME_S4",
+  "HOME_S5",
+  "HOME_S6",
+  "HOME_S7",
+  "HOME_S8",
+  "HOME_S9"
+ ],
+ "h3": [
+  {
+   "text": "[memory note HOME_S1:R1 .. HOME_S1:R11] (2025-03-01)\n- Date: 2025-03-01\n- Session ID: HOME_S1\n- User: New apartment owner; plans to design home; total budget: $30K\n- Goal: Track room-by-room design decisions; compare layouts later\n- Room inventory (chronological order):\n  1. Living Room (R2)\n     - Image ID: HOME_S1:R2:IMG_1\n     - Caption: Empty, minimalist; light oak hardwood flooring; pristine white walls/ceiling; double sliding glass doors (left wall, currently closed); no furniture; natural light via doors; no text/people\n  2. Kitchen (R3)\n     - Image ID: HOME_S1:R3:IMG_1\n     - Caption: Neutral-toned; warm brown wooden cabinets; beige tiled flooring; white electric stove/refrigerator; stainless steel sink with curved faucet (left); white dishwasher beneath; white range hood above; beige herringbone backsplash; no text/people\n  3. Bedroom (R4)\n     - Image ID: HOME_S1:R4:IMG_1\n     - Caption: Clean, minimalist; light beige walls; warm-toned hardwood floor; single ceiling light; large multi-paned window (back wall, sheer white curtains); white louvered closet doors (right wall); no furniture; no text/people\n  4. Workspace (R5)\n     - Image ID: HOME_S1:R5:IMG_1\n     - Caption: Minimalist; light beige walls; warm-toned hardwood floor; central ceiling fan with glowing bulb; white louvered closet doors (left); single window with white blinds (right); soft natural light; no text/people\n  5. Bathroom (R6)\n     - Image ID: HOME_S1:R6:IMG_1\n     - Caption: Beige-toned; white pedestal sink with chrome faucet; white toilet (visible water tank); glass-enclosed shower stall (chrome showerhead, grab bar); beige tiled walls/floor; white-framed mirror with three-bulb vanity light; no text/people\n  6. Hallway (R7)\n     - Image ID: HOME_S1:R7:IMG_1\n     - Caption: Clean, modern; light beige walls; warm-toned hardwood flooring; white paneled doors (left/right); single ceiling round light; glimpse of bathtub in open bathroom doorway (left); no text/people\n  7. Living Room (R10)\n     - Image ID: HOME_S1:R10:IMG_1\n     - Caption: Empty, minimalist; unadorned beige textured walls; light brown wooden floor; single window (center back wall); rolled-up white radiator cover (left); small white rectangular object (bottom right); no text/people\n  8. Living Room (R11)\n     - Image ID: HOME_S1:R11:IMG_1\n     - Caption: Empty, well-lit; beige walls; white baseboards; warm-toned hardwood floor; double-hung window (left wall, view of neighboring building); white-framed doorway (right, leads to hallway/adjacent room); no text/people; minimal fixtures: single\n- Assistant actions:\n  - R1: Greeted user; offered to help with renovation/design tracking\n  - R2–R6: Acknowledged room images; noted clean, minimalist, uncluttered state\n  - R7: Noted hallway; described lighting and layout\n  - R8: Confirmed budget: $30K\n  - R9: Noted user’s plan to compare images later\n  - R10: Acknowledged second living room angle\n  - R11: Noted closer view of room (likely same as R10) from window side\n- No design decisions, material choices, or pricing details recorded yet\n- No furniture, fixtures, or design changes recorded in this memory chunk\n- All images are unoccupied, minimalist, and uncluttered\n- No people, text, or numbers visible in any image\n- All images are from 2025-03-01, session HOME_S1\n- No room names assigned beyond user’s labels (e.g., “workspace”, “hallway”)",
+   "tokens": 940,
+   "units": [
+    "HOME_S1:R1",
+    "HOME_S1:R2",
+    "HOME_S1:R3",
+    "HOME_S1:R4",
+    "HOME_S1:R5",
+    "HOME_S1:R6",
+    "HOME_S1:R7",
+    "HOME_S1:R8",
+    "HOME_S1:R9",
+    "HOME_S1:R10",
+    "HOME_S1:R11"
+   ]
+  },
+  {
+   "text": "[memory note HOME_S2:R1 .. HOME_S2:R9] (2025-03-10)\n- Date: 2025-03-10\n- Session ID: HOME_S2\n- Round R1: User shares new updates and design options. Assistant responds: “I am excited to see them!”\n- Round R2: User presents first option. Assistant responds: “Looks great!”\n  - Image ID: HOME_S2:R2:IMG_1\n  - Caption: Modern, light blue upholstered sofa with wooden legs, centered on textured beige rug. Flanked by wooden side table (left) and dining area (background). Second sofa visible further back. Neutral tones: beige walls, wooden furniture.\n- Round R3: User presents second option. Assistant responds: “It is a different style.”\n  - Image ID: HOME_S2:R3:IMG_1\n  - Caption: Minimalist, modern L-shaped dark gray sectional sofa with chaise lounge, against off-white wall. Light gray concrete flooring. Multiple throw pillows (2 white, several dark gray). No people, text, or numbers. Soft, even lighting.\n- Round R4: User presents third option. Assistant responds: “We got a row of different choices here.”\n  - Image ID: HOME_S2:R4:IMG_1\n  - Caption: Tan-brown leather sofa with wooden frame, centered on light wood floor. Three seat cushions, two throw pillows. Clean, contemporary design with visible stitching. Blurred background: other furniture, ceiling lights. Emphasizes warm lighting. No people or text.\n- Round R5: User presents fourth option. Assistant responds: “Great collection.”\n  - Image ID: HOME_S2:R5:IMG_1\n  - Caption: Muted sage green two-seater sofa, centered on light beige tiled floor. Plush square cushions, one off-white throw pillow on right, two identical green pillows on left. Background: second lighter sofa against neutral wall. Softly lit. No people.\n- Round R6: User presents fifth option. Assistant responds: “We got a diverse set of options here.”\n  - Image ID: HOME_S2:R6:IMG_1\n  - Caption: Navy-blue velvet sofa with tufted backrest, wooden legs, on light beige tiled floor. Two dark navy throw pillows, one mustard-yellow accent pillow. Background: white-framed glass door, gray armchair, dark gray sideboard. No people.\n- Round R7: User says: “I may want to come back later for these choices.” Assistant responds: “No problem! I'll keep track of all the options for you.”\n- Round R8: User presents another sectional option. Assistant responds: “This looks great too.”\n  - Image ID: HOME_S2:R8:IMG_1\n  - Caption: Cream-colored sectional sofa with matching ottoman, in minimalist showroom. Polished concrete floors, recessed ceiling lights. At least six visible cushions, right-hand facing L-shape. Square ottoman in foreground. Soft, neutral fabric. No people or text.\n- Round R9: User presents pairing options. Assistant responds: “Got it.”\n  - Image ID: HOME_S2:R9:IMG_1\n  - Caption: Modern minimalist interior with wooden furniture on light-gray tiled floor. Foreground: round light-toned coffee table, flanked by rectangular light-wood side table (left) and oval dark-wood table (right). Background: beige sofa against white pillar, dark-wood cabinet and small side table near neutral-toned wall. No people or text.",
+   "tokens": 767,
+   "units": [
+    "HOME_S2:R1",
+    "HOME_S2:R2",
+    "HOME_S2:R3",
+    "HOME_S2:R4",
+    "HOME_S2:R5",
+    "HOME_S2:R6",
+    "HOME_S2:R7",
+    "HOME_S2:R8",
+    "HOME_S2:R9"
+   ]
+  },
+  {
+   "text": "[memory note HOME_S3:R1 .. HOME_S3:R9] (2025-03-20)\n- Date: 2025-03-20\n- Session: HOME_S3\n- Round R1: User shares updates; assistant responds: “Can't wait to see them.”\n- Round R2: User shares living room inspiration image; assistant responds: “This looks great.”\n  - Image ID: HOME_S3:R2:IMG_1\n  - Caption: Serene, minimalist living room with muted sage green walls, cream sofa centered against back wall, round wooden coffee table holding white books, small orange candle, beige ceramic vase with dried botanicals. Black floor lamp to left of sofa. Framed abstract artwork above sofa (warm-toned sun over earthy bands). No people. No text/numbers.\n- Round R3: User shares swatch card; assistant responds: “This is a nice color choice.”\n  - Image ID: HOME_S3:R3:IMG_1\n  - Caption: Hand holds rectangular color swatch card with six vertical green stripes (deep forest green left → pale mint green right), small dark green circular dot near center-left. Beige background, partially visible off-white paper beneath. No text/numbers. Clean, minimalist product-style photo.\n- Round R4: User tests color on wall; assistant responds: “Looks good.”\n  - Image ID: HOME_S3:R4:IMG_1\n  - Caption: Clean, minimalist living room with light beige walls, warm-toned hardwood floor. Large sliding glass door on left to backyard (wooden fence). Single square green canvas centered on back wall. No people. No text/numbers. Serene, unoccupied, modern.\n- Round R5: User shares close-up of first paint test in daylight; assistant responds: “It is always good to see the color in different lighting conditions.”\n  - Image ID: HOME_S3:R5:IMG_1\n  - Caption: Staged minimalist interior: square swatch of muted sage green on light beige wall, bordered by white baseboard. Black plastic paint tray (wet, textured) on warm-toned wooden floor beside roll of vibrant blue painter’s tape. Wooden ladder leans left. No people. No text/numbers.\n- Round R6: User shares same spot under evening light, different angle; assistant responds: “This is useful for comparison.”\n  - Image ID: HOME_S3:R6:IMG_1\n  - Caption: Still-life photo: black paint tray with beige roller, beside roll of blue painter’s tape. Square swatch of dark olive-green paint taped to beige wall above white baseboard. No people. No text/numbers. Warmly lit, methodical.\n- Round R7: User: “I will have more updates!”; assistant: “Got it!”\n- Round R8: User shares wider shot of paint setup; assistant: “This gives a good context for the test.”\n  - Image ID: HOME_S3:R8:IMG_1\n  - Caption: Staged realistic photo: silver aluminum ladder leaning against beige wall with large square swatch of muted sage green. On white drop cloth: black paint tray (white roller, folded beige cloth, small green swatch). Wooden floor. No people. Emphasizes DIY tools/materials.\n- Round R9: User shares close-up after tray set back down; assistant: “Great details.”\n  - Image ID: HOME_S3:R9:IMG_1\n  - Caption: Still-life: black plastic tray with creamy off-white paint, wooden-handled paintbrush (silver ferrule), three small square swatches beside tray/brush. Plain white wall and baseboard. No people. Dominant color: soft neutral off-white.",
+   "tokens": 798,
+   "units": [
+    "HOME_S3:R1",
+    "HOME_S3:R2",
+    "HOME_S3:R3",
+    "HOME_S3:R4",
+    "HOME_S3:R5",
+    "HOME_S3:R6",
+    "HOME_S3:R7",
+    "HOME_S3:R8",
+    "HOME_S3:R9"
+   ]
+  },
+  {
+   "text": "[memory note HOME_S4:R1 .. HOME_S4:R10] (2025-04-05)\n- Date: 2025-04-05\n- Session: HOME_S4\n- Round R1: User says “I want to compare these later.” Assistant responds: “Sure, I'll keep them together.”\n- Round R2: User says “This is the direction I really don't want.” Assistant responds: “Got it, that's helpful to know.”  \n  → Image: HOME_S4:R2:IMG_1  \n  Caption: “High-resolution, warmly lit interior photograph of an elegant, traditional living room featuring rich mahogany wood paneling, a plush brown leather armchair, and a matching sofa with tufted upholstery. Three lamps with beige shades cast a soft glow across the space, illuminating a large ornate rug with gold and burgundy patterns that covers most of the hardwood floor. No people are visible, and the only text is a framed landscape painting on the wall, though no…”\n- Round R3: User says “This is much closer to the direction I have in mind.” Assistant responds: “That makes sense.”  \n  → Image: HOME_S4:R3:IMG_1  \n  Caption: “Minimalist, bright interior photograph of a modern living room with neutral tones, featuring a white sofa positioned to the left, a light wood coffee table centered in front of it, and a tall green potted plant in the corner to the right. The room has light wood flooring, white walls, and two tall windows—one on the left wall and one on the back wall—allowing ample natural light to flood the space. No people or visible text or numbers.”\n- Round R4: User says “I picked up a few samples today.” Assistant responds: “Nice, I'll keep track of them.”  \n  → Image: HOME_S4:R4:IMG_1  \n  Caption: “Minimalist product display featuring four vertically aligned wooden planks arranged side-by-side against a plain, light gray background. The planks showcase a spectrum of wood tones—from pale, light-colored birch on the far left to a deep, rich dark brown on the far right—each with distinct natural grain patterns. No people, text, or numbers visible. Composition static, emphasizing texture and color variation of the wood samples.”\n- Round R5: User says “I also grabbed these.” Assistant responds: “Got it, adding them to the same set.”  \n  → Image: HOME_S4:R5:IMG_1  \n  Caption: “Minimalist product photograph featuring three square marble swatches arranged horizontally against a plain, off-white background. From left to right, the swatches display pure white marble, a striking black-and-white veined marble, and a soft beige-yellow marble with subtle golden veins. No people, text, or numbers visible. Objects evenly spaced with clean, sharp edges, suggesting professional product shot for design or material selection.”\n- Round R6: User says “Demo has started. Here's where things are now.” Assistant responds: “Got it, I'll keep track of the progress.”  \n  → Image: HOME_S4:R6:IMG_1  \n  Caption: “Wide-angle photograph of an empty, sunlit room undergoing flooring renovation, with a large sliding glass door on the left revealing a green lawn and wooden fence beyond. The floor is partially stripped, exposing a grid of light-brown plywood subflooring beneath a removed hardwood layer, and a single black pry bar lies on the exposed wood. A faint green paint smudge marks the upper right wall, suggesting recent or pending painting work, while the room’s walls are a…”\n- Round R7: User says “Ryan is going to chip in $4K for the renovation since he is moving in. Budget is now $34K.” Assistant responds: “Updated. I'll use $34K going forward.”\n- Round R8: User says “Please keep the details precise.” Assistant responds: “Will do. I'll stay careful with the details.”\n- Round R9: User says “Here's another update from today.” Assistant responds: “Got it, I'll keep it with this stage.”  \n  → Image: HOME_S4:R9:IMG_1  \n  Caption: “Still-life photograph capturing a construction or renovation scene",
+   "tokens": 914,
+   "units": [
+    "HOME_S4:R1",
+    "HOME_S4:R2",
+    "HOME_S4:R3",
+    "HOME_S4:R4",
+    "HOME_S4:R5",
+    "HOME_S4:R6",
+    "HOME_S4:R7",
+    "HOME_S4:R8",
+    "HOME_S4:R9",
+    "HOME_S4:R10"
+   ]
+  },
+  {
+   "text": "[memory note HOME_S5:R1 .. HOME_S5:R10] (2025-04-15)\n- Date: 2025-04-15\n- Session ID: HOME_S5\n- Round R1: User sends kitchen updates; assistant responds: “Great, send them over.”\n- Round R2: User sends three cabinet door options for comparison; assistant: “Got it, I'll keep them together.”  \n  → Image ID: HOME_S5:R2:IMG_1  \n  → Caption: “Product display image featuring three cabinet door samples… left to right: white (A), natural oak-toned (B), sage green (C), classic raised-panel design. Gold object on floor in front.”\n- Round R3: User sends closer look; assistant: “Thanks, that will help later.”  \n  → Image ID: HOME_S5:R3:IMG_1  \n  → Caption: “Minimalist product display… left to right: matte white, light oak wood grain, muted sage green with subtle texture. No text, people, or numbers. Clean, evenly spaced.”\n- Round R4: User sends hardware samples; assistant: “Got it, I'll keep these in the set.”  \n  → Image ID: HOME_S5:R4:IMG_1  \n  → Caption: “Product display image… left to right: black bar pull, gold knob, black T-bar pull, brushed metallic cup pull. Labels: ‘Bar Pull,’ ‘Knob,’ ‘Bar Pull,’ ‘Cup Pull’.”\n- Round R5: User says work is underway; assistant: “Got it, I'll track this stage.”  \n  → Image ID: HOME_S5:R5:IMG_1  \n  → Caption: “Photograph of unfinished kitchen… left: white electric stove (black knobs), right: white dishwasher and top-loading washing machine. Concrete floor, stained/wet. Single window at back.”\n- Round R6: User sends counter samples; assistant: “Thanks, I'll keep these for comparison.”  \n  → Image ID: HOME_S5:R6:IMG_1  \n  → Caption: “Flat-lay photograph… left: solid white, middle: gray veining, clipped with bright yellow binder clip, right: bold black and gray marbling. No people or text.”\n- Round R7: User sends tile options; assistant: “Got it, adding those too.”  \n  → Image ID: HOME_S5:R7:IMG_1  \n  → Caption: “Product photograph… left: white subway tile, center: cream square tile, right: gray herringbone. No people or text. Focus on texture, color, arrangement.”\n- Round R8: User says: “Please keep this grounded. I'll ask about details later.”  \n  → Assistant: “Understood. I'll stick to what is shown.”\n- Round R9: User sends planning detail; assistant: “Got it, I'll keep it with the kitchen notes.”  \n  → Image ID: HOME_S5:R9:IMG_1  \n  → Caption: “Top-down photograph… wooden organizer box, 6 compartments. Contents: two black bags labeled ‘SCREWS’ (top-left, bottom-right), gold brass piece (lower-left), gray plastic anchors (top-center), metal hardware (bolts, bracket) (top-right). Labels: black text on white background.”\n- Round R10: User sends edge profile samples; assistant: “Thanks, I'll keep it with the rest.”  \n  → Image ID: HOME_S5:R10:IMG_1  \n  → Caption: “Product demonstration image… three beige edge profiles side-by-side: ‘Rounded,’ ‘Beveled,’ ‘Squared.’ Silver paper clip holds white label ‘Edge Profiles’ above rightmost sample (labeled ‘Squared’). Flat-lay, neutral tones, no people.”",
+   "tokens": 823,
+   "units": [
+    "HOME_S5:R1",
+    "HOME_S5:R2",
+    "HOME_S5:R3",
+    "HOME_S5:R4",
+    "HOME_S5:R5",
+    "HOME_S5:R6",
+    "HOME_S5:R7",
+    "HOME_S5:R8",
+    "HOME_S5:R9",
+    "HOME_S5:R10"
+   ]
+  },
+  {
+   "text": "[memory note HOME_S6:R1 .. HOME_S6:R9] (2025-04-28)\n- Date: 2025-04-28\n- Session: HOME_S6\n- Round R1: User sends update; assistant responds “I’m ready.”\n- Round R2: User sends new inspiration after color pivot; assistant responds “Got it, this marks the new direction.”  \n  → Image: HOME_S6:R2:IMG_1  \n  Caption: Serene, modern living room with warm terracotta-red wall, two framed botanical prints above off-white sofa with two earth-toned throw pillows. Central wooden coffee table holds terracotta vase, stack of books, small orange cup. Woven wicker chair to left, tall green potted plant to right. No people. Natural lighting.\n- Round R3: User sends warmer options; assistant responds “Thanks, I’ll keep these together.”  \n  → Image: HOME_S6:R3:IMG_1  \n  Caption: Minimalist flat-lay with 6 horizontal warm-toned swatches (deep reddish-brown to terracotta-orange) on neutral beige background. Single pale yellow sticky note affixed to lower-right quadrant, overlapping bottom two bands. No people, text, or numbers. Static, color-focused.\n- Round R4: User sends current state; assistant responds “Thanks, I’ll keep this as the current state.”  \n  → Image: HOME_S6:R4:IMG_1  \n  Caption: Clean minimalist interior, empty room with light beige walls and wide light oak hardwood floor. Left: sliding glass door to backyard with wooden fence. Right and back walls unadorned. Natural light. No people, text, or numbers.\n- Round R5: User tests new direction; assistant responds “That helps. I’ll keep this for comparison.”  \n  → Image: HOME_S6:R5:IMG_1  \n  Caption: Staged product image: square swatch of warm terracotta-orange paint taped to light beige wall with blue painter’s tape edge. Below: wooden floor with paint chip and beige tray holding rolled-up orange brush and partially used roller. No people, text, or numbers.\n- Round R6: User checks color with floor; assistant responds “Got it, I’ll keep track of that.”  \n  → Image: HOME_S6:R6:IMG_1  \n  Caption: Top-down photo: light oak cabinet door on matching light wood floor. White baseboard at top. Left: yellow measuring tape (black markings/numbers visible). Right: yellow pencil with black eraser tip. No people. Dominant colors: light oak, yellow, white.\n- Round R7: User says “We’ll compare these later too.”; assistant responds “No problem, I’ll keep them organized.”\n- Round R8: User sends wider view of test; assistant responds “Thanks, that gives more context.”  \n  → Image: HOME_S6:R8:IMG_1  \n  Caption: Studio-style product photo: warm terracotta-orange swatch on plain beige wall. Right: wooden stool holding matching solid block. Foreground: black plastic tray with paintbrush on dollop of same paint. Beside: dark wood baseboard. Light wood floor. No people, text, or numbers.\n- Round R9: User sends another comparison; assistant responds “Thanks, I’ll keep this comparison too.”  \n  → Image: HOME_S6:R9:IMG_1  \n  Caption: Still-life on light brown hardwood floor: rectangular wooden cabinet door lying flat, white square eraser, textured gray eraser, yellow pencil beside them. Background: neutral beige wall with crisp white baseboard. Faint circular outline (possibly cable or ring) near baseboard. No people, text, or numbers.",
+   "tokens": 804,
+   "units": [
+    "HOME_S6:R1",
+    "HOME_S6:R2",
+    "HOME_S6:R3",
+    "HOME_S6:R4",
+    "HOME_S6:R5",
+    "HOME_S6:R6",
+    "HOME_S6:R7",
+    "HOME_S6:R8",
+    "HOME_S6:R9"
+   ]
+  },
+  {
+   "text": "[memory note HOME_S7:R1 .. HOME_S7:R8] (2025-06-06)\n- Date: 2025-06-06\n- Session ID: HOME_S7\n- Round R1: User states “Ryan and I are figuring out the shared workspace now.” Assistant responds: “Got it. I'll track the options.”\n- Round R2: User presents first option. Assistant: “Thanks, I'll keep it in the set.”  \n  → Image: HOME_S7:R2:IMG_1  \n  → Caption: “Minimalist interior photograph featuring two floating wooden shelves mounted on a smooth, off-white wall... dark brown wood... light-colored hardwood flooring... clean lines and modern design.”\n- Round R3: User presents second option. Assistant: “Thanks, I'll keep the second option too.”  \n  → Image: HOME_S7:R3:IMG_1  \n  → Caption: “Professional, minimalist office environment featuring a modern white L-shaped desk... light gray wood-grain floor... matching white desk and dark brown wooden filing cabinet... neutral color palette of white, gray, and brown tones.”\n- Round R4: User presents divider option. Assistant: “Thanks, adding it to the comparison.”  \n  → Image: HOME_S7:R4:IMG_1  \n  → Caption: “Minimalist, studio-style photograph of a light oak-colored, nine-shelf bookcase... grid of three columns and three rows... small white rectangular box on top-left shelf... potted green plant in white ceramic pot on top-right... stack of five white and beige hardcover books on middle-right shelf.”\n- Round R5: User presents another divider option. Assistant: “Thanks, I'll add this one to the divider options.”  \n  → Image: HOME_S7:R5:IMG_1  \n  → Caption: “High-resolution product photograph of a three-panel room divider with dark brown wooden frame and beige fabric panels... light wood floor... beige canvas tote bag beside rightmost panel... clean lines, neutral tones, functional elegance.”\n- Round R6: User tests setup with both workstations in place. Assistant: “That helps. I'll remember this layout.”  \n  → Image: HOME_S7:R6:IMG_1  \n  → Caption: “Well-lit, minimalist office or study room with neutral beige walls and soft beige carpet... wooden desk with black office chair... second desk with black computer monitor... tall wooden bookshelf filled with books... white-framed window with beige blind... tall black speaker beside closet... long wooden desk on right with black laptop.”\n- Round R7: User: “I'll probably ask you to recall the small details later.” Assistant: “No problem. I'll pay attention to the details.”\n- Round R8: User: “Same test from another corner.” Assistant: “Thanks, that helps for comparison.”  \n  → Image: HOME_S7:R8:IMG_1  \n  → Caption: “Well-lit, modern home office or study room with beige walls and large window... two black office chairs with five-star bases... each equipped with monitor, keyboard, mouse... one desk also holds laptop... tall wooden bookshelf to left... neatly arranged books... pair of black over-ear headphones hanging on side... neutral tones—beige walls...”",
+   "tokens": 700,
+   "units": [
+    "HOME_S7:R1",
+    "HOME_S7:R2",
+    "HOME_S7:R3",
+    "HOME_S7:R4",
+    "HOME_S7:R5",
+    "HOME_S7:R6",
+    "HOME_S7:R7",
+    "HOME_S7:R8"
+   ]
+  },
+  {
+   "text": "[memory note HOME_S8:R1 .. HOME_S8:R9] (2025-06-18)\n- Date: 2025-06-18\n- Session: HOME_S8\n- Round R1: User says “The kitchen is finally coming together.” Assistant responds: “Great, I'll keep tracking the finished updates.”\n- Round R2: User sends first full update. Assistant: “Thanks, I'll keep this first full update.”  \n  → Image: HOME_S8:R2:IMG_1  \n  → Caption: “High-resolution, well-lit photograph of a modern, minimalist kitchen featuring warm-toned light wood cabinetry, a stainless steel microwave and gas stove, and a sleek silver refrigerator. The countertop holds a small potted plant, a bottle of soap, and a white bowl, while a striped towel hangs from the oven handle, suggesting recent use. There are no people visible, and the scene is devoid of clutter, emphasizing clean lines and neutral tones—predomin”\n\n- Round R3: User sends detail from same area. Assistant: “Thanks, I'll keep it with the set.”  \n  → Image: HOME_S8:R3:IMG_1  \n  → Caption: “High-resolution, interior photograph of a well-organized pantry with a wooden shelving unit set against a muted gray cabinet door, suggesting a modern, minimalist kitchen design. The shelves hold several glass jars with metal lids containing pasta, grains, and a small jar of what appears to be sugar or salt, alongside a brown paper bag and a white ceramic container, all arranged neatly in a top-to-bottom order. A single loaf of bread rests on the bottom shelf, and”\n\n- Round R4: User sends another detail shot. Assistant: “Thanks, I'll keep this detail shot too.”  \n  → Image: HOME_S8:R4:IMG_1  \n  → Caption: “High-resolution, staged product photograph of a modern kitchen sink area, featuring a sleek, curved chrome faucet with a single-lever handle, positioned above a stainless steel sink inset into a warm-toned wooden countertop. To the left of the faucet sits a gray rectangular soap dish holding a bright yellow sponge, while to the right stands a dark amber glass soap dispenser with a black pump top. No people are present, and no text or numbers are visible; the image”\n\n- Round R5: User sends closer look. Assistant: “Thanks, that will help later.”  \n  → Image: HOME_S8:R5:IMG_1  \n  → Caption: “High-resolution, close-up photograph of a modern kitchen countertop, likely made of white marble or quartz with subtle gray veining, set against a backdrop of crisp white subway tiles. The countertop is positioned atop a white cabinetry base, with the edge sharply defined and clean, suggesting a minimalist design. No people or text are visible, and the image focuses entirely on the materials and textures, emphasizing a bright, sterile, and contemporary aesthetic. The lighting is even”\n\n- Round R6: User sends fixture update. Assistant: “Thanks, I'll keep this fixture update.”  \n  → Image: HOME_S8:R6:IMG_1  \n  → Caption: “High-resolution, indoor photograph capturing a modern, cylindrical brass pendant light suspended from a black cord above a kitchen counter, illuminating a white subway-tiled backsplash. Behind the light, warm-toned wooden cabinets with recessed handles line the wall, and to the right, a sleek chrome faucet is partially visible, suggesting a contemporary kitchen setting. The image features no people or text, emphasizing clean lines, warm metallics, and neutral tones with a soft, ambient”\n\n- Round R7: User sends finished area from opposite side. Assistant: “Thanks, I'll keep this angle too.”  \n  → Image: HOME_S8:R7:IMG_1  \n  → Caption: “Well-lit, modern kitchen image featuring light brown wooden cabinets, a stainless steel stove with a towel hanging on its handle, and a white refrigerator with a small paper note stuck to its upper door. A sink with a chrome faucet sits beneath a window with a view of greenery outside,",
+   "tokens": 874,
+   "units": [
+    "HOME_S8:R1",
+    "HOME_S8:R2",
+    "HOME_S8:R3",
+    "HOME_S8:R4",
+    "HOME_S8:R5",
+    "HOME_S8:R6",
+    "HOME_S8:R7",
+    "HOME_S8:R8",
+    "HOME_S8:R9"
+   ]
+  },
+  {
+   "text": "[memory note HOME_S9:R1 .. HOME_S9:R9] (2025-07-18)\n- Date: 2025-07-18\n- Session ID: HOME_S9\n- Round R1: User states: “I have a few more progress updates to compare later.” Assistant responds: “Sounds good. I'll keep them organized.”\n- Round R2: User provides progress update. Assistant: “Thanks, I'll keep this progress update.” Image: HOME_S9:R2:IMG_1 — caption: “Monochrome photograph of a clean, modern bathroom featuring a white pedestal sink with chrome fixtures, a toilet with a closed lid, and a white bathtub with a shower curtain rod visible on the right. The floor is covered in a striking marble-patterned tile with dark veining, and the walls are painted a neutral tone. A white medicine cabinet with a mirrored door is mounted above the sink, and a showerhead is visible on the wall above the tub.”\n- Round R3: User: “I'm shopping for a new fixture. Option A.” Assistant: “Thanks, I'll keep option A in the set.” Image: HOME_S9:R3:IMG_1 — caption: “Minimalist bathroom vanity image featuring a light oak two-drawer cabinet with black round knobs, topped with a white countertop and a white ceramic bowl sink. A sleek black faucet stands to the right of the sink, beneath a large round black-framed mirror mounted on a pale beige wall. The floor is tiled in neutral gray, and no people or text are visible. The image is a clean, modern product photograph with a focus on neutral tones and geometric simplicity.”\n- Round R4: User: “Option B.” Assistant: “Got it, option B too.” Image: HOME_S9:R4:IMG_1 — caption: “Modern, minimalist bathroom vanity image featuring a sleek, white floating cabinet with a single drawer and a chrome handle, positioned beneath a rectangular mirror with integrated LED lighting above it. The sink is a white, rectangular basin with a contemporary chrome faucet centered on the countertop. The room has neutral tones—light gray walls and beige tiled flooring—creating a clean, uncluttered aesthetic. No people are present, and no text or numbers are visible; the focus is…”\n- Round R5: User: “Another update, this time for a different space.” Assistant: “Thanks, I'll keep that separate.” Image: HOME_S9:R5:IMG_1 — caption: “Clean, minimalist interior photograph of an empty, unoccupied room with a warm, inviting ambiance. The room features a light oak hardwood floor, a large orange accent wall on the right, and neutral beige walls on the left and back, all framed by crisp white baseboards and ceiling trim. A tall, narrow sliding glass door or window on the left side lets in natural light and offers a glimpse of greenery outside, while a single white electrical outlet is visible on…”\n- Round R6: User: “I placed the furniture to see how it feels.” Assistant: “Got it, this helps with the comparison.” Image: HOME_S9:R6:IMG_1 — caption: “Minimalist, modern interior photograph capturing a cozy living room with a warm, terracotta-orange accent wall and a sleek, light-brown leather sofa positioned centrally against it. The room features light-toned hardwood flooring and a large sliding glass door to the left, allowing natural sunlight to stream in and cast soft shadows across the floor. No people or text are visible, and the scene is devoid of clutter, emphasizing clean lines and a tranquil, earthy color palette dominated…”\n- Round R7: User: “Here's the update after installation.” Assistant: “Thanks, I'll keep this as the later state.” Image: HOME_S9:R7:IMG_1 — caption: “Clean, modern bathroom image featuring a sleek white floating vanity with a rectangular sink, flanked by two identical cylindrical wall sconces emitting warm light. Above the vanity hangs a large, frameless rectangular mirror centered on the wall, reflecting the symmetry of the space. Below the sink, a woven wicker",
+   "tokens": 876,
+   "units": [
+    "HOME_S9:R1",
+    "HOME_S9:R2",
+    "HOME_S9:R3",
+    "HOME_S9:R4",
+    "HOME_S9:R5",
+    "HOME_S9:R6",
+    "HOME_S9:R7",
+    "HOME_S9:R8",
+    "HOME_S9:R9"
+   ]
+  },
+  {
+   "text": "[memory note HOME_S10:R1 .. HOME_S10:R9] (2025-08-10)\n- Date: 2025-08-10\n- Session: HOME_S10\n- Round R1: User states “I have some final-room updates now.” Assistant responds: “Great, I'm ready.”\n- Round R2: User uploads finished room image. Assistant: “Thanks, I'll keep this finished-room update.”  \n  Image ID: HOME_S10:R2:IMG_1  \n  Caption: “High-resolution, modern interior photograph of a cozy living room with warm, earthy tones. Dominant wall: rich terracotta brown. Furniture: cream-colored plush sofa, wooden coffee table with vase of greenery, woven armchair with black legs. Lighting: tall black floor lamp to left of sofa, white table lamp on side table to right. Natural light present.”\n\n- Round R3: User presents Option A. Assistant: “Thanks, I'll keep option A.”  \n  Image ID: HOME_S10:R3:IMG_1  \n  Caption: “High-resolution product photograph of minimalist, round wooden coffee table with four tapered legs, centrally placed on light beige tiled floor. Medium-brown wood finish with visible grain, slightly raised edge. Legs splay outward. Background: neutral-toned room with white walls and white baseboard. No people or text.”\n\n- Round R4: User presents Option B. Assistant: “Got it, option B too.”  \n  Image ID: HOME_S10:R4:IMG_1  \n  Caption: “Minimalist, modern coffee table in neutral, well-lit studio. Dark wood top and lower shelf, matte finish. Sleek black metal frame with thin, angular legs and lower shelf bracket. Background: clean beige floor, plain off-white wall. No people or text. Emphasizes geometric lines and functional design.”\n\n- Round R5: User presents Option C. Assistant: “And option C as well.”  \n  Image ID: HOME_S10:R5:IMG_1  \n  Caption: “High-resolution, modern interior photograph of sleek, round coffee table with white marble top and polished gold-toned tulip base. Centrally placed on light beige tiled floor. Background: two neutral gray upholstered armchairs partially visible. No people or text. Soft, even lighting. Emphasizes elegance.”\n\n- Round R6: User uploads shared office after move-in. Assistant: “Thanks, I'll keep this move-in update.”  \n  Image ID: HOME_S10:R6:IMG_1  \n  Caption: “Well-lit, modern home office with warm beige walls, light wood floor, large window. Two black ergonomic office chairs: one at white desk facing black monitor; other at second desk with black lamp and tablet. Left: tall dark brown bookshelf holding books, potted plant on top, woven basket at bottom.”\n\n- Round R7: User states “And the last room is finally furnished.” Assistant: “Nice, I'll keep this as the finished update.”  \n  Image ID: HOME_S10:R7:IMG_1  \n  Caption: “Serene, minimalist bedroom. Light wood bed with white duvet and two rust-orange throw pillows. Centered against white wall, flanked by sheer white curtains. Right: tall white louvered closet with three doors. Beside bed: small wooden nightstand with beige lamp. Warm-toned hardwood floors, beige woven rug, ceiling light fixture. No people.”\n\n- Round R8: User: “Please keep this grounded for later comparisons.” Assistant: “Understood. I'll stay precise.”\n\n- Round R9: User: “The bedroom is finally furnished too.” Assistant: “Thanks, I'll keep this bedroom update.”  \n  Image ID: HOME_S10:R9:IMG_1  \n  Caption: “Minimalist, serene bedroom. Neutral-toned bed with beige upholstered headboard and matching duvet. Centered against plain off-white wall. Two identical black-limbed table lamps with cream shades on wooden nightstands flanking bed. Single window",
+   "tokens": 872,
+   "units": [
+    "HOME_S10:R1",
+    "HOME_S10:R2",
+    "HOME_S10:R3",
+    "HOME_S10:R4",
+    "HOME_S10:R5",
+    "HOME_S10:R6",
+    "HOME_S10:R7",
+    "HOME_S10:R8",
+    "HOME_S10:R9"
+   ]
+  },
+  {
+   "text": "[memory note HOME_S11:R1 .. HOME_S11:R9] (2025-08-28)\n- Date: 2025-08-28\n- Session ID: HOME_S11\n- Round R1: User focuses on kitchen and dining area. Assistant confirms retention.\n- Round R2: User uploads image (ID: HOME_S11:R2:IMG_1) captioned: “Warm, sunlit interior photograph capturing a cozy, minimalist dining nook with a round wooden table, two woven-strap chairs, and a bowl of fresh fruit—bananas, apples, and oranges—centered on the table beside a ceramic mug. The scene is bathed in golden afternoon light streaming through a white-framed window, illuminating a beige wall and a small white napkin resting on the table’s edge. No people are present.”\n- Round R3: User uploads image (ID: HOME_S11:R3:IMG_1) captioned: “Warm, atmospheric still-life photograph capturing a quiet, sunlit dining corner at sunset, featuring two wooden ladder-back chairs flanking a round wooden table, which holds a white bowl filled with several bright orange fruits. The scene is bathed in golden-orange light streaming through a window, casting long shadows and highlighting the rich, amber tones of the wood and walls, while the outside view reveals a soft, hazy sunset sky. No people are present, and no text.”\n- Round R4: User uploads image (ID: HOME_S11:R4:IMG_1) captioned: “Still-life photograph capturing a cozy coffee preparation scene on a beige countertop against a white subway-tiled backsplash. Central to the image is a sleek black and transparent electric coffee grinder filled with roasted beans, flanked by two beige ceramic mugs, a glass jar brimming with coffee beans, and a small metal measuring spoon. A single metal clip holds a few handwritten notes on the wall above the grinder, adding a personal touch. The image is brightly lit.”\n- Round R5: User uploads image (ID: HOME_S11:R5:IMG_1) captioned: “High-resolution, well-lit photograph of a neatly organized pantry shelf, featuring clear glass jars and white plastic containers holding dry goods. Visible text labels include ‘OATS,’ ‘CHICKPEAS,’ ‘PASTA,’ and ‘LENTILS,’ each affixed to their respective containers, indicating a methodical storage system. The image contains four labeled containers on the top shelf (two jars and two bins) and one unlabeled jar on the far left.”\n- Round R6: User uploads image (ID: HOME_S11:R6:IMG_1) captioned: “High-resolution product photograph featuring two identical, modern dining chairs positioned side-by-side on a neutral-toned carpet, with a minimalist background including a wooden cabinet and a dark metal rack. The chairs have tall, upholstered backs in a light beige textured fabric, dark brown wooden legs, and a subtle contrast stitching along the seat edges; the right chair holds a small, square beige notepad with a silver pin on top. No people are visible, and no text or.”\n- Round R7: User uploads image (ID: HOME_S11:R7:IMG_1) captioned: “Serene, minimalist dining nook featuring a round wooden table with two matching wooden chairs, each with upholstered seats in a neutral beige tone. A sleek, white pendant lamp hangs above the table, casting soft light over the scene, while a large window with white frames lets in natural daylight, revealing greenery outside. The room’s walls and built-in bench are painted in a warm, creamy beige, creating a cohesive and calming atmosphere. No people present.”\n- Round R8: User states: “",
+   "tokens": 801,
+   "units": [
+    "HOME_S11:R1",
+    "HOME_S11:R2",
+    "HOME_S11:R3",
+    "HOME_S11:R4",
+    "HOME_S11:R5",
+    "HOME_S11:R6",
+    "HOME_S11:R7",
+    "HOME_S11:R8",
+    "HOME_S11:R9"
+   ]
+  },
+  {
+   "text": "[memory note HOME_S12:R1 .. HOME_S12:R9] (2025-09-12)\n- Date: 2025-09-12\n- Session ID: HOME_S12\n- Round R1: User indicates sorting bedroom and entry. Assistant confirms tracking both areas.\n- Round R2: User presents bed option A. Assistant notes: “Got it, I'll keep option A.”  \n  Image ID: HOME_S12:R2:IMG_1  \n  Caption: Minimalist bedroom with large upholstered bed (beige headboard), white linens, two matching pillows. Two identical wooden nightstands flank bed; each holds black gooseneck lamp and small white vase. Right nightstand also holds taller cream ceramic vase. Light wood bench at foot of bed. Neutral tones, no text or people.\n- Round R3: User presents bed option B. Assistant notes: “Got it, option B too.”  \n  Image ID: HOME_S12:R3:IMG_1  \n  Caption: Serene minimalist bedroom with neutral-toned upholstered bed (tufted headboard), centered against light beige wall. Two framed botanical/landscape prints above bed. Matching beige ceramic table lamps on wooden nightstands (one drawer each). Right nightstand holds small potted plant. Soft beige color palette.\n- Round R4: User presents styling test. Assistant notes: “Thanks, I'll keep this for later.”  \n  Image ID: HOME_S12:R4:IMG_1  \n  Caption: Warm, softly lit still-life: wooden nightstand with brass-finished table lamp, black-rimmed glasses atop beige hardcover book, coiled white charging cable, small off-white ceramic bowl. Lamp’s cream shade casts glow. Beige upholstered bed partially visible to left. No people, text, or clutter.\n- Round R5: User presents entry setup. Assistant notes: “Thanks, I'll keep this entry setup.”  \n  Image ID: HOME_S12:R5:IMG_1  \n  Caption: Clean minimalist entryway with wooden console table. Warm brown leather tote hangs from black wall-mounted hook above. Table holds dark gray bowl and white rectangular object (likely notepad/card). Two woven wicker baskets labeled “BASKETS” on lower shelf. Round dark-framed mirror above table.\n- Round R6: User presents bedroom after larger pieces arrived. Assistant notes: “Thanks, I'll keep this as the later state.”  \n  Image ID: HOME_S12:R6:IMG_1  \n  Caption: Serene bedroom with neatly made bed (white linens, striped throw blanket), centered against beige wall. Two wooden nightstands flank bed; each holds white lamp with cylindrical base. Tall green leafy plant beside right nightstand. Large window with white frames and sheer curtains. Neutral tones: beige walls, light brown wood, soft beige carpet.\n- Round R7: User presents entry area after move-in. Assistant notes: “Thanks, I'll keep this move-in version.”  \n  Image ID: HOME_S12:R7:IMG_1  \n  Caption: Well-lit entryway console table (black metal frame, warm wood top, lower black shelf). Holds pair of brown suede shoes. Five wooden hooks above: beige cap, set of keys, gray scarf, two tan leather handbags. Black umbrella rests against right wall. Potted green plant in white ceramic pot. Accented by soft lighting.\n- Round R8: User: “I still lose track of tiny things by the door.” Assistant: “Understandable. I'll keep an eye on those details.”\n- Round R9: User: “Please remember the visual details, not just the broad furniture.” Assistant: “",
+   "tokens": 791,
+   "units": [
+    "HOME_S12:R1",
+    "HOME_S12:R2",
+    "HOME_S12:R3",
+    "HOME_S12:R4",
+    "HOME_S12:R5",
+    "HOME_S12:R6",
+    "HOME_S12:R7",
+    "HOME_S12:R8",
+    "HOME_S12:R9"
+   ]
+  },
+  {
+   "text": "[memory note HOME_S13:R1 .. HOME_S13:R9] (2025-10-05)\n- Date: 2025-10-05\n- Location: HOME_S13\n- Round/Round ID: R1–R9\n- Assistant action: Treats all as later-state updates; no structural changes noted except minor adjustments.\n- R1: User revisits after living here a bit. Assistant: “Got it. I'll treat this as a later-state update.”\n- R2: User shows desk after a week of actual use. Assistant: “Thanks, I'll keep this current version.”  \n  - Image ID: HOME_S13:R2:IMG_1  \n  - Caption: “Well-lit, modern office desk scene featuring wooden surface with black monitor, laptop, black-rimmed glasses, beige coffee cup, open notebook with black pen resting on it. Desk holds scattered papers, black keyboard, mouse, crumpled paper ball, pen holder filled with pens and pencils. Background: white brick wall, large window showing red-brick exterior.”\n- R3: User shows same room from other side. Assistant: “Thanks, I'll keep the other side too.”  \n  - Image ID: HOME_S13:R3:IMG_1  \n  - Caption: “Modern, well-lit office/home workspace with two black ergonomic chairs at separate light wood desks. Each desk has monitor, keyboard, mouse; one also has mug and small potted plant. Left wall: tall black-framed bookshelf with books, decorative vases, potted plants. Right: large window showing cityscape with beige and brown buildings.”\n- R4: User shows shelf after restyling. Assistant: “Thanks, I'll keep this update.”  \n  - Image ID: HOME_S13:R4:IMG_1  \n  - Caption: “Minimalist, neatly arranged bathroom shelf scene with neutral beige tones and natural materials. Objects: folded beige knitted towel, dark amber glass jar with black lid, white pump soap dispenser, small wooden-lid jar, beige ceramic mug with wooden toothbrush, small white card with “SOAP” in black. No people. Static, curated, clean, functional.”\n- R5: User shows living room with seasonal swaps. Assistant: “Thanks, I'll keep this seasonal update.”  \n  - Image ID: HOME_S13:R5:IMG_1  \n  - Caption: “Serene, well-lit living room with beige sofa, two throw pillows — one burnt orange, one green leaf-patterned — against pale wall beneath framed landscape painting. Tall leafy green fiddle-leaf fig to right of sofa. Wooden side table holds white lamp and small potted plant. Coffee table: woven tray with terracotta vase.”\n- R6: User shows same living room from side. Assistant: “Thanks, that helps for comparison.”  \n  - Image ID: HOME_S13:R6:IMG_1  \n  - Caption: “Cozy, warmly lit living room with beige armchair draped in red, orange, and brown plaid throw blanket to left of large window. To right: beige sofa with two beige and one orange throw pillow beneath decorative garland of autumn leaves. Coffee table: small orange pumpkin and orange leaves in black bowl. Beige lamp with ceramic base on side table.”\n- R7: User shows catch-all area after maintenance run. Assistant: “Thanks, I'll keep this maintenance-run update.”  \n  - Image ID: HOME_S13:R7:IMG_1  \n  - Caption: “Still-life photograph of cluttered, functional workspace (likely cleaning/maintenance station) with beige countertop. Objects: red-handled wrench, orange-and-white work gloves, black leather wallet, set of keys with blue",
+   "tokens": 802,
+   "units": [
+    "HOME_S13:R1",
+    "HOME_S13:R2",
+    "HOME_S13:R3",
+    "HOME_S13:R4",
+    "HOME_S13:R5",
+    "HOME_S13:R6",
+    "HOME_S13:R7",
+    "HOME_S13:R8",
+    "HOME_S13:R9"
+   ]
+  }
+ ],
+ "h2": [
+  {
+   "text": "[proto 0: HOME_S1:R1 .. HOME_S2:R7; 13 eps; 2025-03-01..2025-03-10]\nCommon pattern: User is designing and documenting a new apartment layout across multiple rooms, with visual references and budget constraints, using a consistent assistant role as a design tracker.\n\n- [PRIORITY] [HOME_S1:R1] (2025-03-01) — User announces new apartment purchase and requests design assistance; no visual data, only verbal context.\n- [PRIORITY] [HOME_S1:R4] (2025-03-01) — Bedroom: beige walls, warm hardwood floor, single ceiling light, multi-paned window with sheer curtains, white louvered closet doors on right wall.\n- [PRIORITY] [HOME_S1:R6] (2025-03-01) — Bathroom: beige tiles, white pedestal sink with chrome faucet, white toilet, glass shower stall with chrome showerhead and grab bar, white-framed mirror with three-bulb vanity light.\n- [PRIORITY] [HOME_S1:R8] (2025-03-01) — Budget: $30K total.\n- [PRIORITY] [HOME_S1:R9] (2025-03-01) — User notes future comparison of design options.\n- [PRIORITY] [HOME_S1:R10] (2025-03-01) — Living room angle: beige textured walls, light brown floor, single window with white frames, rolled-up white radiator cover on left, small white rectangular object (likely label/sticker) near bottom right.\n- [PRIORITY] [HOME_S1:R11] (2025-03-01) — Living room from window side: beige walls, white baseboards, warm hardwood floor, double-hung window on left, white-framed doorway to right leading to hallway/adjacent room.\n- [routine] [HOME_S1:R2] (2025-03-01) — Living room: minimalist, light oak hardwood floor, pristine white walls/ceiling, double sliding glass doors on left wall (currently closed), no furniture, natural light from outside.\n- [routine] [HOME_S1:R3] (2025-03-01) — Kitchen: warm brown wooden cabinets, beige tiled floor, white electric stove/refrigerator, stainless steel sink with curved faucet on left, white dishwasher beneath, white range hood above, beige herringbone backsplash.\n- [routine] [HOME_S1:R5] (2025-03-01) — Workspace room: beige walls, warm hardwood floor, central ceiling fan with glowing bulb, white louvered closet doors on left, single window with white blinds on right.\n- [routine] [HOME_S1:R7] (2025-03-01) — Hallway: beige walls, warm hardwood floor, white paneled doors on either side, single round ceiling light, glimpse of bathtub in adjacent bathroom on left.\n- [routine] [HOME_S2:R1] (2025-03-10) — New design updates and options presented; no visual data.\n- [routine] [HOME_S2:R7] (2025-03-10) — User plans to return later for design choices; assistant confirms tracking.",
+   "tokens": 765,
+   "units": [
+    "HOME_S1:R1",
+    "HOME_S1:R2",
+    "HOME_S1:R3",
+    "HOME_S1:R4",
+    "HOME_S1:R5",
+    "HOME_S1:R6",
+    "HOME_S1:R7",
+    "HOME_S1:R8",
+    "HOME_S1:R9",
+    "HOME_S1:R10",
+    "HOME_S1:R11",
+    "HOME_S2:R1",
+    "HOME_S2:R7"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "HOME_S1:R1",
+     "HOME_S1:R2",
+     "HOME_S1:R3",
+     "HOME_S1:R4",
+     "HOME_S1:R5",
+     "HOME_S1:R6",
+     "HOME_S1:R7",
+     "HOME_S1:R8",
+     "HOME_S1:R9",
+     "HOME_S1:R10",
+     "HOME_S1:R11",
+     "HOME_S2:R1",
+     "HOME_S2:R7"
+    ],
+    "sessions": [
+     "HOME_S1",
+     "HOME_S2"
+    ],
+    "dates": [
+     "2025-03-01",
+     "2025-03-10"
+    ]
+   },
+   "priority": 0.6220148801803589,
+   "first": 0,
+   "last": 17
+  },
+  {
+   "text": "[proto 1: HOME_S2:R2 .. HOME_S4:R1; 12 eps; 2025-03-10..2025-04-05]\nCommon pattern: User presents sofa or furniture options with assistant providing feedback and image captions describing interior design elements.\n\n- [HOME_S2:R2] (2025-03-10) — Light blue upholstered sofa, wooden legs, beige rug, centered; flanked by side table and dining area; neutral tones, warm lighting.\n- [HOME_S2:R3] (2025-03-10) — Dark gray L-shaped sectional, chaise lounge, off-white wall, light gray concrete floor; soft lighting, multiple throw pillows (2 white, several dark gray).\n- [HOME_S2:R4] (2025-03-10) — Tan-brown leather sofa, wooden frame, light wood floor; three seat cushions, two throw pillows; showroom setting, blurred background.\n- [HOME_S2:R5] (2025-03-10) — Muted sage green two-seater, light beige tiled floor; plush square cushions, off-white throw pillow on right, two green pillows on left; second lighter sofa in background.\n- [HOME_S2:R6] (2025-03-10) — Navy-blue velvet sofa, tufted back, wooden legs, beige tiled floor; two dark navy pillows, one mustard-yellow accent pillow; background includes white-framed glass door, gray armchair, dark gray sideboard.\n- [HOME_S2:R8] (2025-03-10) — Cream-colored sectional, L-shape, matching ottoman, polished concrete floor; six visible cushions, square ottoman in foreground; recessed ceiling lights.\n- [HOME_S2:R9] (2025-03-10) — Wooden furniture set: round coffee table (light-toned), rectangular side table (light-wood), oval table (dark-wood); beige sofa against white pillar, dark-wood cabinet, side table near neutral wall.\n- [HOME_S3:R2] (2025-03-20) — Serene living room: muted sage green walls, cream sofa, round wooden coffee table with books, candle, vase; black floor lamp, abstract sun artwork above sofa.\n- [HOME_S3:R3] (2025-03-20) [PRIORITY] — Rectangular swatch card with six vertical green stripes (forest → mint), small dark green dot near center-left; beige background, partially visible off-white paper; minimalist product photo.\n- [HOME_S4:R1] (2025-04-05) — User requests to compare later; no visual or object details provided.",
+   "tokens": 620,
+   "units": [
+    "HOME_S2:R2",
+    "HOME_S2:R3",
+    "HOME_S2:R4",
+    "HOME_S2:R5",
+    "HOME_S2:R6",
+    "HOME_S2:R8",
+    "HOME_S2:R9",
+    "HOME_S3:R1",
+    "HOME_S3:R2",
+    "HOME_S3:R3",
+    "HOME_S3:R7",
+    "HOME_S4:R1"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "HOME_S2:R2",
+     "HOME_S2:R3",
+     "HOME_S2:R4",
+     "HOME_S2:R5",
+     "HOME_S2:R6",
+     "HOME_S2:R8",
+     "HOME_S2:R9",
+     "HOME_S3:R1",
+     "HOME_S3:R2",
+     "HOME_S3:R3",
+     "HOME_S3:R7",
+     "HOME_S4:R1"
+    ],
+    "sessions": [
+     "HOME_S2",
+     "HOME_S3",
+     "HOME_S4"
+    ],
+    "dates": [
+     "2025-03-10",
+     "2025-03-20",
+     "2025-04-05"
+    ]
+   },
+   "priority": -1.1108356714248657,
+   "first": 12,
+   "last": 29
+  },
+  {
+   "text": "[proto 2: HOME_S3:R4 .. HOME_S10:R1; 11 eps; 2025-03-20..2025-08-10]\nCommon pattern: User initiates visual or material testing/selection for interior design or home improvement projects; assistant responds with contextual feedback or tracking.\n\n- [HOME_S3:R4] (2025-03-20) — Green canvas (muted sage green) on back wall, centered, unframed; light beige walls, warm hardwood floor; sliding glass door to left; no text/numbers/people; serene, minimalist, unoccupied.\n- [HOME_S3:R5] (2025-03-20) — Close-up of muted sage green swatch on beige wall; white baseboard; black plastic tray with wet paint; roll of blue painter’s tape; wooden ladder to left; no text/numbers/people.\n- [HOME_S3:R6] (2025-03-20) — Dark olive-green swatch taped to beige wall; black tray with beige roller; blue tape roll; warm lighting; no text/numbers/people.\n- [HOME_S3:R8] (2025-03-20) — Silver ladder leaning against beige wall; large square swatch of muted sage green; white drop cloth; black tray with white roller, beige cloth, and green swatch; no text/numbers/people.\n- [HOME_S3:R9] (2025-03-20) — Black tray with creamy off-white paint; wooden-handled brush with silver ferrule; three small square swatches beside tray; plain white wall/baseboard; no text/numbers/people.\n- [HOME_S4:R2] (2025-04-05) — Traditional living room: mahogany paneling, brown leather armchair, tufted sofa, three beige-shaded lamps, ornate rug (gold/burgundy), hardwood floor; no text/numbers/people.\n- [HOME_S4:R3] (2025-04-05) — Modern minimalist: white sofa, light wood coffee table, tall green potted plant in corner, two tall windows (left/back), light wood floor, white walls; no text/numbers/people.\n- [HOME_S4:R4] (2025-04-05) — Four vertical wooden planks (left to right: pale birch → deep dark brown) against light gray background; no text/numbers/people; emphasis on grain and tone.\n- [HOME_S4:R5] (2025-04-05) — Three horizontal marble swatches (left to right: pure white → black-and-white veined → beige-yellow with golden veins) against off-white background; no text/numbers/people; professional product shot.\n- [HOME_S7:R1] (2025-06-06) — User and Ryan evaluating shared workspace; no visual details provided beyond verbal context.\n- [HOME_S10:R1] (2025-08-10) — Final-room updates; no visual details provided beyond verbal context.",
+   "tokens": 695,
+   "units": [
+    "HOME_S3:R4",
+    "HOME_S3:R5",
+    "HOME_S3:R6",
+    "HOME_S3:R8",
+    "HOME_S3:R9",
+    "HOME_S4:R2",
+    "HOME_S4:R3",
+    "HOME_S4:R4",
+    "HOME_S4:R5",
+    "HOME_S7:R1",
+    "HOME_S10:R1"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "HOME_S3:R4",
+     "HOME_S3:R5",
+     "HOME_S3:R6",
+     "HOME_S3:R8",
+     "HOME_S3:R9",
+     "HOME_S4:R2",
+     "HOME_S4:R3",
+     "HOME_S4:R4",
+     "HOME_S4:R5",
+     "HOME_S7:R1",
+     "HOME_S10:R1"
+    ],
+    "sessions": [
+     "HOME_S10",
+     "HOME_S3",
+     "HOME_S4",
+     "HOME_S7"
+    ],
+    "dates": [
+     "2025-03-20",
+     "2025-04-05",
+     "2025-06-06",
+     "2025-08-10"
+    ]
+   },
+   "priority": -0.7441341876983643,
+   "first": 23,
+   "last": 84
+  },
+  {
+   "text": "[proto 3: HOME_S4:R6 .. HOME_S6:R1; 13 eps; 2025-04-05..2025-04-28]\nCommon pattern: User provides visual or textual updates on renovation progress or design selections, with assistant maintaining contextual awareness and precision; images are described with specific visual details (colors, objects, positions, labels), and assistant responds with acknowledgment and tracking commitment.\n\n- [PRIORITY] [HOME_S4:R6] (2025-04-05)  \n  Scene: Sunlit room under flooring renovation; exposed light-brown plywood subfloor; single black pry bar on floor; faint green paint smudge on upper right wall; large sliding glass door to left revealing green lawn and wooden fence; no people or text visible.  \n  Key objects: Pry bar (black), green paint smudge, sliding glass door, exposed plywood.  \n  Notable: Green paint smudge suggests pending painting; room appears mid-renovation.\n\n- [PRIORITY] [HOME_S4:R7] (2025-04-05)  \n  Financial update: Ryan contributing $4K; total budget now $34K.  \n  Key detail: Budget explicitly set to $34K; no other financials or dates mentioned.\n\n- [PRIORITY] [HOME_S4:R8] (2025-04-05)  \n  User directive: “Please keep the details precise.”  \n  Assistant response: “Will do. I'll stay careful with the details.”  \n  Key: Emphasis on precision; no visual or spatial data provided.\n\n- [routine] [HOME_S4:R9] (2025-04-05)  \n  Scene: Still-life of renovation scene; peeling off-white walls; concrete floor; two stacks of new wood-veneer planks; black and red tool bag against left wall; single gray tile leaning right; no people or text.  \n  Key objects: Tool bag (black/red), planks (wood-veneer), gray tile, concrete floor.  \n  Notable: Contrasting warm brown planks vs. cool gray tile.\n\n- [routine] [HOME_S4:R10] (2025-04-05)  \n  Scene: Dimly lit abandoned room; peeling beige/brown walls; small bright window; red and black tool bag on worn wooden floor; stack of light-colored planks leaning wall; no text or numbers.  \n  Key objects: Tool bag (red/black), planks (light-colored), window, worn floor.  \n  Notable: “Quiet neglect” mood; no people.\n\n- [PRIORITY] [HOME_S5:R1] (2025-04-15)  \n  Topic: Kitchen updates; no visual or detail provided beyond “I have more kitchen updates today.”  \n  Assistant: “Great, send them over.”  \n  Key: No images or objects; purely textual.\n\n- [PRIORITY] [HOME_S5:R2] (2025-04-15)  \n  Scene: Product display of three cabinet door samples on light wood floor; labeled “A” (white), “B” (natural oak), “C” (sage green); classic raised-panel design; small gold object on floor.  \n  Key objects: Cabinet samples (labeled A/B/C), gold object, raised-panel design.  \n  Notable: Labeled samples; gold object possibly hardware.\n\n- [routine] [HOME_S5:R3] (2025-04-15)  \n  Scene: Minimalist display of three panels against off-white background; left: matte white, middle: light oak grain, right: muted sage green with textured finish; no text or people.  \n  Key: Clean, evenly spaced; no labels or numbers.\n\n- [PRIORITY] [HOME_S5:R4] (2025-04-15)  \n  Scene: Four hardware fixtures on beige canvas; labeled: “Bar Pull,” “Knob,” “Bar Pull,” “Cup Pull”; black, gold, black, brushed metallic.  \n  Key objects: Hardware fixtures (with labels), color-coded: black, gold, brushed metallic.  \n  Notable: Labels explicitly visible; minimalist presentation.\n\n- [PRIORITY] [HOME_S5:R5] (2025-04-15)  \n  Scene: Unfinished kitchen; bare patchy walls; white electric stove (black knobs), white dishwasher, top-loading washing machine; concrete floor stained/wet; single window at back; no people.  \n  Key objects: Stove, dishwasher, washer, concrete floor, window.  \n  Notable: Appliances present; “patchy walls” suggests ongoing work.\n\n- [routine] [HOME_S5:R6] (2025-04-15)  \n  Scene: Flat-lay of three marble-like notebooks; left: white, middle: gray veining + yellow binder clip, right: black/gray marbling; no text or people.  \n  Key: Binder clip (yellow), marbling patterns, neutral beige surface.\n\n- [PRIORITY] [HOME_S5:R8] (2025-04-15)  \n  User directive: “Please keep this grounded. I'll ask about details later.”  \n  Assistant: “Understood. I'll stick to what is shown.”",
+   "tokens": 1169,
+   "units": [
+    "HOME_S4:R6",
+    "HOME_S4:R7",
+    "HOME_S4:R8",
+    "HOME_S4:R9",
+    "HOME_S4:R10",
+    "HOME_S5:R1",
+    "HOME_S5:R2",
+    "HOME_S5:R3",
+    "HOME_S5:R4",
+    "HOME_S5:R5",
+    "HOME_S5:R6",
+    "HOME_S5:R8",
+    "HOME_S6:R1"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "HOME_S4:R6",
+     "HOME_S4:R7",
+     "HOME_S4:R8",
+     "HOME_S4:R9",
+     "HOME_S4:R10",
+     "HOME_S5:R1",
+     "HOME_S5:R2",
+     "HOME_S5:R3",
+     "HOME_S5:R4",
+     "HOME_S5:R5",
+     "HOME_S5:R6",
+     "HOME_S5:R8",
+     "HOME_S6:R1"
+    ],
+    "sessions": [
+     "HOME_S4",
+     "HOME_S5",
+     "HOME_S6"
+    ],
+    "dates": [
+     "2025-04-05",
+     "2025-04-15",
+     "2025-04-28"
+    ]
+   },
+   "priority": 0.8754450678825378,
+   "first": 34,
+   "last": 49
+  },
+  {
+   "text": "[proto 4: HOME_S5:R7 .. HOME_S8:R1; 11 eps; 2025-04-15..2025-06-18]\nCommon pattern: User provides visual or material samples/inspiration for design decisions; assistant records and organizes them for future reference, often with context like “keeping with kitchen notes” or “for comparison.”\n\n- [PRIORITY] [HOME_S5:R7] (2025-04-15)  \n  Three ceramic tile samples: left = white subway, center = cream square, right = gray herringbone. Mounted on light brown cardboard, on neutral beige surface. No text or people. Focus on texture and arrangement.\n\n- [PRIORITY] [HOME_S5:R9] (2025-04-15)  \n  Top-down view of wooden organizer box with six compartments. Contents: two black “SCREWS” bags (top-left, bottom-right), gold brass piece (lower-left), gray plastic anchors (top-center), metal hardware (top-right). Labels in black text on white background.\n\n- [PRIORITY] [HOME_S5:R10] (2025-04-15)  \n  Three beige edge profile samples: “Rounded,” “Beveled,” “Squared.” Held by silver paper clip with “Edge Profiles” label above rightmost. Flat-lay, neutral tones, no people.\n\n- [PRIORITY] [HOME_S6:R3] (2025-04-28)  \n  Six horizontal warm-toned swatches (deep reddish-brown to terracotta-orange) on neutral beige background. Single pale yellow sticky note affixed to lower-right quadrant, overlapping bottom two bands. No text or numbers.\n\n- [PRIORITY] [HOME_S6:R5] (2025-04-28)  \n  Square swatch of terracotta-orange paint taped to beige wall with blue painter’s tape edge. Below: wooden floor with paint chip, beige tray holding orange brush and roller. No people or text.\n\n- [PRIORITY] [HOME_S6:R8] (2025-04-28)  \n  Terracotta-orange swatch on beige wall, beside wooden stool holding solid block of same color. Foreground: black tray with brush resting on dollop of paint, beside dark wood baseboard. No people or text.\n\n- [routine] [HOME_S6:R2] (2025-04-28)  \n  Modern living room: terracotta-red wall, two botanical prints above off-white sofa with two earth-toned pillows. Coffee table with terracotta vase, books, orange cup. Wicker chair left, tall green plant right. No people.\n\n- [routine] [HOME_S6:R4] (2025-04-28)  \n  Empty room: light beige walls, wide oak floor. Sliding glass door to left (backyard with fence), right/back walls unadorned. Natural light, no people or text.\n\n- [routine] [HOME_S6:R6] (2025-04-28)  \n  Top-down: light oak cabinet door on oak floor, white baseboard top edge. Yellow measuring tape (black markings) and yellow pencil (black eraser) beside it. No people.\n\n- [routine] [HOME_S6:R7] (2025-04-28)  \n  No image or details provided — user says “We'll compare these later too.” Assistant responds “No problem, I'll keep them organized.” No visual or material data.\n\n- [PRIORITY] [HOME_S8:R1] (2025-06-18)  \n  Kitchen finalized — assistant notes “Great, I'll keep tracking the finished updates.” No image or visual details provided.",
+   "tokens": 840,
+   "units": [
+    "HOME_S5:R7",
+    "HOME_S5:R9",
+    "HOME_S5:R10",
+    "HOME_S6:R2",
+    "HOME_S6:R3",
+    "HOME_S6:R4",
+    "HOME_S6:R5",
+    "HOME_S6:R6",
+    "HOME_S6:R7",
+    "HOME_S6:R8",
+    "HOME_S8:R1"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "HOME_S5:R7",
+     "HOME_S5:R9",
+     "HOME_S5:R10",
+     "HOME_S6:R2",
+     "HOME_S6:R3",
+     "HOME_S6:R4",
+     "HOME_S6:R5",
+     "HOME_S6:R6",
+     "HOME_S6:R7",
+     "HOME_S6:R8",
+     "HOME_S8:R1"
+    ],
+    "sessions": [
+     "HOME_S5",
+     "HOME_S6",
+     "HOME_S8"
+    ],
+    "dates": [
+     "2025-04-15",
+     "2025-04-28",
+     "2025-06-18"
+    ]
+   },
+   "priority": -0.03463547304272652,
+   "first": 45,
+   "last": 66
+  },
+  {
+   "text": "[proto 5: HOME_S6:R9 .. HOME_S8:R8; 11 eps; 2025-04-28..2025-06-18]\nCommon pattern: User provides visual or spatial comparisons or updates, assistant confirms receipt and stores for future reference or comparison, often with minimal or no human presence, emphasizing minimalist, neutral-toned, organized interiors.\n\n- [PRIORITY] [HOME_S6:R9] 2025-04-28: Still-life on light brown hardwood floor; objects: rectangular wooden cabinet door (flat), white square eraser, textured gray eraser, yellow pencil; background: beige wall, white baseboard, faint circular outline (possibly cable); no text/numbers/people; neutral tones.\n- [PRIORITY] [HOME_S7:R7] 2025-06-06: No visual content provided; user notes future recall of small details; assistant confirms attention to detail.\n- [HOME_S7:R2] 2025-06-06: Two floating dark brown wooden shelves on off-white wall; lower shelf closer to floor, upper higher; hardwood flooring below; no people/text; clean lines, modern design.\n- [HOME_S7:R3] 2025-06-06: Modern white L-shaped desk with silver legs; light gray wood floor; background: matching white desk, dark brown filing cabinet; no people/text; bright lighting; neutral palette (white, gray, brown).\n- [HOME_S7:R4] 2025-06-06: Light oak nine-shelf bookcase; three columns × three rows; top-left: white box; top-right: potted green plant in white ceramic pot; middle-right: stack of five white/beige hardcover books; neutral gray floor, off-white wall; no people/text.\n- [HOME_S7:R5] 2025-06-06: Three-panel room divider; dark brown frame, beige fabric panels; light wood floor; beside it: beige canvas tote bag; no people/text; clean lines, neutral tones, modern.\n- [HOME_S7:R6] 2025-06-06: Minimalist office/study room; beige walls, beige carpet; wooden desk + black chair, second desk + monitor, tall bookshelf filled with books; white-framed window with beige blind; black speaker beside closet; right: long wooden desk with laptop.\n- [HOME_S7:R8] 2025-06-06: Modern home office; beige walls, large window view of neighbor; two black office chairs with five-star bases; each desk: monitor, keyboard, mouse; one with laptop; left: tall bookshelf with books and black over-ear headphones; neutral tones.\n- [HOME_S8:R2] 2025-06-18: Modern minimalist kitchen; light wood cabinetry, stainless steel microwave/stove, silver refrigerator; countertop: potted plant, soap bottle, white bowl; striped towel on oven handle; no people; clean lines, neutral tones.\n- [PRIORITY] [HOME_S8:R3] 2025-06-18: Pantry with wooden shelving unit; muted gray cabinet door; glass jars with metal lids: pasta, grains, sugar/salt; brown paper bag, white ceramic container; bottom shelf: loaf of bread; no people/text; top-to-bottom order.\n- [PRIORITY] [HOME_S8:R8] 2025-06-18: User requests cross-image tracking; assistant confirms attention to detail; no visual content provided.",
+   "tokens": 796,
+   "units": [
+    "HOME_S6:R9",
+    "HOME_S7:R2",
+    "HOME_S7:R3",
+    "HOME_S7:R4",
+    "HOME_S7:R5",
+    "HOME_S7:R6",
+    "HOME_S7:R7",
+    "HOME_S7:R8",
+    "HOME_S8:R2",
+    "HOME_S8:R3",
+    "HOME_S8:R8"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "HOME_S6:R9",
+     "HOME_S7:R2",
+     "HOME_S7:R3",
+     "HOME_S7:R4",
+     "HOME_S7:R5",
+     "HOME_S7:R6",
+     "HOME_S7:R7",
+     "HOME_S7:R8",
+     "HOME_S8:R2",
+     "HOME_S8:R3",
+     "HOME_S8:R8"
+    ],
+    "sessions": [
+     "HOME_S6",
+     "HOME_S7",
+     "HOME_S8"
+    ],
+    "dates": [
+     "2025-04-28",
+     "2025-06-06",
+     "2025-06-18"
+    ]
+   },
+   "priority": 0.5333753228187561,
+   "first": 57,
+   "last": 73
+  },
+  {
+   "text": "[proto 6: HOME_S8:R4 .. HOME_S9:R8; 11 eps; 2025-06-18..2025-07-18]\nCommon pattern: User provides photographic updates of interior design elements, with assistant confirming retention and categorizing by context (fixture, vanity, room, etc.), emphasizing visual detail and material/texture focus.\n\n- [PRIORITY] [HOME_S8:R4] (2025-06-18): Kitchen sink area — chrome single-lever faucet, stainless steel sink inset into warm-toned wood countertop; gray soap dish with bright yellow sponge to left; dark amber glass dispenser with black pump to right; no text/numbers/people; lighting even, sterile aesthetic.\n\n- [PRIORITY] [HOME_S8:R5] (2025-06-18): Close-up countertop — white marble/quartz with gray veining, set against crisp white subway tiles; white cabinetry base; minimalist, bright, sterile, contemporary; no people/text.\n\n- [PRIORITY] [HOME_S8:R6] (2025-06-18): Pendant light — cylindrical brass, black cord, illuminating white subway-tiled backsplash; warm-toned wooden cabinets with recessed handles behind; chrome faucet partially visible to right; ambient, neutral-toned, warm metallics.\n\n- [routine] [HOME_S8:R7] (2025-06-18): Opposite-angle kitchen — light brown cabinets, stainless steel stove with towel on handle, white refrigerator with paper note on door; sink under window with greenery view; black toaster on left; beige tiled floor; no people.\n\n- [routine] [HOME_S8:R9] (2025-06-18): Final kitchen angle — white subway tile backsplash, stainless steel sink with contemporary faucet under multi-paned window; dishwasher to right; white ceramic bowl with fruit to left; yellow sticky note on wall; no people.\n\n- [routine] [HOME_S9:R1] (2025-07-18): Bathroom — monochrome, white pedestal sink with chrome, toilet with closed lid, bathtub with shower curtain rod; marble-patterned tile with dark veining; mirrored medicine cabinet above sink; showerhead above tub; neutral walls.\n\n- [routine] [HOME_S9:R2] (2025-07-18): Bathroom vanity — light oak two-drawer cabinet with black round knobs, white countertop, white ceramic bowl sink; black faucet to right; round black-framed mirror; neutral gray floor; no people/text.\n\n- [routine] [HOME_S9:R3] (2025-07-18): Bathroom vanity — white floating cabinet with chrome handle, rectangular mirror with LED lighting above; white rectangular sink with contemporary chrome faucet; light gray walls, beige floor; clean, uncluttered.\n\n- [routine] [HOME_S9:R4] (2025-07-18): Bathroom vanity — same as R3, but with chrome handle, LED mirror, white sink, chrome faucet; neutral tones, clean aesthetic.\n\n- [PRIORITY] [HOME_S9:R5] (2025-07-18): Empty room — light oak hardwood floor, orange accent wall on right, beige walls left/back; white baseboards/trim; tall narrow sliding glass door/window on left with greenery view; single white electrical outlet visible; no people/text.\n\n- [routine] [HOME_S9:R8] (2025-07-18): User requests precision — no image provided; assistant confirms retention.",
+   "tokens": 795,
+   "units": [
+    "HOME_S8:R4",
+    "HOME_S8:R5",
+    "HOME_S8:R6",
+    "HOME_S8:R7",
+    "HOME_S8:R9",
+    "HOME_S9:R1",
+    "HOME_S9:R2",
+    "HOME_S9:R3",
+    "HOME_S9:R4",
+    "HOME_S9:R5",
+    "HOME_S9:R8"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "HOME_S8:R4",
+     "HOME_S8:R5",
+     "HOME_S8:R6",
+     "HOME_S8:R7",
+     "HOME_S8:R9",
+     "HOME_S9:R1",
+     "HOME_S9:R2",
+     "HOME_S9:R3",
+     "HOME_S9:R4",
+     "HOME_S9:R5",
+     "HOME_S9:R8"
+    ],
+    "sessions": [
+     "HOME_S8",
+     "HOME_S9"
+    ],
+    "dates": [
+     "2025-06-18",
+     "2025-07-18"
+    ]
+   },
+   "priority": -0.10633032768964767,
+   "first": 69,
+   "last": 82
+  },
+  {
+   "text": "[proto 7: HOME_S9:R6 .. HOME_S10:R8; 10 eps; 2025-07-18..2025-08-10]\nCommon pattern: User-provided interior design snapshots with accompanying captions, labeled by session and round ID, with assistant confirming retention or categorization (routine or priority).\n\n- [HOME_S9:R6] (2025-07-18) — Living room: terracotta-orange accent wall, light-brown leather sofa, light hardwood floors, sliding glass door left, no people/text, tranquil earthy palette.\n- [HOME_S9:R7] (2025-07-18) — Bathroom: white floating vanity, two cylindrical wall sconces, frameless mirror above, woven wicker basket on floor, chrome faucet, white ceramic cup and pump dispenser on sink.\n- [HOME_S9:R9] (2025-07-18) — Bathroom still life: amber glass soap dispenser with black pump, folded beige towels, white-rimmed glass jar (likely candle), beige rectangular object (soap bar or box), neutral stone/concrete niche, no people.\n- [HOME_S10:R2] (2025-08-10) — Living room: terracotta brown wall, cream furniture (sofa, armchair), wooden coffee table with greenery vase, tall black floor lamp left, white table lamp on side table right, natural lighting.\n- [HOME_S10:R3] (2025-08-10) — Coffee table: round wooden, medium-brown, four tapered legs, beige tiled floor, white walls/baseboard background, no people/text.\n- [HOME_S10:R4] (2025-08-10) — Coffee table: dark wood top, matte finish, black metal frame, angular legs, lower shelf, beige floor, off-white wall background, no people/text.\n- [HOME_S10:R5] (2025-08-10) — Coffee table: white marble top, polished gold tulip base, light beige tiled floor, two gray armchairs partially visible, no people/text.\n- [HOME_S10:R6] (2025-08-10) — Office: beige walls, light wood floor, large window, two black ergonomic chairs, white desk, black monitor, second desk with tablet and lamp, dark brown bookshelf with books, potted plant, woven basket.\n- [HOME_S10:R7] (2025-08-10) — Bedroom: light wood bed, white duvet, two rust-orange throw pillows, sheer white curtains, tall white louvered closet, beige lamp on wooden nightstand, beige woven rug, hardwood floors, ceiling light.\n- [HOME_S10:R8] (2025-08-10) — Priority: Explicitly instructed to remain grounded for future comparison; no visual details provided beyond instruction.",
+   "tokens": 662,
+   "units": [
+    "HOME_S9:R6",
+    "HOME_S9:R7",
+    "HOME_S9:R9",
+    "HOME_S10:R2",
+    "HOME_S10:R3",
+    "HOME_S10:R4",
+    "HOME_S10:R5",
+    "HOME_S10:R6",
+    "HOME_S10:R7",
+    "HOME_S10:R8"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "HOME_S9:R6",
+     "HOME_S9:R7",
+     "HOME_S9:R9",
+     "HOME_S10:R2",
+     "HOME_S10:R3",
+     "HOME_S10:R4",
+     "HOME_S10:R5",
+     "HOME_S10:R6",
+     "HOME_S10:R7",
+     "HOME_S10:R8"
+    ],
+    "sessions": [
+     "HOME_S10",
+     "HOME_S9"
+    ],
+    "dates": [
+     "2025-07-18",
+     "2025-08-10"
+    ]
+   },
+   "priority": -0.39242255687713623,
+   "first": 80,
+   "last": 91
+  },
+  {
+   "text": "[proto 8: HOME_S10:R9 .. HOME_S12:R2; 12 eps; 2025-08-10..2025-09-12]\nCommon pattern: User updates home interior scenes, assistant logs and consolidates visual and spatial details for future reference, with emphasis on lighting, furniture, color schemes, and object placement.\n\n- [HOME_S10:R9] (2025-08-10) — Bedroom: minimalist, neutral-toned (beige/cream), centered bed with matching duvet and headboard; two black-limbed table lamps with cream shades on wooden nightstands; single window on right; dominant colors: beige, cream, warm wood; no people; no text; no visible objects beyond lamps, nightstands, window.\n\n- [HOME_S11:R1] (2025-08-28) — Kitchen/dining area focus noted; no image details provided.\n\n- [HOME_S11:R2] (2025-08-28) — Dining nook: round wooden table, two woven-strap chairs, bowl of fruit (bananas, apples, oranges), ceramic mug, napkin on edge; golden afternoon light through white-framed window; beige wall; no people; no text.\n\n- [HOME_S11:R3] (2025-08-28) — Dining corner at sunset: two ladder-back chairs, round table with white bowl of bright orange fruits; golden-orange light, long shadows; hazy sunset sky visible outside; no people; no text.\n\n- [HOME_S11:R4] (2025-08-28) — Coffee prep scene: beige countertop, white subway-tiled backsplash; black and transparent electric grinder, two beige mugs, glass jar of beans, metal spoon; metal clip holds handwritten notes on wall above; bright lighting; no people.\n\n- [HOME_S11:R5] (2025-08-28) — Pantry shelf: clear glass jars and white plastic containers; labeled: “OATS,” “CHICKPEAS,” “PASTA,” “LENTILS”; top shelf holds four labeled containers (two jars, two bins), one unlabeled jar on far left.\n\n- [HOME_S11:R6] (2025-08-28) — Two fabric dining chairs side-by-side: light beige textured fabric, dark brown wooden legs, subtle stitching; right chair holds square beige notepad with silver pin; minimalist background with wooden cabinet and metal rack; no people; no text.\n\n- [HOME_S11:R7] (2025-08-28) — Installed dining nook: round wooden table, two matching wooden chairs (beige upholstery), white pendant lamp above, large window with white frames, greenery outside; walls and bench: warm creamy beige; no people.\n\n- [HOME_S11:R8] (2025-08-28) — Flexibility note: parents may stay over; no image provided.\n\n- [HOME_S11:R9] (2025-08-28) — User notes: will quiz on small details later; no image provided.\n\n- [HOME_S12:R1] (2025-09-12) — Sorting bedroom and entry area; no image details.\n\n- [HOME_S12:R2] (2025-09-12) — Bed option A: large upholstered bed, beige headboard, crisp white linens, two matching pillows; two wooden nightstands, each with black gooseneck lamp and small white vase; right nightstand holds taller cream ceramic vase; light wood bench at foot; no people; no text; no visible lighting source beyond ambient.\n\nNote: All images are static, interior, no people; lighting and color schemes consistently warm or neutral; furniture is minimalist or modern; repeated use of beige, cream, wood tones; emphasis on symmetry, still-life composition, and natural light.",
+   "tokens": 884,
+   "units": [
+    "HOME_S10:R9",
+    "HOME_S11:R1",
+    "HOME_S11:R2",
+    "HOME_S11:R3",
+    "HOME_S11:R4",
+    "HOME_S11:R5",
+    "HOME_S11:R6",
+    "HOME_S11:R7",
+    "HOME_S11:R8",
+    "HOME_S11:R9",
+    "HOME_S12:R1",
+    "HOME_S12:R2"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "HOME_S10:R9",
+     "HOME_S11:R1",
+     "HOME_S11:R2",
+     "HOME_S11:R3",
+     "HOME_S11:R4",
+     "HOME_S11:R5",
+     "HOME_S11:R6",
+     "HOME_S11:R7",
+     "HOME_S11:R8",
+     "HOME_S11:R9",
+     "HOME_S12:R1",
+     "HOME_S12:R2"
+    ],
+    "sessions": [
+     "HOME_S10",
+     "HOME_S11",
+     "HOME_S12"
+    ],
+    "dates": [
+     "2025-08-10",
+     "2025-08-28",
+     "2025-09-12"
+    ]
+   },
+   "priority": 0.018639197573065758,
+   "first": 92,
+   "last": 103
+  },
+  {
+   "text": "[proto 9: HOME_S12:R3 .. HOME_S13:R8; 12 eps; 2025-09-12..2025-10-05]\nCommon pattern: User provides visual or spatial updates to interior environments, with assistant committing to memory retention or update based on context (e.g., “I’ll keep this” or “Got it”).\n\n- [PRIORITY] [HOME_S12:R8] (2025-09-12) — User expresses concern about losing track of small items near the door; assistant confirms attention to detail.\n- [PRIORITY] [HOME_S12:R9] (2025-09-12) — User explicitly requests retention of visual specifics over broad furniture descriptions; assistant affirms focus on detail.\n- [PRIORITY] [HOME_S13:R4] (2025-10-05) — Bathroom shelf update with neutral beige tones; objects include dark amber jar, white pump soap dispenser, beige ceramic mug with wooden toothbrush, and a small white card labeled “SOAP”.\n- [PRIORITY] [HOME_S13:R8] (2025-10-05) — No structural changes noted; update focuses on minor adjustments.\n- [routine] [HOME_S12:R3] (2025-09-12) — Bedroom with tufted headboard, beige walls, two identical ceramic lamps on wooden nightstands, each with a potted plant on the right nightstand; color palette: soft beige.\n- [routine] [HOME_S12:R4] (2025-09-12) — Bedside scene: wooden nightstand with brass lamp, black-rimmed glasses atop beige book, coiled white charging cable, off-white ceramic bowl; lamp shade: cream; bed partially visible to left.\n- [routine] [HOME_S12:R5] (2025-09-12) — Entryway console table: brown leather tote on black wall hook, dark gray bowl, white rectangular object (likely notepad/card), two woven wicker baskets labeled “BASKETS” on lower shelf, round dark-framed mirror above.\n- [routine] [HOME_S12:R6] (2025-09-12) — Bedroom with white linens, striped throw blanket, two wooden nightstands with white cylindrical lamps, tall green plant beside right nightstand near window with sheer curtains; carpet: soft beige.\n- [routine] [HOME_S12:R7] (2025-09-12) — Entryway console: black metal frame, warm wood top, lower black shelf with brown suede shoes; five wooden hooks hold beige cap, keys, gray scarf, two tan leather handbags, black umbrella against wall; potted green plant in white ceramic pot.\n- [routine] [HOME_S13:R1] (2025-10-05) — Later-state revisit after living in space; no structural changes noted.\n- [routine] [HOME_S13:R2] (2025-10-05) — Office desk: black monitor, laptop, black-rimmed glasses, beige coffee cup, open notebook with black pen, scattered papers, black keyboard, mouse, crumpled paper ball, pen holder with pens/pencils; background: white brick wall, large window with red-brick view.\n- [routine] [HOME_S13:R3] (2025-10-05) — Workspace with two black ergonomic chairs, two light wood desks, each with monitor/keyboard/mouse; one desk has mug and potted plant; tall black-framed bookshelf with books, vases, plants; large window reveals cityscape with beige/brown buildings.",
+   "tokens": 835,
+   "units": [
+    "HOME_S12:R3",
+    "HOME_S12:R4",
+    "HOME_S12:R5",
+    "HOME_S12:R6",
+    "HOME_S12:R7",
+    "HOME_S12:R8",
+    "HOME_S12:R9",
+    "HOME_S13:R1",
+    "HOME_S13:R2",
+    "HOME_S13:R3",
+    "HOME_S13:R4",
+    "HOME_S13:R8"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "HOME_S12:R3",
+     "HOME_S12:R4",
+     "HOME_S12:R5",
+     "HOME_S12:R6",
+     "HOME_S12:R7",
+     "HOME_S12:R8",
+     "HOME_S12:R9",
+     "HOME_S13:R1",
+     "HOME_S13:R2",
+     "HOME_S13:R3",
+     "HOME_S13:R4",
+     "HOME_S13:R8"
+    ],
+    "sessions": [
+     "HOME_S12",
+     "HOME_S13"
+    ],
+    "dates": [
+     "2025-09-12",
+     "2025-10-05"
+    ]
+   },
+   "priority": 0.10830827802419662,
+   "first": 104,
+   "last": 118
+  },
+  {
+   "text": "[proto 10: HOME_S13:R5 .. HOME_S13:R9; 4 eps; 2025-10-05]\nCommon pattern: User provides visual updates of home spaces, requesting consolidation of changes, visibility shifts, or maintenance logs.\n\n- [HOME_S13:R5] (2025-10-05): Living room with beige sofa, two throw pillows (burnt orange, green leaf), framed landscape painting above, tall fiddle-leaf fig to right, wooden side table with white lamp and potted plant, coffee table with terracotta vase on woven tray.  \n- [HOME_S13:R6] (2025-10-05): Living room side view; beige armchair with red/orange/brown plaid throw, large window to left, sofa with three pillows (two beige, one orange), garland of autumn leaves across wall, coffee table with orange pumpkin and leaves in black bowl, beige lamp with ceramic base.  \n- [HOME_S13:R7] (2025-10-05) [PRIORITY]: Cluttered maintenance station with beige countertop; red-handled wrench, orange-and-white gloves, black leather wallet, keys with blue keychain, black pouch, yellow tape roll, clear spray bottle (white nozzle), stack of white envelopes.  \n- [HOME_S13:R9] (2025-10-05) [PRIORITY]: User prioritizes tracking movement, concealment, and removals — assistant to monitor visibility changes carefully.",
+   "tokens": 341,
+   "units": [
+    "HOME_S13:R5",
+    "HOME_S13:R6",
+    "HOME_S13:R7",
+    "HOME_S13:R9"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "HOME_S13:R5",
+     "HOME_S13:R6",
+     "HOME_S13:R7",
+     "HOME_S13:R9"
+    ],
+    "sessions": [
+     "HOME_S13"
+    ],
+    "dates": [
+     "2025-10-05"
+    ]
+   },
+   "priority": 0.03321734070777893,
+   "first": 115,
+   "last": 119
+  },
+  {
+   "text": "[replay 11: HOME_S1:R1 .. HOME_S13:R8; 16 eps; 2025-03-01..2025-10-05]\n- **Episode ID**: HOME_S1:R1 (2025-03-01)  \n  - User: Purchased new apartment.  \n  - Assistant: Offered to assist with renovation/design tracking.  \n\n- **Episode ID**: HOME_S1:R4 (2025-03-01)  \n  - Image: Bedroom snapshot.  \n  - Details:  \n    - Walls: light beige.  \n    - Floor: warm-toned hardwood.  \n    - Lighting: single ceiling-mounted fixture emitting soft glow.  \n    - Window: large, multi-paned, centered on back wall; sheer white curtains.  \n    - Closet: white louvered doors on right wall.  \n    - Room: empty, uncluttered.  \n    - No people, text, or numbers visible.  \n\n- **Episode ID**: HOME_S1:R8 (2025-03-01)  \n  - User: Total budget = $30K.  \n\n- **Episode ID**: HOME_S1:R9 (2025-03-01)  \n  - User: Stated intention to compare later (no action taken).  \n  - Assistant: Confirmed readiness to compare.  \n\n- **Episode ID**: HOME_S3:R3 (2025-03-20)  \n  - User: Picked up first swatch card.  \n  - Image:  \n    - Object: Rectangular color swatch card.  \n    - Design: Six vertical green stripes (left to right: deep forest → pale mint).  \n    - Detail: Small dark green circular dot near center-left.  \n    - Background: Beige, partially visible off-white paper beneath.  \n    - No text or numbers.  \n\n- **Episode ID**: HOME_S4:R7 (2025-04-05)  \n  - User: Ryan contributes $4K → new budget = $34K.  \n  - Assistant: Updated budget to $34K.  \n\n- **Episode ID**: HOME_S7:R7 (2025-06-06)  \n  - User: Stated intention to quiz on small details later.  \n  - Assistant: Confirmed attention to detail.  \n\n- **Episode ID**: HOME_S8:R3 (2025-06-18)  \n  - Image: Pantry.  \n  - Details:  \n    - Shelving: wooden unit against muted gray cabinet door.  \n    - Contents:  \n      - Glass jars (metal lids) with pasta/grains.  \n      - Small jar (sugar/salt).  \n      - Brown paper bag.  \n      - White ceramic container.  \n      - Loaf of bread on bottom shelf.  \n\n- **Episode ID**: HOME_S8:R6 (2025-06-18)  \n  - Image: Pendant light.  \n  - Details:  \n    - Fixture: Cylindrical brass pendant.  \n    - Suspension: Black cord.  \n    - Backsplash: White subway tiles.  \n    - Cabinets: Warm-toned wood with recessed handles.  \n    - Faucet: Chrome, partially visible on right.  \n    - No people or text.  \n\n- **Episode ID**: HOME_S8:R8 (",
+   "tokens": 749,
+   "units": [
+    "HOME_S1:R1",
+    "HOME_S1:R4",
+    "HOME_S1:R8",
+    "HOME_S1:R9",
+    "HOME_S3:R3",
+    "HOME_S4:R7",
+    "HOME_S7:R7",
+    "HOME_S8:R3",
+    "HOME_S8:R6",
+    "HOME_S8:R8",
+    "HOME_S9:R8",
+    "HOME_S9:R9",
+    "HOME_S10:R8",
+    "HOME_S11:R9",
+    "HOME_S13:R7",
+    "HOME_S13:R8"
+   ],
+   "kind": "replay",
+   "provenance": {
+    "units": [
+     "HOME_S1:R1",
+     "HOME_S1:R4",
+     "HOME_S1:R8",
+     "HOME_S1:R9",
+     "HOME_S3:R3",
+     "HOME_S4:R7",
+     "HOME_S7:R7",
+     "HOME_S8:R3",
+     "HOME_S8:R6",
+     "HOME_S8:R8",
+     "HOME_S9:R8",
+     "HOME_S9:R9",
+     "HOME_S10:R8",
+     "HOME_S11:R9",
+     "HOME_S13:R7",
+     "HOME_S13:R8"
+    ],
+    "sessions": [
+     "HOME_S1",
+     "HOME_S10",
+     "HOME_S11",
+     "HOME_S13",
+     "HOME_S3",
+     "HOME_S4",
+     "HOME_S7",
+     "HOME_S8",
+     "HOME_S9"
+    ],
+    "dates": [
+     "2025-03-01",
+     "2025-03-20",
+     "2025-04-05",
+     "2025-06-06",
+     "2025-06-18",
+     "2025-07-18",
+     "2025-08-10",
+     "2025-08-28",
+     "2025-10-05"
+    ]
+   },
+   "priority": 3.205137252807617,
+   "first": 0,
+   "last": 118
+  },
+  {
+   "text": "[replay 12: HOME_S1:R6 .. HOME_S12:R9; 10 eps; 2025-03-01..2025-09-12]\n- **EPISODE HOME_S1:R6 (2025-03-01)**  \n  - Location: Bathroom, beige-toned, well-lit.  \n  - Objects:  \n    - White pedestal sink with chrome faucet.  \n    - White toilet with visible water tank.  \n    - Glass-enclosed shower stall with chrome showerhead and grab bar.  \n    - Beige tiled walls and floor.  \n    - White-framed mirror with three-bulb vanity light fixture above it.  \n\n- **EPISODE HOME_S5:R2 (2025-04-15)**  \n  - Location: Product display, light wood floor, neutral off-white wall.  \n  - Objects:  \n    - Three cabinet door samples side-by-side:  \n      - Left: White cabinet, labeled “A”.  \n      - Center: Natural oak-toned cabinet, labeled “B”.  \n      - Right: Sage green cabinet, labeled “C”.  \n    - Classic raised-panel design.  \n    - Small gold-colored object on floor in front of samples.  \n\n- **EPISODE HOME_S5:R4 (2025-04-15)**  \n  - Location: Product display, textured beige canvas background.  \n  - Objects:  \n    - Four hardware fixtures, left to right:  \n      - Black bar pull, labeled “Bar Pull”.  \n      - Gold knob, labeled “Knob”.  \n      - Brushed metallic cup pull, labeled “Cup Pull”.  \n    - Clean, minimalist style.  \n\n- **EPISODE HOME_S5:R5 (2025-04-15)**  \n  - Location: Unfinished kitchen, concrete floor, exposed studs, patchy plaster walls.  \n  - Objects:  \n    - Left: White electric stove with black control knobs and oven door.  \n    - Right: White dishwasher and top-loading washing machine side by side.  \n    - Back wall: Single window letting in natural light.  \n    - Floor: Stained and wet in places.  \n\n- **EPISODE HOME_S5:R10 (2025-04-15)**  \n  - Location: Product demonstration, light wood surface.  \n  - Objects:  \n    - Three beige edge profile samples side-by-side:  \n      - Left: Rounded.  \n      - Center: Beveled.  \n      - Right: Squared.  \n    - Silver metal paper clip holding white label: “Edge Profiles”.  \n    - Label on rightmost sample: “Squared”.  \n    - No people present.  \n\n- **EPISODE HOME_S6:R5 (2025-04-28)**  \n  - Location: Staged paint sample, light beige wall.  \n  - Objects:  \n    - Square swatch of warm terracotta-orange paint.  \n    - Blue painter’s tape edge on left.  \n    - Wooden floor below:  \n      - Matching paint chip.  \n      - Beige paint tray with:  \n        - Rolled-up orange paintbrush.  \n        - Partially used roller.  \n\n- **EPISODE HOME_S7:R1 (2025-06-06)**  \n  - User:",
+   "tokens": 723,
+   "units": [
+    "HOME_S1:R6",
+    "HOME_S5:R2",
+    "HOME_S5:R4",
+    "HOME_S5:R5",
+    "HOME_S5:R10",
+    "HOME_S6:R5",
+    "HOME_S7:R1",
+    "HOME_S11:R5",
+    "HOME_S12:R5",
+    "HOME_S12:R9"
+   ],
+   "kind": "replay",
+   "provenance": {
+    "units": [
+     "HOME_S1:R6",
+     "HOME_S5:R2",
+     "HOME_S5:R4",
+     "HOME_S5:R5",
+     "HOME_S5:R10",
+     "HOME_S6:R5",
+     "HOME_S7:R1",
+     "HOME_S11:R5",
+     "HOME_S12:R5",
+     "HOME_S12:R9"
+    ],
+    "sessions": [
+     "HOME_S1",
+     "HOME_S11",
+     "HOME_S12",
+     "HOME_S5",
+     "HOME_S6",
+     "HOME_S7"
+    ],
+    "dates": [
+     "2025-03-01",
+     "2025-04-15",
+     "2025-04-28",
+     "2025-06-06",
+     "2025-08-28",
+     "2025-09-12"
+    ]
+   },
+   "priority": 1.9049123525619507,
+   "first": 5,
+   "last": 110
+  }
+ ],
+ "h2_adj": [
+  {
+   "1": 0.5,
+   "2": 0.7210865020751953,
+   "3": 0.5,
+   "4": 0.5,
+   "5": 0.5,
+   "6": 0.5,
+   "7": 0.5,
+   "8": 0.5,
+   "9": 0.5,
+   "10": 0.5,
+   "11": 2.271262049674988,
+   "12": 1.5
+  },
+  {
+   "0": 0.5,
+   "2": 0.5,
+   "3": 0.5,
+   "4": 0.5,
+   "5": 0.5,
+   "6": 0.5,
+   "8": 1.2613006234169006,
+   "9": 0.5,
+   "10": 1.2951634526252747,
+   "11": 1.5,
+   "12": 0.5
+  },
+  {
+   "1": 0.5,
+   "3": 0.5,
+   "4": 0.5,
+   "5": 1.2653799057006836,
+   "6": 0.5,
+   "7": 0.5,
+   "8": 0.5,
+   "10": 0.7531610727310181,
+   "11": 0.5,
+   "12": 1.5
+  },
+  {
+   "0": 1.2181181907653809,
+   "1": 0.5,
+   "2": 1.2308320999145508,
+   "4": 0.5,
+   "5": 0.5,
+   "6": 0.5,
+   "8": 0.5,
+   "9": 0.5,
+   "10": 0.5,
+   "11": 1.5,
+   "12": 1.5
+  },
+  {
+   "0": 0.5,
+   "1": 0.5,
+   "2": 0.5,
+   "3": 0.5,
+   "5": 1.2054438591003418,
+   "6": 1.2084537744522095,
+   "7": 0.5,
+   "8": 0.5,
+   "9": 0.5,
+   "10": 0.5,
+   "11": 0.5,
+   "12": 1.5
+  },
+  {
+   "0": 0.5,
+   "1": 0.5,
+   "2": 1.2653799057006836,
+   "3": 0.5,
+   "4": 0.5,
+   "6": 0.5,
+   "8": 1.253988265991211,
+   "9": 0.5,
+   "10": 0.5,
+   "11": 1.5,
+   "12": 0.5
+  },
+  {
+   "0": 0.5,
+   "1": 0.5,
+   "2": 0.5,
+   "3": 0.5,
+   "4": 0.5,
+   "5": 0.5,
+   "7": 1.3059272766113281,
+   "8": 0.5,
+   "9": 0.5,
+   "10": 0.5,
+   "11": 1.5,
+   "12": 0.7671974897384644
+  },
+  {
+   "0": 0.5,
+   "2": 0.5,
+   "4": 0.5,
+   "6": 1.3059272766113281,
+   "8": 1.5,
+   "9": 0.5,
+   "10": 0.5,
+   "11": 1.0,
+   "12": 1.3165428042411804
+  },
+  {
+   "0": 0.5,
+   "1": 1.2613006234169006,
+   "2": 0.5,
+   "3": 0.5,
+   "4": 0.5,
+   "5": 0.5,
+   "6": 0.5,
+   "7": 1.5,
+   "9": 1.5,
+   "10": 0.824486494064331,
+   "11": 1.5,
+   "12": 1.0
+  },
+  {
+   "0": 1.1746129393577576,
+   "1": 0.5,
+   "3": 0.5,
+   "4": 0.5,
+   "5": 0.5,
+   "6": 0.5,
+   "7": 1.1670513153076172,
+   "8": 1.5,
+   "10": 0.5,
+   "11": 1.0,
+   "12": 1.5
+  },
+  {
+   "0": 0.5,
+   "1": 1.2951634526252747,
+   "3": 0.5,
+   "4": 0.5,
+   "5": 0.5,
+   "6": 0.5,
+   "7": 0.5,
+   "8": 0.824486494064331,
+   "9": 0.5,
+   "11": 1.0
+  },
+  {
+   "0": 2.271262049674988,
+   "1": 1.5,
+   "2": 0.5,
+   "3": 2.2134199142456055,
+   "4": 0.5,
+   "5": 1.5,
+   "6": 1.5,
+   "7": 1.0,
+   "8": 1.5,
+   "9": 1.0,
+   "10": 1.0,
+   "12": 0.5
+  },
+  {
+   "0": 1.5,
+   "1": 0.5,
+   "2": 1.5,
+   "3": 1.5,
+   "4": 1.5,
+   "5": 0.5,
+   "6": 0.7671974897384644,
+   "7": 1.3165428042411804,
+   "8": 1.0,
+   "9": 1.5,
+   "11": 0.5
+  }
+ ],
+ "h2_offline": {
+  "n_caption_calls": 89,
+  "caption_gen_tokens_cap": 8544,
+  "caption_s": 186.11079416499524,
+  "n_caption_cached": 89,
+  "n_consolidation_calls": 13,
+  "consolidation_prompt_tokens": 20454,
+  "consolidation_gen_tokens": 9283,
+  "consolidation_gen_tokens_cap": 10693,
+  "consolidation_s": 203.07618833499146,
+  "n_summary_cached": 13,
+  "full_tokens": 18855,
+  "store_token_ceiling": 11313,
+  "header_tokens": 614,
+  "n_notes_trimmed": 0,
+  "budget_version": "v2",
+  "n_prototype_calls": 11,
+  "n_replay_calls": 2,
+  "h3_calls_budget": 13,
+  "h3_gen_tokens_budget": 10919,
+  "n_lines_pruned": 1,
+  "n_graph_edges": 72,
+  "cluster_tau": -1.0,
+  "budget_ok": true,
+  "budget": {
+   "store_ratio": 0.6,
+   "chunk_input_tokens": 1500,
+   "min_new_tokens": 32,
+   "version": "v2"
+  },
+  "stored_tokens": 9874,
+  "sleep_cfg": {
+   "prioritize": true,
+   "graph": true,
+   "prune": "priority",
+   "replay_frac": 0.25,
+   "replay_gain": 0.5,
+   "window": 20,
+   "taus": [
+    0.8,
+    0.7,
+    0.6,
+    0.5,
+    0.4,
+    0.3,
+    0.2,
+    0.0,
+    -1.0
+   ],
+   "min_note_tokens": 16,
+   "seed": 0,
+   "version": "h2v1"
+  },
+  "n_prototypes": 11,
+  "n_replay_notes": 2
+ },
+ "h3_offline": {
+  "n_caption_calls": 89,
+  "caption_gen_tokens_cap": 8544,
+  "caption_s": 186.11079416499524,
+  "n_caption_cached": 89,
+  "n_consolidation_calls": 13,
+  "consolidation_prompt_tokens": 17029,
+  "consolidation_gen_tokens": 10380,
+  "consolidation_gen_tokens_cap": 10919,
+  "consolidation_s": 221.19316866800364,
+  "n_summary_cached": 13,
+  "full_tokens": 18855,
+  "store_token_ceiling": 11313,
+  "header_tokens": 388,
+  "n_notes_trimmed": 0,
+  "budget_version": "v2",
+  "budget": {
+   "store_ratio": 0.6,
+   "chunk_input_tokens": 1500,
+   "min_new_tokens": 32,
+   "version": "v2"
+  },
+  "stored_tokens": 10762
+ }
+}

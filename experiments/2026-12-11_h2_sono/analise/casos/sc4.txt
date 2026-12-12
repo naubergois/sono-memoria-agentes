@@ -1,0 +1,41 @@
+Q: Which session came first chronologically? | gold: Helen reminding Tomas about his school project | clue: ['CHAT_S1:R1'] ['CHAT_S1']
+  EV CHAT_S1:R1 | [CHAT_S1:R1] (2026-01-09) / user: Please save this chat screenshot. / assistant: I'll keep this chat screenshot for you. / image: / image_id: F1:1 / image_caption: This is a digital 
+-- h2 score 0.50 ans: Helen reminding Tomas about his school project | Marcus's first sprint planning chat with Priya
+  *[0] proto units=CHAT_S1:R1,CHAT_S2:R1,CHAT_S2:R2,CHAT_S3:R1,CHAT_S3:R2,CHAT_S4:R1,CHAT_S4:R2,CHAT_S7:R1,CHAT_S8:R1
+        [proto 0: CHAT_S1:R1 .. CHAT_S8:R1; 9 eps; 2026-01-09..2026-02-02]
+        - [PRIORITY] [CHAT_S1:R1] 2026-01-09: Helen & Tomas, “Project Reminder” 2024-01-09, 1:1, light gray, dark-haired woman, dark-haired man.
+        - [PRIORITY] [CHAT_S2:R1] 2026-01-12: Marcus & Priya, “Sprint Planning” 2024-01-12, work item #1, light gray, Marcus (glasses/dark shirt), Priya (dark hair).
+        - [PRIORITY] [CHAT_S4:R1] 2026-01-22: Marcus, Daniel, Priya, “work group” 2024-01-22, light gray, three users, profile pics, messages: “Welcome Daniel!”
+        - [CHAT_S7:R1] 2026-01-30: Helen & Mia, “2024-01-30”, 1:1, light gray, dark-haired woman (top), lighter-haired woman (bottom
+   [1] proto units=CHAT_S5:R1,CHAT_S10:R1,CHAT_S14:R1,CHAT_S16:R1,CHAT_S20:R1,CHAT_S24:R1,CHAT_S29:R1,CHAT_S33:R1,CHAT_S37:R1,CHAT_S39:R1
+   [2] proto units=CHAT_S6:R1,CHAT_S35:R1,CHAT_S35:R2
+   [3] proto units=CHAT_S8:R2,CHAT_S9:R1,CHAT_S11:R2,CHAT_S12:R1,CHAT_S12:R2,CHAT_S13:R1,CHAT_S17:R1,CHAT_S18:R1,CHAT_S18:R2
+   [4] proto units=CHAT_S11:R1,CHAT_S25:R1,CHAT_S31:R1
+        - [CHAT_S11:R1] 2026-02-14: Chat titled “Driving Lessons” between Tomas & Helen; parent visible in profile pic; light gray bg, white/light blue bubbles; timestamp 2024-02-14 14:14.
+   [5] proto units=CHAT_S15:R1
+   [6] proto units=CHAT_S15:R2
+   [7] proto units=CHAT_S19:R1,CHAT_S19:R2,CHAT_S21:R1,CHAT_S22:R1,CHAT_S22:R2,CHAT_S23:R1,CHAT_S26:R1,CHAT_S26:R2,CHAT_S27:R1
+   [8] proto units=CHAT_S28:R1,CHAT_S28:R2
+        - [CHAT_S28:R1] 2026-04-02: Screenshot B7:1; participants Marcus, Daniel, Jordan; topic: project review; light gray background; mentions design token migration.
+   [9] proto units=CHAT_S30:R1
+        - [CHAT_S30:R1] 2026-04-09: Screenshot saved; chat titled “Project Delay”; participants: Daniel, Jordan, Marcus, unnamed; topic
+   [10] proto units=CHAT_S32:R1
+   [11] proto units=CHAT_S34:R1
+   [12] proto units=CHAT_S36:R1,CHAT_S36:R2
+   [13] proto units=CHAT_S38:R1
+  *[14] replay units=CHAT_S1:R1,CHAT_S2:R1,CHAT_S15:R1,CHAT_S15:R2,CHAT_S23:R1,CHAT_S28:R2,CHAT_S32:R1,CHAT_S34:R1,CHAT_S36:R1
+        [replay 14: CHAT_S1:R1 .. CHAT_S36:R1; 9 eps; 2026-01-09..2026-04-22]
+        - **EPISODE S1:R1 (2026-01-09)**: Chat titled “Project Reminder” (2024-01-09 — family: 1:1) between Helen & Tomas. Light gray background. Circular profile pics: Helen (dark hair, smiling), Tom
+        - **EPISODE S2:R1 (2026-01-12)**: Chat titled “Sprint Planning” (2024-01-12) between Marcus & Priya. Light gray window. Marcus’s avatar: glasses, dark shirt. Priya’s avatar: dark hair.
+   [15] replay units=CHAT_S3:R1,CHAT_S4:R1,CHAT_S5:R1,CHAT_S6:R1,CHAT_S9:R1,CHAT_S17:R1,CHAT_S22:R1,CHAT_S22:R2,CHAT_S30:R1,CHAT_S35:R1
+        - **S4:R1** (2026-01-22): Workplace chat “work group” with Marcus, Daniel, Priya. Light gray background, white message bubbles. Messages: “Welcome Daniel!”, “Thanks both.”.
+   [16] replay units=CHAT_S7:R1,CHAT_S10:R1,CHAT_S11:R1,CHAT_S12:R2,CHAT_S13:R1,CHAT_S18:R2,CHAT_S21:R1,CHAT_S24:R1,CHAT_S26:R2,CHAT_S28:R1,CHAT_S33:R1
+        - **S7:R1 (2026-01-30)**: Chat screenshot saved; users “Helen” and “Mia”; timestamp “2024-01-30”; family count “1:1”; light gray background; two circular profile pics (dark-haired woman, light
+        - **S11:R1 (2026-02-14)**: Chat titled “Driving Lessons”; users “Tomas” and “Helen”; third participant (parent); timestamp “14:14”; light gray background; white/light blue bubbles.
+   [17] replay units=CHAT_S4:R2,CHAT_S8:R1,CHAT_S14:R1,CHAT_S16:R1,CHAT_S18:R1,CHAT_S20:R1,CHAT_S26:R1,CHAT_S27:R1,CHAT_S29:R1,CHAT_S31:R1,CHAT_S35:R2,CHAT_S37:R
+        - **S4-R2 (2026-01-22)**: Chat between Daniel & Marcus (work group, 2024-01-22). Marcus’s message visible. Light background, circular avatars (Daniel left, Marcus right).
+   [18] replay units=CHAT_S2:R2,CHAT_S3:R2,CHAT_S8:R2,CHAT_S11:R2,CHAT_S12:R1,CHAT_S19:R1,CHAT_S19:R2,CHAT_S25:R1,CHAT_S36:R2
+        - EPISODE B1:2 (2024-01-12) — Chat: Marcus & Priya, sprint planning, legacy module, new feature. Light gray bg, blue/light blue bubbles.
+-- h3 score 0.00 ans: Marcus's first sprint planning chat with Priya
+  *[0]  units=CHAT_S1:R1
+        [memory note CHAT_S1:R1 .. CHAT_S1:R1] (2026-01-09)

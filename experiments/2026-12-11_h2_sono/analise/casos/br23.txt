@@ -1,0 +1,26 @@
+Q: Across the 5 Dunkin' ads, how many did NOT have food as the visual centerpiece? | gold: 1 | clue: ['BRAND_S3:R1', 'BRAND_S10:R1', 'BRAND_S19:R1', 'BRAND_S27:R1', 'BRAND_S37:R1'] ['BRAND_S10', 'BRAND_S19', 'BRAND_S27', 'BRAND_S3
+  EV BRAND_S3:R1 | [BRAND_S3:R1] (2024-01-12) / user: Switching to coffee. This Dunkin' Donuts marketing case study from Korea is more of an experiential and sensory marketing piece than a poster ad. / assistant: Right. Experienti
+  EV BRAND_S10:R1 | [BRAND_S10:R1] (2024-02-05) / user: This is a weird Dunkin' piece, with minimalist food photography. It is a menu expansion announcement. / assistant: It is a menu expansion announcement using high end food pho
+  EV BRAND_S19:R1 | [BRAND_S19:R1] (2024-03-09) / user: This Dunkin' creative experiment is high risk concept work and definitely Halloween coded. / assistant: It is pure shock creative. The marketing intent is to lodge the brand 
+  EV BRAND_S27:R1 | [BRAND_S27:R1] (2024-04-04) / user: Here is another minimalist Dunkin' breakfast ad from the same campaign series as the menu expansion piece. / assistant: Same campaign series, same visual rule. Series reward 
+  EV BRAND_S37:R1 | [BRAND_S37:R1] (2024-05-10) / user: This is the final Dunkin' piece, with recession era promo creative. / assistant: Promo and discount creative usually leans into either savings or joy. This one frames the dis
+-- h2 score 0.00 ans: 0
+  *[35] replay units=BRAND_S2:R2,BRAND_S10:R1,BRAND_S11:R1,BRAND_S13:R2,BRAND_S14:R1,BRAND_S21:R1,BRAND_S26:R1,BRAND_S27:R1,BRAND_S30:R1
+        - **BRAND_S10:R1** (2024-02-05): Dunkin’ menu expansion ad; minimalist food photography; tagline “more than coffee and donuts”; red tomato, pale yellow cheese on white background; logo at bottom center.
+  *[16] proto units=BRAND_S27:R1,BRAND_S37:R1
+        [proto 16: BRAND_S27:R1 .. BRAND_S37:R1; 2 eps; 2024-04-04..2024-05-10]
+        Common pattern: Dunkin’ ads use consistent visual motifs across campaigns, varying food items and messaging while retaining core design rules.
+        - [BRAND_S27:R1] 2024-04-04: Bacon strip, white background, “a little bit more than just your morning donut” text.
+        - [BRAND_S37:R1]
+   [17] proto units=BRAND_S27:R2
+        Minimalist Dunkin’ breakfast campaign: consistency key.
+-- h3 score 0.50 ans: 1 | 2 | 0
+  *[9]  units=BRAND_S10:R1,BRAND_S10:R2
+        [memory note BRAND_S10:R1 .. BRAND_S10:R2] (2024-02-05)
+        - 2024-02-05, BRAND_S10:R1: Dunkin’ Donuts menu expansion announced with minimalist food photography; aesthetic borrows from luxury magazines; tagline “more than coffee and donuts”; image D2:IMG_001 shows bright red tomato
+  *[18]  units=BRAND_S19:R1,BRAND_S19:R2
+        [memory note BRAND_S19:R1 .. BRAND_S19:R2] (2024-03-09)
+        - [BRAND_S19:R1] 2024-03-09: User notes Dunkin’ creative is high-risk Halloween-coded. Assistant responds: “pure shock creative,” “marketing intent: lodge brand in memorable frame.” Image D3:IMG_001 shows surreal oversized
+  *[26]  units=BRAND_S27:R1,BRAND_S27:R2
+        [memory note BRAND_S27:R1 .. BRAND_S27:R2] (2024-04-04)
+        - [BRAND_S27:R1] 2024-04-04: User shares minimalist Dunkin’ breakfast ad from same campaign as menu expansion piece. Assistant notes visual rule consistency, series rewards repetition via varied food categories. Image ID: 

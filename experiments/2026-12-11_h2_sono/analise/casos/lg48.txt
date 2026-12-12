@@ -1,0 +1,20 @@
+Q: What specific species of animal is shown in the provided image? | gold: Collie | clue: ['D8:3', 'D8:4'] ['D8']
+  EV D8:3 | [D8:3] (2024-06-24) / user (Ethan): Jordan brought his Collie today too. I captured this moment of the Collie standing elegantly between two tree trunks. / assistant: Wow, the Collie looks breathtaking! The l
+  EV D8:4 | [D8:4] (2024-06-24) / user (Ethan): Jordan shared another photo of his Collie from a different day. The fur looks even fluffier here. / assistant: This Collie is stunning—its silky coat flows so beautifully. 
+-- h2 score 0.40 ans: The image shows a Border Collie.
+   [10] proto units=D8:8,D8:9,D8:10,D8:11,D8:15,D8:16,D8:17,D8:18,D8:19,D8:20,D8:21,D8:22
+        - [D8:15] (2024-06-24) — Dogs: Lhasa and Collie; Lhasa following Collie; assistant notes “adorable” and “personalities complement each other.”
+        - [D8:16] (2024-06-24) — Lhasa “never walked that long before”; Collie energized it; assistant calls it “fitness coach” metaphor.
+        - [D8:17] (2024-06-24) — Jordan jokes Collie met “someone shorter than its tail fluff”; assistant laughs and confirms size contrast.
+   [11] proto units=D8:23,D8:24,D8:25,D8:26,D8:27,D8:28,D9:1,D9:2,D9:3,D10:3,D10:4
+   [14] proto units=D11:3,D11:4,D11:5,D11:6,D11:7,D11:8,D11:9
+-- h3 score 0.03 ans: None of the provided memory content includes an image of a Border Collie or any other specific dog species matching the attached image. The memory contains images of Mia’s Lhasa, Jordan’s Collie (Sh
+  *[12]  units=D8:1,D8:2,D8:3,D8:4,D8:5,D8:6,D8:7,D8:8
+        - Round/D8:3
+        - Action: Jordan’s Collie (Collie/Collie-type dog)
+        - Dog: Collie (fluffy, long-haired, Shetland Sheepdog, standing between two tree trunks, white, sable, and black coat, tongue out, ears perked, alert happy expression, forest floor with dry leaves and bare trees 
+        - Round/D8:4
+        - Action: Another photo of Jordan’s Collie
+        - Dog: Collie (Shetland Sheepdog, standing in profile on paved surface, tricolor coat—white on chest/legs/underbelly, sable/black along back/head, lighter tan/gold on fluffier areas)
+   [18]  units=D11:1,D11:2,D11:3,D11:4,D11:5,D11:6,D11:7
+   [19]  units=D11:8,D11:9,D11:10,D11:11,D11:12,D11:13,D11:14,D11:15,D11:16,D11:17,D11:18,D11:19,D11:20

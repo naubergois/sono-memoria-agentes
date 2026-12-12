@@ -1,0 +1,1771 @@
+{
+ "units": [
+  {
+   "uid": "t=1",
+   "rendered": "[t=1] ()\nstep 1: action=SLEEP; reason=; stats: health=9, food=9, water=9, energy=9\nimage:\nimage_id: frame_t1\nimage_caption: The player stands on a green grassy terrain, with a single white and red creature (likely a cow or sheep) visible in the upper right and a row of three dark, humanoid figures (possibly zombies or skeletons) standing to the right. The inventory bar at the bottom shows a red heart (health), a brown\n"
+  },
+  {
+   "uid": "t=2",
+   "rendered": "[t=2] ()\nstep 2: action=DO; reason=; stats: health=9, food=9, water=9, energy=9\nimage:\nimage_id: frame_t2\nimage_caption: The player stands on a vast green grassy field, with a single white cow visible in the upper right and a row of three dark, humanoid creatures (likely zombies or skeletons) standing to the right. The inventory bar at the bottom shows a red heart (health), a brown item (possibly food or wood), a\n"
+  },
+  {
+   "uid": "t=3",
+   "rendered": "[t=3] ()\nstep 3: action=MOVE_UP; reason=; stats: health=9, food=9, water=9, energy=9\nimage:\nimage_id: frame_t3\nimage_caption: The player stands on a green grassy terrain, surrounded by several pixelated creatures resembling cows or zombies, with a small yellow-hatted character nearby. The inventory bar at the bottom shows a red heart (health), a brown item (likely food or wood), a blue item (possibly a tool or potion), and a\n"
+  },
+  {
+   "uid": "t=4",
+   "rendered": "[t=4] ()\nstep 4: action=MOVE_RIGHT; reason=; stats: health=9, food=9, water=9, energy=9\nimage:\nimage_id: frame_t4\nimage_caption: The player stands on a green grassy terrain, surrounded by several brown, pixelated creatures that appear to be zombies or similar hostile entities, with a single white bone-like object nearby. The inventory bar at the bottom shows a red heart (health), a blue diamond (possibly a resource or item), a white skull (\n"
+  },
+  {
+   "uid": "t=5",
+   "rendered": "[t=5] ()\nstep 5: action=MOVE_DOWN; reason=; stats: health=9, food=9, water=9, energy=9\nimage:\nimage_id: frame_t5\nimage_caption: The player stands on a green grassy terrain, with a small tree visible to the right and a few scattered brown rocks nearby. The inventory bar at the bottom shows a red heart (health), a brown item (likely wood or dirt), a blue item (possibly a tool or ore), and a white item (perhaps\n"
+  },
+  {
+   "uid": "t=6",
+   "rendered": "[t=6] ()\nstep 6: action=MOVE_UP; reason=; stats: health=9, food=9, water=9, energy=9\nimage:\nimage_id: frame_t6\nimage_caption: The player stands on a green grassy terrain, surrounded by several brown, pixelated creatures that appear to be zombies or similar hostile entities, with a single white dog-like creature nearby. The inventory bar at the bottom shows a red heart (health), a blue potion, a white shield, a green leaf (possibly a\n"
+  },
+  {
+   "uid": "t=7",
+   "rendered": "[t=7] ()\nstep 7: action=DO; reason=; stats: health=9, food=9, water=9, energy=9\nimage:\nimage_id: frame_t7\nimage_caption: The player stands on a green grassy terrain, surrounded by several brown, pixelated tree trunks and a few scattered white bones, with no water, sand, stone, or ore visible. The inventory bar at the bottom shows a red heart (health), a blue potion, a white shield, and a question mark\n"
+  },
+  {
+   "uid": "t=8",
+   "rendered": "[t=8] ()\nstep 8: action=MOVE_RIGHT; reason=; stats: health=9, food=9, water=9, energy=9\nimage:\nimage_id: frame_t8\nimage_caption: The player stands on a green grassy terrain, surrounded by several brown, pixelated tree-like objects, with a small yellow creature (likely a bee or bug) nearby. The inventory bar at the bottom shows a red heart (health), a blue diamond (possibly a resource or item), a white skull (perhaps a\n"
+  },
+  {
+   "uid": "t=9",
+   "rendered": "[t=9] ()\nstep 9: action=MOVE_DOWN; reason=; stats: health=9, food=9, water=9, energy=9\nimage:\nimage_id: frame_t9\nimage_caption: The player stands on a green grassy terrain, surrounded by several dark, pixelated tree-like objects and a few small white creatures that appear to be birds or insects. The inventory bar at the bottom shows a red heart (health), a brown object (possibly wood or a tool), a blue item (perhaps a potion\n"
+  },
+  {
+   "uid": "t=10",
+   "rendered": "[t=10] ()\nstep 10: action=MOVE_DOWN; reason=; stats: health=9, food=9, water=9, energy=9\nimage:\nimage_id: frame_t10\nimage_caption: The player stands on a green grassy terrain, surrounded by several dark, pixelated creatures that appear to be zombies or similar hostile entities. At the bottom of the screen, a pixelated inventory bar displays various items, including a red heart (health), a blue potion, a white item (possibly a tool or food\n"
+  },
+  {
+   "uid": "t=11",
+   "rendered": "[t=11] ()\nstep 11: action=PLACE_TABLE; reason=; stats: health=9, food=9, water=9, energy=9\nimage:\nimage_id: frame_t11\nimage_caption: The player stands on a green grassy terrain, surrounded by several dark, pixelated creatures that appear to be zombies or similar hostile entities, with a single yellow creature (possibly a chicken or small animal) nearby. The inventory bar at the bottom shows a collection of items including a red apple, a brown item (perhaps\n"
+  },
+  {
+   "uid": "t=12",
+   "rendered": "[t=12] ()\nstep 12: action=MOVE_DOWN; reason=; stats: health=9, food=9, water=9, energy=9\nimage:\nimage_id: frame_t12\nimage_caption: The player stands on a vast green grassy field, with three dark, pixelated creatures (likely enemies) positioned above them in the upper right. The bottom of the screen displays a 5-slot inventory bar containing a red heart (health), a brown item (possibly wood or food), a blue item (perhaps a\n"
+  },
+  {
+   "uid": "t=13",
+   "rendered": "[t=13] ()\nstep 13: action=MOVE_RIGHT; reason=; stats: health=9, food=9, water=9, energy=9\nimage:\nimage_id: frame_t13\nimage_caption: The player stands on a green grassy terrain, surrounded by a few scattered brown tree trunks, with no other placed objects or creatures visible. The inventory bar at the bottom shows a red apple, a brown item (possibly a tool or food), a blue item (perhaps a potion or tool), a white item (\n"
+  },
+  {
+   "uid": "t=14",
+   "rendered": "[t=14] ()\nstep 14: action=DO; reason=; stats: health=9, food=9, water=9, energy=9\nimage:\nimage_id: frame_t14\nimage_caption: The player stands on a vast green grassy field, with a small cluster of dark, pixelated trees or bushes to the player’s upper right. The inventory bar at the bottom displays a red heart (health), a brown item (likely food or wood), a blue item (possibly a tool or potion), a white\n"
+  },
+  {
+   "uid": "t=15",
+   "rendered": "[t=15] ()\nstep 15: action=DO; reason=; stats: health=9, food=9, water=9, energy=9\nimage:\nimage_id: frame_t15\nimage_caption: The player stands on a vast green grassy terrain, with a small cluster of dark, pixelated trees or bushes to the player’s upper right. The inventory bar at the bottom displays a red heart (health), a brown item (likely food or wood), a blue item (possibly a tool or potion), a white\n"
+  },
+  {
+   "uid": "t=16",
+   "rendered": "[t=16] ()\nstep 16: action=MOVE_RIGHT; reason=; stats: health=9, food=9, water=9, energy=9\nimage:\nimage_id: frame_t16\nimage_caption: The player stands on a green grassy terrain, surrounded by a narrow path of brown dirt or sand leading upward, with a small tree or bush nearby and a rock or stone formation to the right. The inventory bar at the bottom shows a red apple, a brown item (possibly a tool or food), a blue item\n"
+  },
+  {
+   "uid": "t=17",
+   "rendered": "[t=17] ()\nstep 17: action=PLACE_TABLE; reason=; stats: health=9, food=9, water=9, energy=9\nimage:\nimage_id: frame_t17\nimage_caption: The player stands on a vast green grassy field, with a single brown tree trunk visible nearby and a small brown rock or stone to the right. The inventory bar at the bottom shows a red apple, a brown cow, a blue diamond, and a white question mark, indicating the player’s collected items and possibly a\n"
+  },
+  {
+   "uid": "t=18",
+   "rendered": "[t=18] ()\nstep 18: action=MAKE_WOOD_SWORD; reason=; stats: health=9, food=9, water=9, energy=9\nimage:\nimage_id: frame_t18\nimage_caption: The player stands on a vast green grassy field, with a single brown tree trunk visible nearby and a small brown rock or dirt patch to the right. The inventory bar at the bottom shows the player has a red apple, a brown item (possibly a tool or food), a blue item (perhaps a potion or tool\n"
+  },
+  {
+   "uid": "t=19",
+   "rendered": "[t=19] ()\nstep 19: action=DO; reason=; stats: health=9, food=9, water=9, energy=9\nimage:\nimage_id: frame_t19\nimage_caption: The player stands on a vast green grassy field, with a single brown tree trunk visible to the player’s left and a small brown rock or dirt patch to the right. The inventory bar at the bottom shows the player has 2 red berries, 2 brown blocks (likely wood or dirt), 2 blue items\n"
+  },
+  {
+   "uid": "t=20",
+   "rendered": "[t=20] ()\nstep 20: action=PLACE_TABLE; reason=; stats: health=9, food=9, water=9, energy=9\nimage:\nimage_id: frame_t20\nimage_caption: The player stands on a vast green grassy field, with a single brown tree trunk visible nearby and a small brown rock or dirt patch to the right. The inventory bar at the bottom shows the player has a red apple, a brown cow, a blue diamond, and a white item (possibly a shield or tool),\n"
+  },
+  {
+   "uid": "t=21",
+   "rendered": "[t=21] ()\nstep 21: action=MOVE_RIGHT; reason=; stats: health=9, food=9, water=8, energy=9\nimage:\nimage_id: frame_t21\nimage_caption: The player stands on a green grassy terrain, surrounded by scattered brown trees and a grey stone block in the upper right corner; no water, lava, or placed objects like furnaces or tables are visible. The inventory bar at the bottom shows 2 red hearts (health), 2 blue items (possibly food or\n"
+  },
+  {
+   "uid": "t=22",
+   "rendered": "[t=22] ()\nstep 22: action=DO; reason=; stats: health=9, food=9, water=8, energy=9\nimage:\nimage_id: frame_t22\nimage_caption: The player stands on a grassy terrain with scattered brown trees and a grey stone block to the upper right, while the inventory bar at the bottom shows 2 red hearts (health), 2 blue items (possibly water or food), and 2 white items (perhaps tools or materials), along with a red item icon\n"
+  },
+  {
+   "uid": "t=23",
+   "rendered": "[t=23] ()\nstep 23: action=PLACE_TABLE; reason=; stats: health=9, food=9, water=8, energy=9\nimage:\nimage_id: frame_t23\nimage_caption: The player stands on a green grassy terrain, surrounded by scattered brown trees and a grey stone block in the upper right corner; no water, lava, or placed objects like furnaces or tables are visible. The inventory bar at the bottom shows 2 red hearts (health), 2 blue items (possibly food or\n"
+  },
+  {
+   "uid": "t=24",
+   "rendered": "[t=24] ()\nstep 24: action=DO; reason=; stats: health=9, food=9, water=8, energy=9\nimage:\nimage_id: frame_t24\nimage_caption: The player stands on a green grassy terrain, surrounded by scattered brown trees and a grey stone block in the upper right corner; no water, lava, or placed objects like furnaces or tables are visible. The inventory bar at the bottom shows 2 red hearts (health), 2 blue items (possibly food or\n"
+  },
+  {
+   "uid": "t=25",
+   "rendered": "[t=25] ()\nstep 25: action=MOVE_DOWN; reason=; stats: health=9, food=9, water=8, energy=9\nimage:\nimage_id: frame_t25\nimage_caption: The player stands on a vast green grassy field, with scattered brown tree trunks and a grey stone block visible in the upper right corner. The inventory bar at the bottom shows the player has 2 wood, 6 stone, 1 iron, and 2 coal items, suggesting they are in a resource-g\n"
+  },
+  {
+   "uid": "t=26",
+   "rendered": "[t=26] ()\nstep 26: action=MOVE_LEFT; reason=; stats: health=9, food=8, water=8, energy=9\nimage:\nimage_id: frame_t26\nimage_caption: The player stands on a vast green grassy field, with no visible trees, sand, water, stone, or ores like coal, iron, or diamond—only the uniform grass terrain. No creatures or placed objects are visible around the player. The inventory bar at the bottom shows 9 red items (likely food or\n"
+  },
+  {
+   "uid": "t=27",
+   "rendered": "[t=27] ()\nstep 27: action=MOVE_UP; reason=; stats: health=9, food=8, water=8, energy=9\nimage:\nimage_id: frame_t27\nimage_caption: The player stands on a green grassy terrain with a narrow path of brown dirt leading away, bordered by a small stone wall on the right and a tree trunk on the left. The inventory bar at the bottom shows 9 wood, 6 stone, 6 iron, and 2 diamonds, indicating the player has\n"
+  },
+  {
+   "uid": "t=28",
+   "rendered": "[t=28] ()\nstep 28: action=MOVE_DOWN; reason=; stats: health=9, food=8, water=8, energy=9\nimage:\nimage_id: frame_t28\nimage_caption: The player stands on a vast green grassy field, with no trees, sand, water, or other terrain types visible in the frame. The inventory bar at the bottom shows 9 red items (likely food or health), 8 blue items (possibly tools or materials), 6 white items, and 2 black\n"
+  },
+  {
+   "uid": "t=29",
+   "rendered": "[t=29] ()\nstep 29: action=PLACE_FURNACE; reason=; stats: health=9, food=8, water=8, energy=9\nimage:\nimage_id: frame_t29\nimage_caption: The player stands on a vast green grassy terrain, surrounded by sparse brown patches that appear to be dirt or sparse vegetation, with no trees, water, lava, or placed objects visible. The inventory bar at the bottom shows 9 red items (likely food or resources), 8 blue items (possibly tools or materials\n"
+  },
+  {
+   "uid": "t=30",
+   "rendered": "[t=30] ()\nstep 30: action=MAKE_IRON_PICKAXE; reason=; stats: health=9, food=8, water=8, energy=9\nimage:\nimage_id: frame_t30\nimage_caption: The player stands on a vast green grassy terrain, surrounded by sparse brown patches that appear to be dirt or sparse vegetation, with no visible water, trees, stone, or other resources like coal or iron. The inventory bar at the bottom shows a collection of items: a red apple, a blue item (possibly a\n"
+  },
+  {
+   "uid": "t=31",
+   "rendered": "[t=31] ()\nstep 31: action=MOVE_DOWN; reason=; stats: health=9, food=8, water=8, energy=8\nimage:\nimage_id: frame_t31\nimage_caption: The player stands on a green grassy terrain, surrounded by several pixelated trees and a grey stone block to the left, with no water, lava, or placed objects like furnaces or tables visible. The inventory bar at the bottom shows four items: a red and white item (possibly a tool or resource), a\n"
+  },
+  {
+   "uid": "t=32",
+   "rendered": "[t=32] ()\nstep 32: action=SLEEP; reason=; stats: health=9, food=8, water=8, energy=8\nimage:\nimage_id: frame_t32\nimage_caption: The image shows a top-down view of a dark, textured terrain that appears to be stone or coal, with no visible grass, sand, water, trees, or lava. A single gray creature, likely a zombie or skeleton, is visible in the upper center. The inventory bar at the bottom displays a red heart (\n"
+  },
+  {
+   "uid": "t=33",
+   "rendered": "[t=33] ()\nstep 33: action=MOVE_RIGHT; reason=; stats: health=9, food=8, water=8, energy=8\nimage:\nimage_id: frame_t33\nimage_caption: The image shows a top-down view of a dark, textured terrain that appears to be stone or dirt, with no visible grass, water, trees, or placed objects like tables or furnaces. A single, small grey creature (likely a zombie or skeleton) is visible in the upper center, and the inventory bar at\n"
+  },
+  {
+   "uid": "t=34",
+   "rendered": "[t=34] ()\nstep 34: action=DO; reason=; stats: health=9, food=8, water=8, energy=8\nimage:\nimage_id: frame_t34\nimage_caption: The image shows a top-down view of a dark, textured terrain that appears to be stone or dirt, with no visible grass, water, trees, or placed objects like tables or furnaces. A single, small grey creature (likely a zombie or skeleton) is visible in the upper center, and the inventory bar at\n"
+  },
+  {
+   "uid": "t=35",
+   "rendered": "[t=35] ()\nstep 35: action=MOVE_DOWN; reason=; stats: health=9, food=8, water=8, energy=8\nimage:\nimage_id: frame_t35\nimage_caption: The image shows a top-down view of a dark, textured terrain that appears to be stone or dirt, with no visible grass, water, trees, or placed objects like tables or furnaces. A single, small grey creature (likely a zombie or skeleton) is visible in the upper center, and the inventory bar at\n"
+  },
+  {
+   "uid": "t=36",
+   "rendered": "[t=36] ()\nstep 36: action=NOOP; reason=; stats: health=9, food=8, water=8, energy=8\nimage:\nimage_id: frame_t36\nimage_caption: The image shows a top-down view of a dark, textured terrain that appears to be stone or dirt, with no visible grass, water, trees, or placed objects like tables or furnaces. A single, small grey creature (likely a zombie or skeleton) is visible in the upper center, and the inventory bar at\n"
+  },
+  {
+   "uid": "t=37",
+   "rendered": "[t=37] ()\nstep 37: action=DO; reason=; stats: health=9, food=8, water=8, energy=8\nimage:\nimage_id: frame_t37\nimage_caption: The image shows a top-down view of a dark, textured terrain that appears to be stone or dirt, with no visible grass, water, trees, or placed objects like tables or furnaces. A single, small grey creature (likely a zombie or skeleton) is visible in the upper center, and the inventory bar at\n"
+  },
+  {
+   "uid": "t=38",
+   "rendered": "[t=38] ()\nstep 38: action=MOVE_UP; reason=; stats: health=9, food=8, water=8, energy=8\nimage:\nimage_id: frame_t38\nimage_caption: The image shows a top-down view of a dark, textured terrain that appears to be stone or dirt, with no visible grass, water, trees, or placed objects like tables or furnaces. A single, small grey creature (likely a zombie or skeleton) is visible in the upper center, and the inventory bar at\n"
+  },
+  {
+   "uid": "t=39",
+   "rendered": "[t=39] ()\nstep 39: action=DO; reason=; stats: health=9, food=8, water=8, energy=8\nimage:\nimage_id: frame_t39\nimage_caption: The image shows a top-down view of a dark, textured terrain that appears to be stone or dirt, with no visible grass, water, trees, or placed objects like tables or furnaces. A single, small grey creature (likely a zombie or skeleton) is visible in the upper center, and the inventory bar at\n"
+  },
+  {
+   "uid": "t=40",
+   "rendered": "[t=40] ()\nstep 40: action=DO; reason=; stats: health=9, food=8, water=8, energy=8\nimage:\nimage_id: frame_t40\nimage_caption: The image shows a top-down view of a dark, textured terrain that appears to be stone or coal, with no visible grass, sand, water, trees, or lava. A single gray creature, likely a zombie or skeleton, is visible in the upper center. The inventory bar at the bottom displays a red heart (\n"
+  },
+  {
+   "uid": "t=41",
+   "rendered": "[t=41] ()\nstep 41: action=NOOP; reason=; stats: health=9, food=8, water=8, energy=8\nimage:\nimage_id: frame_t41\nimage_caption: The image shows a top-down view of a dark, textured terrain that appears to be stone or coal, with no visible grass, sand, water, trees, or lava. A single gray creature, likely a zombie or skeleton, is visible in the upper center. The inventory bar at the bottom displays a red heart (\n"
+  },
+  {
+   "uid": "t=42",
+   "rendered": "[t=42] ()\nstep 42: action=MOVE_DOWN; reason=; stats: health=9, food=8, water=8, energy=9\nimage:\nimage_id: frame_t42\nimage_caption: The image shows a top-down view of a dark, textured terrain that appears to be stone or dirt, with no visible grass, water, trees, or placed objects like tables or furnaces. A single, small grey creature (likely a zombie or skeleton) is visible in the center, and the inventory bar at the\n"
+  },
+  {
+   "uid": "t=43",
+   "rendered": "[t=43] ()\nstep 43: action=SLEEP; reason=; stats: health=9, food=8, water=8, energy=9\nimage:\nimage_id: frame_t43\nimage_caption: The player stands on a green grassy terrain, surrounded by several pixelated trees and a grey stone block to the left, with no water, lava, or placed objects like furnaces or tables visible. The inventory bar at the bottom shows 9 items of type 'B' (likely a resource like coal or iron\n"
+  },
+  {
+   "uid": "t=44",
+   "rendered": "[t=44] ()\nstep 44: action=MOVE_RIGHT; reason=; stats: health=9, food=8, water=8, energy=9\nimage:\nimage_id: frame_t44\nimage_caption: The player stands on a grassy terrain, surrounded by scattered trees and a few small bushes, with no visible water, sand, stone, or ores like coal, iron, or diamond. No creatures are present, and no placed objects like furnaces or tables are visible. The inventory bar at the bottom shows 9\n"
+  },
+  {
+   "uid": "t=45",
+   "rendered": "[t=45] ()\nstep 45: action=MOVE_UP; reason=; stats: health=9, food=8, water=8, energy=9\nimage:\nimage_id: frame_t45\nimage_caption: The player stands on a green grassy terrain, surrounded by scattered brown tree trunks and a grey stone block in the upper right corner. The inventory bar at the bottom shows 9 red berries, 6 blue items (possibly ores or tools), 6 white items (perhaps food or materials), and 2 unidentified\n"
+  },
+  {
+   "uid": "t=46",
+   "rendered": "[t=46] ()\nstep 46: action=PLACE_STONE; reason=; stats: health=9, food=8, water=8, energy=9\nimage:\nimage_id: frame_t46\nimage_caption: The player stands on a green grassy terrain, surrounded by scattered brown tree trunks and a grey stone block in the upper right corner. The inventory bar at the bottom shows 9 red berries, 6 blue items (possibly ores or tools), 6 white items (perhaps food or materials), and 2 unidentified\n"
+  },
+  {
+   "uid": "t=47",
+   "rendered": "[t=47] ()\nstep 47: action=MOVE_RIGHT; reason=; stats: health=9, food=8, water=7, energy=9\nimage:\nimage_id: frame_t47\nimage_caption: The player stands on a green grassy terrain, surrounded by scattered brown patches that appear to be dirt or sand, with a single grey stone block visible in the upper right corner. The inventory bar at the bottom displays 9 red items (likely food), 8 blue items (possibly tools or materials), and 2\n"
+  },
+  {
+   "uid": "t=48",
+   "rendered": "[t=48] ()\nstep 48: action=MOVE_DOWN; reason=; stats: health=9, food=8, water=7, energy=9\nimage:\nimage_id: frame_t48\nimage_caption: The player stands on a green grassy terrain, surrounded by scattered brown tree trunks and a few small bushes, with no water, sand, stone, or ores visible. The inventory bar at the bottom shows 64 units of a red item (likely wood or coal), 64 units of a blue item\n"
+  },
+  {
+   "uid": "t=49",
+   "rendered": "[t=49] ()\nstep 49: action=MOVE_RIGHT; reason=; stats: health=9, food=8, water=7, energy=9\nimage:\nimage_id: frame_t49\nimage_caption: The player stands on a vast green grassy field, surrounded by several brown, blocky creatures that appear to be zombies or similar enemies, with no trees, water, or other placed objects visible. The inventory bar at the bottom shows 64 units of a red item (possibly food or ore), 64\n"
+  },
+  {
+   "uid": "t=50",
+   "rendered": "[t=50] ()\nstep 50: action=MAKE_IRON_PICKAXE; reason=; stats: health=9, food=8, water=7, energy=9\nimage:\nimage_id: frame_t50\nimage_caption: The player stands on a vast green grassy field, surrounded by several brown, blocky creatures that appear to be zombies or similar enemies, with no trees, water, or other placed objects visible. The inventory bar at the bottom shows 64 units of a red item (possibly food or ore), 64\n"
+  },
+  {
+   "uid": "t=51",
+   "rendered": "[t=51] ()\nstep 51: action=DO; reason=; stats: health=9, food=8, water=7, energy=9\nimage:\nimage_id: frame_t51\nimage_caption: The player stands on a vast green grassy field, surrounded by several brown, blocky creatures that appear to be zombies or similar enemies, with no trees, water, or other placed objects visible. The inventory bar at the bottom shows 64 units of a red item (possibly food or ore), 64\n"
+  },
+  {
+   "uid": "t=52",
+   "rendered": "[t=52] ()\nstep 52: action=MOVE_UP; reason=; stats: health=9, food=8, water=7, energy=9\nimage:\nimage_id: frame_t52\nimage_caption: The player stands on a grassy terrain with scattered trees and a small stone patch nearby, while the inventory bar at the bottom shows 64 units of a red item (likely food or ore), 64 units of a blue item (possibly a tool or resource), and 64 units of a white item\n"
+  },
+  {
+   "uid": "t=53",
+   "rendered": "[t=53] ()\nstep 53: action=MOVE_LEFT; reason=; stats: health=9, food=8, water=7, energy=9\nimage:\nimage_id: frame_t53\nimage_caption: The player stands on a green grassy terrain, surrounded by scattered brown patches that appear to be dirt or sand, with a single grey stone block visible in the upper right corner. The inventory bar at the bottom shows the player has 96 units of a red item (likely food or ore), 8 blue items\n"
+  },
+  {
+   "uid": "t=54",
+   "rendered": "[t=54] ()\nstep 54: action=MOVE_UP; reason=; stats: health=9, food=8, water=7, energy=9\nimage:\nimage_id: frame_t54\nimage_caption: The player stands on a green grassy terrain, surrounded by scattered brown dirt patches and a gray stone block to the upper right. The inventory bar at the bottom shows 2 red hearts (health), 6 blue items (likely food or tools), 1 white item (possibly a potion or key), and 2\n"
+  },
+  {
+   "uid": "t=55",
+   "rendered": "[t=55] ()\nstep 55: action=MOVE_DOWN; reason=; stats: health=9, food=8, water=7, energy=9\nimage:\nimage_id: frame_t55\nimage_caption: The player stands on a green grassy terrain, surrounded by scattered brown patches that appear to be dirt or sand, with a single grey stone block visible in the upper right corner. The inventory bar at the bottom displays 64 units of a red item (possibly food or ore), 64 units of a blue\n"
+  },
+  {
+   "uid": "t=56",
+   "rendered": "[t=56] ()\nstep 56: action=MAKE_WOOD_PICKAXE; reason=; stats: health=9, food=8, water=7, energy=9\nimage:\nimage_id: frame_t56\nimage_caption: The player stands on a green grassy terrain, surrounded by scattered brown patches that appear to be dirt or sand, with a single grey stone block visible in the upper right corner. The inventory bar at the bottom displays 64 units of a red item (possibly food or ore), 64 units of a blue\n"
+  },
+  {
+   "uid": "t=57",
+   "rendered": "[t=57] ()\nstep 57: action=MOVE_LEFT; reason=; stats: health=9, food=7, water=7, energy=9\nimage:\nimage_id: frame_t57\nimage_caption: The player stands on a vast green grassy field, with scattered brown tree trunks and a grey stone block visible in the upper right corner. The inventory bar at the bottom shows a red apple, a blue diamond, a white item (possibly a tool or ore), and a white item with a question mark, suggesting\n"
+  },
+  {
+   "uid": "t=58",
+   "rendered": "[t=58] ()\nstep 58: action=MOVE_DOWN; reason=; stats: health=9, food=7, water=7, energy=9\nimage:\nimage_id: frame_t58\nimage_caption: The player stands on a vast green grassy terrain, surrounded by scattered pixelated trees, with no visible water, sand, stone, or ores like coal, iron, or diamond. No creatures or placed objects are visible. The inventory bar at the bottom shows a red heart (health), a blue diamond (possibly a\n"
+  },
+  {
+   "uid": "t=59",
+   "rendered": "[t=59] ()\nstep 59: action=DO; reason=; stats: health=9, food=7, water=7, energy=9\nimage:\nimage_id: frame_t59\nimage_caption: The player stands on a vast green grassy terrain, surrounded by scattered pixelated trees, with no visible water, sand, stone, or ores like coal, iron, or diamond. No creatures or placed objects are visible. The inventory bar at the bottom shows a red heart (health), a blue diamond (possibly a\n"
+  },
+  {
+   "uid": "t=60",
+   "rendered": "[t=60] ()\nstep 60: action=MOVE_DOWN; reason=; stats: health=9, food=7, water=7, energy=9\nimage:\nimage_id: frame_t60\nimage_caption: The player stands on a green grassy terrain, surrounded by several dark, pixelated tree-like objects and a grey stone block to the left. The inventory bar at the bottom displays a set of items: a red apple, a blue diamond, a white item (possibly a tool or ore), and a grey item (\n"
+  },
+  {
+   "uid": "t=61",
+   "rendered": "[t=61] ()\nstep 61: action=DO; reason=; stats: health=9, food=7, water=7, energy=9\nimage:\nimage_id: frame_t61\nimage_caption: The player stands on a green grassy terrain, surrounded by several dark, pixelated tree-like objects and a grey stone block to the left. The inventory bar at the bottom displays a collection of items including a red apple, a blue diamond, a white item (possibly a tool or ore), and a question mark,\n"
+  },
+  {
+   "uid": "t=62",
+   "rendered": "[t=62] ()\nstep 62: action=MOVE_DOWN; reason=; stats: health=9, food=7, water=7, energy=9\nimage:\nimage_id: frame_t62\nimage_caption: The player stands on a green grassy terrain, surrounded by scattered brown dirt patches and a few grey stone blocks to the left. The inventory bar at the bottom shows a collection of items including a red apple, a blue diamond, a white bone, and a grey iron ingot, indicating the player’s resources.\n"
+  },
+  {
+   "uid": "t=63",
+   "rendered": "[t=63] ()\nstep 63: action=MAKE_STONE_PICKAXE; reason=; stats: health=9, food=7, water=7, energy=9\nimage:\nimage_id: frame_t63\nimage_caption: The player stands on a green grassy terrain, surrounded by scattered brown dirt patches and a few grey stone blocks to the left. The inventory bar at the bottom shows a collection of items including a red apple, a blue diamond, a white bone, and a grey iron ingot, indicating the player’s resources.\n"
+  },
+  {
+   "uid": "t=64",
+   "rendered": "[t=64] ()\nstep 64: action=MOVE_DOWN; reason=; stats: health=9, food=7, water=7, energy=9\nimage:\nimage_id: frame_t64\nimage_caption: The player stands on a green grassy terrain dotted with small brown trees and a grey stone block to the left, with no water, lava, or placed objects like furnaces or tables visible. The inventory bar at the bottom shows a red heart (health), a blue diamond (possibly a resource or item), and a\n"
+  },
+  {
+   "uid": "t=65",
+   "rendered": "[t=65] ()\nstep 65: action=MOVE_DOWN; reason=; stats: health=9, food=7, water=7, energy=9\nimage:\nimage_id: frame_t65\nimage_caption: The player stands on a green grassy terrain dotted with scattered brown tree trunks and a grey stone block to the left, with no water, lava, or placed objects like furnaces or tables visible. The inventory bar at the bottom shows a red heart (health), a blue diamond (possibly a resource or item),\n"
+  },
+  {
+   "uid": "t=66",
+   "rendered": "[t=66] ()\nstep 66: action=MOVE_UP; reason=; stats: health=9, food=7, water=7, energy=9\nimage:\nimage_id: frame_t66\nimage_caption: The player stands on a green grassy terrain dotted with several pixelated trees and a grey stone block to the left, with no water, lava, or placed objects like furnaces or tables visible. The inventory bar at the bottom shows a red heart (health), a blue diamond (possibly a resource or item), a\n"
+  },
+  {
+   "uid": "t=67",
+   "rendered": "[t=67] ()\nstep 67: action=MOVE_DOWN; reason=; stats: health=9, food=7, water=7, energy=9\nimage:\nimage_id: frame_t67\nimage_caption: The player stands on a green grassy terrain dotted with scattered brown trees and a gray stone block to the left, with no water, lava, or ores visible. The inventory bar at the bottom shows a red heart (health), a blue diamond (possibly a resource or item), a white skull (perhaps a weapon or\n"
+  },
+  {
+   "uid": "t=68",
+   "rendered": "[t=68] ()\nstep 68: action=MOVE_UP; reason=; stats: health=9, food=7, water=6, energy=9\nimage:\nimage_id: frame_t68\nimage_caption: The player stands on a green grassy terrain dotted with several pixelated trees and a grey stone block to the left, with no water, lava, or placed objects like furnaces or tables visible. The inventory bar at the bottom shows a red heart (health), a blue potion (or item), a white item (\n"
+  },
+  {
+   "uid": "t=69",
+   "rendered": "[t=69] ()\nstep 69: action=MOVE_DOWN; reason=; stats: health=9, food=7, water=6, energy=9\nimage:\nimage_id: frame_t69\nimage_caption: The player stands on a green grassy terrain dotted with scattered brown tree trunks and a gray stone block to the left, with no water, lava, or placed objects like furnaces or tables visible. The inventory bar at the bottom shows a red heart (health), a blue diamond (possibly a resource or item),\n"
+  },
+  {
+   "uid": "t=70",
+   "rendered": "[t=70] ()\nstep 70: action=MOVE_RIGHT; reason=; stats: health=9, food=7, water=6, energy=9\nimage:\nimage_id: frame_t70\nimage_caption: The player is on a grassy terrain with scattered brown tree-like objects and a few small white creatures nearby, while the inventory bar at the bottom shows a red heart (health), a blue potion, a green item (possibly food or a tool), and a white item (perhaps a weapon or resource), along with a\n"
+  },
+  {
+   "uid": "t=71",
+   "rendered": "[t=71] ()\nstep 71: action=MOVE_RIGHT; reason=; stats: health=9, food=7, water=6, energy=9\nimage:\nimage_id: frame_t71\nimage_caption: The player stands on a green grassy terrain dotted with scattered brown tree trunks and a few small white creatures (likely cows or sheep) nearby. The inventory bar at the bottom shows a collection of items including a red apple, a blue diamond, a white bone, a green plant, and a white item (possibly\n"
+  },
+  {
+   "uid": "t=72",
+   "rendered": "[t=72] ()\nstep 72: action=MOVE_RIGHT; reason=; stats: health=9, food=7, water=6, energy=9\nimage:\nimage_id: frame_t72\nimage_caption: The player stands on a green grassy terrain dotted with scattered brown tree trunks and a few small white creatures (likely cows or sheep) nearby. The inventory bar at the bottom shows a collection of items including a red apple, a blue diamond, a white bone, a green plant, and a white item (possibly\n"
+  },
+  {
+   "uid": "t=73",
+   "rendered": "[t=73] ()\nstep 73: action=MOVE_DOWN; reason=; stats: health=9, food=7, water=6, energy=8\nimage:\nimage_id: frame_t73\nimage_caption: The player stands on a green grassy terrain, surrounded by several brown, pixelated tree-like objects and a few scattered rocks or stones. The inventory bar at the bottom displays a variety of items including a red apple, a blue potion, a white item (possibly a tool or food), and a white skull-like object\n"
+  },
+  {
+   "uid": "t=74",
+   "rendered": "[t=74] ()\nstep 74: action=DO; reason=; stats: health=9, food=7, water=6, energy=8\nimage:\nimage_id: frame_t74\nimage_caption: The player stands on a green grassy terrain, surrounded by several brown, pixelated tree-like objects and a few scattered dark rocks or stones. The inventory bar at the bottom shows a collection of items including a red apple, a blue item (possibly a potion or tool), a white item (perhaps a shield or cloth\n"
+  },
+  {
+   "uid": "t=75",
+   "rendered": "[t=75] ()\nstep 75: action=MOVE_DOWN; reason=; stats: health=9, food=7, water=6, energy=8\nimage:\nimage_id: frame_t75\nimage_caption: The player stands on a green grassy terrain, surrounded by several brown tree-like objects and a few scattered white bones, with a small blue and yellow creature nearby. The inventory bar at the bottom shows a red apple, a blue potion, a white item, a green item, a yellow item, and a gold coin\n"
+  },
+  {
+   "uid": "t=76",
+   "rendered": "[t=76] ()\nstep 76: action=MOVE_LEFT; reason=; stats: health=9, food=7, water=6, energy=8\nimage:\nimage_id: frame_t76\nimage_caption: The player stands on a green grassy terrain, surrounded by scattered brown dirt patches and a few grey stone blocks to the upper left. The inventory bar at the bottom shows a collection of items including a red apple, a blue diamond, a white bone, a green plant, a yellow item, and a single gold coin\n"
+  },
+  {
+   "uid": "t=77",
+   "rendered": "[t=77] ()\nstep 77: action=DO; reason=; stats: health=9, food=7, water=6, energy=8\nimage:\nimage_id: frame_t77\nimage_caption: The player stands on a green grassy terrain, surrounded by scattered brown dirt patches and a few grey stone blocks to the upper left. The inventory bar at the bottom shows a collection of items including a red apple, a blue diamond, a white bone, a green plant, a yellow item, and a single gold coin\n"
+  },
+  {
+   "uid": "t=78",
+   "rendered": "[t=78] ()\nstep 78: action=PLACE_STONE; reason=; stats: health=9, food=7, water=6, energy=8\nimage:\nimage_id: frame_t78\nimage_caption: The player stands on a green grassy terrain, surrounded by scattered brown dirt patches and a few grey stone blocks to the upper left. The inventory bar at the bottom shows a collection of items including a red apple, a blue diamond, a white bone, a green plant, a yellow item, and a single gold coin\n"
+  },
+  {
+   "uid": "t=79",
+   "rendered": "[t=79] ()\nstep 79: action=PLACE_PLANT; reason=; stats: health=9, food=7, water=6, energy=8\nimage:\nimage_id: frame_t79\nimage_caption: The player stands on a green grassy terrain, surrounded by scattered brown dirt patches and a few grey stone blocks to the upper left. The inventory bar at the bottom shows a collection of items including a red apple, a blue item (possibly a tool or potion), a white item, a yellow item, and a single\n"
+  },
+  {
+   "uid": "t=80",
+   "rendered": "[t=80] ()\nstep 80: action=DO; reason=; stats: health=9, food=7, water=6, energy=8\nimage:\nimage_id: frame_t80\nimage_caption: The player stands on a green grassy terrain, surrounded by several dark, pixelated tree-like structures and a few scattered grey stone blocks. The inventory bar at the bottom shows a collection of items including a red apple, a blue item (possibly a tool or potion), a white item, a yellow item, and a\n"
+  },
+  {
+   "uid": "t=81",
+   "rendered": "[t=81] ()\nstep 81: action=PLACE_TABLE; reason=; stats: health=9, food=7, water=6, energy=8\nimage:\nimage_id: frame_t81\nimage_caption: The player stands on a green grassy terrain, surrounded by several pixelated trees and a gray stone block to the upper left. The inventory bar at the bottom shows a collection of items including a red apple, a blue item (possibly a tool or potion), a white item, a yellow item, and a single gold\n"
+  },
+  {
+   "uid": "t=82",
+   "rendered": "[t=82] ()\nstep 82: action=PLACE_PLANT; reason=; stats: health=9, food=7, water=6, energy=8\nimage:\nimage_id: frame_t82\nimage_caption: The player stands on green grass terrain, surrounded by scattered trees, a gray stone block to the upper left, and a single brown object (possibly a log or coal) to the lower right. The inventory bar at the bottom shows a variety of items including a red apple, a blue item (possibly a potion or tool\n"
+  },
+  {
+   "uid": "t=83",
+   "rendered": "[t=83] ()\nstep 83: action=MOVE_DOWN; reason=; stats: health=9, food=6, water=6, energy=8\nimage:\nimage_id: frame_t83\nimage_caption: The player stands on a green grassy terrain dotted with brown tree trunks and a few scattered white bones, with a small blue and yellow creature nearby; the inventory bar at the bottom shows 10 items including a red apple, a blue diamond, and a single gold ingot.\n"
+  },
+  {
+   "uid": "t=84",
+   "rendered": "[t=84] ()\nstep 84: action=MOVE_UP; reason=; stats: health=9, food=6, water=6, energy=8\nimage:\nimage_id: frame_t84\nimage_caption: The player stands on a grassy terrain dotted with scattered trees and a few grey stone blocks, with a single white creature (likely a cow or sheep) nearby. The inventory bar at the bottom shows a collection of items including a red apple, a blue item (possibly a potion or tool), a green item (perhaps\n"
+  },
+  {
+   "uid": "t=85",
+   "rendered": "[t=85] ()\nstep 85: action=DO; reason=; stats: health=9, food=6, water=6, energy=8\nimage:\nimage_id: frame_t85\nimage_caption: The player stands on green grass in a top-down survival scene, surrounded by scattered brown trees, a gray stone block to the upper left, and a few white bones. The inventory bar at the bottom shows a red heart (health), a blue diamond (possibly a resource or item), a green plant, a yellow item\n"
+  },
+  {
+   "uid": "t=86",
+   "rendered": "[t=86] ()\nstep 86: action=MOVE_RIGHT; reason=; stats: health=9, food=6, water=6, energy=8\nimage:\nimage_id: frame_t86\nimage_caption: The player stands on a green grassy terrain, surrounded by several brown, pixelated trees and a few white, bone-like creatures (likely skeletons or zombies) scattered nearby. The inventory bar at the bottom shows a collection of items including a red apple, a blue diamond, a green plant, a yellow item (possibly\n"
+  },
+  {
+   "uid": "t=87",
+   "rendered": "[t=87] ()\nstep 87: action=DO; reason=; stats: health=9, food=6, water=6, energy=8\nimage:\nimage_id: frame_t87\nimage_caption: The player stands on a green grassy terrain, surrounded by several brown, pixelated tree trunks and a few scattered white bones, with a single brown rock nearby. The inventory bar at the bottom shows a collection of items including a red apple, a blue diamond, a green plant, a yellow item, and a\n"
+  },
+  {
+   "uid": "t=88",
+   "rendered": "[t=88] ()\nstep 88: action=SLEEP; reason=; stats: health=9, food=6, water=6, energy=8\nimage:\nimage_id: frame_t88\nimage_caption: The image shows a dark, textured terrain resembling stone or coal ore, with no visible grass, sand, water, trees, or lava. There are no creatures or placed objects like tables or furnaces visible. The inventory bar at the bottom displays 10 items: a red heart (health), a blue diamond (\n"
+  },
+  {
+   "uid": "t=89",
+   "rendered": "[t=89] ()\nstep 89: action=PLACE_TABLE; reason=; stats: health=9, food=6, water=6, energy=8\nimage:\nimage_id: frame_t89\nimage_caption: The image shows a dark, textured terrain resembling stone or coal ore, with no visible grass, sand, water, trees, or lava. A few small, grey, pixelated creatures—likely zombies or skeletons—are scattered across the ground. The inventory bar at the bottom displays a red heart (health), a blue potion\n"
+  },
+  {
+   "uid": "t=90",
+   "rendered": "[t=90] ()\nstep 90: action=MOVE_DOWN; reason=; stats: health=9, food=6, water=5, energy=8\nimage:\nimage_id: frame_t90\nimage_caption: The image shows a dark, textured terrain resembling stone or coal ore, with no visible grass, sand, water, trees, or lava. A few small, grey, pixelated creatures—likely zombies or skeletons—are scattered across the ground. The inventory bar at the bottom displays a red heart (health), a blue potion\n"
+  },
+  {
+   "uid": "t=91",
+   "rendered": "[t=91] ()\nstep 91: action=MAKE_WOOD_PICKAXE; reason=; stats: health=9, food=6, water=5, energy=8\nimage:\nimage_id: frame_t91\nimage_caption: The player is on a dark, textured terrain that appears to be stone or dirt, with scattered black rock-like objects and a few small grey creatures (likely zombies or skeletons) nearby. The inventory bar at the bottom shows the player has 1 iron ingot, 1 coal, 1 wood, 1 stone\n"
+  },
+  {
+   "uid": "t=92",
+   "rendered": "[t=92] ()\nstep 92: action=MOVE_DOWN; reason=; stats: health=9, food=6, water=5, energy=8\nimage:\nimage_id: frame_t92\nimage_caption: The player is on a dark, textured ground that appears to be stone or dirt, with scattered black pixelated objects resembling coal or ore. The inventory bar at the bottom shows the player has 1 iron ingot, 1 coal, 1 wood, 1 stone, 1 grass, and 1 water\n"
+  },
+  {
+   "uid": "t=93",
+   "rendered": "[t=93] ()\nstep 93: action=MOVE_UP; reason=; stats: health=9, food=6, water=5, energy=8\nimage:\nimage_id: frame_t93\nimage_caption: The image shows a dark, textured terrain resembling stone or coal ore, with no visible grass, sand, water, trees, or lava. A single, small, grey creature (likely a zombie or skeleton) is visible in the upper center of the frame. The inventory bar at the bottom displays a red heart (health\n"
+  },
+  {
+   "uid": "t=94",
+   "rendered": "[t=94] ()\nstep 94: action=DO; reason=; stats: health=9, food=6, water=5, energy=8\nimage:\nimage_id: frame_t94\nimage_caption: The image shows a dark, textured terrain resembling stone or coal ore, with no visible grass, sand, water, trees, or lava. A single, small, grey creature (likely a zombie or skeleton) is visible in the upper center. The inventory bar at the bottom displays 10 items: a red heart\n"
+  },
+  {
+   "uid": "t=95",
+   "rendered": "[t=95] ()\nstep 95: action=MAKE_IRON_SWORD; reason=; stats: health=9, food=6, water=5, energy=8\nimage:\nimage_id: frame_t95\nimage_caption: The image shows a dark, textured terrain resembling stone or coal ore, with no visible grass, sand, water, trees, or lava. A single, small, grey creature (likely a zombie or skeleton) is visible in the upper center. The inventory bar at the bottom displays a red heart (health), a blue\n"
+  },
+  {
+   "uid": "t=96",
+   "rendered": "[t=96] ()\nstep 96: action=PLACE_FURNACE; reason=; stats: health=9, food=6, water=5, energy=8\nimage:\nimage_id: frame_t96\nimage_caption: The image shows a dark, textured terrain resembling stone or coal with scattered grey rocks, suggesting a cave or underground environment. The player’s inventory bar at the bottom displays a red heart (health), a blue potion (healing), a green leaf (plant), a yellow item (possibly a tool or resource), and a\n"
+  },
+  {
+   "uid": "t=97",
+   "rendered": "[t=97] ()\nstep 97: action=DO; reason=; stats: health=9, food=6, water=5, energy=8\nimage:\nimage_id: frame_t97\nimage_caption: The image shows a dark, textured terrain resembling stone or coal with scattered grey rocks, suggesting a cave or underground environment. The player’s inventory bar at the bottom displays a red heart (health), a blue potion (healing), a green leaf (plant), a yellow item (possibly a tool or resource), and a\n"
+  },
+  {
+   "uid": "t=98",
+   "rendered": "[t=98] ()\nstep 98: action=MOVE_LEFT; reason=; stats: health=9, food=6, water=5, energy=8\nimage:\nimage_id: frame_t98\nimage_caption: The image shows a dark, textured terrain resembling stone or coal with scattered grey rocks, suggesting a cave or underground environment. The player’s inventory bar at the bottom displays a red heart (health), a blue potion (healing), a green leaf (plant), a yellow item (possibly a tool or resource), and a\n"
+  },
+  {
+   "uid": "t=99",
+   "rendered": "[t=99] ()\nstep 99: action=MOVE_DOWN; reason=; stats: health=9, food=6, water=5, energy=9\nimage:\nimage_id: frame_t99\nimage_caption: The player is on a dark, textured ground that appears to be stone or dirt, with scattered black, pixelated objects resembling coal or ore. The inventory bar at the bottom shows the player has 1 iron ingot, 1 coal, 1 blueberry, 1 green item (possibly a plant or tool\n"
+  },
+  {
+   "uid": "t=100",
+   "rendered": "[t=100] ()\nstep 100: action=MOVE_DOWN; reason=; stats: health=9, food=6, water=5, energy=9\nimage:\nimage_id: frame_t100\nimage_caption: The player stands on a grassy terrain, surrounded by scattered brown tree-like objects and a few small, dark creatures resembling zombies or skeletons. The inventory bar at the bottom shows a red heart (health), a blue diamond (possibly a resource or item), a green plant icon, a question mark (unknown item), and\n"
+  },
+  {
+   "uid": "t=101",
+   "rendered": "[t=101] ()\nstep 101: action=DO; reason=; stats: health=9, food=6, water=5, energy=9\nimage:\nimage_id: frame_t101\nimage_caption: The player stands on a grassy terrain, surrounded by scattered brown tree-like objects and a few small, dark creatures resembling zombies or skeletons. The inventory bar at the bottom shows a red heart (health), a blue diamond (possibly a resource or item), a green plant icon, a question mark (unknown item), and\n"
+  },
+  {
+   "uid": "t=102",
+   "rendered": "[t=102] ()\nstep 102: action=SLEEP; reason=; stats: health=9, food=6, water=5, energy=9\nimage:\nimage_id: frame_t102\nimage_caption: The player stands on a green grassy terrain, surrounded by scattered brown tree-like objects and a few bones, with no water, sand, stone, or ore visible. The inventory bar at the bottom shows a red heart (health), a blue diamond (possibly a resource or item), a white question mark (unknown item\n"
+  },
+  {
+   "uid": "t=103",
+   "rendered": "[t=103] ()\nstep 103: action=MOVE_RIGHT; reason=; stats: health=9, food=6, water=5, energy=9\nimage:\nimage_id: frame_t103\nimage_caption: The player stands on green grass terrain, surrounded by several pixelated trees and a few scattered rocks or stones, with no water, sand, or lava visible. The inventory bar at the bottom shows a collection of items including a red apple, a blue diamond, a green plant, and a white item (possibly a tool\n"
+  },
+  {
+   "uid": "t=104",
+   "rendered": "[t=104] ()\nstep 104: action=DO; reason=; stats: health=9, food=6, water=5, energy=9\nimage:\nimage_id: frame_t104\nimage_caption: The player stands on green grass terrain, surrounded by several pixelated trees and a few scattered brown rocks or dirt patches, with a small white creature (likely a cow or sheep) nearby. The inventory bar at the bottom shows a collection of items including a red apple, a blue diamond, a green plant, a white\n"
+  },
+  {
+   "uid": "t=105",
+   "rendered": "[t=105] ()\nstep 105: action=MOVE_LEFT; reason=; stats: health=9, food=6, water=5, energy=9\nimage:\nimage_id: frame_t105\nimage_caption: The player stands on a green grassy terrain, surrounded by several brown, pixelated tree-like objects and a few scattered bones, with no water, sand, stone, or ore visible. The inventory bar at the bottom shows a red heart (health), a blue diamond (possibly a resource or item), a green plant\n"
+  },
+  {
+   "uid": "t=106",
+   "rendered": "[t=106] ()\nstep 106: action=MOVE_RIGHT; reason=; stats: health=9, food=6, water=5, energy=9\nimage:\nimage_id: frame_t106\nimage_caption: The player stands on green grass terrain, surrounded by several pixelated trees and a few scattered rocks or stones, with no water, sand, or lava visible. The inventory bar at the bottom shows a collection of items including a red apple, a blue diamond, a green plant, and a white item (possibly a tool\n"
+  },
+  {
+   "uid": "t=107",
+   "rendered": "[t=107] ()\nstep 107: action=DO; reason=; stats: health=9, food=6, water=5, energy=9\nimage:\nimage_id: frame_t107\nimage_caption: The player stands on a green grassy terrain dotted with several pixelated trees and a few scattered brown rocks or stones, with no water, sand, or lava visible. The inventory bar at the bottom shows a collection of items including a red apple, a blue diamond, a green plant, a white bone, and a\n"
+  },
+  {
+   "uid": "t=108",
+   "rendered": "[t=108] ()\nstep 108: action=MOVE_UP; reason=; stats: health=9, food=6, water=5, energy=9\nimage:\nimage_id: frame_t108\nimage_caption: The player stands on a grassy terrain, surrounded by several brown, pixelated tree-like structures and a few small white creatures that appear to be cows or sheep. The inventory bar at the bottom shows a red heart (health), a blue diamond (possibly a resource or item), a green plant icon, a question mark\n"
+  },
+  {
+   "uid": "t=109",
+   "rendered": "[t=109] ()\nstep 109: action=DO; reason=; stats: health=9, food=6, water=5, energy=9\nimage:\nimage_id: frame_t109\nimage_caption: The player stands on a green grassy terrain, surrounded by several brown, pixelated tree trunks and a few small white creatures (likely rabbits or similar fauna) nearby. The inventory bar at the bottom shows a collection of items including a red heart (health), a blue diamond (possibly a resource or tool), a\n"
+  },
+  {
+   "uid": "t=110",
+   "rendered": "[t=110] ()\nstep 110: action=MOVE_LEFT; reason=; stats: health=9, food=6, water=5, energy=9\nimage:\nimage_id: frame_t110\nimage_caption: The player stands on a green grassy terrain, surrounded by several dark, pixelated tree-like structures and a few scattered white creatures that appear to be cows or similar animals. The inventory bar at the bottom shows a collection of items including a red heart (health), a blue diamond (possibly a resource or tool), a\n"
+  },
+  {
+   "uid": "t=111",
+   "rendered": "[t=111] ()\nstep 111: action=MOVE_LEFT; reason=; stats: health=9, food=6, water=5, energy=9\nimage:\nimage_id: frame_t111\nimage_caption: The player stands on a grassy terrain, surrounded by several trees and a few scattered stone blocks, with a single item (a blue gem-like object) in the inventory bar. The inventory bar at the bottom shows a red heart (health), a blue diamond (possibly a resource or tool), a green leaf (plant\n"
+  },
+  {
+   "uid": "t=112",
+   "rendered": "[t=112] ()\nstep 112: action=DO; reason=; stats: health=9, food=6, water=5, energy=9\nimage:\nimage_id: frame_t112\nimage_caption: The player stands on a grassy terrain, surrounded by several dark, mossy or tree-like structures and a grey stone block to the upper left. The inventory bar at the bottom shows a red heart (health), a blue diamond (possibly a resource or item), a white question mark (perhaps a quest or unknown item\n"
+  },
+  {
+   "uid": "t=113",
+   "rendered": "[t=113] ()\nstep 113: action=MOVE_LEFT; reason=; stats: health=9, food=6, water=5, energy=9\nimage:\nimage_id: frame_t113\nimage_caption: The player stands on green grass in a top-down survival game, surrounded by scattered trees, a few grey stone blocks, and a single white creature (likely a cow or sheep) in the upper right. The inventory bar at the bottom shows a red heart (health), a blue item (possibly a tool or potion),\n"
+  },
+  {
+   "uid": "t=114",
+   "rendered": "[t=114] ()\nstep 114: action=MOVE_DOWN; reason=; stats: health=9, food=6, water=5, energy=9\nimage:\nimage_id: frame_t114\nimage_caption: The player stands on a grassy terrain with scattered trees and a few grey stone blocks to the left, while the inventory bar at the bottom shows a collection of items including a red apple, a blue item (possibly a potion or tool), a green item (perhaps a plant or food), a white item (could be\n"
+  },
+  {
+   "uid": "t=115",
+   "rendered": "[t=115] ()\nstep 115: action=PLACE_TABLE; reason=; stats: health=9, food=5, water=4, energy=9\nimage:\nimage_id: frame_t115\nimage_caption: The player stands on green grass in a top-down survival game, surrounded by scattered trees and a few grey stone blocks to the left. The inventory bar at the bottom shows 4 items: a red heart (health), a blue diamond (possibly a resource or tool), a white item (perhaps a tool or food),\n"
+  },
+  {
+   "uid": "t=116",
+   "rendered": "[t=116] ()\nstep 116: action=MOVE_DOWN; reason=; stats: health=9, food=5, water=4, energy=9\nimage:\nimage_id: frame_t116\nimage_caption: The player stands on a green grassy terrain, surrounded by scattered trees and a few grey stone blocks to the left, with no water, lava, or placed objects like furnaces or tables visible. The inventory bar at the bottom shows 4 items: a red heart (health), a blue diamond (possibly a resource\n"
+  },
+  {
+   "uid": "t=117",
+   "rendered": "[t=117] ()\nstep 117: action=DO; reason=; stats: health=9, food=5, water=4, energy=9\nimage:\nimage_id: frame_t117\nimage_caption: The player stands on green grass in a top-down view, surrounded by scattered trees and a few grey stone blocks to the left. The inventory bar at the bottom shows 4 items: a red heart (health), a blue diamond (possibly a resource or tool), a white item (perhaps a tool or food), and\n"
+  },
+  {
+   "uid": "t=118",
+   "rendered": "[t=118] ()\nstep 118: action=MOVE_LEFT; reason=; stats: health=9, food=5, water=4, energy=9\nimage:\nimage_id: frame_t118\nimage_caption: The player is on a green grassy terrain with a grey stone path to the left, and a single brown chest nearby; no water, trees, or creatures are visible. The inventory bar at the bottom shows 4 items: a red heart (health), a blue diamond (possibly a tool or resource), a grey\n"
+  },
+  {
+   "uid": "t=119",
+   "rendered": "[t=119] ()\nstep 119: action=DO; reason=; stats: health=9, food=5, water=4, energy=9\nimage:\nimage_id: frame_t119\nimage_caption: The player is on a green grassy terrain with a gray stone path to the left, and a single brown chest nearby; no trees, water, or lava are visible. The inventory bar at the bottom shows 100% health, 4 wood, and 2 stone, indicating the player has collected resources\n"
+  },
+  {
+   "uid": "t=120",
+   "rendered": "[t=120] ()\nstep 120: action=MOVE_DOWN; reason=; stats: health=9, food=5, water=4, energy=9\nimage:\nimage_id: frame_t120\nimage_caption: The player is on a grassy terrain with a stone path to the left, a wooden chest nearby, and a small blue creature (likely a mob) in the grass. The inventory bar at the bottom shows 4 items: a red item (possibly a redstone or food), a blue item (perhaps a tool\n"
+  },
+  {
+   "uid": "t=121",
+   "rendered": "[t=121] ()\nstep 121: action=MOVE_DOWN; reason=; stats: health=9, food=5, water=4, energy=9\nimage:\nimage_id: frame_t121\nimage_caption: The player is on a grassy terrain with a small tree to the right, a stone path to the left, and a sand patch below, while a blue creature (likely a zombie) stands nearby. The inventory bar at the bottom shows 4 items in the first slot, 4 in the second, and\n"
+  },
+  {
+   "uid": "t=122",
+   "rendered": "[t=122] ()\nstep 122: action=MOVE_UP; reason=; stats: health=9, food=5, water=4, energy=9\nimage:\nimage_id: frame_t122\nimage_caption: The player is on a grassy terrain with a stone path to the left, and a single wooden fence post nearby; no creatures or placed objects are visible. The inventory bar at the bottom shows 4 items: a red item (possibly a redstone or food), a blue item (perhaps a tool or potion),\n"
+  },
+  {
+   "uid": "t=123",
+   "rendered": "[t=123] ()\nstep 123: action=MOVE_UP; reason=; stats: health=9, food=5, water=4, energy=9\nimage:\nimage_id: frame_t123\nimage_caption: The player stands on green grass terrain adjacent to a gray stone path, with a single brown chest nearby, and the inventory bar at the bottom shows 100% health, 4 wood, and 2 iron.\n"
+  },
+  {
+   "uid": "t=124",
+   "rendered": "[t=124] ()\nstep 124: action=MAKE_WOOD_SWORD; reason=; stats: health=9, food=5, water=4, energy=9\nimage:\nimage_id: frame_t124\nimage_caption: The player stands on green grass terrain adjacent to a gray stone path, with a single brown chest nearby, and the inventory bar at the bottom shows 4 items: a red heart (health), a white item (possibly a tool or food), a blue item (perhaps a potion or resource), and a white number '\n"
+  },
+  {
+   "uid": "t=125",
+   "rendered": "[t=125] ()\nstep 125: action=MOVE_LEFT; reason=; stats: health=9, food=5, water=4, energy=9\nimage:\nimage_id: frame_t125\nimage_caption: The player stands on a green grassy terrain adjacent to a gray stone path, with several dark, blocky creatures (likely zombies or skeletons) scattered nearby. The inventory bar at the bottom shows the player has 10 wood, 4 stone, and 2 iron items, suggesting they are equipped for survival and\n"
+  },
+  {
+   "uid": "t=126",
+   "rendered": "[t=126] ()\nstep 126: action=MOVE_LEFT; reason=; stats: health=9, food=5, water=4, energy=9\nimage:\nimage_id: frame_t126\nimage_caption: The player stands on a grassy terrain adjacent to a stone path, with a tree nearby and a small wooden chest on the grass; the inventory bar at the bottom shows 4 items (including 4 diamonds) and 2 other items, while the top-right corner features a skeleton and a cow.\n"
+  },
+  {
+   "uid": "t=127",
+   "rendered": "[t=127] ()\nstep 127: action=MAKE_STONE_PICKAXE; reason=; stats: health=9, food=5, water=4, energy=9\nimage:\nimage_id: frame_t127\nimage_caption: The player stands on a green grassy area adjacent to a gray stone path, with a small tree nearby and a brown chest in the grass; the inventory bar at the bottom shows 4 items (including 4 diamonds) and 2 other items, while the top-right corner features a white creature (likely a skeleton\n"
+  },
+  {
+   "uid": "t=128",
+   "rendered": "[t=128] ()\nstep 128: action=MOVE_RIGHT; reason=; stats: health=9, food=5, water=4, energy=9\nimage:\nimage_id: frame_t128\nimage_caption: The player is on a green grassy terrain with scattered grey stone blocks and a few dark, possibly coal or iron, blocks nearby; a small brown object (perhaps a chest or plant) sits on the grass. The inventory bar at the bottom shows 10 items: 1 red item (possibly a redstone\n"
+  },
+  {
+   "uid": "t=129",
+   "rendered": "[t=129] ()\nstep 129: action=MOVE_LEFT; reason=; stats: health=9, food=5, water=4, energy=9\nimage:\nimage_id: frame_t129\nimage_caption: The player stands on a green grassy area adjacent to a gray stone path, with a small tree nearby and a brown chest in the grass; the inventory bar at the bottom shows 4 items (including 4 diamonds) and 2 other items, while the top-right corner features a white skeleton and a black zombie\n"
+  },
+  {
+   "uid": "t=130",
+   "rendered": "[t=130] ()\nstep 130: action=MOVE_RIGHT; reason=; stats: health=9, food=5, water=4, energy=8\nimage:\nimage_id: frame_t130\nimage_caption: The player stands on a green grassy terrain with a few scattered grey stone blocks and a small brown object (possibly a chest or loot box) nearby; no water, trees, or lava are visible. The inventory bar at the bottom shows 4 items: a red heart (health), a white skull (possibly a\n"
+  },
+  {
+   "uid": "t=131",
+   "rendered": "[t=131] ()\nstep 131: action=DO; reason=; stats: health=9, food=5, water=4, energy=8\nimage:\nimage_id: frame_t131\nimage_caption: The player stands on a green grassy terrain with a few scattered grey stone blocks and a small brown object (possibly a chest or loot box) nearby; no water, trees, or lava are visible. The inventory bar at the bottom shows a red heart (health), a blue item (possibly a tool or potion),\n"
+  },
+  {
+   "uid": "t=132",
+   "rendered": "[t=132] ()\nstep 132: action=MAKE_WOOD_PICKAXE; reason=; stats: health=9, food=5, water=4, energy=8\nimage:\nimage_id: frame_t132\nimage_caption: The player stands on green grass next to a gray stone path, with a few scattered gray rocks and a small brown chest nearby; no trees, water, or lava are visible. The inventory bar at the bottom shows 4 items: a red heart (health), a white skull (possibly a zombie or skeleton), a\n"
+  },
+  {
+   "uid": "t=133",
+   "rendered": "[t=133] ()\nstep 133: action=MOVE_LEFT; reason=; stats: health=9, food=5, water=4, energy=8\nimage:\nimage_id: frame_t133\nimage_caption: The player stands on a grassy terrain adjacent to a stone path, with a single tree nearby and a small wooden chest on the grass. The inventory bar at the bottom shows 4 items: a red heart (health), a blue item (possibly a tool or resource), a white item (perhaps a food or potion\n"
+  },
+  {
+   "uid": "t=134",
+   "rendered": "[t=134] ()\nstep 134: action=MOVE_UP; reason=; stats: health=9, food=5, water=4, energy=8\nimage:\nimage_id: frame_t134\nimage_caption: The player stands on a grassy tile next to a stone path, with a single tree trunk visible in the grass, and a small wooden chest nearby. The inventory bar at the bottom shows 4 items: a red heart (health), a blue item (possibly a tool or potion), a white item (perhaps a\n"
+  },
+  {
+   "uid": "t=135",
+   "rendered": "[t=135] ()\nstep 135: action=MOVE_LEFT; reason=; stats: health=9, food=5, water=4, energy=8\nimage:\nimage_id: frame_t135\nimage_caption: The player stands on a grassy terrain adjacent to a stone path, with a single tree nearby and a small wooden chest on the grass. The inventory bar at the bottom shows 4 items: a red heart (health), a blue diamond (possibly a resource or tool), a white item (perhaps a tool or food\n"
+  },
+  {
+   "uid": "t=136",
+   "rendered": "[t=136] ()\nstep 136: action=MOVE_RIGHT; reason=; stats: health=9, food=5, water=3, energy=8\nimage:\nimage_id: frame_t136\nimage_caption: The player is on a grassy terrain with scattered stone blocks and a few dark, possibly coal or iron, ore deposits nearby; a small brown object (perhaps a plant or chest) sits on the grass. The inventory bar at the bottom shows a red item (possibly a redstone or potion), a brown item (\n"
+  },
+  {
+   "uid": "t=137",
+   "rendered": "[t=137] ()\nstep 137: action=MOVE_RIGHT; reason=; stats: health=9, food=5, water=3, energy=8\nimage:\nimage_id: frame_t137\nimage_caption: The player stands on green grass terrain adjacent to a gray stone path, with a few scattered dark gray rocks and a small brown chest nearby; no water, trees, or lava are visible. A single white creature (likely a zombie or skeleton) is in the upper right, and a blue creature (possibly a cow or\n"
+  },
+  {
+   "uid": "t=138",
+   "rendered": "[t=138] ()\nstep 138: action=DO; reason=; stats: health=9, food=5, water=3, energy=8\nimage:\nimage_id: frame_t138\nimage_caption: The player stands on green grass terrain adjacent to a gray stone path, with a single brown chest nearby and a few scattered dark rocks; no creatures or placed objects like furnaces or tables are visible. The inventory bar at the bottom shows a red apple, a brown cow, a blue potion, and a white egg,\n"
+  },
+  {
+   "uid": "t=139",
+   "rendered": "[t=139] ()\nstep 139: action=MOVE_UP; reason=; stats: health=9, food=5, water=3, energy=8\nimage:\nimage_id: frame_t139\nimage_caption: The player stands on green grass terrain, surrounded by scattered stone blocks and a few dark, possibly coal or iron, blocks nearby; a small brown chest sits close to the player. In the inventory bar at the bottom, the player holds a red apple, a blue potion, a white item (possibly a shield or tool\n"
+  },
+  {
+   "uid": "t=140",
+   "rendered": "[t=140] ()\nstep 140: action=MOVE_RIGHT; reason=; stats: health=9, food=5, water=3, energy=8\nimage:\nimage_id: frame_t140\nimage_caption: The player stands on green grass in a top-down survival game, surrounded by scattered grey stone blocks, a few dark grey coal-like objects, and a single brown chest nearby; no creatures or plants are visible. The inventory bar at the bottom shows a red apple, a brown cow, a blue potion, a white egg\n"
+  },
+  {
+   "uid": "t=141",
+   "rendered": "[t=141] ()\nstep 141: action=MOVE_DOWN; reason=; stats: health=9, food=4, water=3, energy=8\nimage:\nimage_id: frame_t141\nimage_caption: The player stands on green grass in a top-down survival game, surrounded by more grass and a few scattered grey stone blocks on the left. The inventory bar at the bottom shows 94 wood, 4 stone, 1 iron, and 6 diamonds, indicating the player has collected various resources.\n"
+  },
+  {
+   "uid": "t=142",
+   "rendered": "[t=142] ()\nstep 142: action=MOVE_LEFT; reason=; stats: health=9, food=4, water=3, energy=8\nimage:\nimage_id: frame_t142\nimage_caption: The player stands on a green grassy terrain with a few scattered grey stone blocks and a single brown chest nearby, while the inventory bar at the bottom shows 94 coal, 4 iron, 1 diamond, and 6 wood items.\n"
+  },
+  {
+   "uid": "t=143",
+   "rendered": "[t=143] ()\nstep 143: action=MOVE_LEFT; reason=; stats: health=9, food=4, water=3, energy=8\nimage:\nimage_id: frame_t143\nimage_caption: The player stands on green grass next to a gray stone path, with a single gray stone block and a brown chest nearby; no creatures or placed objects are visible. The inventory bar at the bottom shows 9 red hearts (health), 4 blue items (likely food or tools), 1 green item (possibly a\n"
+  },
+  {
+   "uid": "t=144",
+   "rendered": "[t=144] ()\nstep 144: action=MAKE_WOOD_SWORD; reason=; stats: health=9, food=4, water=3, energy=8\nimage:\nimage_id: frame_t144\nimage_caption: The player stands on green grass next to a gray stone path, with a single gray stone block and a brown chest nearby; no creatures or placed objects are visible. The inventory bar at the bottom shows 9 red hearts (health), 4 blue items (possibly water or food), 1 green item (perhaps a\n"
+  },
+  {
+   "uid": "t=145",
+   "rendered": "[t=145] ()\nstep 145: action=MOVE_RIGHT; reason=; stats: health=9, food=4, water=3, energy=8\nimage:\nimage_id: frame_t145\nimage_caption: The player stands on a green grassy terrain with a stone path to the left, surrounded by scattered dark gray rocks and a few small brown objects that appear to be placed items or resources. The inventory bar at the bottom shows 94 units of a red item (likely coal or iron), 4 units of a\n"
+  },
+  {
+   "uid": "t=146",
+   "rendered": "[t=146] ()\nstep 146: action=MOVE_UP; reason=; stats: health=9, food=4, water=3, energy=8\nimage:\nimage_id: frame_t146\nimage_caption: The player stands on green grass next to a gray stone path, with a stone chest nearby, and the inventory bar at the bottom shows 94 wood, 4 iron, 1 coal, and 6 diamonds.\n"
+  },
+  {
+   "uid": "t=147",
+   "rendered": "[t=147] ()\nstep 147: action=DO; reason=; stats: health=9, food=4, water=3, energy=8\nimage:\nimage_id: frame_t147\nimage_caption: The player stands on green grass next to a gray stone path, with a stone chest nearby, and the inventory bar at the bottom shows 94 wood, 4 iron, 1 coal, and 6 diamonds.\n"
+  },
+  {
+   "uid": "t=148",
+   "rendered": "[t=148] ()\nstep 148: action=DO; reason=; stats: health=9, food=4, water=3, energy=8\nimage:\nimage_id: frame_t148\nimage_caption: The player stands on green grass next to a gray stone path, with a stone chest nearby, and the inventory bar at the bottom shows 94 wood, 4 iron, 1 coal, and 6 diamonds.\n"
+  },
+  {
+   "uid": "t=149",
+   "rendered": "[t=149] ()\nstep 149: action=PLACE_PLANT; reason=; stats: health=9, food=4, water=3, energy=8\nimage:\nimage_id: frame_t149\nimage_caption: The player stands on green grass near a gray stone path with a stone block and a chest nearby, while the inventory bar at the bottom shows 94 wood, 4 iron, 1 coal, and 6 diamonds.\n"
+  },
+  {
+   "uid": "t=150",
+   "rendered": "[t=150] ()\nstep 150: action=MOVE_RIGHT; reason=; stats: health=9, food=4, water=3, energy=8\nimage:\nimage_id: frame_t150\nimage_caption: The player stands on green grass in a top-down survival game, surrounded by scattered grey stone blocks, a few dark grey coal-like objects, and a single brown chest nearby. The inventory bar at the bottom shows 4 red hearts (health), 4 blue potions (healing), 1 green item (possibly a\n"
+  },
+  {
+   "uid": "t=151",
+   "rendered": "[t=151] ()\nstep 151: action=DO; reason=; stats: health=9, food=4, water=3, energy=8\nimage:\nimage_id: frame_t151\nimage_caption: The player stands on green grass in a top-down survival game, surrounded by scattered stone blocks, a few dark gray coal-like objects, and a single wooden chest nearby. The inventory bar at the bottom shows the player has 4 red hearts (health), 4 blue potions, 1 green item (possibly a plant\n"
+  },
+  {
+   "uid": "t=152",
+   "rendered": "[t=152] ()\nstep 152: action=MAKE_IRON_PICKAXE; reason=; stats: health=9, food=4, water=3, energy=8\nimage:\nimage_id: frame_t152\nimage_caption: The player stands on green grass in a top-down survival game, surrounded by scattered grey stone blocks and a few dark, possibly coal or iron, ore deposits. The inventory bar at the bottom shows the player has 4 red hearts (health), 4 blue potions (healing), 1 green item (possibly a\n"
+  },
+  {
+   "uid": "t=153",
+   "rendered": "[t=153] ()\nstep 153: action=MOVE_LEFT; reason=; stats: health=9, food=4, water=3, energy=8\nimage:\nimage_id: frame_t153\nimage_caption: The player stands on green grass next to a gray stone wall, with a small brown chest nearby, and the inventory bar at the bottom shows 9 wood, 4 stone, 1 iron, and 6 coal.\n"
+  },
+  {
+   "uid": "t=154",
+   "rendered": "[t=154] ()\nstep 154: action=DO; reason=; stats: health=9, food=4, water=3, energy=8\nimage:\nimage_id: frame_t154\nimage_caption: The player stands on green grass in a top-down survival game, surrounded by a stone wall with a black diamond-shaped pattern, a few scattered dark rocks, and a small brown chest nearby. The inventory bar at the bottom shows 9 wood, 4 stone, 1 iron, and 6 coal, indicating the\n"
+  },
+  {
+   "uid": "t=155",
+   "rendered": "[t=155] ()\nstep 155: action=SLEEP; reason=; stats: health=9, food=4, water=3, energy=8\nimage:\nimage_id: frame_t155\nimage_caption: The image shows a dark, textured ground surface resembling stone or dirt, with no visible grass, sand, water, trees, or lava. No creatures or placed objects are visible. The inventory bar at the bottom displays 9 red hearts (health), 4 blue items (likely food or potions), 1 green item\n"
+  },
+  {
+   "uid": "t=156",
+   "rendered": "[t=156] ()\nstep 156: action=MOVE_UP; reason=; stats: health=9, food=4, water=3, energy=8\nimage:\nimage_id: frame_t156\nimage_caption: The image shows a dark, textured ground surface resembling stone or dirt, with no visible grass, sand, water, trees, or lava. No creatures or placed objects are visible. The inventory bar at the bottom displays 9 red hearts (health), 4 blue items (likely food or potions), 1 green item\n"
+  },
+  {
+   "uid": "t=157",
+   "rendered": "[t=157] ()\nstep 157: action=MOVE_RIGHT; reason=; stats: health=9, food=4, water=3, energy=8\nimage:\nimage_id: frame_t157\nimage_caption: The image shows a dark, textured ground surface consistent with stone or coal ore in the top-down survival game Crafter, with no visible grass, sand, water, trees, or lava. No creatures or placed objects like tables or furnaces are present. The inventory bar at the bottom displays 9 red hearts (health\n"
+  },
+  {
+   "uid": "t=158",
+   "rendered": "[t=158] ()\nstep 158: action=MOVE_DOWN; reason=; stats: health=9, food=4, water=3, energy=8\nimage:\nimage_id: frame_t158\nimage_caption: The image shows a dark, textured ground surface resembling stone or coal, with no visible grass, sand, water, trees, or lava. No creatures or placed objects are present. The inventory bar at the bottom displays 9 red hearts (health), 4 blue items (likely food or potions), 1 green item\n"
+  },
+  {
+   "uid": "t=159",
+   "rendered": "[t=159] ()\nstep 159: action=MOVE_UP; reason=; stats: health=9, food=4, water=2, energy=8\nimage:\nimage_id: frame_t159\nimage_caption: The image shows a dark, textured ground surface resembling stone or coal, with no visible grass, sand, water, trees, or lava. No creatures or placed objects are visible. The inventory bar at the bottom displays 94 red items (likely coal or ore), 4 brown items (possibly wood or dirt),\n"
+  },
+  {
+   "uid": "t=160",
+   "rendered": "[t=160] ()\nstep 160: action=MOVE_RIGHT; reason=; stats: health=9, food=4, water=2, energy=8\nimage:\nimage_id: frame_t160\nimage_caption: The image shows a dark, textured ground surface resembling stone or dirt, with no visible grass, sand, water, trees, or lava. No creatures or placed objects are visible. The inventory bar at the bottom displays 9 red hearts (health), 4 brown items (likely wood or coal), 2 blue items\n"
+  },
+  {
+   "uid": "t=161",
+   "rendered": "[t=161] ()\nstep 161: action=MOVE_DOWN; reason=; stats: health=9, food=4, water=2, energy=8\nimage:\nimage_id: frame_t161\nimage_caption: The image shows a dark, textured ground surface resembling stone or dirt, with no visible grass, sand, water, trees, or lava. No creatures or placed objects are visible. The inventory bar at the bottom displays 9 red hearts (health), 4 brown items (likely wood or coal), 2 blue items\n"
+  },
+  {
+   "uid": "t=162",
+   "rendered": "[t=162] ()\nstep 162: action=MOVE_UP; reason=; stats: health=9, food=4, water=2, energy=8\nimage:\nimage_id: frame_t162\nimage_caption: The image shows a dark, textured ground surface resembling stone or dirt, with no visible grass, sand, water, trees, or lava. No creatures or placed objects are visible. The inventory bar at the bottom displays 94 red items (likely food or health), 4 brown items (possibly wood or tools),\n"
+  },
+  {
+   "uid": "t=163",
+   "rendered": "[t=163] ()\nstep 163: action=MOVE_DOWN; reason=; stats: health=9, food=4, water=2, energy=8\nimage:\nimage_id: frame_t163\nimage_caption: The image shows a dark, textured terrain that appears to be stone or dirt, with no visible grass, sand, water, trees, or lava. There are no creatures or placed objects visible. The inventory bar at the bottom displays 94 red items (likely coal or iron), 4 blue items (possibly diamonds\n"
+  },
+  {
+   "uid": "t=164",
+   "rendered": "[t=164] ()\nstep 164: action=MOVE_DOWN; reason=; stats: health=9, food=4, water=2, energy=8\nimage:\nimage_id: frame_t164\nimage_caption: The image shows a dark, textured ground surface consistent with stone or dirt terrain, with no visible grass, sand, water, trees, or placed objects like tables or furnaces. The inventory bar at the bottom displays 94 red hearts (health), 4 brown items (likely wood or coal), 2 green\n"
+  },
+  {
+   "uid": "t=165",
+   "rendered": "[t=165] ()\nstep 165: action=MOVE_RIGHT; reason=; stats: health=9, food=4, water=2, energy=8\nimage:\nimage_id: frame_t165\nimage_caption: The image shows a dark, textured ground surface resembling stone or dirt, with no visible grass, sand, water, trees, or lava. No creatures or placed objects are visible in the environment. The inventory bar at the bottom displays 94 redstone, 4 cobblestone, 2 wood, and\n"
+  },
+  {
+   "uid": "t=166",
+   "rendered": "[t=166] ()\nstep 166: action=MOVE_UP; reason=; stats: health=9, food=4, water=2, energy=9\nimage:\nimage_id: frame_t166\nimage_caption: The image shows a dark, textured ground surface consistent with stone or dirt in the top-down game Crafter, with no visible grass, sand, water, trees, or lava. No creatures or placed objects are visible in the frame. The inventory bar at the bottom displays 94 red items (likely coal or iron\n"
+  },
+  {
+   "uid": "t=167",
+   "rendered": "[t=167] ()\nstep 167: action=DO; reason=; stats: health=9, food=4, water=2, energy=9\nimage:\nimage_id: frame_t167\nimage_caption: The player stands on a grassy terrain with scattered grey stone blocks and a single dark grey coal ore block nearby, with no water, trees, or creatures visible. The inventory bar at the bottom shows 9 wood, 4 stone, 2 iron, and 7 coal, indicating the player has collected these materials\n"
+  },
+  {
+   "uid": "t=168",
+   "rendered": "[t=168] ()\nstep 168: action=MOVE_RIGHT; reason=; stats: health=9, food=4, water=2, energy=9\nimage:\nimage_id: frame_t168\nimage_caption: The player stands on a grassy terrain with scattered grey stone blocks and a few dark, possibly coal or iron, ore deposits nearby; no creatures or placed objects like furnaces or tables are visible. The inventory bar at the bottom shows 4 red hearts (health), 4 blue items (likely food or potions),\n"
+  },
+  {
+   "uid": "t=169",
+   "rendered": "[t=169] ()\nstep 169: action=MOVE_DOWN; reason=; stats: health=9, food=4, water=2, energy=9\nimage:\nimage_id: frame_t169\nimage_caption: The player stands on green grass in a top-down survival game, surrounded by scattered grey stone blocks and several dark, pixelated creatures that appear to be zombies or skeletons. The inventory bar at the bottom shows 4 red hearts (health), 4 blue items (possibly food or potions), 2 green items (perhaps\n"
+  },
+  {
+   "uid": "t=170",
+   "rendered": "[t=170] ()\nstep 170: action=NOOP; reason=; stats: health=9, food=4, water=2, energy=9\nimage:\nimage_id: frame_t170\nimage_caption: The player stands on a grassy terrain with scattered grey stone blocks to the left and several dark, pixelated rock formations (likely coal or iron ore) scattered around the periphery. The inventory bar at the bottom shows 9 wood, 4 stone, 1 iron, 2 coal, and 2 diamonds\n"
+  },
+  {
+   "uid": "t=171",
+   "rendered": "[t=171] ()\nstep 171: action=DO; reason=; stats: health=9, food=4, water=2, energy=9\nimage:\nimage_id: frame_t171\nimage_caption: The player stands on a grassy terrain with scattered dark gray rocks or stone blocks around them, and a small blue-tipped object (possibly a tool or item) is visible in their inventory bar. The inventory bar at the bottom shows 9 red hearts (health), 4 blue items (possibly food or potions),\n"
+  },
+  {
+   "uid": "t=172",
+   "rendered": "[t=172] ()\nstep 172: action=MOVE_UP; reason=; stats: health=9, food=4, water=2, energy=9\nimage:\nimage_id: frame_t172\nimage_caption: The player stands on a grassy terrain with scattered gray stone blocks and a single dark gray chest nearby, while the inventory bar at the bottom shows 4 red hearts (health), 4 blue items (likely food or potions), 2 green items (possibly tools or materials), and 2 white items (perhaps coins\n"
+  },
+  {
+   "uid": "t=173",
+   "rendered": "[t=173] ()\nstep 173: action=MOVE_LEFT; reason=; stats: health=9, food=3, water=2, energy=9\nimage:\nimage_id: frame_t173\nimage_caption: The player stands on green grass in a top-down view, surrounded by grey stone blocks and scattered dark grey/black rocks, with a small blue object (possibly a water source or item) nearby. The inventory bar at the bottom shows 1 red heart (health), 1 brown item (likely wood or coal),\n"
+  },
+  {
+   "uid": "t=174",
+   "rendered": "[t=174] ()\nstep 174: action=MOVE_RIGHT; reason=; stats: health=9, food=3, water=2, energy=9\nimage:\nimage_id: frame_t174\nimage_caption: The player stands on a grassy terrain with scattered grey stone blocks and dark, possibly coal or iron ore, blocks nearby; no creatures or placed objects are visible. The inventory bar at the bottom shows 1 red heart (health), 1 brown item (likely wood or a tool), 1 blue item (possibly\n"
+  },
+  {
+   "uid": "t=175",
+   "rendered": "[t=175] ()\nstep 175: action=MOVE_RIGHT; reason=; stats: health=9, food=3, water=2, energy=9\nimage:\nimage_id: frame_t175\nimage_caption: The player stands on a grassy terrain dotted with scattered dark rocks and a few small, dark, possibly mineral-rich patches; no water, trees, or creatures are visible. The inventory bar at the bottom shows a red heart (health), a brown item (likely wood or a tool), a blue item (possibly a\n"
+  },
+  {
+   "uid": "t=176",
+   "rendered": "[t=176] ()\nstep 176: action=MAKE_WOOD_PICKAXE; reason=; stats: health=9, food=3, water=2, energy=9\nimage:\nimage_id: frame_t176\nimage_caption: The player stands on a grassy terrain dotted with scattered dark grey stone blocks and a few greyish-black coal-like objects, with no visible water, trees, or creatures. The inventory bar at the bottom shows 10 red hearts (health), 1 brown item (likely wood or a tool), 1 blue\n"
+  },
+  {
+   "uid": "t=177",
+   "rendered": "[t=177] ()\nstep 177: action=MOVE_UP; reason=; stats: health=9, food=3, water=2, energy=9\nimage:\nimage_id: frame_t177\nimage_caption: The player stands on a grassy terrain dotted with scattered grey stone blocks and dark, possibly coal or iron ore, blocks; no water, trees, or lava are visible. The inventory bar at the bottom shows 1 red heart (health), 1 blue item (possibly a potion or tool), 2 green items\n"
+  },
+  {
+   "uid": "t=178",
+   "rendered": "[t=178] ()\nstep 178: action=MOVE_RIGHT; reason=; stats: health=7, food=3, water=2, energy=9\nimage:\nimage_id: frame_t178\nimage_caption: The player stands on a green grassy terrain, surrounded by scattered dark grey rocks and a few small, dark pixelated objects that appear to be coal or iron ore. The inventory bar at the bottom shows a red heart (health), a blue item (possibly a tool or potion), a green item (perhaps a plant\n"
+  },
+  {
+   "uid": "t=179",
+   "rendered": "[t=179] ()\nstep 179: action=MOVE_UP; reason=; stats: health=7, food=3, water=2, energy=9\nimage:\nimage_id: frame_t179\nimage_caption: The player stands on a vast green grassy field, surrounded by several dark, pixelated creatures that appear to be zombies or skeletons, with a few scattered grey rocks nearby. The inventory bar at the bottom shows a red heart (health), a brown block (wood or coal), a blue item (possibly a tool or\n"
+  },
+  {
+   "uid": "t=180",
+   "rendered": "[t=180] ()\nstep 180: action=MAKE_WOOD_PICKAXE; reason=; stats: health=7, food=3, water=2, energy=9\nimage:\nimage_id: frame_t180\nimage_caption: The player stands on a green grassy terrain, surrounded by several dark, pixelated creatures that appear to be zombies or skeletons, with a few scattered grey rocks nearby. The inventory bar at the bottom shows a red heart (health), a brown item (likely wood or a tool), a blue item (possibly a potion\n"
+  },
+  {
+   "uid": "t=181",
+   "rendered": "[t=181] ()\nstep 181: action=DO; reason=; stats: health=7, food=3, water=2, energy=9\nimage:\nimage_id: frame_t181\nimage_caption: The player stands on a green grassy terrain, surrounded by several dark, pixelated creatures that appear to be zombies or skeletons, with a few scattered grey rocks nearby. The inventory bar at the bottom shows a red heart (health), a brown item (likely wood or a tool), a blue item (possibly a potion\n"
+  },
+  {
+   "uid": "t=182",
+   "rendered": "[t=182] ()\nstep 182: action=DO; reason=; stats: health=7, food=3, water=2, energy=9\nimage:\nimage_id: frame_t182\nimage_caption: The player stands on a green grassy terrain, surrounded by several dark, pixelated creatures that appear to be zombies or skeletons, with no visible placed objects or water sources nearby. The inventory bar at the bottom shows a red heart (health), a brown item (likely wood or coal), a blue item (possibly iron\n"
+  },
+  {
+   "uid": "t=183",
+   "rendered": "[t=183] ()\nstep 183: action=DO; reason=; stats: health=7, food=3, water=1, energy=9\nimage:\nimage_id: frame_t183\nimage_caption: The player stands on a green, grassy terrain with several dark, pixelated creatures scattered nearby, likely hostile mobs like zombies or skeletons, while the inventory bar at the bottom shows a heart (health), a brown item (possibly food or wood), a blue item (perhaps a tool or potion), and a number\n"
+  },
+  {
+   "uid": "t=184",
+   "rendered": "[t=184] ()\nstep 184: action=MOVE_UP; reason=; stats: health=7, food=3, water=1, energy=9\nimage:\nimage_id: frame_t184\nimage_caption: The player stands on a green grassy terrain, surrounded by several dark, pixelated creatures that appear to be zombies or skeletons, with a few scattered grey rocks nearby. The inventory bar at the bottom shows a red heart (health), a brown item (likely wood or a tool), a blue item (possibly a potion\n"
+  },
+  {
+   "uid": "t=185",
+   "rendered": "[t=185] ()\nstep 185: action=MOVE_UP; reason=; stats: health=5, food=3, water=1, energy=9\nimage:\nimage_id: frame_t185\nimage_caption: The player stands on a green, grassy terrain with scattered dark purple rocks or debris nearby, and a small, pixelated yellow object (possibly a flower or item) lies close to the player. The inventory bar at the bottom shows a red heart (health), a brown item (likely wood or a tool), a\n"
+  },
+  {
+   "uid": "t=186",
+   "rendered": "[t=186] ()\nstep 186: action=DO; reason=; stats: health=5, food=3, water=1, energy=9\nimage:\nimage_id: frame_t186\nimage_caption: The player stands on a grassy terrain dotted with scattered dark rocks and a few small, dark, possibly organic objects, with no visible water, sand, trees, or placed objects like tables or furnaces. The inventory bar at the bottom shows 1 red heart (health), 1 brown item (likely wood or\n"
+  },
+  {
+   "uid": "t=187",
+   "rendered": "[t=187] ()\nstep 187: action=NOOP; reason=; stats: health=5, food=3, water=1, energy=9\nimage:\nimage_id: frame_t187\nimage_caption: The player stands on a green grassy terrain, surrounded by scattered dark pixelated objects that appear to be rocks or debris, with no visible water, trees, or placed objects like tables or furnaces. The inventory bar at the bottom shows 1 red heart (health), 1 blue item (possibly a tool or\n"
+  },
+  {
+   "uid": "t=188",
+   "rendered": "[t=188] ()\nstep 188: action=MOVE_RIGHT; reason=; stats: health=5, food=3, water=1, energy=9\nimage:\nimage_id: frame_t188\nimage_caption: The player stands on a green, grassy terrain with scattered dark purple patches, likely dirt or shadowed ground, and a few small, dark pixelated objects nearby that could be rocks or unidentifiable debris. The inventory bar at the bottom shows the player has 3 red hearts (health), 1 brown item\n"
+  },
+  {
+   "uid": "t=189",
+   "rendered": "[t=189] ()\nstep 189: action=MOVE_UP; reason=; stats: health=5, food=3, water=1, energy=9\nimage:\nimage_id: frame_t189\nimage_caption: The player stands on a patch of green grass in a top-down view, surrounded by darker, pixelated terrain that appears to be a mix of dirt or stone, with no visible water, trees, or placed objects like furnaces or tables. The inventory bar at the bottom shows 1 red heart (health),\n"
+  },
+  {
+   "uid": "t=190",
+   "rendered": "[t=190] ()\nstep 190: action=MOVE_RIGHT; reason=; stats: health=3, food=3, water=1, energy=9\nimage:\nimage_id: frame_t190\nimage_caption: The player stands on a green, grassy terrain with scattered dark patches, likely dirt or shadowed ground, and a few small, pixelated objects nearby that could be plants or debris. The inventory bar at the bottom shows a red heart (health), a brown item (possibly wood or a tool), a blue item\n"
+  },
+  {
+   "uid": "t=191",
+   "rendered": "[t=191] ()\nstep 191: action=DO; reason=; stats: health=3, food=3, water=1, energy=9\nimage:\nimage_id: frame_t191\nimage_caption: The player stands on a green, pixelated grassy terrain, surrounded by similar grassy ground with scattered dark purple patches, likely representing dirt or shadowed areas. The inventory bar at the bottom shows the player has 1 red heart (health), 1 blue item (possibly a tool or resource), 9 green\n"
+  },
+  {
+   "uid": "t=192",
+   "rendered": "[t=192] ()\nstep 192: action=MOVE_UP; reason=; stats: health=3, food=3, water=1, energy=9\nimage:\nimage_id: frame_t192\nimage_caption: The player stands on a green grassy terrain, surrounded by scattered dark patches that appear to be dirt or shadowy ground cover, with no visible trees, stones, or water. The inventory bar at the bottom shows the player has 1 red heart (health), 1 brown item (likely wood or a tool),\n"
+  },
+  {
+   "uid": "t=193",
+   "rendered": "[t=193] ()\nstep 193: action=PLACE_STONE; reason=; stats: health=3, food=3, water=1, energy=9\nimage:\nimage_id: frame_t193\nimage_caption: The player stands on a green grassy terrain, surrounded by scattered dark rocks and a few small, indistinct purple objects that could be plants or debris. The inventory bar at the bottom shows the player has 1 red heart (health), 1 brown item (likely wood or a tool), 1 blue item\n"
+  },
+  {
+   "uid": "t=194",
+   "rendered": "[t=194] ()\nstep 194: action=MOVE_DOWN; reason=; stats: health=3, food=3, water=1, energy=9\nimage:\nimage_id: frame_t194\nimage_caption: The player stands on a patch of green grass in a top-down view, surrounded by darker, uneven terrain that appears to be dirt or stone, with no visible water, trees, or placed objects. The inventory bar at the bottom shows 1 red heart (health), 1 brown item (likely wood or coal),\n"
+  },
+  {
+   "uid": "t=195",
+   "rendered": "[t=195] ()\nstep 195: action=MOVE_UP; reason=; stats: health=3, food=3, water=1, energy=9\nimage:\nimage_id: frame_t195\nimage_caption: The player stands on a dark, pixelated grassy terrain with scattered darker patches, likely shadows or sparse vegetation, and a few small, indistinct objects nearby. The inventory bar at the bottom shows the player has 10 wood, 1 stone, 1 iron, 1 coal, and 1\n"
+  },
+  {
+   "uid": "t=196",
+   "rendered": "[t=196] ()\nstep 196: action=MOVE_UP; reason=; stats: health=1, food=3, water=1, energy=9\nimage:\nimage_id: frame_t196\nimage_caption: The player stands on a patch of green grass in a pixelated, top-down landscape that appears to be a mix of grassy terrain and darker, possibly rocky or forested ground. The inventory bar at the bottom shows the player has 1 red heart (health), 1 brown item (likely wood or a tool\n"
+  },
+  {
+   "uid": "t=197",
+   "rendered": "[t=197] ()\nstep 197: action=DO; reason=; stats: health=0, food=3, water=1, energy=8\nimage:\nimage_id: frame_t197\nimage_caption: The player stands on a grassy terrain with a few scattered dark patches, likely shadows or low vegetation, and a small tree or bush to the right. The inventory bar at the bottom shows the player has 1 wood, 1 stone, 1 iron, and 1 coal, suggesting they are equipped for basic\n"
+  }
+ ],
+ "h3": [
+  {
+   "text": "[memory note t=1 .. t=13]\n- t=1: SLEEP; health=9, food=9, water=9, energy=9; image_t1: grassy terrain, white/red creature (upper right), 3 dark humanoid figures (right), inventory: red heart, brown item.\n- t=2: DO; same stats; image_t2: vast grassy field, white cow (upper right), 3 dark humanoid figures (right), inventory: red heart, brown item.\n- t=3: MOVE_UP; same stats; image_t3: grassy terrain, pixelated creatures (cows/zombies), yellow-hatted character nearby, inventory: red heart, brown item, blue item.\n- t=4: MOVE_RIGHT; same stats; image_t4: grassy terrain, brown pixelated creatures (zombies), white bone-like object nearby, inventory: red heart, blue diamond, white skull.\n- t=5: MOVE_DOWN; same stats; image_t5: grassy terrain, tree (right), scattered brown rocks, inventory: red heart, brown item, blue item, white item.\n- t=6: MOVE_UP; same stats; image_t6: grassy terrain, brown pixelated creatures (zombies), white dog-like creature nearby, inventory:",
+   "tokens": 273,
+   "units": [
+    "t=1",
+    "t=2",
+    "t=3",
+    "t=4",
+    "t=5",
+    "t=6",
+    "t=7",
+    "t=8",
+    "t=9",
+    "t=10",
+    "t=11",
+    "t=12",
+    "t=13"
+   ]
+  },
+  {
+   "text": "[memory note t=14 .. t=26]\n- t=14: DO; health=9, food=9, water=9, energy=9; image_t14: grassy field, dark trees upper right, inventory: red heart, brown, blue, white.\n- t=15: DO; same stats; image_t15: same as t14.\n- t=16: MOVE_RIGHT; same stats; image_t16: grassy terrain, brown path upward, tree/bush nearby, rock right; inventory: red apple, brown, blue.\n- t=17: PLACE_TABLE; same stats; image_t17: grassy field, brown tree trunk, rock right; inventory: red apple, brown cow, blue diamond, white question mark.\n- t=18: MAKE_WOOD_SWORD; same stats; image_t18: grassy field, tree trunk left, rock right; inventory: red apple, brown, blue.\n- t=19: DO; same stats; image_t19: grassy field, tree trunk left, rock right; inventory: 2 red berries, 2 brown blocks, 2 blue items.\n- t=20: PLACE_TABLE; same stats; image_t20: grassy field, tree trunk, rock right",
+   "tokens": 279,
+   "units": [
+    "t=14",
+    "t=15",
+    "t=16",
+    "t=17",
+    "t=18",
+    "t=19",
+    "t=20",
+    "t=21",
+    "t=22",
+    "t=23",
+    "t=24",
+    "t=25",
+    "t=26"
+   ]
+  },
+  {
+   "text": "[memory note t=27 .. t=39]\n- t=27: MOVE_UP; stats: health=9, food=8, water=8, energy=9; image_t27: green grass, brown path, stone wall right, tree trunk left; inventory: 9 wood, 6 stone, 6 iron, 2 diamonds\n- t=28: MOVE_DOWN; stats unchanged; image_t28: vast green grass; inventory: 9 red, 8 blue, 6 white, 2 black\n- t=29: PLACE_FURNACE; stats unchanged; image_t29: green grass, sparse brown patches; inventory: 9 red, 8 blue\n- t=30: MAKE_IRON_PICKAXE; stats unchanged; image_t30: green grass, sparse brown; inventory: red apple, blue item\n- t=31: MOVE_DOWN; stats: energy=8; image_t31: green grass, pixelated trees, grey stone block left; inventory: red/white item, other item\n- t=32: SLEEP; stats: energy=8; image_t32: dark stone/dirt, grey creature (zombie/skeleton) upper center; inventory: red heart\n- t=33: MOVE_RIGHT; stats: energy",
+   "tokens": 282,
+   "units": [
+    "t=27",
+    "t=28",
+    "t=29",
+    "t=30",
+    "t=31",
+    "t=32",
+    "t=33",
+    "t=34",
+    "t=35",
+    "t=36",
+    "t=37",
+    "t=38",
+    "t=39"
+   ]
+  },
+  {
+   "text": "[memory note t=40 .. t=52]\n- t=40: DO; health=9, food=8, water=8, energy=8; image_t40: dark stone/coal terrain, gray creature (upper center), red heart in inventory bar.\n- t=41: NOOP; stats unchanged; image_t41: same as t40.\n- t=42: MOVE_DOWN; health=9, food=8, water=8, energy=9; image_t42: dark stone/dirt terrain, small gray creature (center), no placed objects.\n- t=43: SLEEP; health=9, food=8, water=8, energy=9; image_t43: green grass, trees, gray stone block (left), inventory: 9 items ‘B’.\n- t=44: MOVE_RIGHT; health=9, food=8, water=8, energy=9; image_t44: grass, scattered trees/bushes, no water/sand/ores, inventory: 9 items.\n- t=45: MOVE_UP; health=9, food=8, water=8, energy=9; image_t45: grass, brown trunks, gray stone (upper right), inventory: 9 red berries, 6 blue",
+   "tokens": 282,
+   "units": [
+    "t=40",
+    "t=41",
+    "t=42",
+    "t=43",
+    "t=44",
+    "t=45",
+    "t=46",
+    "t=47",
+    "t=48",
+    "t=49",
+    "t=50",
+    "t=51",
+    "t=52"
+   ]
+  },
+  {
+   "text": "[memory note t=53 .. t=65]\n- t=53: MOVE_LEFT; health=9, food=8, water=7, energy=9; image_t53: green grass, brown patches, grey stone upper right; inventory: 96 red, 8 blue\n- t=54: MOVE_UP; health=9, food=8, water=7, energy=9; image_t54: same terrain; inventory: 2 red hearts, 6 blue, 1 white\n- t=55: MOVE_DOWN; health=9, food=8, water=7, energy=9; image_t55: same terrain; inventory: 64 red, 64 blue\n- t=56: MAKE_WOOD_PICKAXE; health=9, food=8, water=7, energy=9; image_t56: same terrain; inventory: 64 red, 64 blue\n- t=57: MOVE_LEFT; health=9, food=7, water=7, energy=9; image_t57: vast grass, brown tree trunks, grey stone upper right; inventory: red apple, blue diamond, white item, white item with question mark\n- t=58: MOVE_DOWN; health=9, food=7,",
+   "tokens": 284,
+   "units": [
+    "t=53",
+    "t=54",
+    "t=55",
+    "t=56",
+    "t=57",
+    "t=58",
+    "t=59",
+    "t=60",
+    "t=61",
+    "t=62",
+    "t=63",
+    "t=64",
+    "t=65"
+   ]
+  },
+  {
+   "text": "[memory note t=66 .. t=78]\n- t=66: MOVE_UP; health=9, food=7, water=7, energy=9; image_t66: grass, trees, grey stone block left; inventory: red heart, blue diamond, partial item\n- t=67: MOVE_DOWN; health=9, food=7, water=7, energy=9; image_t67: grass, scattered brown trees, grey stone left; inventory: red heart, blue diamond, white skull\n- t=68: MOVE_UP; health=9, food=7, water=6, energy=9; image_t68: grass, trees, grey stone left; inventory: red heart, blue potion, white item\n- t=69: MOVE_DOWN; health=9, food=7, water=6, energy=9; image_t69: grass, scattered brown tree trunks, grey stone left; inventory: red heart, blue diamond\n- t=70: MOVE_RIGHT; health=9, food=7, water=6, energy=9; image_t70: grass, brown tree-like objects, small white creatures; inventory: red heart, blue potion, green item, white item\n- t=71: MOVE_RIGHT; health=9",
+   "tokens": 280,
+   "units": [
+    "t=66",
+    "t=67",
+    "t=68",
+    "t=69",
+    "t=70",
+    "t=71",
+    "t=72",
+    "t=73",
+    "t=74",
+    "t=75",
+    "t=76",
+    "t=77",
+    "t=78"
+   ]
+  },
+  {
+   "text": "[memory note t=79 .. t=91]\n- t=79: PLACE_PLANT; health=9, food=7, water=6, energy=8; image_t79: grassy terrain, brown dirt patches, grey stone blocks upper left; inventory: red apple, blue item, white item, yellow item, single item\n- t=80: DO; health=9, food=7, water=6, energy=8; image_t80: grassy terrain, dark pixelated trees, grey stone blocks; inventory: red apple, blue item, white item, yellow item\n- t=81: PLACE_TABLE; health=9, food=7, water=6, energy=8; image_t81: grassy terrain, pixelated trees, grey stone block upper left; inventory: red apple, blue item, white item, yellow item, single gold\n- t=82: PLACE_PLANT; health=9, food=7, water=6, energy=8; image_t82: grassy terrain, scattered trees, grey stone block upper left, brown object lower right; inventory: red apple, blue item, white item, yellow item\n- t=83: MOVE_DOWN; health=9, food=6, water=6, energy=8; image_t",
+   "tokens": 282,
+   "units": [
+    "t=79",
+    "t=80",
+    "t=81",
+    "t=82",
+    "t=83",
+    "t=84",
+    "t=85",
+    "t=86",
+    "t=87",
+    "t=88",
+    "t=89",
+    "t=90",
+    "t=91"
+   ]
+  },
+  {
+   "text": "[memory note t=92 .. t=103]\n- t=92: MOVE_DOWN; health=9, food=6, water=5, energy=8; inventory: 1 iron ingot, 1 coal, 1 wood, 1 stone, 1 grass, 1 water; image: frame_t92, caption: dark stone/dirt ground, scattered black ore-like objects.\n- t=93: MOVE_UP; health=9, food=6, water=5, energy=8; image: frame_t93, caption: dark stone/coal terrain, 1 grey zombie/skeleton in upper center.\n- t=94: DO; health=9, food=6, water=5, energy=8; inventory: 10 items, 1 red heart; image: frame_t94, caption: same terrain, 1 grey zombie/skeleton.\n- t=95: MAKE_IRON_SWORD; health=9, food=6, water=5, energy=8; inventory: red heart, blue item; image: frame_t95, caption: same terrain, 1 grey zombie/skeleton.\n- t=96: PLACE_FURNACE; health=9",
+   "tokens": 262,
+   "units": [
+    "t=92",
+    "t=93",
+    "t=94",
+    "t=95",
+    "t=96",
+    "t=97",
+    "t=98",
+    "t=99",
+    "t=100",
+    "t=101",
+    "t=102",
+    "t=103"
+   ]
+  },
+  {
+   "text": "[memory note t=104 .. t=115]\n- t=104: DO; health=9, food=6, water=5, energy=9; image_t104: green grass, pixelated trees, brown rocks, white creature; inventory: red apple, blue diamond, green plant, white item.\n- t=105: MOVE_LEFT; health=9, food=6, water=5, energy=9; image_t105: green grass, brown tree-like objects, scattered bones; inventory: red heart, blue diamond, green plant.\n- t=106: MOVE_RIGHT; health=9, food=6, water=5, energy=9; image_t106: green grass, pixelated trees, scattered rocks; inventory: red apple, blue diamond, green plant, white tool-like item.\n- t=107: DO; health=9, food=6, water=5, energy=9; image_t107: green grass, trees, brown rocks; inventory: red apple, blue diamond, green plant, white bone.\n- t=108: MOVE_UP; health=9, food=6, water=5, energy=9;",
+   "tokens": 264,
+   "units": [
+    "t=104",
+    "t=105",
+    "t=106",
+    "t=107",
+    "t=108",
+    "t=109",
+    "t=110",
+    "t=111",
+    "t=112",
+    "t=113",
+    "t=114",
+    "t=115"
+   ]
+  },
+  {
+   "text": "[memory note t=116 .. t=127]\n- t=116: MOVE_DOWN; health=9, food=5, water=4, energy=9; image_t116: grass, trees, stone blocks left; inventory: red heart, blue diamond.\n- t=117: DO; same stats; image_t117: grass, trees, stone blocks left; inventory: red heart, blue diamond, white item.\n- t=118: MOVE_LEFT; same stats; image_t118: grass, stone path left, brown chest; inventory: red heart, blue diamond, grey item.\n- t=119: DO; same stats; image_t119: grass, stone path left, brown chest; inventory: 100% health, 4 wood, 2 stone.\n- t=120: MOVE_DOWN; same stats; image_t120: grass, stone path left, wooden chest, blue creature; inventory: red item, blue item.\n- t=121: MOVE_DOWN; same stats; image_t121: grass, tree right, stone path left, sand patch, blue creature; inventory: 4 items first slot, 4 second, etc",
+   "tokens": 269,
+   "units": [
+    "t=116",
+    "t=117",
+    "t=118",
+    "t=119",
+    "t=120",
+    "t=121",
+    "t=122",
+    "t=123",
+    "t=124",
+    "t=125",
+    "t=126",
+    "t=127"
+   ]
+  },
+  {
+   "text": "[memory note t=128 .. t=139]\n- t=128: MOVE_RIGHT; health=9, food=5, water=4, energy=9; image_t128: grass, grey stones, dark blocks, brown object; inventory: 10 items, 1 red\n- t=129: MOVE_LEFT; health=9, food=5, water=4, energy=9; image_t129: grass next to stone path, tree, brown chest; inventory: 4 items (4 diamonds), top-right: white skeleton, black zombie\n- t=130: MOVE_RIGHT; health=9, food=5, water=4, energy=8; image_t130: grass, grey stones, brown object; inventory: 4 items, 1 red heart, 1 white skull\n- t=131: DO; health=9, food=5, water=4, energy=8; image_t131: same as t130; inventory: red heart, blue item\n- t=132: MAKE_WOOD_PICKAXE; health=9, food=5, water=4, energy=8; image_t132",
+   "tokens": 267,
+   "units": [
+    "t=128",
+    "t=129",
+    "t=130",
+    "t=131",
+    "t=132",
+    "t=133",
+    "t=134",
+    "t=135",
+    "t=136",
+    "t=137",
+    "t=138",
+    "t=139"
+   ]
+  },
+  {
+   "text": "[memory note t=140 .. t=152]\n- t=140: MOVE_RIGHT; health=9, food=5, water=3, energy=8; inventory: red apple, brown cow, blue potion, white egg; image_id: frame_t140; grass, grey stones, coal-like objects, brown chest.\n- t=141: MOVE_DOWN; health=9, food=4, water=3, energy=8; inventory: 94 wood, 4 stone, 1 iron, 6 diamonds; image_id: frame_t141; grass, scattered grey stones left.\n- t=142: MOVE_LEFT; health=9, food=4, water=3, energy=8; inventory: 94 coal, 4 iron, 1 diamond, 6 wood; image_id: frame_t142; grass, grey stones, brown chest.\n- t=143: MOVE_LEFT; health=9, food=4, water=3, energy=8; inventory: 9 red hearts, 4 blue items, 1 green item; image_id: frame_t143; grass, grey stone path, grey stone block, brown chest.\n- t=144: MAKE_WOOD_SWORD; health=9, food=4, water=3, energy=",
+   "tokens": 291,
+   "units": [
+    "t=140",
+    "t=141",
+    "t=142",
+    "t=143",
+    "t=144",
+    "t=145",
+    "t=146",
+    "t=147",
+    "t=148",
+    "t=149",
+    "t=150",
+    "t=151",
+    "t=152"
+   ]
+  },
+  {
+   "text": "[memory note t=153 .. t=164]\n- t=153: MOVE_LEFT; health=9, food=4, water=3, energy=8; image_t153: green grass, gray stone wall, brown chest; inventory: 9 wood, 4 stone, 1 iron, 6 coal.\n- t=154: DO; health=9, food=4, water=3, energy=8; image_t154: top-down view, stone wall with black diamond pattern, scattered dark rocks, brown chest; inventory unchanged.\n- t=155: SLEEP; health=9, food=4, water=3, energy=8; image_t155: dark ground, no objects; inventory: 9 red hearts, 4 blue, 1 green.\n- t=156: MOVE_UP; health=9, food=4, water=3, energy=8; image_t156: dark ground, no objects; inventory: 9 red, 4 blue, 1 green.\n- t=157: MOVE_RIGHT; health=9, food=4, water=3, energy=8; image_t157: dark",
+   "tokens": 265,
+   "units": [
+    "t=153",
+    "t=154",
+    "t=155",
+    "t=156",
+    "t=157",
+    "t=158",
+    "t=159",
+    "t=160",
+    "t=161",
+    "t=162",
+    "t=163",
+    "t=164"
+   ]
+  },
+  {
+   "text": "[memory note t=165 .. t=176]\n- t=165: MOVE_RIGHT; health=9, food=4, water=2, energy=8; inventory: 94 redstone, 4 cobblestone, 2 wood\n- t=166: MOVE_UP; health=9, food=4, water=2, energy=9; inventory: 94 red items (likely coal/iron)\n- t=167: DO; health=9, food=4, water=2, energy=9; inventory: 9 wood, 4 stone, 2 iron, 7 coal; terrain: grassy, grey stone, coal ore\n- t=168: MOVE_RIGHT; health=9, food=4, water=2, energy=9; inventory: 4 hearts, 4 blue, 2 green items; terrain: grassy, grey stone, dark ore\n- t=169: MOVE_DOWN; health=9, food=4, water=2, energy=9; inventory: 4 hearts, 4 blue, 2 green; terrain: grass, grey stone, pixelated zombies/skeletons\n- t=170: NOOP",
+   "tokens": 267,
+   "units": [
+    "t=165",
+    "t=166",
+    "t=167",
+    "t=168",
+    "t=169",
+    "t=170",
+    "t=171",
+    "t=172",
+    "t=173",
+    "t=174",
+    "t=175",
+    "t=176"
+   ]
+  },
+  {
+   "text": "[memory note t=177 .. t=188]\n- t=177: MOVE_UP; health=9, food=3, water=2, energy=9; image_t177: grass, grey stones, dark ore; inventory: 1 red heart, 1 blue, 2 green\n- t=178: MOVE_RIGHT; health=7, food=3, water=2, energy=9; image_t178: grass, dark grey rocks, coal/iron ore; inventory: red heart, blue, green\n- t=179: MOVE_UP; health=7, food=3, water=2, energy=9; image_t179: vast grass, zombies/skeletons, grey rocks; inventory: red heart, brown, blue\n- t=180: MAKE_WOOD_PICKAXE; health=7, food=3, water=2, energy=9; image_t180: same as t179; inventory: red heart, brown, blue\n- t=181: DO; health=7, food=3, water=2, energy=9; image_t181: same as t179; inventory:",
+   "tokens": 266,
+   "units": [
+    "t=177",
+    "t=178",
+    "t=179",
+    "t=180",
+    "t=181",
+    "t=182",
+    "t=183",
+    "t=184",
+    "t=185",
+    "t=186",
+    "t=187",
+    "t=188"
+   ]
+  },
+  {
+   "text": "[memory note t=189 .. t=197]\n- t=189: MOVE_UP; health=5, food=3, water=1, energy=9; image_t189: green grass, dark terrain, 1 red heart in inventory.\n- t=190: MOVE_RIGHT; health=3, food=3, water=1, energy=9; image_t190: green grass, dark patches, inventory: 1 red heart, 1 brown item, 1 blue item.\n- t=191: DO; health=3, food=3, water=1, energy=9; image_t191: green grass, dark purple patches, inventory: 1 red heart, 1 blue item, 9 green items.\n- t=192: MOVE_UP; health=3, food=3, water=1, energy=9; image_t192: green grass, dark patches, inventory: 1 red heart, 1 brown item.\n- t=193: PLACE",
+   "tokens": 228,
+   "units": [
+    "t=189",
+    "t=190",
+    "t=191",
+    "t=192",
+    "t=193",
+    "t=194",
+    "t=195",
+    "t=196",
+    "t=197"
+   ]
+  }
+ ],
+ "h2": [
+  {
+   "text": "[proto 0: t=1 .. t=13; 13 eps]\nCommon pattern: Player stands on green grassy terrain across all frames; health, food, water, energy consistently at 9; inventory bar always visible at bottom.\n\n- [PRIORITY] t=1: White/red creature (cow/sheep) upper right; 3 dark humanoid figures right; inventory: red heart, brown item.\n- [PRIORITY] t=5: Tree right; scattered brown rocks; inventory: brown item, blue item, white item.\n- [PRIORITY] t=8: Yellow creature (bee/bug) nearby; inventory: blue diamond, white skull.\n- [PRIORITY] t=9: Dark tree-like objects; small white birds/insects; inventory: brown object, blue item, white item.\n- [PRIORITY] t=11: Yellow creature (chicken) nearby; inventory: red apple, brown item, blue item, white item.\n- [PRIORITY] t=12: 3 dark creatures above right; 5-slot inventory: red heart, brown item, blue item.\n- [routine] t=7: Tree trunks, scattered white bones; inventory: blue potion, white shield, question mark.\n- [routine] t=13: Scattered brown tree trunks; inventory: red apple, brown item, blue",
+   "tokens": 286,
+   "units": [
+    "t=1",
+    "t=2",
+    "t=3",
+    "t=4",
+    "t=5",
+    "t=6",
+    "t=7",
+    "t=8",
+    "t=9",
+    "t=10",
+    "t=11",
+    "t=12",
+    "t=13"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "t=1",
+     "t=2",
+     "t=3",
+     "t=4",
+     "t=5",
+     "t=6",
+     "t=7",
+     "t=8",
+     "t=9",
+     "t=10",
+     "t=11",
+     "t=12",
+     "t=13"
+    ],
+    "sessions": [
+     "trajectory"
+    ],
+    "dates": []
+   },
+   "priority": 1.228642225265503,
+   "first": 0,
+   "last": 12
+  },
+  {
+   "text": "[proto 1: t=14 .. t=26; 13 eps]\nCommon pattern: Player in open grassy field, inventory bar visible, stats unchanged or minor shifts.\n\n- [t=14/15]: No trees or objects; inventory: red heart, brown, blue, white.\n- [t=16]: Path of dirt/sand to right; inventory: red apple, brown, blue.\n- [t=17]: Brown tree trunk, rock to right; inventory: red apple, brown cow, blue diamond, white question mark.\n- [t=18]: Tree trunk, dirt patch right; inventory: red apple, brown, blue.\n- [t=19] [PRIORITY]: Tree to left, dirt patch right; inventory: 2 red berries, 2 brown blocks, 2 blue items.\n- [t=20]: Tree trunk, dirt patch right; inventory: red apple, brown cow, blue diamond, white item.\n- [t=21]: Grey stone block upper right; inventory: 2 red hearts, 2 blue items.\n- [t=22] [PRIORITY]:",
+   "tokens": 243,
+   "units": [
+    "t=14",
+    "t=15",
+    "t=16",
+    "t=17",
+    "t=18",
+    "t=19",
+    "t=20",
+    "t=21",
+    "t=22",
+    "t=23",
+    "t=24",
+    "t=25",
+    "t=26"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "t=14",
+     "t=15",
+     "t=16",
+     "t=17",
+     "t=18",
+     "t=19",
+     "t=20",
+     "t=21",
+     "t=22",
+     "t=23",
+     "t=24",
+     "t=25",
+     "t=26"
+    ],
+    "sessions": [
+     "trajectory"
+    ],
+    "dates": []
+   },
+   "priority": -0.44748109579086304,
+   "first": 13,
+   "last": 25
+  },
+  {
+   "text": "[proto 2: t=27 .. t=39; 13 eps]\nCommon pattern: Player moves or idles in varied terrain types with consistent inventory display and health/energy stats.\n\n- [PRIORITY] t=27: Green grass, brown path, stone wall, tree trunk; inventory: 9 wood, 6 stone, 6 iron, 2 diamonds.\n- [PRIORITY] t=28: Vast green field, no trees/sand/water; inventory: 9 red, 8 blue, 6 white, 2 black.\n- [PRIORITY] t=29: Sparse brown patches, no trees/water/lava; inventory: 9 red, 8 blue, 6 white.\n- [PRIORITY] t=30: Sparse brown patches, no water/trees/stone; inventory: red apple, blue item, 2 diamonds.\n- [PRIORITY] t=32: Dark stone/dirt terrain, grey creature (zombie/skeleton); inventory: red heart, 2 diamonds.\n- [routine] t=31: Green grass, grey stone block left; inventory: red/white item, 2 diamonds.\n- [routine] t=33–39: Consistent dark stone/dirt terrain, grey creature, no placed objects; inventory unchanged.",
+   "tokens": 281,
+   "units": [
+    "t=27",
+    "t=28",
+    "t=29",
+    "t=30",
+    "t=31",
+    "t=32",
+    "t=33",
+    "t=34",
+    "t=35",
+    "t=36",
+    "t=37",
+    "t=38",
+    "t=39"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "t=27",
+     "t=28",
+     "t=29",
+     "t=30",
+     "t=31",
+     "t=32",
+     "t=33",
+     "t=34",
+     "t=35",
+     "t=36",
+     "t=37",
+     "t=38",
+     "t=39"
+    ],
+    "sessions": [
+     "trajectory"
+    ],
+    "dates": []
+   },
+   "priority": 0.24965915083885193,
+   "first": 26,
+   "last": 38
+  },
+  {
+   "text": "[proto 3: t=40 .. t=52; 13 eps]\nCommon pattern: Player in top-down survival game, with inventory bar showing resource counts, terrain changes, and creature presence.\n\n- [t=40] Dark stone/coal terrain; single gray zombie/skeleton; red heart icon; health=9, food=8, water=8, energy=8.\n- [t=41] Identical to t=40; no change.\n- [t=42] Stone/dirt terrain; small gray creature; energy=9; no water, trees, or placed objects.\n- [t=43] Green grassy terrain; pixelated trees; gray stone block left; 9 items of type ‘B’.\n- [t=44] Grass terrain; scattered trees/bushes; no water/sand/ores; 9 items.\n- [t=45] Grass; brown trunks; gray stone block upper right; 9 red berries, 6 blue, 6 white, 2 unidentified.\n- [t=46] Same as t=45; PLACE_STONE action; inventory unchanged.\n- [t=47] Grass; brown dirt patches; gray stone block upper right; 9 red, 8 blue, 2 unidentified.\n- [t=48] Grass; brown trunks/bushes; 64 red, 64 blue items.\n- [t=49] Vast grassy field; multiple brown blocky creatures; 64 red, 64 blue.\n- [t",
+   "tokens": 335,
+   "units": [
+    "t=40",
+    "t=41",
+    "t=42",
+    "t=43",
+    "t=44",
+    "t=45",
+    "t=46",
+    "t=47",
+    "t=48",
+    "t=49",
+    "t=50",
+    "t=51",
+    "t=52"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "t=40",
+     "t=41",
+     "t=42",
+     "t=43",
+     "t=44",
+     "t=45",
+     "t=46",
+     "t=47",
+     "t=48",
+     "t=49",
+     "t=50",
+     "t=51",
+     "t=52"
+    ],
+    "sessions": [
+     "trajectory"
+    ],
+    "dates": []
+   },
+   "priority": 0.7349544763565063,
+   "first": 39,
+   "last": 51
+  },
+  {
+   "text": "[proto 4: t=53 .. t=65; 13 eps]\nCommon pattern: Player moves across grassy terrain with scattered dirt, stone, or trees; inventory evolves with item counts and types; health/food/water/energy stable or minor drop.\n\n- [PRIORITY] t=54: 2 red hearts, 6 blue items, 1 white item, grey stone upper right.\n- [PRIORITY] t=56: 64 red, 64 blue items; grey stone upper right.\n- t=57: Red apple, blue diamond, white item (?), grey stone upper right.\n- t=58–59: No ores/objects; red heart, blue diamond.\n- t=60: Red apple, blue diamond, white item, grey iron ingot.\n- t=61: Red apple, blue diamond, white item, question mark.\n- t=62–64: Red apple, blue diamond, white bone, grey iron ingot;",
+   "tokens": 216,
+   "units": [
+    "t=53",
+    "t=54",
+    "t=55",
+    "t=56",
+    "t=57",
+    "t=58",
+    "t=59",
+    "t=60",
+    "t=61",
+    "t=62",
+    "t=63",
+    "t=64",
+    "t=65"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "t=53",
+     "t=54",
+     "t=55",
+     "t=56",
+     "t=57",
+     "t=58",
+     "t=59",
+     "t=60",
+     "t=61",
+     "t=62",
+     "t=63",
+     "t=64",
+     "t=65"
+    ],
+    "sessions": [
+     "trajectory"
+    ],
+    "dates": []
+   },
+   "priority": -1.0747313499450684,
+   "first": 52,
+   "last": 64
+  },
+  {
+   "text": "[proto 5: t=66 .. t=78; 13 eps]\nPlayer moves across grassy terrain with scattered trees, stones, and creatures; inventory evolves with items like red apple, blue diamond, white bone, green plant, yellow item, gold coin, and skull. Water drops to 6; energy 8–9. No lava, furnaces, or tables. Stone placed at t78. No water sources or ores visible. [routine] episodes 66–78. No [PRIORITY] events.",
+   "tokens": 114,
+   "units": [
+    "t=66",
+    "t=67",
+    "t=68",
+    "t=69",
+    "t=70",
+    "t=71",
+    "t=72",
+    "t=73",
+    "t=74",
+    "t=75",
+    "t=76",
+    "t=77",
+    "t=78"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "t=66",
+     "t=67",
+     "t=68",
+     "t=69",
+     "t=70",
+     "t=71",
+     "t=72",
+     "t=73",
+     "t=74",
+     "t=75",
+     "t=76",
+     "t=77",
+     "t=78"
+    ],
+    "sessions": [
+     "trajectory"
+    ],
+    "dates": []
+   },
+   "priority": -2.023289918899536,
+   "first": 65,
+   "last": 77
+  },
+  {
+   "text": "[proto 6: t=79 .. t=91; 13 eps]\nCommon pattern: Player performs actions in a top-down survival game with inventory bar and terrain changes.\n\n- t=79–83: Grass terrain, scattered trees/bones/stones; inventory includes red apple, blue item, white/yellow items; no creatures or unique objects.\n- t=84: Grass with white creature (cow/sheep); inventory adds green item.\n- t=85: Grass with grey stone block; inventory adds green plant.\n- t=86: Grass with white bone-like creatures; inventory adds green plant.\n- t=87: Grass with brown rock; inventory adds yellow item.\n- t=88 [PRIORITY]: Dark stone/coal terrain, no grass/creatures/objects; inventory: red heart, blue diamond.\n- t=89 [PRIORITY]: Same dark terrain, grey creatures; inventory: blue potion.\n- t=90: Same dark terrain, grey creatures; inventory: blue potion,",
+   "tokens": 218,
+   "units": [
+    "t=79",
+    "t=80",
+    "t=81",
+    "t=82",
+    "t=83",
+    "t=84",
+    "t=85",
+    "t=86",
+    "t=87",
+    "t=88",
+    "t=89",
+    "t=90",
+    "t=91"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "t=79",
+     "t=80",
+     "t=81",
+     "t=82",
+     "t=83",
+     "t=84",
+     "t=85",
+     "t=86",
+     "t=87",
+     "t=88",
+     "t=89",
+     "t=90",
+     "t=91"
+    ],
+    "sessions": [
+     "trajectory"
+    ],
+    "dates": []
+   },
+   "priority": -0.6606884002685547,
+   "first": 78,
+   "last": 90
+  },
+  {
+   "text": "[proto 7: t=92 .. t=103; 12 eps]\nCommon pattern: Player navigates dark/underground terrain, collects resources, encounters hostile creatures, and rests.\n\n- [PRIORITY] t=92: Stone/dirt ground; inventory: 1 iron, 1 coal, 1 wood, 1 stone, 1 grass, 1 water.  \n- [PRIORITY] t=95: Inventory adds blue potion; grey creature visible.  \n- [PRIORITY] t=99: Ground turns grassy; inventory: 1 iron, 1 coal, 1 blueberry, 1 green item.  \n- [PRIORITY] t=99–t=102: Energy 9 → 9; inventory gains blue diamond, question mark item.  \n- t=102: SLEEP; grassy terrain; bones visible; inventory: red apple, blue diamond, green plant, white item.  \n- t=103: Move right",
+   "tokens": 215,
+   "units": [
+    "t=92",
+    "t=93",
+    "t=94",
+    "t=95",
+    "t=96",
+    "t=97",
+    "t=98",
+    "t=99",
+    "t=100",
+    "t=101",
+    "t=102",
+    "t=103"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "t=92",
+     "t=93",
+     "t=94",
+     "t=95",
+     "t=96",
+     "t=97",
+     "t=98",
+     "t=99",
+     "t=100",
+     "t=101",
+     "t=102",
+     "t=103"
+    ],
+    "sessions": [
+     "trajectory"
+    ],
+    "dates": []
+   },
+   "priority": -0.357418030500412,
+   "first": 91,
+   "last": 102
+  },
+  {
+   "text": "[proto 8: t=104 .. t=115; 12 eps]\nCommon pattern: Player in top-down survival game on grassy terrain with scattered trees, stones, or creatures; inventory bar shows health, diamond, plant, and variable items; stats remain stable except t=115 (food=5, water=4).\n\n- t=104–107: Green grass, pixelated trees, brown rocks; inventory: red apple, blue diamond, green plant, white creature (cow/sheep).\n- t=108: Grass, brown trees, white creatures; inventory adds white question mark.\n- t=109: Grass, brown trees, white creatures (rabbits?); inventory: red heart, blue diamond, green plant.\n- t=110–111: Grass, dark trees, white creatures; inventory: red heart, blue diamond, green leaf.\n- t=112:",
+   "tokens": 202,
+   "units": [
+    "t=104",
+    "t=105",
+    "t=106",
+    "t=107",
+    "t=108",
+    "t=109",
+    "t=110",
+    "t=111",
+    "t=112",
+    "t=113",
+    "t=114",
+    "t=115"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "t=104",
+     "t=105",
+     "t=106",
+     "t=107",
+     "t=108",
+     "t=109",
+     "t=110",
+     "t=111",
+     "t=112",
+     "t=113",
+     "t=114",
+     "t=115"
+    ],
+    "sessions": [
+     "trajectory"
+    ],
+    "dates": []
+   },
+   "priority": -1.0034582614898682,
+   "first": 103,
+   "last": 114
+  },
+  {
+   "text": "[proto 9: t=116 .. t=142; 13 eps]\nCommon pattern: Player on grassy terrain with stone path or blocks, inventory bar visible, health/food/water/energy stable.\n\n- [t=116] Grass, scattered trees, grey stone blocks left; inventory: 1 red heart, 1 blue diamond, 2 others (no text).\n- [t=117] Same grass, trees, stone blocks; inventory: 1 red heart, 1 blue diamond, 1 white item, 1 other (no text).\n- [t=118] Grass, grey stone path left, brown chest; inventory: 1 red heart, 1 blue diamond, 1 grey item, 1 other.\n- [t=119] Grass, stone path left, brown chest; inventory: 100% health, 4 wood, 2 stone (resource count).\n- [t=120] Grass, stone path left, wooden chest, blue creature; inventory: 1 red item, 1 blue item, 2 others.\n- [t=121] Grass, tree right, stone path left, sand patch below, blue creature; inventory: 4 items in slot 1, 4 in slot 2, 2 in slot 3.\n- [t=122] Grass, stone path left, wooden fence post; inventory: 1 red item, 1 blue item, 2 others.\n- [t=",
+   "tokens": 324,
+   "units": [
+    "t=116",
+    "t=117",
+    "t=118",
+    "t=119",
+    "t=120",
+    "t=121",
+    "t=122",
+    "t=123",
+    "t=124",
+    "t=125",
+    "t=126",
+    "t=127",
+    "t=142"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "t=116",
+     "t=117",
+     "t=118",
+     "t=119",
+     "t=120",
+     "t=121",
+     "t=122",
+     "t=123",
+     "t=124",
+     "t=125",
+     "t=126",
+     "t=127",
+     "t=142"
+    ],
+    "sessions": [
+     "trajectory"
+    ],
+    "dates": []
+   },
+   "priority": 0.3568500280380249,
+   "first": 115,
+   "last": 141
+  },
+  {
+   "text": "[proto 10: t=128 .. t=139; 12 eps]\nPlayer moves across grassy terrain with scattered stone/ore blocks and brown chests; inventory evolves from 10 items to 4–5 held items, including red heart, blue/white/red items, apples, potions, eggs, diamonds, and a cow. Water drops to 3; energy stable 8–9. Creatures: zombies/skeletons appear in upper-right (t129, t137), cow/egg/apple/potion combinations in inventory (t138, t139). Chests are brown, often near stone paths. Trees appear sporadically (t129, t133, t135). [PRIORITY] episodes (t128, t136, t137) show ore/coal deposits, water loss, and creature presence; [routine] steps (t131–135, t138) show minimal change, inventory counts 4–5 items, no new objects or creatures.",
+   "tokens": 232,
+   "units": [
+    "t=128",
+    "t=129",
+    "t=130",
+    "t=131",
+    "t=132",
+    "t=133",
+    "t=134",
+    "t=135",
+    "t=136",
+    "t=137",
+    "t=138",
+    "t=139"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "t=128",
+     "t=129",
+     "t=130",
+     "t=131",
+     "t=132",
+     "t=133",
+     "t=134",
+     "t=135",
+     "t=136",
+     "t=137",
+     "t=138",
+     "t=139"
+    ],
+    "sessions": [
+     "trajectory"
+    ],
+    "dates": []
+   },
+   "priority": -0.06427617371082306,
+   "first": 127,
+   "last": 138
+  },
+  {
+   "text": "[proto 11: t=140 .. t=153; 13 eps]\nPlayer navigates grassy terrain with stone paths and scattered resources; inventory cycles between wood, stone, iron, coal, diamonds, health, food, water, and crafted items.\n\n- t=140: Grass field; 1 brown chest; inventory: red apple, cow, blue potion, white egg; no stone blocks visible.\n- t=141: Grass + scattered stone blocks; inventory: 94 wood, 4 stone, 1 iron, 6 diamonds.\n- t=143: Gray stone path; 1 stone block, 1 chest; inventory: 9 red hearts, 4 blue items, 1 green item (partial).\n- t=144: Same as t=143; inventory: 9 red hearts, 4 blue items, 1 green item (partial); action: MAKE_WOOD_SWORD.\n- t=145: Grass + dark gray rocks; inventory: 94 red item (coal/iron), 4 units of unknown.\n- t=146: Stone chest nearby; inventory: 94 wood, 4 iron, 1 coal, 6 diamonds.\n- t=147–148: No change; same scene, same inventory.\n- t=149: Place plant; inventory unchanged.\n- t=150: Same scene as t=140; inventory: 4 red hearts, 4 blue potions, 1 green item.\n- t=151: Same as t=150; inventory: 4 red hearts, 4 blue",
+   "tokens": 357,
+   "units": [
+    "t=140",
+    "t=141",
+    "t=143",
+    "t=144",
+    "t=145",
+    "t=146",
+    "t=147",
+    "t=148",
+    "t=149",
+    "t=150",
+    "t=151",
+    "t=152",
+    "t=153"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "t=140",
+     "t=141",
+     "t=143",
+     "t=144",
+     "t=145",
+     "t=146",
+     "t=147",
+     "t=148",
+     "t=149",
+     "t=150",
+     "t=151",
+     "t=152",
+     "t=153"
+    ],
+    "sessions": [
+     "trajectory"
+    ],
+    "dates": []
+   },
+   "priority": 0.6125224232673645,
+   "first": 139,
+   "last": 152
+  },
+  {
+   "text": "[proto 12: t=154 .. t=165; 12 eps]\nSleep consolidation: Player in top-down survival game, starting at t=154 on grassy terrain with stone wall, chest, and inventory (9 wood, 4 stone, 1 iron, 6 coal).  \n- [PRIORITY] t=155: SLEEP; dark ground, no grass; inventory: 9 red hearts, 4 blue, 1 green.  \n- [PRIORITY] t=159: MOVE_UP; water=2; inventory: 94 red, 4 brown (wood/dirt).  \n- [PRIORITY] t=163: MOVE_DOWN; inventory: 94 red (coal/iron), 4 blue (diamonds).  \n- t=162: MOVE_UP; inventory: 94 red (food/health), 4 brown (tools), 2 green (potions).  \n- t=164: MOVE_DOWN; inventory: 94 red hearts, 4 brown (wood/coal), 2 green (potions).  \n- t=165: MOVE_RIGHT; inventory: 94 redstone, 4 cob",
+   "tokens": 262,
+   "units": [
+    "t=154",
+    "t=155",
+    "t=156",
+    "t=157",
+    "t=158",
+    "t=159",
+    "t=160",
+    "t=161",
+    "t=162",
+    "t=163",
+    "t=164",
+    "t=165"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "t=154",
+     "t=155",
+     "t=156",
+     "t=157",
+     "t=158",
+     "t=159",
+     "t=160",
+     "t=161",
+     "t=162",
+     "t=163",
+     "t=164",
+     "t=165"
+    ],
+    "sessions": [
+     "trajectory"
+    ],
+    "dates": []
+   },
+   "priority": 0.1692112237215042,
+   "first": 153,
+   "last": 164
+  },
+  {
+   "text": "[proto 13: t=166 .. t=177; 12 eps]\nCommon pattern: Player in top-down survival game, grassy terrain with scattered stone/rock/ore blocks; inventory bar shows health, food, water, energy, and item counts; no creatures or structures visible unless specified.\n\n- [PRIORITY] t=167: Grass + grey stone + 1 coal ore; inventory: 9 wood, 4 stone, 2 iron, 7 coal\n- [PRIORITY] t=168: Grass + grey stone + scattered dark ore; inventory: 4 hearts, 4 blue, 2 green items\n- [PRIORITY] t=169: Grass + grey stone + 3 pixelated creatures (zombies/skeletons); inventory: 4 hearts, 4 blue, 2 green\n- [PRIORITY] t=170: Grass + grey stone + scattered dark rock formations; inventory: 9 wood, 4 stone, 1 iron, 2 coal, 2 diamonds\n- [PRIORITY] t=171: Grass + dark grey rocks + 1 blue-tipped item; inventory: 9 hearts, 4 blue\n- [PRIORITY] t=172: Grass + grey stone + 1 dark grey chest; inventory: 4 hearts, 4 blue, 2 green, 2 white\n- [PRIORITY] t=173: Grass + grey stone + dark rocks + 1 blue object (possibly water); inventory: 1 heart, 1 brown\n- [PRIORITY] t=174: Grass + grey stone",
+   "tokens": 353,
+   "units": [
+    "t=166",
+    "t=167",
+    "t=168",
+    "t=169",
+    "t=170",
+    "t=171",
+    "t=172",
+    "t=173",
+    "t=174",
+    "t=175",
+    "t=176",
+    "t=177"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "t=166",
+     "t=167",
+     "t=168",
+     "t=169",
+     "t=170",
+     "t=171",
+     "t=172",
+     "t=173",
+     "t=174",
+     "t=175",
+     "t=176",
+     "t=177"
+    ],
+    "sessions": [
+     "trajectory"
+    ],
+    "dates": []
+   },
+   "priority": 1.218885064125061,
+   "first": 165,
+   "last": 176
+  },
+  {
+   "text": "[proto 14: t=178 .. t=189; 12 eps]\nCommon pattern: Player on green grassy terrain, surrounded by dark pixelated creatures or debris, inventory bar with health, brown item, blue item; stats show health 7–5, food 3, water 1–2, energy 9.\n\n- [PRIORITY] t=180: Player makes wood pickaxe; inventory now brown item (wood/tool), blue item (possibly potion); health 7, water 2.\n- [PRIORITY] t=183: Water drops to 1; inventory shows number (possibly count or item ID); health 7, food 3.\n- [PRIORITY] t=187: Health drops to 5; inventory shows 1 blue item; no water, no placed objects.\n- [PRIORITY] t=188: Health 5, food 3, water 1; 3 red hearts (health); brown item, no water sources.\n- [t=181, t=182, t=184, t=185, t=186]: Routine moves or idle actions; health 7/5, food 3, water 1/2, energy 9; inventory consistent with brown/blue items; terrain unchanged or minor debris/rock changes.",
+   "tokens": 291,
+   "units": [
+    "t=178",
+    "t=179",
+    "t=180",
+    "t=181",
+    "t=182",
+    "t=183",
+    "t=184",
+    "t=185",
+    "t=186",
+    "t=187",
+    "t=188",
+    "t=189"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "t=178",
+     "t=179",
+     "t=180",
+     "t=181",
+     "t=182",
+     "t=183",
+     "t=184",
+     "t=185",
+     "t=186",
+     "t=187",
+     "t=188",
+     "t=189"
+    ],
+    "sessions": [
+     "trajectory"
+    ],
+    "dates": []
+   },
+   "priority": 0.29520562291145325,
+   "first": 177,
+   "last": 188
+  },
+  {
+   "text": "[proto 15: t=190 .. t=197; 8 eps]\nCommon pattern: Player navigates grassy terrain with scattered dark patches, performs minimal movement or placement actions, inventory shows consistent health/energy levels with minor resource gains or losses.\n\n- [PRIORITY] t=190: Green grass, dark patches; inventory: 1 red heart, 1 brown item, 1 blue item.\n- [PRIORITY] t=191: Same terrain; inventory: 1 red heart, 1 blue item, 9 green items (unidentified).\n- [PRIORITY] t=192: Grass + dark patches; inventory: 1 red heart, 1 brown item.\n- [PRIORITY] t=193: Grass + dark rocks/purple debris; inventory: 1 red heart, 1 brown, 1 blue item.\n- [PRIORITY] t=194: Grass + dark uneven terrain; inventory: 1 red heart, 1 brown (wood/coal).\n- [PRIORITY] t=195: Dark grass + scattered dark patches; inventory: 10 wood, 1 stone, 1 iron, 1 coal.\n- [PRIORITY] t=196: Grass + darker ground; inventory: 1 red heart, 1 brown item",
+   "tokens": 284,
+   "units": [
+    "t=190",
+    "t=191",
+    "t=192",
+    "t=193",
+    "t=194",
+    "t=195",
+    "t=196",
+    "t=197"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "t=190",
+     "t=191",
+     "t=192",
+     "t=193",
+     "t=194",
+     "t=195",
+     "t=196",
+     "t=197"
+    ],
+    "sessions": [
+     "trajectory"
+    ],
+    "dates": []
+   },
+   "priority": 1.2760636806488037,
+   "first": 189,
+   "last": 196
+  }
+ ]
+}

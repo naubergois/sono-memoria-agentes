@@ -1,0 +1,48 @@
+Q: In the closer crop of the front bench area, was the missing front-left red-capped tube positioned nearer to the front edge of the bench or nearer to t | gold: Nearer to the front edge of the bench | clue: ['SCENE_S10:R4'] ['SCE
+  EV SCENE_S10:R4 | [SCENE_S10:R4] (2025-06-30) / user: Here is a closer crop of the front part of the bench. / assistant: Got it. The close up confirms the label marking pattern on the front left red capped tube and the shape of 
+-- h2 score 0.00 ans: This cannot be determined from the provided sessions.
+   [0] proto units=SCENE_S1:R1,SCENE_S1:R2,SCENE_S1:R3,SCENE_S1:R4,SCENE_S1:R5,SCENE_S1:R6,SCENE_S1:R7,SCENE_S2:R1,SCENE_S2:R2,SCENE_S2:R3,SCENE_S2:R4,SCENE_S2
+   [1] proto units=SCENE_S2:R6,SCENE_S2:R7,SCENE_S3:R1,SCENE_S3:R2,SCENE_S3:R3,SCENE_S3:R4,SCENE_S3:R5,SCENE_S4:R1,SCENE_S4:R2,SCENE_S4:R3,SCENE_S4:R4,SCENE_S4
+   [2] proto units=SCENE_S4:R6,SCENE_S4:R7,SCENE_S4:R8,SCENE_S5:R1,SCENE_S5:R2,SCENE_S5:R3,SCENE_S5:R4,SCENE_S5:R5,SCENE_S5:R6,SCENE_S5:R7,SCENE_S5:R8,SCENE_S6
+   [3] proto units=SCENE_S6:R2,SCENE_S6:R6,SCENE_S7:R2,SCENE_S7:R4,SCENE_S7:R5,SCENE_S7:R7,SCENE_S8:R2,SCENE_S8:R4
+        - [SCENE_S6:R2] 2025-05-22 — Entryway: minimalist wooden shoe bench with light gray cushion; beneath: white sneakers, brown leather shoes, gray suede shoes; beige canvas tote on floor; navy-blue umbrella in black handle ho
+   [4] proto units=SCENE_S6:R4,SCENE_S6:R5,SCENE_S6:R7,SCENE_S6:R8,SCENE_S6:R9,SCENE_S7:R1,SCENE_S7:R3,SCENE_S7:R6,SCENE_S8:R1,SCENE_S8:R3,SCENE_S8:R5,SCENE_S8
+   [5] proto units=SCENE_S7:R8
+  *[6] proto units=SCENE_S9:R3,SCENE_S9:R4,SCENE_S9:R5,SCENE_S9:R6,SCENE_S9:R7,SCENE_S9:R8,SCENE_S10:R2,SCENE_S10:R3,SCENE_S10:R4,SCENE_S10:R5,SCENE_S10:R6,SCE
+        - [SCENE_S10:R2] (2025-06-30) — Main bench: yellow rack, test tubes (red/blue/clear caps), brown bottle (green cap), clear tray (blue liquid), tweezers (metallic, silver-tipped).
+        - [PRIORITY] [SCENE_S10:R4] (2025-06-30) — Close-up: red-capped tube with white label “W”, silver-tipped tweezers, brown bottle (green cap), yellow rack.
+        - [PRIORITY] [SCENE_S10:R5] (2025-06-30) — Bench after handling: red-capped tube missing from front rack; metal tool absent; amber bottle (green cap) remains; 12-well plate, vials, blue-capped tube.
+        - [SCENE_S10:R6] (2025-06-30) — Remember missing red-capped tube’s visual signature (cap + label) for future reference.
+        - [SCENE_S10:R8] (2025-06-30) — Distinguish distractors: e.g., red-capped tube on rack vs. staging tray; two metal tools by tip shape/length.
+   [7] proto units=SCENE_S10:R1,SCENE_S10:R7,SCENE_S11:R1,SCENE_S11:R2,SCENE_S11:R3,SCENE_S11:R4,SCENE_S11:R5,SCENE_S11:R6,SCENE_S11:R7,SCENE_S11:R8,SCENE_S12:
+        Pipette area: Blue/yellow-tipped pipettes in white rack; red-capped vial on stainless tray; black clipboard with silver clip; tweezers; clipped black tag; red-capped tube with *different* label pattern; short straight-tipp
+        Cold room prep shelf: Red-capped tube reappearance candidate; clear green-capped vial; yellow rack; intact sticker box; loose black label.
+        Close-up: Red-capped vial with *black-and-white striped label*; green-capped vial; yellow rack; blue-lidded box; microcentrifuge tubes; test tubes.
+        Lower shelf: 16-ml centrifuge tube (blue lid); microcentrifuge tubes; *bent tip forceps*; conical tube; PCR strip (not identical to main bench).
+        Wider cold room view: Blue box; yellow tray with white-capped vials; red-capped vial on cloth; blue-capped vial with cloudy liquid.
+        Recap: Strong matches = stripe-red-capped microtube (from main bench), bent tip forceps (from bench edge); others = distractors.
+        Centrifuge station: Compare to main bench vs. cold room shelf; focus on liquid color, container opacity, attachment style.
+        Cold room shelf: Blue box; yellow tray (3 vials, blue/gray caps); green-capped vial; red-capped vial labeled “R” with dropper; barcode paper towel.
+   [8] proto units=SCENE_S12:R2,SCENE_S12:R4,SCENE_S12:R5,SCENE_S12:R6,SCENE_S12:R7,SCENE_S12:R8,SCENE_S12:R9,SCENE_S13:R2,SCENE_S13:R4
+        - [PRIORITY] [SCENE_S12:R5] (2025-08-29) — Red capped 1.5 mL microtube with two black diagonal stripes; originally in front left slot of yellow rack, later on cold room prep shelf.
+        - [SCENE_S12:R8] (2025-08-29) — Late-night main bench: lost right-side green capped dark vial, no longer shows patterned strip in original position.
+   [9] proto units=SCENE_S13:R1,SCENE_S13:R3,SCENE_S13:R5,SCENE_S13:R6,SCENE_S13:R7,SCENE_S13:R8,SCENE_S14:R1,SCENE_S14:R2,SCENE_S14:R3,SCENE_S14:R4,SCENE_S14:
+   [10] proto units=SCENE_S14:R7,SCENE_S14:R8,SCENE_S15:R2,SCENE_S15:R3,SCENE_S15:R4,SCENE_S15:R5,SCENE_S15:R6,SCENE_S15:R7,SCENE_S15:R8
+   [11] replay units=SCENE_S1:R1,SCENE_S1:R3,SCENE_S1:R6,SCENE_S2:R4,SCENE_S7:R3,SCENE_S7:R8,SCENE_S9:R6,SCENE_S10:R3,SCENE_S11:R8,SCENE_S12:R1,SCENE_S12:R5,SCEN
+        - **EPISODE_S12:R5 (2025-08-29)**: Red capped 1.5 mL microtube with two black diagonal stripes on white label. Originally in front left slot of main bench yellow rack; later found on cold room prep shelf.
+        - **EPISODE_S11:R8 (2025-08-23)**: Two stripe red capped microtube (from main bench) and bent tip forceps (from lower bench) have clean matches in cold room.
+   [12] replay units=SCENE_S8:R1,SCENE_S8:R2,SCENE_S8:R3,SCENE_S9:R3,SCENE_S10:R1,SCENE_S10:R8,SCENE_S11:R5,SCENE_S11:R6,SCENE_S12:R6,SCENE_S13:R1,SCENE_S13:R3,S
+        - Front rack tube (distinct) from red-capped tube on staging tray.
+        - 16-ml centrifuge tube, pale opaque liquid, bright blue lid.
+        - Right: four clear plastic microcentrifuge tubes in row.
+   [13] replay units=SCENE_S2:R5,SCENE_S5:R6,SCENE_S7:R1,SCENE_S8:R7,SCENE_S8:R8,SCENE_S9:R4,SCENE_S11:R1,SCENE_S11:R3,SCENE_S11:R7,SCENE_S12:R3,SCENE_S14:R1,SCE
+        - **EPISODE_S11:R7 (2025-08-23**): Cold room shelf — high-res photo. Top shelf: blue storage box (left), yellow tray with 3 white-capped vials + white barcode label, and 1 red-capped vial on white cloth. Middle shelf: whit
+   [14] replay units=SCENE_S2:R1,SCENE_S2:R2,SCENE_S3:R1,SCENE_S3:R2,SCENE_S3:R3,SCENE_S4:R3,SCENE_S4:R5,SCENE_S5:R1,SCENE_S5:R5,SCENE_S6:R1,SCENE_S6:R4,SCENE_S7
+-- h3 score 0.75 ans: This cannot be determined from the provided sessions. | Nearer to the front edge of the bench
+  *[9]  units=SCENE_S10:R1,SCENE_S10:R2,SCENE_S10:R3,SCENE_S10:R4,SCENE_S10:R5,SCENE_S10:R6,SCENE_S10:R7,SCENE_S10:R8
+        - Round R2: Image SCENE_S10:R2:IMG_1 — main bench image. Objects: blue rectangular box (white label), yellow plastic rack (6 test tubes: 3 red, 3 blue, 3 clear caps), brown glass bottle (green cap), clear plastic multi-wel
+        - Round R4: Image SCENE_S10:R4:IMG_1 — close crop of front bench. Confirmed: label marking pattern on front left red-capped tube; shape of metal tool tip.
+        - Round R5: Image SCENE_S10:R5:IMG_1 — later bench image (after handling). Objects: blue box (white label), yellow 12-well plate (4 tubes: 1 blue cap), transparent rack (4 vials: 1 blue cap), amber bottle (green cap). Miss
+        - Round R6: User instructs to retain visual signature of missing front tube (not describe explicitly later) — to be remembered by cap+label combo, not just “microtube.”
+        - Round R7: Image SCENE_S10:R7:IMG_1 — pipette area image. Objects: two pipette holders (blue and yellow-tipped pipettes), stainless steel tray (red-capped vial, tweezers, black clipboard with silver clip). Note: red-cappe
+        - Front rack tube (R2/R4) from red-capped tube on tray (R7) — by cap+label+position.

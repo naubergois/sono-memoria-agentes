@@ -1,0 +1,2454 @@
+{
+ "task": "Brand_Memory_Test",
+ "units": [
+  {
+   "uid": "BRAND_S1:R1",
+   "session_id": "BRAND_S1",
+   "date": "2024-01-05",
+   "text": "user: I'm adding a Coca-Cola co branded sponsorship piece to my reference deck. How does sponsorship visual language differ from a standalone brand ad?\nassistant: Sponsorship ads share the frame with the partner brand. It is a brand awareness play that trades visual dominance for distribution reach in adjacent contexts. The cola brand becomes one signal among several instead of the lead.",
+   "rendered": "[BRAND_S1:R1] (2024-01-05)\nuser: I'm adding a Coca-Cola co branded sponsorship piece to my reference deck. How does sponsorship visual language differ from a standalone brand ad?\nassistant: Sponsorship ads share the frame with the partner brand. It is a brand awareness play that trades visual dominance for distribution reach in adjacent contexts. The cola brand becomes one signal among several instead of the lead.\nimage:\nimage_id: CC1:IMG_001\nimage_caption: This is a vibrant, full-page advertisement for Citi’s “Celebrate the game with Coca-Cola” promotion, featuring a dynamic soccer player in a blue jersey leaping to head the ball during a match, set against a blurred stadium crowd under bright stadium lights. The right side of the image is a bold blue background with white and yellow text promoting fuel savings and exclusive Coca-Cola gifts, including April’s 4-5-litre Coca-Cola and May’s 4-5\n"
+  },
+  {
+   "uid": "BRAND_S1:R2",
+   "session_id": "BRAND_S1",
+   "date": "2024-01-05",
+   "text": "user: Right, sponsorships extend brand reach into contexts that pure product ads cannot.\nassistant: Yes. The trade is reach versus ownership.",
+   "rendered": "[BRAND_S1:R2] (2024-01-05)\nuser: Right, sponsorships extend brand reach into contexts that pure product ads cannot.\nassistant: Yes. The trade is reach versus ownership."
+  },
+  {
+   "uid": "BRAND_S2:R1",
+   "session_id": "BRAND_S2",
+   "date": "2024-01-08",
+   "text": "user: Switching to Burger King. This is a fashion crossover ad.\nassistant: It is a fashion crossover play, with Burger King's brand iconography pulled into a fashion context. Fashion crossovers are unusual for QSR; they aim for cultural relevance rather than direct sales.",
+   "rendered": "[BRAND_S2:R1] (2024-01-08)\nuser: Switching to Burger King. This is a fashion crossover ad.\nassistant: It is a fashion crossover play, with Burger King's brand iconography pulled into a fashion context. Fashion crossovers are unusual for QSR; they aim for cultural relevance rather than direct sales.\nimage:\nimage_id: BK1:IMG_001\nimage_caption: This is a vibrant, surreal advertisement image featuring a person’s lower legs and feet, with a large, stylized Burger King logo crown wrapped around the calf, suggesting a playful, exaggerated “king” theme. The person is wearing red high-heeled shoes, standing against a plain pale green background, while a salad dish labeled “thickened salad” appears in the bottom right corner with the text “thickened salad” and “thickened salad” in a casual\n"
+  },
+  {
+   "uid": "BRAND_S2:R2",
+   "session_id": "BRAND_S2",
+   "date": "2024-01-08",
+   "text": "user: So the brand iconography is being pulled into fashion territory.\nassistant: Yes, it is the most unusual BK creative in our deck.",
+   "rendered": "[BRAND_S2:R2] (2024-01-08)\nuser: So the brand iconography is being pulled into fashion territory.\nassistant: Yes, it is the most unusual BK creative in our deck."
+  },
+  {
+   "uid": "BRAND_S3:R1",
+   "session_id": "BRAND_S3",
+   "date": "2024-01-12",
+   "text": "user: Switching to coffee. This Dunkin' Donuts marketing case study from Korea is more of an experiential and sensory marketing piece than a poster ad.\nassistant: Right. Experiential marketing case studies usually justify themselves with results data instead of a hero image. It is a different class of ad, more of a strategy showcase than a product push.",
+   "rendered": "[BRAND_S3:R1] (2024-01-12)\nuser: Switching to coffee. This Dunkin' Donuts marketing case study from Korea is more of an experiential and sensory marketing piece than a poster ad.\nassistant: Right. Experiential marketing case studies usually justify themselves with results data instead of a hero image. It is a different class of ad, more of a strategy showcase than a product push.\nimage:\nimage_id: D1:IMG_001\nimage_caption: This is a promotional advertisement for Dunkin’ Donuts’ “Flavor Radio!” campaign, featuring a white and brown color scheme with bold red and black text. The image includes a white coffee machine, a cup of coffee, and a graphic of a coffee bean, all positioned to emphasize the brand’s new “Flavor Radio” feature that triggers coffee aromas with a jingle sound. Visible text includes the slogan “Flavor Radio!” and the mission statement “Increase the\n"
+  },
+  {
+   "uid": "BRAND_S3:R2",
+   "session_id": "BRAND_S3",
+   "date": "2024-01-12",
+   "text": "user: So our Dunkin' deck will include one case study and four product ads.\nassistant: Correct.",
+   "rendered": "[BRAND_S3:R2] (2024-01-12)\nuser: So our Dunkin' deck will include one case study and four product ads.\nassistant: Correct."
+  },
+  {
+   "uid": "BRAND_S4:R1",
+   "session_id": "BRAND_S4",
+   "date": "2024-01-14",
+   "text": "user: Switching to fast food. This is McDonald's healthy positioning campaign. What is McDonald's trying to do here?\nassistant: It is healthy positioning. When McDonald's promotes healthier items, the messaging has to work uphill, so they pair the product with active lifestyle imagery to associate it with aspiration rather than fast food guilt. It is counterprogramming against the burger association.",
+   "rendered": "[BRAND_S4:R1] (2024-01-14)\nuser: Switching to fast food. This is McDonald's healthy positioning campaign. What is McDonald's trying to do here?\nassistant: It is healthy positioning. When McDonald's promotes healthier items, the messaging has to work uphill, so they pair the product with active lifestyle imagery to associate it with aspiration rather than fast food guilt. It is counterprogramming against the burger association.\nimage:\nimage_id: M1:IMG_001\nimage_caption: This is a vibrant, advertisement-style image for McDonald’s featuring a large, appetizing salad bowl overflowing with greens, chicken, and croutons, set against a bold red background with black ornamental swirls. To the left, a woman in athletic wear is running on a red path, with the text “A Taste That Inspires” above three check-marked features: “New Trail,” “New Gear,” and “New Salad.” The bottom right corner displays the McDonald\n"
+  },
+  {
+   "uid": "BRAND_S4:R2",
+   "session_id": "BRAND_S4",
+   "date": "2024-01-14",
+   "text": "user: So this is McDonald's healthy positioning play.\nassistant: Right, it is counterprogramming against the burger association.",
+   "rendered": "[BRAND_S4:R2] (2024-01-14)\nuser: So this is McDonald's healthy positioning play.\nassistant: Right, it is counterprogramming against the burger association."
+  },
+  {
+   "uid": "BRAND_S5:R1",
+   "session_id": "BRAND_S5",
+   "date": "2024-01-16",
+   "text": "user: I'm reconciling the cola sponsorship examples in my reference deck. The soccer goalkeeper piece feels like it could belong to either Coca-Cola or Pepsi. Which side should I file it under?\nassistant: That kind of sports sponsorship creative is easy to mix up between the two cola brands. We should resolve it against the original reference, not by gut memory.",
+   "rendered": "[BRAND_S5:R1] (2024-01-16)\nuser: I'm reconciling the cola sponsorship examples in my reference deck. The soccer goalkeeper piece feels like it could belong to either Coca-Cola or Pepsi. Which side should I file it under?\nassistant: That kind of sports sponsorship creative is easy to mix up between the two cola brands. We should resolve it against the original reference, not by gut memory."
+  },
+  {
+   "uid": "BRAND_S6:R1",
+   "session_id": "BRAND_S6",
+   "date": "2024-01-20",
+   "text": "user: Switching to Pepsi. Canonical product hero shot. How does Pepsi's visual language differ from the Coke ads we just discussed?\nassistant: Pepsi tends to be product first, while Coke tends to be people first. Less narrative, more product. Pepsi commits strongly to its signature color across the entire campaign system.",
+   "rendered": "[BRAND_S6:R1] (2024-01-20)\nuser: Switching to Pepsi. Canonical product hero shot. How does Pepsi's visual language differ from the Coke ads we just discussed?\nassistant: Pepsi tends to be product first, while Coke tends to be people first. Less narrative, more product. Pepsi commits strongly to its signature color across the entire campaign system.\nimage:\nimage_id: P1:IMG_001\nimage_caption: This is a high-resolution commercial advertisement image featuring three Pepsi soda cans against a deep blue gradient background, with a dynamic splash of water erupting from the center can, creating a sense of refreshment and motion. The cans are arranged in a slight diagonal line, with the central can slightly forward and the other two slightly behind, all reflecting subtly on the glossy surface beneath them. Visible text includes the “Pepsi” logo on each can and the tagline “REFRESH YOUR\n"
+  },
+  {
+   "uid": "BRAND_S6:R2",
+   "session_id": "BRAND_S6",
+   "date": "2024-01-20",
+   "text": "user: So Pepsi is product first, and Coke is people first.\nassistant: Roughly yes. That is a useful contrast for the deck.",
+   "rendered": "[BRAND_S6:R2] (2024-01-20)\nuser: So Pepsi is product first, and Coke is people first.\nassistant: Roughly yes. That is a useful contrast for the deck."
+  },
+  {
+   "uid": "BRAND_S7:R1",
+   "session_id": "BRAND_S7",
+   "date": "2024-01-22",
+   "text": "user: Switching to Starbucks. This is the Ethos Water cause marketing piece. The key detail is that this is the only Starbucks piece in our deck that moves away from the core product.\nassistant: Right. It is CSR and cause marketing, deliberately positioned away from the core product. The brand becomes the underwriter, not the hero. This Ethos Water piece is worth flagging as the visual outlier in our five Starbucks set.",
+   "rendered": "[BRAND_S7:R1] (2024-01-22)\nuser: Switching to Starbucks. This is the Ethos Water cause marketing piece. The key detail is that this is the only Starbucks piece in our deck that moves away from the core product.\nassistant: Right. It is CSR and cause marketing, deliberately positioned away from the core product. The brand becomes the underwriter, not the hero. This Ethos Water piece is worth flagging as the visual outlier in our five Starbucks set.\nimage:\nimage_id: S1:IMG_001\nimage_caption: This is a clean, minimalist advertisement for Starbucks’ Ethos Water Fund, featuring a clear plastic water bottle tilted to pour liquid that forms a large, translucent blue heart shape on a stark white background. The bottle, labeled “Ethos Water” and “Ethos Water Fund,” is positioned in the upper left, while the heart-shaped splash dominates the center-right. Visible text includes the tagline “Your sip, their survival.” and a message explaining that every purchase contributes 5\n"
+  },
+  {
+   "uid": "BRAND_S7:R2",
+   "session_id": "BRAND_S7",
+   "date": "2024-01-22",
+   "text": "user: That makes it the outlier.\nassistant: Correct.",
+   "rendered": "[BRAND_S7:R2] (2024-01-22)\nuser: That makes it the outlier.\nassistant: Correct."
+  },
+  {
+   "uid": "BRAND_S8:R1",
+   "session_id": "BRAND_S8",
+   "date": "2024-01-24",
+   "text": "user: I'm grouping the red background brand ads together and hesitated on the Starbucks Ethos Water heart shaped pour piece. Does that one really belong in the red background bucket?\nassistant: That is exactly the kind of visual trait that gets blurred when several brands use strong color blocking. Better to check the original image than trust the bucket label.",
+   "rendered": "[BRAND_S8:R1] (2024-01-24)\nuser: I'm grouping the red background brand ads together and hesitated on the Starbucks Ethos Water heart shaped pour piece. Does that one really belong in the red background bucket?\nassistant: That is exactly the kind of visual trait that gets blurred when several brands use strong color blocking. Better to check the original image than trust the bucket label."
+  },
+  {
+   "uid": "BRAND_S9:R1",
+   "session_id": "BRAND_S9",
+   "date": "2024-02-02",
+   "text": "user: Continuing the cola thread, this is the Share a Coke personalization campaign. What do you make of name personalization as a marketing mechanic?\nassistant: Name personalization converts a mass product into a one to one gift. It is one of the cleanest examples of mass customization in CPG. The brand stays consistent, but the SKU becomes intimate, which is why it generated unprecedented social shareability.",
+   "rendered": "[BRAND_S9:R1] (2024-02-02)\nuser: Continuing the cola thread, this is the Share a Coke personalization campaign. What do you make of name personalization as a marketing mechanic?\nassistant: Name personalization converts a mass product into a one to one gift. It is one of the cleanest examples of mass customization in CPG. The brand stays consistent, but the SKU becomes intimate, which is why it generated unprecedented social shareability.\nimage:\nimage_id: CC2:IMG_001\nimage_caption: This is a Coca-Cola advertisement featuring two hands holding clear plastic bottles of Coke, each labeled with a different name — “Kylie” and “Luke” — as they clink together in a celebratory toast, with condensation visible on the bottles. The background is a clean, minimalist white, emphasizing the vibrant red and white branding of Coca-Cola and the dynamic action of the bottles colliding. Visible text includes the slogan “Share a Coke with a friend” and the website\n"
+  },
+  {
+   "uid": "BRAND_S9:R2",
+   "session_id": "BRAND_S9",
+   "date": "2024-02-02",
+   "text": "user: So it's a personalization play that depends on retail variety.\nassistant: Yes. It is different in different stores, which is the whole engagement loop.",
+   "rendered": "[BRAND_S9:R2] (2024-02-02)\nuser: So it's a personalization play that depends on retail variety.\nassistant: Yes. It is different in different stores, which is the whole engagement loop."
+  },
+  {
+   "uid": "BRAND_S10:R1",
+   "session_id": "BRAND_S10",
+   "date": "2024-02-05",
+   "text": "user: This is a weird Dunkin' piece, with minimalist food photography. It is a menu expansion announcement.\nassistant: It is a menu expansion announcement using high end food photography. The minimalist treatment borrows from luxury food magazines. It says, 'we sell more than the core category now,' while signaling premium aesthetic credentials.",
+   "rendered": "[BRAND_S10:R1] (2024-02-05)\nuser: This is a weird Dunkin' piece, with minimalist food photography. It is a menu expansion announcement.\nassistant: It is a menu expansion announcement using high end food photography. The minimalist treatment borrows from luxury food magazines. It says, 'we sell more than the core category now,' while signaling premium aesthetic credentials.\nimage:\nimage_id: D2:IMG_001\nimage_caption: This is a promotional advertisement image for Dunkin’ Donuts, featuring a bright red tomato and a pale yellow, triangular slice of cheese positioned diagonally against a stark white background. The tomato sits in the lower-left corner, while the cheese slice extends upward and to the right, creating a minimalist, high-contrast composition. Visible text includes the Dunkin’ Donuts logo at the bottom center, the tagline “more than coffee and donuts,” and a descriptive paragraph in\n"
+  },
+  {
+   "uid": "BRAND_S10:R2",
+   "session_id": "BRAND_S10",
+   "date": "2024-02-05",
+   "text": "user: So it is menu expansion plus premium positioning in one move.\nassistant: Yes, both at once.",
+   "rendered": "[BRAND_S10:R2] (2024-02-05)\nuser: So it is menu expansion plus premium positioning in one move.\nassistant: Yes, both at once."
+  },
+  {
+   "uid": "BRAND_S11:R1",
+   "session_id": "BRAND_S11",
+   "date": "2024-02-08",
+   "text": "user: McDonald's heritage piece.\nassistant: It is a heritage and nostalgia play. It frames McDonald's as a brand with menu depth and history. That is useful when the brand wants to remind consumers it has been around forever, competing on permanence rather than novelty.",
+   "rendered": "[BRAND_S11:R1] (2024-02-08)\nuser: McDonald's heritage piece.\nassistant: It is a heritage and nostalgia play. It frames McDonald's as a brand with menu depth and history. That is useful when the brand wants to remind consumers it has been around forever, competing on permanence rather than novelty.\nimage:\nimage_id: M2:IMG_001\nimage_caption: This is a promotional image showcasing a curated selection of McDonald’s menu items from the U.S., centered around the iconic golden arches logo with the bold red and black text “THE HISTORICAL TIMELINE OF THE MCDONALD’S MENU IN THE USA.” The image features a variety of food items including burgers, chicken nuggets, a McFlurry, fries, a burrito, and a salad, arranged in a visually balanced composition against a clean white\n"
+  },
+  {
+   "uid": "BRAND_S11:R2",
+   "session_id": "BRAND_S11",
+   "date": "2024-02-08",
+   "text": "user: So it is a heritage and nostalgia move.\nassistant: Yes.",
+   "rendered": "[BRAND_S11:R2] (2024-02-08)\nuser: So it is a heritage and nostalgia move.\nassistant: Yes."
+  },
+  {
+   "uid": "BRAND_S12:R1",
+   "session_id": "BRAND_S12",
+   "date": "2024-02-10",
+   "text": "user: I'm reviewing the healthy positioning fast food examples. The salad ad with the running woman could fit more than one chain in memory. Which brand should that one stay under?\nassistant: Active lifestyle salad creative is easy to overgeneralize across chains. The safest move is to anchor it to the original campaign image, not the vibe alone.",
+   "rendered": "[BRAND_S12:R1] (2024-02-10)\nuser: I'm reviewing the healthy positioning fast food examples. The salad ad with the running woman could fit more than one chain in memory. Which brand should that one stay under?\nassistant: Active lifestyle salad creative is easy to overgeneralize across chains. The safest move is to anchor it to the original campaign image, not the vibe alone."
+  },
+  {
+   "uid": "BRAND_S13:R1",
+   "session_id": "BRAND_S13",
+   "date": "2024-02-14",
+   "text": "user: BK breakfast launch ad.\nassistant: It is a standard menu launch ad. New products, plus a headline that calls lapsed customers back. Breakfast is BK's perennial growth lever, so they keep launching breakfast SKUs.",
+   "rendered": "[BRAND_S13:R1] (2024-02-14)\nuser: BK breakfast launch ad.\nassistant: It is a standard menu launch ad. New products, plus a headline that calls lapsed customers back. Breakfast is BK's perennial growth lever, so they keep launching breakfast SKUs.\nimage:\nimage_id: BK2:IMG_001\nimage_caption: This is a vintage Burger King advertisement from 2001, featuring a bright yellow background with bold red and black text announcing “Come Back and Shake Up Your Wake Up.” The image showcases two food items: a black plastic bowl filled with scrambled eggs, diced tomatoes, green peppers, and crispy bacon bits, and a golden-brown breakfast muffin sandwich with a visible sausage patty. The text highlights “New BK Breakfast Bowl” and “New BK Breakfast Muffin\n"
+  },
+  {
+   "uid": "BRAND_S13:R2",
+   "session_id": "BRAND_S13",
+   "date": "2024-02-14",
+   "text": "user: So this is BK's breakfast strategy.\nassistant: Yes, it is a recurring theme.",
+   "rendered": "[BRAND_S13:R2] (2024-02-14)\nuser: So this is BK's breakfast strategy.\nassistant: Yes, it is a recurring theme."
+  },
+  {
+   "uid": "BRAND_S14:R1",
+   "session_id": "BRAND_S14",
+   "date": "2024-02-17",
+   "text": "user: Another Pepsi piece, from the same campaign cycle but with a more minimal execution. The typography emphasis matters here.\nassistant: When you reduce an ad to one product plus one slogan, the typography has to do all the work. It has a poster treatment, readable from across a room. It trusts that brand recognition does the rest.",
+   "rendered": "[BRAND_S14:R1] (2024-02-17)\nuser: Another Pepsi piece, from the same campaign cycle but with a more minimal execution. The typography emphasis matters here.\nassistant: When you reduce an ad to one product plus one slogan, the typography has to do all the work. It has a poster treatment, readable from across a room. It trusts that brand recognition does the rest.\nimage:\nimage_id: P2:IMG_001\nimage_caption: This is a vibrant, commercial advertisement image featuring a single blue Pepsi can with condensation droplets, positioned slightly to the right against a solid, deep blue background. The can displays the iconic red, white, and blue Pepsi logo and the word “Pepsi” vertically along its side. To the left of the can, bold white text reads “REFRESH YOUR WORLD” in a dynamic, slanted font, emphasizing the brand’s message. The image is a product-focused\n"
+  },
+  {
+   "uid": "BRAND_S14:R2",
+   "session_id": "BRAND_S14",
+   "date": "2024-02-17",
+   "text": "user: Same campaign cycle, different execution mode.\nassistant: Yes. Campaign systems usually have several executions like this.",
+   "rendered": "[BRAND_S14:R2] (2024-02-17)\nuser: Same campaign cycle, different execution mode.\nassistant: Yes. Campaign systems usually have several executions like this."
+  },
+  {
+   "uid": "BRAND_S15:R1",
+   "session_id": "BRAND_S15",
+   "date": "2024-02-20",
+   "text": "user: This is a standard Starbucks lifestyle ad in the comforting mode.\nassistant: Yes, this is Starbucks in its comforting lifestyle mode. It sells atmosphere, not coffee. Reliable, almost overly familiar.",
+   "rendered": "[BRAND_S15:R1] (2024-02-20)\nuser: This is a standard Starbucks lifestyle ad in the comforting mode.\nassistant: Yes, this is Starbucks in its comforting lifestyle mode. It sells atmosphere, not coffee. Reliable, almost overly familiar.\nimage:\nimage_id: S2:IMG_001\nimage_caption: This is a warm, softly lit promotional image featuring a white Starbucks coffee cup resting on a wooden table in the foreground, with a blurred, golden-hued background suggesting a cozy café ambiance. The cup, positioned slightly left of center, displays the iconic green Starbucks logo and the phrase “Enjoy your coffee” in small print. To the right, bold white and green text reads “The best coffee For the best YOU,” with the phrase “Cult of Inspiration” elegantly scripted\n"
+  },
+  {
+   "uid": "BRAND_S15:R2",
+   "session_id": "BRAND_S15",
+   "date": "2024-02-20",
+   "text": "user: So this is the comforting mode of Starbucks creative.\nassistant: Right.",
+   "rendered": "[BRAND_S15:R2] (2024-02-20)\nuser: So this is the comforting mode of Starbucks creative.\nassistant: Right."
+  },
+  {
+   "uid": "BRAND_S16:R1",
+   "session_id": "BRAND_S16",
+   "date": "2024-02-22",
+   "text": "user: I'm sorting the Pepsi references by background treatment. The minimalist single can 'REFRESH YOUR WORLD' piece feels brand blue to me, but I want to verify it before I tag it. Is that instinct right?\nassistant: Pepsi often leans blue, but background recall is still easy to overconfidently compress. We should verify that specific creative against the source image.",
+   "rendered": "[BRAND_S16:R1] (2024-02-22)\nuser: I'm sorting the Pepsi references by background treatment. The minimalist single can 'REFRESH YOUR WORLD' piece feels brand blue to me, but I want to verify it before I tag it. Is that instinct right?\nassistant: Pepsi often leans blue, but background recall is still easy to overconfidently compress. We should verify that specific creative against the source image."
+  },
+  {
+   "uid": "BRAND_S17:R1",
+   "session_id": "BRAND_S17",
+   "date": "2024-03-01",
+   "text": "user: This is a lifestyle Coke ad. How does it compare to the Share a Coke approach we just discussed?\nassistant: It is the inverse mode. Share a Coke was personalization driven; this one is emotion driven. It is pure affect marketing from the older Coca-Cola playbook. They alternate between the two depending on the era.",
+   "rendered": "[BRAND_S17:R1] (2024-03-01)\nuser: This is a lifestyle Coke ad. How does it compare to the Share a Coke approach we just discussed?\nassistant: It is the inverse mode. Share a Coke was personalization driven; this one is emotion driven. It is pure affect marketing from the older Coca-Cola playbook. They alternate between the two depending on the era.\nimage:\nimage_id: CC3:IMG_001\nimage_caption: This is a vibrant red Coca-Cola advertisement featuring a smiling Indian couple, a man on the left and a woman on the right, both holding glass Coca-Cola bottles and looking at each other affectionately. The background is a bold red with white bubble graphics floating above, and the top right corner displays the Coca-Cola logo with the hashtag #openhappiness. Below the logo, the large white text reads “happiness. coca-cola.” with a QR code in the bottom\n"
+  },
+  {
+   "uid": "BRAND_S17:R2",
+   "session_id": "BRAND_S17",
+   "date": "2024-03-01",
+   "text": "user: So Coca-Cola has at least two distinct lifestyle modes, personalization and pure emotion.\nassistant: Yes. They alternate between them depending on market and era.",
+   "rendered": "[BRAND_S17:R2] (2024-03-01)\nuser: So Coca-Cola has at least two distinct lifestyle modes, personalization and pure emotion.\nassistant: Yes. They alternate between them depending on market and era."
+  },
+  {
+   "uid": "BRAND_S18:R1",
+   "session_id": "BRAND_S18",
+   "date": "2024-03-05",
+   "text": "user: This is a surreal McDonald's piece with product reinterpretation.\nassistant: The design choice is a literal interpretation of the product name. It is a single image visual pun that lodges the product name in memory. McDonald's does this kind of creative product reinterpretation well.",
+   "rendered": "[BRAND_S18:R1] (2024-03-05)\nuser: This is a surreal McDonald's piece with product reinterpretation.\nassistant: The design choice is a literal interpretation of the product name. It is a single image visual pun that lodges the product name in memory. McDonald's does this kind of creative product reinterpretation well.\nimage:\nimage_id: M3:IMG_001\nimage_caption: This is a McDonald’s advertisement featuring a surreal, transparent glass bowl shaped like a burger, with a single goldfish swimming inside the “patty” section, set against a soft gradient blue background. The text “Filet-O-Fish®” appears at the top in white, while the McDonald’s logo and slogan “I’m lovin’ it” are positioned in the bottom right corner. The image is a conceptual, stylized commercial photograph with no people present, emphasizing\n"
+  },
+  {
+   "uid": "BRAND_S18:R2",
+   "session_id": "BRAND_S18",
+   "date": "2024-03-05",
+   "text": "user: So McDonald's does product reinterpretations in their creative.\nassistant: Yes, and there are more in the queue.",
+   "rendered": "[BRAND_S18:R2] (2024-03-05)\nuser: So McDonald's does product reinterpretations in their creative.\nassistant: Yes, and there are more in the queue."
+  },
+  {
+   "uid": "BRAND_S19:R1",
+   "session_id": "BRAND_S19",
+   "date": "2024-03-09",
+   "text": "user: This Dunkin' creative experiment is high risk concept work and definitely Halloween coded.\nassistant: It is pure shock creative. The marketing intent is to lodge the brand in a memorable frame. Halloween imagery for food brands is high risk because it can backfire, but when it works, it lives on in case studies.",
+   "rendered": "[BRAND_S19:R1] (2024-03-09)\nuser: This Dunkin' creative experiment is high risk concept work and definitely Halloween coded.\nassistant: It is pure shock creative. The marketing intent is to lodge the brand in a memorable frame. Halloween imagery for food brands is high risk because it can backfire, but when it works, it lives on in case studies.\nimage:\nimage_id: D3:IMG_001\nimage_caption: This is a vintage-style advertisement for Dunkin’ Donuts, featuring a surreal, oversized orange spider made of snack-like material, positioned centrally against a pale green background. To the right, a Dunkin’ Donuts smoothie cup sits in the foreground, with the brand’s logo and “Smoothie” text clearly visible. The top of the ad displays bold white text reading “MAKES OTHER SNACKS LOOK SCARY,” while the bottom contains smaller text stating “\n"
+  },
+  {
+   "uid": "BRAND_S19:R2",
+   "session_id": "BRAND_S19",
+   "date": "2024-03-09",
+   "text": "user: So this is Halloween creative for a coffee chain. Unusual move.\nassistant: Yes, and it lives on in case studies because of how memorable it is.",
+   "rendered": "[BRAND_S19:R2] (2024-03-09)\nuser: So this is Halloween creative for a coffee chain. Unusual move.\nassistant: Yes, and it lives on in case studies because of how memorable it is."
+  },
+  {
+   "uid": "BRAND_S20:R1",
+   "session_id": "BRAND_S20",
+   "date": "2024-03-11",
+   "text": "user: I'm comparing surreal fast food visualizations. The goldfish burger image could plausibly sit in either a Burger King or McDonald's folder at first glance. Which brand should it actually live under?\nassistant: That kind of surreal food visual is exactly where cross brand confusion happens. We need the original reference rather than a loose category memory.",
+   "rendered": "[BRAND_S20:R1] (2024-03-11)\nuser: I'm comparing surreal fast food visualizations. The goldfish burger image could plausibly sit in either a Burger King or McDonald's folder at first glance. Which brand should it actually live under?\nassistant: That kind of surreal food visual is exactly where cross brand confusion happens. We need the original reference rather than a loose category memory."
+  },
+  {
+   "uid": "BRAND_S21:R1",
+   "session_id": "BRAND_S21",
+   "date": "2024-03-15",
+   "text": "user: This is a special edition Pepsi piece with a limited edition can wrap. What is the read on LE creative?\nassistant: LE wraps are collector bait. They reward the shelf hunter who notices something different from the standard product. The base brand still anchors recognition, while the variation rewards engagement.",
+   "rendered": "[BRAND_S21:R1] (2024-03-15)\nuser: This is a special edition Pepsi piece with a limited edition can wrap. What is the read on LE creative?\nassistant: LE wraps are collector bait. They reward the shelf hunter who notices something different from the standard product. The base brand still anchors recognition, while the variation rewards engagement.\nimage:\nimage_id: P3:IMG_001\nimage_caption: This is a high-resolution commercial advertisement image featuring a single Pepsi can centered against a deep blue gradient background, surrounded by dynamic water splashes that suggest it’s been recently poured or crushed. The can is wrapped in a vibrant blue camouflage pattern, with the classic red, white, and blue Pepsi logo prominently displayed on its front, and the word “PEPSI” printed below it in bold white letters. At the bottom of the image, the tagline “with PEPSI\n"
+  },
+  {
+   "uid": "BRAND_S21:R2",
+   "session_id": "BRAND_S21",
+   "date": "2024-03-15",
+   "text": "user: So LE is a brand engagement device, not a sales driver per se.\nassistant: Right. Sales come from regular SKUs; LE drives PR and trial.",
+   "rendered": "[BRAND_S21:R2] (2024-03-15)\nuser: So LE is a brand engagement device, not a sales driver per se.\nassistant: Right. Sales come from regular SKUs; LE drives PR and trial."
+  },
+  {
+   "uid": "BRAND_S22:R1",
+   "session_id": "BRAND_S22",
+   "date": "2024-03-18",
+   "text": "user: This Brazilian BK ad is a phonetic typography play for the Carioca dialect.\nassistant: The headline does all the creative work by phonetically rendering the regional accent applied to the brand name. It is purely regional, market specific creative that works only in Portuguese.",
+   "rendered": "[BRAND_S22:R1] (2024-03-18)\nuser: This Brazilian BK ad is a phonetic typography play for the Carioca dialect.\nassistant: The headline does all the creative work by phonetically rendering the regional accent applied to the brand name. It is purely regional, market specific creative that works only in Portuguese.\nimage:\nimage_id: BK3:IMG_001\nimage_caption: This is a high-contrast, studio-lit advertisement for a fictional “BurrRgerrr King” burger, presented against a deep red background with a glossy, reflective surface beneath the burger. The burger itself is a towering, multi-layered creation featuring a sesame seed bun, crisp lettuce, sliced tomatoes, white onions, pickles, crispy bacon, and a beef patty topped with melted cheese, all centered in the frame. Visible text includes the bold, styl\n"
+  },
+  {
+   "uid": "BRAND_S22:R2",
+   "session_id": "BRAND_S22",
+   "date": "2024-03-18",
+   "text": "user: So this is BK doing localized phonetic creative.\nassistant: Yes. Regional ads have very different tones.",
+   "rendered": "[BRAND_S22:R2] (2024-03-18)\nuser: So this is BK doing localized phonetic creative.\nassistant: Yes. Regional ads have very different tones."
+  },
+  {
+   "uid": "BRAND_S23:R1",
+   "session_id": "BRAND_S23",
+   "date": "2024-03-22",
+   "text": "user: This is a very different Starbucks ad in dramatic mode. How does it compare to the comforting mode we just discussed?\nassistant: It is a deliberate departure. I would call it the dramatic or cinematic mode. The standard Starbucks lifestyle aesthetic sells comfort. This one sells craft and intensity. Starbucks has two distinct visual modes: comforting and dramatic.",
+   "rendered": "[BRAND_S23:R1] (2024-03-22)\nuser: This is a very different Starbucks ad in dramatic mode. How does it compare to the comforting mode we just discussed?\nassistant: It is a deliberate departure. I would call it the dramatic or cinematic mode. The standard Starbucks lifestyle aesthetic sells comfort. This one sells craft and intensity. Starbucks has two distinct visual modes: comforting and dramatic.\nimage:\nimage_id: S3:IMG_001\nimage_caption: This is a promotional advertisement image for Starbucks, set against a dark brown background with a glowing coffee cup at the center-left, emitting golden sparkles as if magic is rising from the drink. The text “BUY ME A COFFEE” appears in bold white capital letters to the right of the cup, positioned slightly above center-right. Below the cup, the Starbucks logo and tagline “STARBUCKS. REAL COFFEE.” are visible in the bottom-left corner.\n"
+  },
+  {
+   "uid": "BRAND_S23:R2",
+   "session_id": "BRAND_S23",
+   "date": "2024-03-22",
+   "text": "user: Two modes confirmed.\nassistant: Right. Catalog them as 'Starbucks lifestyle' and 'Starbucks craft'.",
+   "rendered": "[BRAND_S23:R2] (2024-03-22)\nuser: Two modes confirmed.\nassistant: Right. Catalog them as 'Starbucks lifestyle' and 'Starbucks craft'."
+  },
+  {
+   "uid": "BRAND_S24:R1",
+   "session_id": "BRAND_S24",
+   "date": "2024-03-24",
+   "text": "user: I'm separating the dramatic coffee ads from the playful ones. The espresso glass with sparks has a moody style that could fit Starbucks or Dunkin'. Which deck should it stay in?\nassistant: Dark, stylized coffee imagery can collapse together in memory. Better to ground it in the actual saved creative than the overall aesthetic.",
+   "rendered": "[BRAND_S24:R1] (2024-03-24)\nuser: I'm separating the dramatic coffee ads from the playful ones. The espresso glass with sparks has a moody style that could fit Starbucks or Dunkin'. Which deck should it stay in?\nassistant: Dark, stylized coffee imagery can collapse together in memory. Better to ground it in the actual saved creative than the overall aesthetic."
+  },
+  {
+   "uid": "BRAND_S25:R1",
+   "session_id": "BRAND_S25",
+   "date": "2024-03-25",
+   "text": "user: I'm reviewing the Starbucks executions with cups and glassware. For the 'Buy Me a Coffee' piece, I want to make sure I'm labeling the container correctly before I summarize it. Can we verify that detail?\nassistant: Starbucks uses paper cups, mugs, and glassware across very different campaign styles, so the container type is worth checking against the original image.",
+   "rendered": "[BRAND_S25:R1] (2024-03-25)\nuser: I'm reviewing the Starbucks executions with cups and glassware. For the 'Buy Me a Coffee' piece, I want to make sure I'm labeling the container correctly before I summarize it. Can we verify that detail?\nassistant: Starbucks uses paper cups, mugs, and glassware across very different campaign styles, so the container type is worth checking against the original image."
+  },
+  {
+   "uid": "BRAND_S26:R1",
+   "session_id": "BRAND_S26",
+   "date": "2024-04-01",
+   "text": "user: Here is another Coke piece. The format choice signals a different consumption occasion compared with the previous ones.\nassistant: Different package formats tend to live in different contexts, such as convenience and on the go versus nostalgia and premium. The format itself becomes part of the messaging.",
+   "rendered": "[BRAND_S26:R1] (2024-04-01)\nuser: Here is another Coke piece. The format choice signals a different consumption occasion compared with the previous ones.\nassistant: Different package formats tend to live in different contexts, such as convenience and on the go versus nostalgia and premium. The format itself becomes part of the messaging.\nimage:\nimage_id: CC4:IMG_001\nimage_caption: This is a vibrant, commercial advertisement for Coca-Cola featuring a smiling woman with long dark hair holding a chilled, ice-cold bottle of Coca-Cola in her right hand, positioned slightly to the left of center. The background is a bold red, with the iconic Coca-Cola logo in white script on the upper left and the word “perfection” in large white letters to the right, followed by “perfección helada” in smaller text beneath it. Below the main text\n"
+  },
+  {
+   "uid": "BRAND_S26:R2",
+   "session_id": "BRAND_S26",
+   "date": "2024-04-01",
+   "text": "user: So Coke uses format diversity to signal occasions.\nassistant: Right, the format itself is part of the messaging.",
+   "rendered": "[BRAND_S26:R2] (2024-04-01)\nuser: So Coke uses format diversity to signal occasions.\nassistant: Right, the format itself is part of the messaging."
+  },
+  {
+   "uid": "BRAND_S27:R1",
+   "session_id": "BRAND_S27",
+   "date": "2024-04-04",
+   "text": "user: Here is another minimalist Dunkin' breakfast ad from the same campaign series as the menu expansion piece.\nassistant: Same campaign series, same visual rule. Series reward repetition because each ad introduces a different food category while the visual rule stays fixed.",
+   "rendered": "[BRAND_S27:R1] (2024-04-04)\nuser: Here is another minimalist Dunkin' breakfast ad from the same campaign series as the menu expansion piece.\nassistant: Same campaign series, same visual rule. Series reward repetition because each ad introduces a different food category while the visual rule stays fixed.\nimage:\nimage_id: D4:IMG_001\nimage_caption: This is a promotional advertisement image for Dunkin’ Donuts, featuring a single, diagonally oriented, golden-brown bacon strip as the central visual element, set against a stark white background. The bacon is positioned slightly off-center, occupying the upper half of the frame, with a subtle texture visible on its surface. Below the bacon, the text reads: “Dunkin’ Donuts is now offering a little bit more than just your morning donut. We now have\n"
+  },
+  {
+   "uid": "BRAND_S27:R2",
+   "session_id": "BRAND_S27",
+   "date": "2024-04-04",
+   "text": "user: So Dunkin' has a deliberate minimalist breakfast campaign series.\nassistant: Yes, consistency across executions is the whole point.",
+   "rendered": "[BRAND_S27:R2] (2024-04-04)\nuser: So Dunkin' has a deliberate minimalist breakfast campaign series.\nassistant: Yes, consistency across executions is the whole point."
+  },
+  {
+   "uid": "BRAND_S28:R1",
+   "session_id": "BRAND_S28",
+   "date": "2024-04-08",
+   "text": "user: This McDonald's Cannes ad is a self congratulatory creative award acknowledgment.\nassistant: It is an industry self congratulation ad, dressed up as creative bravado. Awards ads are unusual because they are for the industry, not the consumer.",
+   "rendered": "[BRAND_S28:R1] (2024-04-08)\nuser: This McDonald's Cannes ad is a self congratulatory creative award acknowledgment.\nassistant: It is an industry self congratulation ad, dressed up as creative bravado. Awards ads are unusual because they are for the industry, not the consumer.\nimage:\nimage_id: M4:IMG_001\nimage_caption: This is a vibrant, minimalist advertising poster with a deep red background featuring three stylized, golden-yellow firework bursts floating in the upper half of the frame. The fireworks are arranged asymmetrically — one centered at the top, one to the left, and one to the right — evoking a sense of celebration. At the bottom, white text reads “CELEBRATING CANNES CREATIVE MARKETER OF THE YEAR,” followed by the McDonald’s logo and the handwritten “\n"
+  },
+  {
+   "uid": "BRAND_S28:R2",
+   "session_id": "BRAND_S28",
+   "date": "2024-04-08",
+   "text": "user: So this is McDonald's celebrating its own creative recognition.\nassistant: Yes.",
+   "rendered": "[BRAND_S28:R2] (2024-04-08)\nuser: So this is McDonald's celebrating its own creative recognition.\nassistant: Yes."
+  },
+  {
+   "uid": "BRAND_S29:R1",
+   "session_id": "BRAND_S29",
+   "date": "2024-04-10",
+   "text": "user: I'm tagging the Cannes style McDonald's references by background color. The fries as fireworks piece is the one I'm least sure about. Should I file it with the red background work or not?\nassistant: Award style food ads can be especially easy to flatten into the same color memory. We should verify the actual frame instead of relying on recall.",
+   "rendered": "[BRAND_S29:R1] (2024-04-10)\nuser: I'm tagging the Cannes style McDonald's references by background color. The fries as fireworks piece is the one I'm least sure about. Should I file it with the red background work or not?\nassistant: Award style food ads can be especially easy to flatten into the same color memory. We should verify the actual frame instead of relying on recall."
+  },
+  {
+   "uid": "BRAND_S30:R1",
+   "session_id": "BRAND_S30",
+   "date": "2024-04-15",
+   "text": "user: This is a different mode for Pepsi, with celebrity style endorsement creative. What do you make of the cohesion play?\nassistant: Visual cohesion turns the spokesperson into an extension of the product. It is one of the core tools of celebrity endorsement: subsume the celebrity into the brand system so the two become inseparable.",
+   "rendered": "[BRAND_S30:R1] (2024-04-15)\nuser: This is a different mode for Pepsi, with celebrity style endorsement creative. What do you make of the cohesion play?\nassistant: Visual cohesion turns the spokesperson into an extension of the product. It is one of the core tools of celebrity endorsement: subsume the celebrity into the brand system so the two become inseparable.\nimage:\nimage_id: P4:IMG_001\nimage_caption: This is a vibrant advertisement for Diet Pepsi, featuring a woman in a striking blue dress sipping from a can of Diet Pepsi Splenda, with a straw in her mouth and a playful, seductive pose against a solid light blue background. The woman, with long wavy brown hair and red lipstick, is positioned on the left, holding the can close to her lips, while the right side of the image displays the product’s branding, including the “Diet Pepsi” logo\n"
+  },
+  {
+   "uid": "BRAND_S30:R2",
+   "session_id": "BRAND_S30",
+   "date": "2024-04-15",
+   "text": "user: So the celebrity becomes part of the brand visual identity.\nassistant: Yes, that is the whole game.",
+   "rendered": "[BRAND_S30:R2] (2024-04-15)\nuser: So the celebrity becomes part of the brand visual identity.\nassistant: Yes, that is the whole game."
+  },
+  {
+   "uid": "BRAND_S31:R1",
+   "session_id": "BRAND_S31",
+   "date": "2024-04-19",
+   "text": "user: This is Starbucks Brazil 'Coffee Braille' accessibility creative.\nassistant: It is accessibility creative, a CSR move in the same family as the Ethos Water piece, but executed as a tangible service innovation. It is a different angle on cause marketing.",
+   "rendered": "[BRAND_S31:R1] (2024-04-19)\nuser: This is Starbucks Brazil 'Coffee Braille' accessibility creative.\nassistant: It is accessibility creative, a CSR move in the same family as the Ethos Water piece, but executed as a tangible service innovation. It is a different angle on cause marketing.\nimage:\nimage_id: S4:IMG_001\nimage_caption: This is a promotional design document for Starbucks’ new Braille menu, featuring a clean, minimalist layout with a dominant white background and green accents. On the left, a mock-up of the Braille menu card displays the Portuguese text “NOVOS CARDÁPIOS EM BRÁILLE STARBUCKS” alongside a stylized green Starbucks logo, while the right side contains the English “COFFEE BRAILLE” project details, including a challenge, solution, and\n"
+  },
+  {
+   "uid": "BRAND_S31:R2",
+   "session_id": "BRAND_S31",
+   "date": "2024-04-19",
+   "text": "user: So Starbucks has done CSR creative twice in our deck.\nassistant: Yes, two CSR plays with two different angles.",
+   "rendered": "[BRAND_S31:R2] (2024-04-19)\nuser: So Starbucks has done CSR creative twice in our deck.\nassistant: Yes, two CSR plays with two different angles."
+  },
+  {
+   "uid": "BRAND_S32:R1",
+   "session_id": "BRAND_S32",
+   "date": "2024-04-23",
+   "text": "user: BK Halloween limited edition.\nassistant: It is a seasonal LE play. Limited editions are a classic seasonal move because the visual departure from the default is striking enough to drive trial. The campaign rises and falls on one bold execution choice.",
+   "rendered": "[BRAND_S32:R1] (2024-04-23)\nuser: BK Halloween limited edition.\nassistant: It is a seasonal LE play. Limited editions are a classic seasonal move because the visual departure from the default is striking enough to drive trial. The campaign rises and falls on one bold execution choice.\nimage:\nimage_id: BK4:IMG_001\nimage_caption: This is a high-contrast, dark-themed promotional image for a Halloween-themed burger called the “Halloween Whopper,” with the tagline “A FLAVOR BAKED INTO THE BUN.” A towering burger with a black sesame seed bun sits atop a rustic wooden slab, surrounded by a dark, moody background, while a bottle of “AT” (likely a fictional or branded beverage) lies slanted beside it, partially spilled. The text “HALLOWEEN\n"
+  },
+  {
+   "uid": "BRAND_S32:R2",
+   "session_id": "BRAND_S32",
+   "date": "2024-04-23",
+   "text": "user: So this is BK seasonal LE.\nassistant: Right.",
+   "rendered": "[BRAND_S32:R2] (2024-04-23)\nuser: So this is BK seasonal LE.\nassistant: Right."
+  },
+  {
+   "uid": "BRAND_S33:R1",
+   "session_id": "BRAND_S33",
+   "date": "2024-04-26",
+   "text": "user: I'm reviewing the unusual seasonal burger concepts. The black bun Halloween piece feels like something either Burger King or McDonald's could have run. Which brand should I keep it under?\nassistant: Both chains have enough Halloween or stunt food history to make that an easy mix up. We should anchor it to the original brand example.",
+   "rendered": "[BRAND_S33:R1] (2024-04-26)\nuser: I'm reviewing the unusual seasonal burger concepts. The black bun Halloween piece feels like something either Burger King or McDonald's could have run. Which brand should I keep it under?\nassistant: Both chains have enough Halloween or stunt food history to make that an easy mix up. We should anchor it to the original brand example."
+  },
+  {
+   "uid": "BRAND_S34:R1",
+   "session_id": "BRAND_S34",
+   "date": "2024-05-02",
+   "text": "user: This is the last Coke piece, the variant lineup ad. Does this approach actually help variant recall, or does it dilute the master brand?\nassistant: Variant lineups lean into family resemblance. The master brand stays anchored while smaller variant cues do the disambiguation work. Classic CPG move when introducing multiple SKUs without confusing the consumer.",
+   "rendered": "[BRAND_S34:R1] (2024-05-02)\nuser: This is the last Coke piece, the variant lineup ad. Does this approach actually help variant recall, or does it dilute the master brand?\nassistant: Variant lineups lean into family resemblance. The master brand stays anchored while smaller variant cues do the disambiguation work. Classic CPG move when introducing multiple SKUs without confusing the consumer.\nimage:\nimage_id: CC5:IMG_001\nimage_caption: This is a modern, minimalist advertisement for Coca-Cola and Diet Coke, set against a bold red background with the slogan “Good things come in fours” prominently displayed in white text on the right. Four identical-shaped glass bottles are arranged in a row on the left, each containing a different beverage: Coca-Cola Classic, Coca-Cola Zero, Coca-Cola Light, and Diet Coke, distinguished by their unique labels and color schemes. The bottles are positioned slightly staggered, with a small,\n"
+  },
+  {
+   "uid": "BRAND_S34:R2",
+   "session_id": "BRAND_S34",
+   "date": "2024-05-02",
+   "text": "user: So the trick is balancing consistency with differentiation.\nassistant: Yes. If it is too consistent, the variants vanish; if it is too different, the brand fragments.",
+   "rendered": "[BRAND_S34:R2] (2024-05-02)\nuser: So the trick is balancing consistency with differentiation.\nassistant: Yes. If it is too consistent, the variants vanish; if it is too different, the brand fragments."
+  },
+  {
+   "uid": "BRAND_S35:R1",
+   "session_id": "BRAND_S35",
+   "date": "2024-05-04",
+   "text": "user: I'm annotating the Coca-Cola variant lineup piece and want to get the bottle count right. Before I finalize my label, can we verify how many bottles were actually shown in the row?\nassistant: Lineup counts are easy to overstate when several bottles are arranged symmetrically. We should read it off the actual creative rather than memory.",
+   "rendered": "[BRAND_S35:R1] (2024-05-04)\nuser: I'm annotating the Coca-Cola variant lineup piece and want to get the bottle count right. Before I finalize my label, can we verify how many bottles were actually shown in the row?\nassistant: Lineup counts are easy to overstate when several bottles are arranged symmetrically. We should read it off the actual creative rather than memory."
+  },
+  {
+   "uid": "BRAND_S36:R1",
+   "session_id": "BRAND_S36",
+   "date": "2024-05-06",
+   "text": "user: This is a wifi themed McDonald's ad with service as feature creative.\nassistant: Free wifi is a service, and the brand is the icon. Combining them turns infrastructure into a brand attribute. Service oriented ads are unusual for QSR because most ads are product first.",
+   "rendered": "[BRAND_S36:R1] (2024-05-06)\nuser: This is a wifi themed McDonald's ad with service as feature creative.\nassistant: Free wifi is a service, and the brand is the icon. Combining them turns infrastructure into a brand attribute. Service oriented ads are unusual for QSR because most ads are product first.\nimage:\nimage_id: M5:IMG_001\nimage_caption: This is a minimalist advertising poster for McDonald’s, set against a bold, solid red background that dominates the frame. At the center, a single golden-brown French fry is artfully arranged to resemble a Wi-Fi signal icon, with three curved arcs above a smaller curved line, cleverly mimicking the digital symbol. In the bottom right corner, the iconic golden McDonald’s “M” logo is displayed alongside the text “free wi-fi” in a clean, white sans-serif\n"
+  },
+  {
+   "uid": "BRAND_S36:R2",
+   "session_id": "BRAND_S36",
+   "date": "2024-05-06",
+   "text": "user: So McDonald's expanding into service messaging.\nassistant: Right, it is a useful angle to catalog.",
+   "rendered": "[BRAND_S36:R2] (2024-05-06)\nuser: So McDonald's expanding into service messaging.\nassistant: Right, it is a useful angle to catalog."
+  },
+  {
+   "uid": "BRAND_S37:R1",
+   "session_id": "BRAND_S37",
+   "date": "2024-05-10",
+   "text": "user: This is the final Dunkin' piece, with recession era promo creative.\nassistant: Promo and discount creative usually leans into either savings or joy. This one frames the discount as a happiness gesture rather than a desperation discount. It is pricing psychology dressed up as warmth.",
+   "rendered": "[BRAND_S37:R1] (2024-05-10)\nuser: This is the final Dunkin' piece, with recession era promo creative.\nassistant: Promo and discount creative usually leans into either savings or joy. This one frames the discount as a happiness gesture rather than a desperation discount. It is pricing psychology dressed up as warmth.\nimage:\nimage_id: D5:IMG_001\nimage_caption: This is a promotional advertisement poster for Dunkin’ Donuts, set against a pale yellow background, featuring a central image of a chocolate-frosted donut with rainbow sprinkles, cleverly designed to resemble a U.S. quarter dollar coin with George Washington’s profile. The text at the top in bold pink and black letters reads “YOU CAN’T PUT A PRICE ON HAPPINESS,” while the bottom text in orange declares “BUT 25 CENT DONUTS HELP\n"
+  },
+  {
+   "uid": "BRAND_S37:R2",
+   "session_id": "BRAND_S37",
+   "date": "2024-05-10",
+   "text": "user: Smart, it is pricing psychology dressed up as happiness marketing.\nassistant: Yes, a softer take on a hard discount.",
+   "rendered": "[BRAND_S37:R2] (2024-05-10)\nuser: Smart, it is pricing psychology dressed up as happiness marketing.\nassistant: Yes, a softer take on a hard discount."
+  },
+  {
+   "uid": "BRAND_S38:R1",
+   "session_id": "BRAND_S38",
+   "date": "2024-05-13",
+   "text": "user: I'm organizing the Halloween snack references. The spider shaped piece looks like something that could belong to multiple chains at a glance. Which brand was it actually tied to?\nassistant: Seasonal novelty food creative is another place where category memory can overpower source memory. We should resolve it from the saved ad itself.",
+   "rendered": "[BRAND_S38:R1] (2024-05-13)\nuser: I'm organizing the Halloween snack references. The spider shaped piece looks like something that could belong to multiple chains at a glance. Which brand was it actually tied to?\nassistant: Seasonal novelty food creative is another place where category memory can overpower source memory. We should resolve it from the saved ad itself."
+  },
+  {
+   "uid": "BRAND_S39:R1",
+   "session_id": "BRAND_S39",
+   "date": "2024-05-18",
+   "text": "user: This is the last Pepsi piece, and it breaks pattern with the format choice. What do you make of the channel shift?\nassistant: Format choice signals consumption context. Different formats live in different retail channels. Fountain belongs to QSR and foodservice, while packaged versions live at retail. Format diversification is channel diversification.",
+   "rendered": "[BRAND_S39:R1] (2024-05-18)\nuser: This is the last Pepsi piece, and it breaks pattern with the format choice. What do you make of the channel shift?\nassistant: Format choice signals consumption context. Different formats live in different retail channels. Fountain belongs to QSR and foodservice, while packaged versions live at retail. Format diversification is channel diversification.\nimage:\nimage_id: P5:IMG_001\nimage_caption: This is a vibrant, commercial advertisement image for Pepsi, featuring a large, condensation-dripping paper cup filled with dark soda and ice, positioned on the left side against a dynamic red and blue background. A splash of red liquid arcs dramatically from the top right, visually emphasizing refreshment and energy, while the bold white text “ENJOY A PEPSI” and “LIVE FOR NOW” dominate the right side. The cup’s iconic red, white, and\n"
+  },
+  {
+   "uid": "BRAND_S39:R2",
+   "session_id": "BRAND_S39",
+   "date": "2024-05-18",
+   "text": "user: So format diversity is channel diversity.\nassistant: Yes, both Coke and Pepsi juggle this carefully.",
+   "rendered": "[BRAND_S39:R2] (2024-05-18)\nuser: So format diversity is channel diversity.\nassistant: Yes, both Coke and Pepsi juggle this carefully."
+  },
+  {
+   "uid": "BRAND_S40:R1",
+   "session_id": "BRAND_S40",
+   "date": "2024-05-22",
+   "text": "user: This is the final Starbucks piece, a seasonal blend lineup ad. It is structurally similar to the Coca-Cola variant lineup we discussed earlier.\nassistant: Same idea, with the variant family laid out as a grid. Both pick the same readable count for the same reason: it is the variant lineup sweet spot.",
+   "rendered": "[BRAND_S40:R1] (2024-05-22)\nuser: This is the final Starbucks piece, a seasonal blend lineup ad. It is structurally similar to the Coca-Cola variant lineup we discussed earlier.\nassistant: Same idea, with the variant family laid out as a grid. Both pick the same readable count for the same reason: it is the variant lineup sweet spot.\nimage:\nimage_id: S5:IMG_001\nimage_caption: This is a promotional advertisement for Starbucks Seasonal Blends, featuring four distinct hot beverages arranged in a 2x2 grid, each in a branded mug with unique toppings like whipped cream, chocolate shavings, and caramel drizzle. The central logo of Starbucks, a green circular emblem with a white mermaid, is prominently displayed with the tagline “The perfect blend for your favorite… and any other occasion.” The image uses warm tones of brown, beige, and green,\n"
+  },
+  {
+   "uid": "BRAND_S40:R2",
+   "session_id": "BRAND_S40",
+   "date": "2024-05-22",
+   "text": "user: So both Coke and Starbucks use lineup compositions for variants.\nassistant: Yes, it is a useful pattern.",
+   "rendered": "[BRAND_S40:R2] (2024-05-22)\nuser: So both Coke and Starbucks use lineup compositions for variants.\nassistant: Yes, it is a useful pattern."
+  },
+  {
+   "uid": "BRAND_S41:R1",
+   "session_id": "BRAND_S41",
+   "date": "2024-05-26",
+   "text": "user: This is the final BK piece, with surreal creative.\nassistant: It is a surreal composition with visual whimsy. It is almost the inverse of McDonald's surreal product ads, where the product was substituted for something else; here the source ingredient becomes the creative. It is a different surreal mode.",
+   "rendered": "[BRAND_S41:R1] (2024-05-26)\nuser: This is the final BK piece, with surreal creative.\nassistant: It is a surreal composition with visual whimsy. It is almost the inverse of McDonald's surreal product ads, where the product was substituted for something else; here the source ingredient becomes the creative. It is a different surreal mode.\nimage:\nimage_id: BK5:IMG_001\nimage_caption: This is a stylized 3D advertisement image for Burger King’s “Big Burger” featuring a towering stack of five cartoonish, anthropomorphic cows balancing each other on their heads, arranged vertically in a pyramid-like formation. The cows are primarily white with black spots and pink noses, set against a minimalist pale green background with a subtle reflection beneath the stack. At the base of the tower lies a circular Burger King logo with the words “BIG BURGER” in bold red\n"
+  },
+  {
+   "uid": "BRAND_S41:R2",
+   "session_id": "BRAND_S41",
+   "date": "2024-05-26",
+   "text": "user: So our BK deck has unusual creative experiments.\nassistant: Right, surreal and fashion both make appearances.",
+   "rendered": "[BRAND_S41:R2] (2024-05-26)\nuser: So our BK deck has unusual creative experiments.\nassistant: Right, surreal and fashion both make appearances."
+  },
+  {
+   "uid": "BRAND_S42:R1",
+   "session_id": "BRAND_S42",
+   "date": "2024-05-30",
+   "text": "user: I'm cleaning up the personalized bottle examples in the Coke folder. I want to make sure I have the right pair of names on that 'Share a Coke with a friend' image. Can we verify the names before I lock it?\nassistant: Name personalization campaigns vary across executions and regions, so that is not something I would trust from memory alone.",
+   "rendered": "[BRAND_S42:R1] (2024-05-30)\nuser: I'm cleaning up the personalized bottle examples in the Coke folder. I want to make sure I have the right pair of names on that 'Share a Coke with a friend' image. Can we verify the names before I lock it?\nassistant: Name personalization campaigns vary across executions and regions, so that is not something I would trust from memory alone."
+  }
+ ],
+ "sessions": [
+  "BRAND_S1",
+  "BRAND_S10",
+  "BRAND_S11",
+  "BRAND_S12",
+  "BRAND_S13",
+  "BRAND_S14",
+  "BRAND_S15",
+  "BRAND_S16",
+  "BRAND_S17",
+  "BRAND_S18",
+  "BRAND_S19",
+  "BRAND_S2",
+  "BRAND_S20",
+  "BRAND_S21",
+  "BRAND_S22",
+  "BRAND_S23",
+  "BRAND_S24",
+  "BRAND_S25",
+  "BRAND_S26",
+  "BRAND_S27",
+  "BRAND_S28",
+  "BRAND_S29",
+  "BRAND_S3",
+  "BRAND_S30",
+  "BRAND_S31",
+  "BRAND_S32",
+  "BRAND_S33",
+  "BRAND_S34",
+  "BRAND_S35",
+  "BRAND_S36",
+  "BRAND_S37",
+  "BRAND_S38",
+  "BRAND_S39",
+  "BRAND_S4",
+  "BRAND_S40",
+  "BRAND_S41",
+  "BRAND_S42",
+  "BRAND_S5",
+  "BRAND_S6",
+  "BRAND_S7",
+  "BRAND_S8",
+  "BRAND_S9"
+ ],
+ "h3": [
+  {
+   "text": "[memory note BRAND_S1:R1 .. BRAND_S1:R2] (2024-01-05)\n- 2024-01-05, R1: User adds Coca-Cola co-branded sponsorship to reference deck. Assistant explains sponsorship visual language trades visual dominance for distribution reach, positioning Coca-Cola as one signal among several, not the lead.\n- Image CC1:IMG_001 shows Citi’s “Celebrate the game with Coca-Cola” ad: soccer player in blue jersey leaping, blurred stadium crowd, bright lights; right side: bold blue background with white/yellow text promoting fuel savings and exclusive Coca-Cola gifts (April’s 4-5-litre, May’s 4-5-litre).\n- 20",
+   "tokens": 164,
+   "units": [
+    "BRAND_S1:R1",
+    "BRAND_S1:R2"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S2:R1 .. BRAND_S2:R2] (2024-01-08)\n- 2024-01-08, R1: User switches to Burger King; ad is fashion crossover. Assistant notes: “fashion crossover play,” “unusual for QSR,” “aims for cultural relevance.” Image BK1:IMG_001 shows stylized BK logo crown on calf, red high-heeled shoes, pale green background, salad dish labeled “thickened salad” in bottom right.  \n- 2024-01-08, R2: User confirms iconography pulled into fashion. Assistant: “Most",
+   "tokens": 148,
+   "units": [
+    "BRAND_S2:R1",
+    "BRAND_S2:R2"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S3:R1 .. BRAND_S3:R2] (2024-01-12)\n- 2024-01-12, BRAND_S3:R1: User switches to coffee; Dunkin’ Donuts Korea case study is experiential/sensory, not poster ad. Assistant notes: Experiential ads justify with results, not hero image; strategy showcase over product push. Image D1:IMG_001 shows “Flavor Radio!” campaign: white/brown with red/black text; coffee machine, cup, bean graphic; slogan “Flavor Radio!” and mission “Increase the...” visible.\n- 20",
+   "tokens": 148,
+   "units": [
+    "BRAND_S3:R1",
+    "BRAND_S3:R2"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S4:R1 .. BRAND_S4:R2] (2024-01-14)\n- 2024-01-14, BRAND_S4:R1: User asks about McDonald’s healthy positioning campaign. Assistant explains it counters burger association via active imagery. Image M1:IMG_001 shows salad bowl, athletic woman running, text “A Taste That Inspires,” check-marked “New Trail,” “New Gear,” “New Salad,” red background, black swirls.\n- 2024-01-14, BRAND_S4:R2: User confirms campaign is healthy positioning. Assistant reiterates: counterprograms",
+   "tokens": 149,
+   "units": [
+    "BRAND_S4:R1",
+    "BRAND_S4:R2"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S5:R1 .. BRAND_S5:R1] (2024-01-16)\n- 2024-01-16: User queries sponsorship piece (soccer goalkeeper) for Coca-Cola vs",
+   "tokens": 55,
+   "units": [
+    "BRAND_S5:R1"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S6:R1 .. BRAND_S6:R2] (2024-01-20)\n- 2024-01-20, BRAND_S6:R1: User asks about Pepsi’s visual language vs. Coke ads. Assistant notes Pepsi = product first, Coke = people first; less narrative, more product; commits to signature color. Image P1:IMG_001 shows three Pepsi cans on deep blue gradient with water splash; tagline “REFRESH YOUR...” visible.\n- 2024-01-20, BRAND_S6:R2: User confirms “Pepsi is product first, and Coke is people first.” Assistant",
+   "tokens": 152,
+   "units": [
+    "BRAND_S6:R1",
+    "BRAND_S6:R2"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S7:R1 .. BRAND_S7:R2] (2024-01-22)\n- 2024-01-22, R1: User switches to Starbucks; Ethos Water piece is CSR/cause marketing, only Starbucks piece deviating from core product. Flagged as visual outlier in 5 Starbucks set.\n- Image S1:IMG_001: Clean minimalist ad. Clear plastic water bottle labeled “Ethos Water” and “Ethos Water Fund” tilted left. Translucent blue heart splash dominates center-right on white background. Text: “Your sip, their survival.” + “Every purchase contributes 5” (incomplete).\n- 2024-01",
+   "tokens": 157,
+   "units": [
+    "BRAND_S7:R1",
+    "BRAND_S7:R2"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S8:R1 .. BRAND_S8:R1] (2024-01-24)\n- 2024-01-24: User questions Starbucks Ethos Water heart-shaped pour piece’s placement",
+   "tokens": 54,
+   "units": [
+    "BRAND_S8:R1"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S9:R1 .. BRAND_S9:R2] (2024-02-02)\n- [BRAND_S9:R1] 2024-02-02: User asks about name personalization in Share a Coke campaign. Assistant notes it enables mass customization, boosts social shareability. Image CC2:IMG_001 shows two hands clinking Coke bottles labeled “Kylie” and “Luke” against minimalist white background; text includes “Share a Coke with a friend” and website.\n- [BRAND_S9:R2] 2024-02-02: User asks about retail",
+   "tokens": 144,
+   "units": [
+    "BRAND_S9:R1",
+    "BRAND_S9:R2"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S10:R1 .. BRAND_S10:R2] (2024-02-05)\n- 2024-02-05, BRAND_S10:R1: Dunkin’ Donuts menu expansion announced with minimalist food photography; aesthetic borrows from luxury magazines; tagline “more than coffee and donuts”; image D2:IMG_001 shows bright red tomato and pale yellow cheese slice on stark white background; Dunkin’ logo at bottom center.\n- 2024-02-05, BRAND_S10:R2: User observes menu expansion + premium positioning combined; assistant confirms both moves are simultaneous.",
+   "tokens": 150,
+   "units": [
+    "BRAND_S10:R1",
+    "BRAND_S10:R2"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S11:R1 .. BRAND_S11:R2] (2024-02-08)\n- 2024-02-08, R1: User asks about McDonald’s heritage piece. Assistant explains it’s a heritage/ nostalgia play, framing McDonald’s as timeless, competing on permanence. Image M2:IMG_001 shows U.S. menu items with golden arches, bold red/black text “THE HISTORICAL TIMELINE OF THE MCDONALD’S MENU IN THE USA,” and items: burgers, nuggets, McFl",
+   "tokens": 132,
+   "units": [
+    "BRAND_S11:R1",
+    "BRAND_S11:R2"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S12:R1 .. BRAND_S12:R1] (2024-02-10)\n- Brand S12, R1, 2024-02-10: Salad ad",
+   "tokens": 54,
+   "units": [
+    "BRAND_S12:R1"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S13:R1 .. BRAND_S13:R2] (2024-02-14)\n- 2024-02-14, R1: BK breakfast launch ad; image BK2:IMG_001 (2001 vintage ad, yellow bg, red/black text: “Come Back and Shake Up Your Wake Up”; features “New BK Breakfast Bowl” and “New BK Breakfast Muffin” with egg/bacon bowl and sausage muffin).\n- 2024-02-14, R2: User confirms",
+   "tokens": 130,
+   "units": [
+    "BRAND_S13:R1",
+    "BRAND_S13:R2"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S14:R1 .. BRAND_S14:R2] (2024-02-17)\n- [BRAND_S14:R1] 2024-02-17: User notes Pepsi ad with minimal typography, poster treatment, readable from afar. Image P2:IMG_001 shows blue Pepsi can (red/white/blue logo, “Pepsi” vertical) on deep blue background; left: bold white “REFRESH YOUR WORLD” slanted text.\n- [BRAND_S14:R2] 2024-02-17:",
+   "tokens": 138,
+   "units": [
+    "BRAND_S14:R1",
+    "BRAND_S14:R2"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S15:R1 .. BRAND_S15:R2] (2024-02-20)\n- 2024-02-20, R1: User identifies Starbucks ad as “comforting mode.” Assistant confirms: “sells atmosphere, not coffee.” Image S2:IMG_001 shows white cup on wooden table, green logo, text “Enjoy your coffee,” and bold white/green text “The best coffee For the best YOU,” with “Cult of Inspiration” scripted.  \n- 2024",
+   "tokens": 124,
+   "units": [
+    "BRAND_S15:R1",
+    "BRAND_S15:R2"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S16:R1 .. BRAND_S16:R1] (2024-02-22)\n- 2024-02-22: User sorts Pepsi references by background treatment.  \n- User: “REF",
+   "tokens": 58,
+   "units": [
+    "BRAND_S16:R1"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S17:R1 .. BRAND_S17:R2] (2024-03-01)\n- 2024-03-01 R1: User asks comparison between lifestyle Coke ad and Share a Coke. Assistant: Inverse mode; Share a Coke = personalization, this = emotion-driven, affect marketing, alternates by era.\n- Image CC3:IMG_001: Vibrant red ad, Indian couple (man left, woman right) holding Coke bottles, smiling at each other. Background: bold red with white bubbles. Top right: Coca-Cola logo + #openhappiness. Below: “happiness. coca-cola.” in white text. QR code bottom.\n-",
+   "tokens": 157,
+   "units": [
+    "BRAND_S17:R1",
+    "BRAND_S17:R2"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S18:R1 .. BRAND_S18:R2] (2024-03-05)\n- [BRAND_S18:R1] 2024-03-05: User notes surreal McDonald’s ad. Assistant: Design = literal product name pun. Image M3:IMG_001 shows transparent glass burger bowl with goldfish in “patty,” soft blue gradient background. Text: “Filet-O-Fish®” (top, white), McDonald’s logo + “I’m lovin’ it” (bottom right). No people.  \n- [BRAND_S18:R2] 202",
+   "tokens": 147,
+   "units": [
+    "BRAND_S18:R1",
+    "BRAND_S18:R2"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S19:R1 .. BRAND_S19:R2] (2024-03-09)\n- [BRAND_S19:R1] 2024-03-09: User notes Dunkin’ creative is high-risk Halloween-coded. Assistant responds: “pure shock creative,” “marketing intent: lodge brand in memorable frame.” Image D3:IMG_001 shows surreal oversized orange spider (snack-like material) on pale green background; Dunkin’ smoothie cup right foreground; logo + “Smoothie” text visible; top text: “MAKES OTHER SNACKS LOOK SCARY”; bottom text: [partial].\n- [BRAND_S19:R",
+   "tokens": 157,
+   "units": [
+    "BRAND_S19:R1",
+    "BRAND_S19:R2"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S20:R1 .. BRAND_S20:R1] (2024-03-11)\n- [BRAND_S20:R1] 2024-03-11: User",
+   "tokens": 55,
+   "units": [
+    "BRAND_S20:R1"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S21:R1 .. BRAND_S21:R2] (2024-03-15)\n- [BRAND_S21:R1] 2024-03-15: LE wraps = collector bait; reward shelf hunters; base brand anchors recognition; variation rewards engagement.  \n- Image P3:IMG_001: Pepsi can with blue camouflage wrap, red/white/blue logo, “PEPSI” text, deep blue gradient background, water splashes. Tagline: “with PEPSI”.  \n- [BRAND_S21:R2] 202",
+   "tokens": 139,
+   "units": [
+    "BRAND_S21:R1",
+    "BRAND_S21:R2"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S22:R1 .. BRAND_S22:R2] (2024-03-18)\n- [BRAND_S22:R1] 2024-03-18: User notes Brazilian BK ad uses phonetic typography for Carioca dialect. Assistant explains headline renders regional accent; purely Portuguese-specific. Image: BK3:IMG_001 — high-contrast studio-lit ad for “BurrRgerrr King” burger on deep red background with glossy reflective surface. Burger: multi-layered, sesame bun, lettuce, tomatoes, onions, pickles, bacon,",
+   "tokens": 138,
+   "units": [
+    "BRAND_S22:R1",
+    "BRAND_S22:R2"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S23:R1 .. BRAND_S23:R2] (2024-03-22)\n- [BRAND_S23:R1] 2024-03-22: User asks comparison of dramatic vs. comforting Starbucks ad mode. Assistant labels it “dramatic or cinematic,” contrasting with “comforting” lifestyle mode. Image S3:IMG_001 shows dark brown background, glowing coffee cup (left-center), golden sparkles, text “BUY ME A COFFEE” (right, above-center), and logo/tagline “STARBUCKS. REAL COFFEE.” (bottom-left).\n- [BR",
+   "tokens": 147,
+   "units": [
+    "BRAND_S23:R1",
+    "BRAND_S23:R2"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S24:R1 .. BRAND_S24:R1] (2024-03-24)\n- [BRAND_S24:R1] 2024-03-24",
+   "tokens": 53,
+   "units": [
+    "BRAND_S24:R1"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S25:R1 .. BRAND_S25:R1] (2024-03-25)\n- 2024-03-25: User reviews Starbucks executions; asks to verify container labeling for 'Buy Me a",
+   "tokens": 59,
+   "units": [
+    "BRAND_S25:R1"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S26:R1 .. BRAND_S26:R2] (2024-04-01)\n- 2024-04-01, BRAND_S26:R1: User presents Coke piece; notes format signals different consumption occasion.  \n- 2024-04-01, BRAND_S26:R2: User affirms Coke uses format diversity to signal occasions.  \n- Image CC4:IMG_001: Vibrant ad; smiling woman with long dark hair holds chilled Coke bottle (",
+   "tokens": 124,
+   "units": [
+    "BRAND_S26:R1",
+    "BRAND_S26:R2"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S27:R1 .. BRAND_S27:R2] (2024-04-04)\n- [BRAND_S27:R1] 2024-04-04: User shares minimalist Dunkin’ breakfast ad from same campaign as menu expansion piece. Assistant notes visual rule consistency, series rewards repetition via varied food categories. Image ID: D4:IMG_001. Caption: “Dunkin’ Donuts is now offering a little bit more than just your morning donut.”  \n- [BRAND_S27:R2] 2024",
+   "tokens": 136,
+   "units": [
+    "BRAND_S27:R1",
+    "BRAND_S27:R2"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S28:R1 .. BRAND_S28:R2] (2024-04-08)\n- [BRAND_S28:R1] 2024-04-08: User notes McDonald’s Cannes ad is self-congratulatory creative award acknowledgment. Assistant responds: “Industry self congratulation ad, dressed as creative bravado. Awards ads are unusual because they are for the industry, not the consumer.” Image: M4:IMG_001 — vibrant, minimalist poster, deep red background, three stylized golden-yellow firework bursts (centered top, left, right),",
+   "tokens": 138,
+   "units": [
+    "BRAND_S28:R1",
+    "BRAND_S28:R2"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S29:R1 .. BRAND_S29:R1] (2024-04-10)\n- 2024-04-10: User tags Cannes-style McDonald’s refs by background color;",
+   "tokens": 55,
+   "units": [
+    "BRAND_S29:R1"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S30:R1 .. BRAND_S30:R2] (2024-04-15)\n- [BRAND_S30:R1] 2024-04-15: User asks about cohesion play in Pepsi’s celebrity endorsement mode. Assistant explains visual cohesion subsumes celebrity into brand system. Image P4:IMG_001 shows woman in blue dress sipping Diet Pepsi Splenda, with red lipstick, long wavy brown hair, against light blue background; logo on right.\n- [BRAND_S30:R2] 2024-04-15: User confirms celebrity becomes part of brand visual identity.",
+   "tokens": 151,
+   "units": [
+    "BRAND_S30:R1",
+    "BRAND_S30:R2"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S31:R1 .. BRAND_S31:R2] (2024-04-19)\n- 2024-04-19: Starbucks Brazil ‘Coffee Braille’ accessibility creative (CSR), distinct from Ethos Water piece.  \n- Image S4:IMG_001: Promotional doc, white background, green accents. Portuguese text “NOVOS CARDÁPIOS EM BRÁILLE STARBUCKS” left; English “COFFEE BRAILLE” project details right.  \n- R2: Confirmed two CSR creatives in deck, differing angles.",
+   "tokens": 135,
+   "units": [
+    "BRAND_S31:R1",
+    "BRAND_S31:R2"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S32:R1 .. BRAND_S32:R2] (2024-04-23)\n- BK Halloween LE (2024-04-23, R1)  \n- Image: BK4:IMG_001, caption: “Halloween Whopper” with tagline “A FLAVOR BAKED INTO THE BUN”  \n- Visual: black sesame bun, rustic wooden slab, spilled “AT” bottle, dark mo",
+   "tokens": 106,
+   "units": [
+    "BRAND_S32:R1",
+    "BRAND_S32:R2"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S33:R1 .. BRAND_S33:R1] (2024-04-26)\n- 2024-04-26 R1: User reviews “black bun Halloween",
+   "tokens": 52,
+   "units": [
+    "BRAND_S33:R1"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S34:R1 .. BRAND_S34:R2] (2024-05-02)\n- [BRAND_S34:R1] 2024-05-02: Image CC5:IMG_001 shows 4 bottles (Coca-Cola Classic, Zero, Light, Diet Coke) on bold red background with slogan “Good things come in fours” in white.  \n- [BRAND_S34:R2] 2024-05-02: User: “Balancing consistency with differentiation.” Assistant: “Too consistent → variants vanish; too different →",
+   "tokens": 141,
+   "units": [
+    "BRAND_S34:R1",
+    "BRAND_S34:R2"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S35:R1 .. BRAND_S35:R1] (2024-05-04)\n- [BRAND_S35:R1] 2024-05-04: User",
+   "tokens": 55,
+   "units": [
+    "BRAND_S35:R1"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S36:R1 .. BRAND_S36:R2] (2024-05-06)\n- [BRAND_S36:R1] 2024-05-06: User: Wifi-themed McDonald’s ad, service as feature creative. Assistant: Free wifi = service; brand = icon. Service-oriented ads rare for QSR. Image: M5:IMG_001. Caption: Minimalist poster, bold red background. Central golden fry = Wi-Fi icon. Bottom right: golden “M” logo + “free wi-fi” in white sans-serif.\n- [BRAND_S36:R2] 2024-0",
+   "tokens": 152,
+   "units": [
+    "BRAND_S36:R1",
+    "BRAND_S36:R2"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S37:R1 .. BRAND_S37:R2] (2024-05-10)\n- [BRAND_S37:R1] 2024-05-10: Promo for Dunkin’ Donuts, image D5:IMG_001, pale yellow bg, chocolate donut w/ rainbow sprinkles styled as U.S. quarter, text: “YOU CAN’T PUT A PRICE ON HAPPINESS” (pink/black) + “BUT 25 CENT DONUTS HELP” (orange).  \n- [BRAND_S37:R2] 2024-05-10",
+   "tokens": 147,
+   "units": [
+    "BRAND_S37:R1",
+    "BRAND_S37:R2"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S38:R1 .. BRAND_S38:R1] (2024-05-13)\n- Brand S38, Round 1, 2024-05-1",
+   "tokens": 51,
+   "units": [
+    "BRAND_S38:R1"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S39:R1 .. BRAND_S39:R2] (2024-05-18)\n- 2024-05-18, R1: User notes last Pepsi piece breaks format pattern; asks about channel shift. Assistant: Format choice = consumption context; fountain = QSR/foodservice, packaged = retail; format diversification = channel diversification. Image P5:IMG_001 shows Pepsi ad: condensation-dripping paper cup (left), red/blue background, splash of red liquid (top right), white text “ENJOY A PEPSI” and “LIVE FOR NOW” (right), cup in red/white/black",
+   "tokens": 151,
+   "units": [
+    "BRAND_S39:R1",
+    "BRAND_S39:R2"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S40:R1 .. BRAND_S40:R2] (2024-05-22)\n- 2024-05-22, R1: Starbucks seasonal blend ad (S5:IMG_001) shows 4 hot drinks in 2x2 grid; mugs have toppings (whipped cream, chocolate shavings, caramel drizzle); central logo: green circle with white mermaid; tagline: “The perfect blend for your favorite… and any other occasion”; warm tones: brown, beige, green.\n- 2024-05-2",
+   "tokens": 136,
+   "units": [
+    "BRAND_S40:R1",
+    "BRAND_S40:R2"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S41:R1 .. BRAND_S41:R2] (2024-05-26)\n- [BRAND_S41:R1] 2024-05-26: BK final piece, surreal creative. Image BK5:IMG_001 shows 5 cartoon cows (white, black spots, pink noses) stacked pyramid-style, pale green background, red “BIG BURGER” logo at base. Described as inverse of McDonald’s surreal ads.  \n- [BRAND_S41:R2] 2024-05-26: User notes BK deck has surreal & fashion experiments. Assistant",
+   "tokens": 148,
+   "units": [
+    "BRAND_S41:R1",
+    "BRAND_S41:R2"
+   ]
+  },
+  {
+   "text": "[memory note BRAND_S42:R1 .. BRAND_S42:R1] (2024-05-30)\n- 2024-05-30, Brand S42, R1: User verifies names on '",
+   "tokens": 57,
+   "units": [
+    "BRAND_S42:R1"
+   ]
+  }
+ ],
+ "h2": [
+  {
+   "text": "[proto 0: BRAND_S1:R1 .. BRAND_S17:R2; 10 eps; 2024-01-05..2024-03-01]\nSponsorship vs. standalone ads: sponsorship trades visual dominance for contextual reach; sponsor brands share frame with partner, reducing ownership. Coca-Cola and Pepsi differ in core visual language: Coke = people-first, narrative-driven; Pepsi = product-first, color-anchored. \n\n- [PRIORITY] [BRAND_S1:R1] 2024-01-05: Citi x Coke soccer ad; blue jersey player, blurred stadium, right-side bold blue background with white/yellow text promoting fuel savings & gifts (April’s 4-5L, May’s 4-5L).  \n- [PRIORITY] [BRAND_S5:R1] 2024-01-16: Soccer goalkeeper piece ambiguous between Coke/Pepsi; resolve via source, not memory.  \n- [BRAND_S6:R1] 2024-01-20: Pepsi hero shot — 3 cans, blue gradient, water splash, tagline “REFRESH YOUR WORLD” — product-first, bold color commitment.  \n- [BRAND_S6:R2] 2024-01-20: Confirmed Coke = people-first, Pepsi = product-first.  \n- [BRAND_S9:R1] 2024-02-02: Share a Coke — personalization, two hands clinking bottles labeled “Kylie”/“Luke”, white background, slogan “Share a Coke with a friend”, QR code.  \n- [BRAND_S14:R1] 2024-02-17: Minimalist Pepsi can — single can, deep blue background, vertical “Pepsi” text, slogan “REFRESH YOUR WORLD” —",
+   "tokens": 418,
+   "units": [
+    "BRAND_S1:R1",
+    "BRAND_S1:R2",
+    "BRAND_S5:R1",
+    "BRAND_S6:R1",
+    "BRAND_S6:R2",
+    "BRAND_S9:R1",
+    "BRAND_S14:R1",
+    "BRAND_S16:R1",
+    "BRAND_S17:R1",
+    "BRAND_S17:R2"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "BRAND_S1:R1",
+     "BRAND_S1:R2",
+     "BRAND_S5:R1",
+     "BRAND_S6:R1",
+     "BRAND_S6:R2",
+     "BRAND_S9:R1",
+     "BRAND_S14:R1",
+     "BRAND_S16:R1",
+     "BRAND_S17:R1",
+     "BRAND_S17:R2"
+    ],
+    "sessions": [
+     "BRAND_S1",
+     "BRAND_S14",
+     "BRAND_S16",
+     "BRAND_S17",
+     "BRAND_S5",
+     "BRAND_S6",
+     "BRAND_S9"
+    ],
+    "dates": [
+     "2024-01-05",
+     "2024-01-16",
+     "2024-01-20",
+     "2024-02-02",
+     "2024-02-17",
+     "2024-02-22",
+     "2024-03-01"
+    ]
+   },
+   "priority": -0.06925294548273087,
+   "first": 0,
+   "last": 29
+  },
+  {
+   "text": "[proto 1: BRAND_S2:R1 .. BRAND_S22:R1; 11 eps; 2024-01-08..2024-03-18]\nCommon pattern: Brand-specific creative campaigns with surreal or conceptual visualizations, often tied to product reinterpretation or regional dialect play.\n\n- [PRIORITY] BK1 (2024-01-08): Burger King fashion crossover ad; surreal image of logo crown on calf, red heels, “thickened salad” text, pale green background.\n- [PRIORITY] M3 (2024-03-05): McDonald’s surreal “Filet-O-Fish®” ad; transparent burger bowl with goldfish, gradient blue background, “I’m lovin’ it” slogan, no people.\n- [PRIORITY] BK3 (2024-03-18): Brazilian BK ad with phonetic “BurrRgerrr King” headline; deep red background, glossy surface, multi-layered burger with visible ingredients, Portuguese dialect-specific.\n- [routine] M1 (2024-01-14): McDonald’s healthy campaign; running woman, “A Taste That Inspires” text, salad bowl, red/black swirls, athletic wear.\n- [routine] M2 (2024-02-08): McDonald’s heritage ad; golden arches, “THE HISTORICAL TIMELINE OF THE MCDONALD’S MENU IN THE USA” text, white background, assorted menu items.\n- [routine] BK2 (2024-02-14): BK breakfast ad; 2001 vintage, yellow background, “Come Back and Shake Up Your Wake Up” headline, breakfast bowl + muffin.\n- [routine] BK1–BK3: All BK ads use surreal or stylized visuals; BK1 and BK3 are regionally or culturally specific, BK2 is vintage.\n- [routine] M1–M2: McDonald’s healthy/heritage campaigns; M1 uses active lifestyle, M2 uses timeline/",
+   "tokens": 452,
+   "units": [
+    "BRAND_S2:R1",
+    "BRAND_S4:R1",
+    "BRAND_S4:R2",
+    "BRAND_S11:R1",
+    "BRAND_S12:R1",
+    "BRAND_S13:R1",
+    "BRAND_S13:R2",
+    "BRAND_S18:R1",
+    "BRAND_S18:R2",
+    "BRAND_S20:R1",
+    "BRAND_S22:R1"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "BRAND_S2:R1",
+     "BRAND_S4:R1",
+     "BRAND_S4:R2",
+     "BRAND_S11:R1",
+     "BRAND_S12:R1",
+     "BRAND_S13:R1",
+     "BRAND_S13:R2",
+     "BRAND_S18:R1",
+     "BRAND_S18:R2",
+     "BRAND_S20:R1",
+     "BRAND_S22:R1"
+    ],
+    "sessions": [
+     "BRAND_S11",
+     "BRAND_S12",
+     "BRAND_S13",
+     "BRAND_S18",
+     "BRAND_S2",
+     "BRAND_S20",
+     "BRAND_S22",
+     "BRAND_S4"
+    ],
+    "dates": [
+     "2024-01-08",
+     "2024-01-14",
+     "2024-02-08",
+     "2024-02-10",
+     "2024-02-14",
+     "2024-03-05",
+     "2024-03-11",
+     "2024-03-18"
+    ]
+   },
+   "priority": -0.45990580320358276,
+   "first": 2,
+   "last": 37
+  },
+  {
+   "text": "[proto 2: BRAND_S2:R2 .. BRAND_S41:R2; 2 eps; 2024-01-08..2024-05-26]\nCommon pattern: BK deck features surreal and fashion creative experiments.  \n- [BRAND_S2:R2] 2024-",
+   "tokens": 76,
+   "units": [
+    "BRAND_S2:R2",
+    "BRAND_S41:R2"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "BRAND_S2:R2",
+     "BRAND_S41:R2"
+    ],
+    "sessions": [
+     "BRAND_S2",
+     "BRAND_S41"
+    ],
+    "dates": [
+     "2024-01-08",
+     "2024-05-26"
+    ]
+   },
+   "priority": 1.3344908952713013,
+   "first": 3,
+   "last": 70
+  },
+  {
+   "text": "[proto 3: BRAND_S3:R1 .. BRAND_S36:R2; 12 eps; 2024-01-12..2024-05-06]\nCommon pattern: Brand-specific creative modes and visual strategies documented across campaigns, with emphasis on mode differentiation (comforting/dramatic/cinematic, minimalist, Halloween, LE collectible) and tactical intent (experiential, shelf-hunting, shock, lifestyle).\n\n- [BRAND_S3:R1] 2024-01-12 — Dunkin’ Donuts “Flavor Radio!” campaign: white/brown/red/black color scheme, coffee machine + bean graphic, slogan “Flavor Radio!”; experiential sensory marketing.\n- [BRAND_S10:R1] 2024-02-05 — Minimalist Dunkin’ menu expansion: bright red tomato + pale yellow cheese on stark white background; tagline “more than coffee and donuts”; luxury food magazine aesthetic.\n- [BRAND_S15:R1] 2024-02-20 — Starbucks comforting mode: warm lighting, wooden table, green logo, tagline “The best coffee For the best YOU”; sells atmosphere over product.\n- [BRAND_S15:R2] 2024-02-20 — Repeat of comforting mode; no new details.\n- [BRAND_S19:R1] 2024-03-09 — Dunkin’ Halloween shock creative: oversized orange spider made of snack material, pale green background, tagline “MAKES OTHER SNACKS LOOK SCARY”; high-risk, memorable.\n- [BRAND_S19:R2] 2024-03-09 — Repeat of Halloween creative; no new details.\n- [BRAND_S21:R1] 2024-03-15 — Pepsi LE can: blue camouflage wrap, red/white/blue logo,",
+   "tokens": 435,
+   "units": [
+    "BRAND_S3:R1",
+    "BRAND_S10:R1",
+    "BRAND_S15:R1",
+    "BRAND_S15:R2",
+    "BRAND_S19:R1",
+    "BRAND_S19:R2",
+    "BRAND_S21:R1",
+    "BRAND_S23:R1",
+    "BRAND_S23:R2",
+    "BRAND_S24:R1",
+    "BRAND_S28:R2",
+    "BRAND_S36:R2"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "BRAND_S3:R1",
+     "BRAND_S10:R1",
+     "BRAND_S15:R1",
+     "BRAND_S15:R2",
+     "BRAND_S19:R1",
+     "BRAND_S19:R2",
+     "BRAND_S21:R1",
+     "BRAND_S23:R1",
+     "BRAND_S23:R2",
+     "BRAND_S24:R1",
+     "BRAND_S28:R2",
+     "BRAND_S36:R2"
+    ],
+    "sessions": [
+     "BRAND_S10",
+     "BRAND_S15",
+     "BRAND_S19",
+     "BRAND_S21",
+     "BRAND_S23",
+     "BRAND_S24",
+     "BRAND_S28",
+     "BRAND_S3",
+     "BRAND_S36"
+    ],
+    "dates": [
+     "2024-01-12",
+     "2024-02-05",
+     "2024-02-20",
+     "2024-03-09",
+     "2024-03-15",
+     "2024-03-22",
+     "2024-03-24",
+     "2024-04-08",
+     "2024-05-06"
+    ]
+   },
+   "priority": -0.403989315032959,
+   "first": 4,
+   "last": 61
+  },
+  {
+   "text": "[proto 4: BRAND_S3:R2 .. BRAND_S3:R2; 1 eps; 2024-01-12]\nCommon: Dunkin’ deck structure: 1 case study, 4 product ads.  \n-",
+   "tokens": 55,
+   "units": [
+    "BRAND_S3:R2"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "BRAND_S3:R2"
+    ],
+    "sessions": [
+     "BRAND_S3"
+    ],
+    "dates": [
+     "2024-01-12"
+    ]
+   },
+   "priority": 1.9668490886688232,
+   "first": 5,
+   "last": 5
+  },
+  {
+   "text": "[proto 5: BRAND_S7:R1 .. BRAND_S40:R1; 3 eps; 2024-01-22..2024-05-22]\nStarbucks campaigns vary in CSR focus and visual execution.  \n- [PRIORITY] S7-R1 (2024-01-22): Ethos Water ad — minimalist, blue heart splash, tagline “Your sip, their survival,” 5% contribution detail; bottle labeled “Ethos Water Fund”; stark white background.  \n- [PRIORITY] S31-R1 (2024-04-19): Coffee Braille — green accents, Portuguese Braille menu mockup, English project details, white background; CSR via accessibility innovation.  \n- [routine] S40-R1 (2024-05-22): Seasonal Blends — 2x2 grid of hot drinks, green Starbucks logo, warm tones (brown/beige/green), tagline “The perfect blend for your favorite… and any other occasion.”",
+   "tokens": 231,
+   "units": [
+    "BRAND_S7:R1",
+    "BRAND_S31:R1",
+    "BRAND_S40:R1"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "BRAND_S7:R1",
+     "BRAND_S31:R1",
+     "BRAND_S40:R1"
+    ],
+    "sessions": [
+     "BRAND_S31",
+     "BRAND_S40",
+     "BRAND_S7"
+    ],
+    "dates": [
+     "2024-01-22",
+     "2024-04-19",
+     "2024-05-22"
+    ]
+   },
+   "priority": 0.23817968368530273,
+   "first": 11,
+   "last": 67
+  },
+  {
+   "text": "[proto 6: BRAND_S7:R2 .. BRAND_S7:R2; 1 eps; 2024-01-22]\nOutlier identified.  \n[BRAND_S7:R2]",
+   "tokens": 49,
+   "units": [
+    "BRAND_S7:R2"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "BRAND_S7:R2"
+    ],
+    "sessions": [
+     "BRAND_S7"
+    ],
+    "dates": [
+     "2024-01-22"
+    ]
+   },
+   "priority": 5.196028709411621,
+   "first": 12,
+   "last": 12
+  },
+  {
+   "text": "[proto 7: BRAND_S8:R1 .. BRAND_S8:R1; 1 eps; 2024-01-24]\nCommon pattern: User questions brand ad categorization based on visual traits vs. pre-assigned buckets.\n\n- [BRAND_S8:R1] 20",
+   "tokens": 68,
+   "units": [
+    "BRAND_S8:R1"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "BRAND_S8:R1"
+    ],
+    "sessions": [
+     "BRAND_S8"
+    ],
+    "dates": [
+     "2024-01-24"
+    ]
+   },
+   "priority": 0.37840890884399414,
+   "first": 13,
+   "last": 13
+  },
+  {
+   "text": "[proto 8: BRAND_S9:R2 .. BRAND_S9:R2; 1 eps; 2024-02-02]\nPersonalization varies by retail store.  \n- BR",
+   "tokens": 45,
+   "units": [
+    "BRAND_S9:R2"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "BRAND_S9:R2"
+    ],
+    "sessions": [
+     "BRAND_S9"
+    ],
+    "dates": [
+     "2024-02-02"
+    ]
+   },
+   "priority": -1.1565290689468384,
+   "first": 15,
+   "last": 15
+  },
+  {
+   "text": "[proto 9: BRAND_S10:R2 .. BRAND_S10:R2; 1 eps; 2024-02-05]\nMenu expansion + premium positioning: simultaneous move.",
+   "tokens": 46,
+   "units": [
+    "BRAND_S10:R2"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "BRAND_S10:R2"
+    ],
+    "sessions": [
+     "BRAND_S10"
+    ],
+    "dates": [
+     "2024-02-05"
+    ]
+   },
+   "priority": -0.4665616750717163,
+   "first": 17,
+   "last": 17
+  },
+  {
+   "text": "[proto 10: BRAND_S11:R2 .. BRAND_S11:R2; 1 eps; 2024-02-08]\nCommon: User references heritage and nostalgia.",
+   "tokens": 46,
+   "units": [
+    "BRAND_S11:R2"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "BRAND_S11:R2"
+    ],
+    "sessions": [
+     "BRAND_S11"
+    ],
+    "dates": [
+     "2024-02-08"
+    ]
+   },
+   "priority": -0.5227259397506714,
+   "first": 19,
+   "last": 19
+  },
+  {
+   "text": "[proto 11: BRAND_S14:R2 .. BRAND_S14:R2; 1 eps; 2024-02-17]\nCommon: Campaign cycle with varied execution modes.  \n- BR14-R2 (202",
+   "tokens": 58,
+   "units": [
+    "BRAND_S14:R2"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "BRAND_S14:R2"
+    ],
+    "sessions": [
+     "BRAND_S14"
+    ],
+    "dates": [
+     "2024-02-17"
+    ]
+   },
+   "priority": 1.8521325588226318,
+   "first": 24,
+   "last": 24
+  },
+  {
+   "text": "[proto 12: BRAND_S21:R2 .. BRAND_S21:R2; 1 eps; 2024-03-15]\nLE is brand engagement, not sales driver. Sales from SKUs; LE drives PR/trials.",
+   "tokens": 58,
+   "units": [
+    "BRAND_S21:R2"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "BRAND_S21:R2"
+    ],
+    "sessions": [
+     "BRAND_S21"
+    ],
+    "dates": [
+     "2024-03-15"
+    ]
+   },
+   "priority": 1.7220635414123535,
+   "first": 36,
+   "last": 36
+  },
+  {
+   "text": "[proto 13: BRAND_S22:R2 .. BRAND_S22:R2; 1 eps; 2024-03-18]\nLocalized phonetic creative by BK; regional ads vary in tone.",
+   "tokens": 51,
+   "units": [
+    "BRAND_S22:R2"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "BRAND_S22:R2"
+    ],
+    "sessions": [
+     "BRAND_S22"
+    ],
+    "dates": [
+     "2024-03-18"
+    ]
+   },
+   "priority": 0.9270036816596985,
+   "first": 38,
+   "last": 38
+  },
+  {
+   "text": "[proto 14: BRAND_S25:R1 .. BRAND_S25:R1; 1 eps; 2024-03-25]\nCommon: Starbucks campaign uses varied containers per style.  \n- BR25R1 (202",
+   "tokens": 59,
+   "units": [
+    "BRAND_S25:R1"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "BRAND_S25:R1"
+    ],
+    "sessions": [
+     "BRAND_S25"
+    ],
+    "dates": [
+     "2024-03-25"
+    ]
+   },
+   "priority": -0.6999920606613159,
+   "first": 42,
+   "last": 42
+  },
+  {
+   "text": "[proto 15: BRAND_S26:R1 .. BRAND_S40:R2; 6 eps; 2024-04-01..2024-05-22]\nFormat diversity signals consumption context and channel alignment.  \n- [BRAND_S26:R1] 2024-04-01: Coke ad features chilled bottle, red background, “perfection”/“perfección helada” text; woman with dark hair, left-center position.  \n- [BRAND_S34:R1] 2024-05-02: Minimalist ad, “Good things come in fours” slogan; four bottles in row, labeled Coke Classic, Zero, Light, Diet Coke.  \n- [BRAND_S39:R1] 2024-05-18: Pepsi ad, condensation-dripping cup, “ENJOY A PE",
+   "tokens": 207,
+   "units": [
+    "BRAND_S26:R1",
+    "BRAND_S26:R2",
+    "BRAND_S34:R1",
+    "BRAND_S39:R1",
+    "BRAND_S39:R2",
+    "BRAND_S40:R2"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "BRAND_S26:R1",
+     "BRAND_S26:R2",
+     "BRAND_S34:R1",
+     "BRAND_S39:R1",
+     "BRAND_S39:R2",
+     "BRAND_S40:R2"
+    ],
+    "sessions": [
+     "BRAND_S26",
+     "BRAND_S34",
+     "BRAND_S39",
+     "BRAND_S40"
+    ],
+    "dates": [
+     "2024-04-01",
+     "2024-05-02",
+     "2024-05-18",
+     "2024-05-22"
+    ]
+   },
+   "priority": -0.6157483458518982,
+   "first": 43,
+   "last": 68
+  },
+  {
+   "text": "[proto 16: BRAND_S27:R1 .. BRAND_S37:R1; 2 eps; 2024-04-04..2024-05-10]\nCommon pattern: Dunkin’ ads use consistent visual motifs across campaigns, varying food items and messaging while retaining core design rules.\n\n- [BRAND_S27:R1] 2024-04-04: Bacon strip, white background, “a little bit more than just your morning donut” text.\n- [BRAND_S37:R1]",
+   "tokens": 128,
+   "units": [
+    "BRAND_S27:R1",
+    "BRAND_S37:R1"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "BRAND_S27:R1",
+     "BRAND_S37:R1"
+    ],
+    "sessions": [
+     "BRAND_S27",
+     "BRAND_S37"
+    ],
+    "dates": [
+     "2024-04-04",
+     "2024-05-10"
+    ]
+   },
+   "priority": -1.065800666809082,
+   "first": 45,
+   "last": 62
+  },
+  {
+   "text": "[proto 17: BRAND_S27:R2 .. BRAND_S27:R2; 1 eps; 2024-04-04]\nMinimalist Dunkin’ breakfast campaign: consistency key.  \n- S27-R2,",
+   "tokens": 57,
+   "units": [
+    "BRAND_S27:R2"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "BRAND_S27:R2"
+    ],
+    "sessions": [
+     "BRAND_S27"
+    ],
+    "dates": [
+     "2024-04-04"
+    ]
+   },
+   "priority": 0.9793652296066284,
+   "first": 46,
+   "last": 46
+  },
+  {
+   "text": "[proto 18: BRAND_S28:R1 .. BRAND_S29:R1; 2 eps; 2024-04-08..2024-04-10]\nCommon pattern: Cannes-themed McDonald’s ads with firework motifs and award recognition.\n\n- [BRAND_S28:R1] 2024-04-08: Red background, golden-yellow fireworks, text “CELEBRATING CANNES CREATIVE MARKETER OF THE YEAR",
+   "tokens": 111,
+   "units": [
+    "BRAND_S28:R1",
+    "BRAND_S29:R1"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "BRAND_S28:R1",
+     "BRAND_S29:R1"
+    ],
+    "sessions": [
+     "BRAND_S28",
+     "BRAND_S29"
+    ],
+    "dates": [
+     "2024-04-08",
+     "2024-04-10"
+    ]
+   },
+   "priority": -0.6678299307823181,
+   "first": 47,
+   "last": 49
+  },
+  {
+   "text": "[proto 19: BRAND_S30:R1 .. BRAND_S30:R1; 1 eps; 2024-04-15]\nCohesion play: subsume celebrity into brand system.  \n- BRAND_S30:R1 (2024-04-15):",
+   "tokens": 71,
+   "units": [
+    "BRAND_S30:R1"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "BRAND_S30:R1"
+    ],
+    "sessions": [
+     "BRAND_S30"
+    ],
+    "dates": [
+     "2024-04-15"
+    ]
+   },
+   "priority": -1.8664124011993408,
+   "first": 50,
+   "last": 50
+  },
+  {
+   "text": "[proto 20: BRAND_S30:R2 .. BRAND_S30:R2; 1 eps; 2024-04-15]\nCelebrity integrated into brand visual identity.",
+   "tokens": 46,
+   "units": [
+    "BRAND_S30:R2"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "BRAND_S30:R2"
+    ],
+    "sessions": [
+     "BRAND_S30"
+    ],
+    "dates": [
+     "2024-04-15"
+    ]
+   },
+   "priority": -1.1996169090270996,
+   "first": 51,
+   "last": 51
+  },
+  {
+   "text": "[proto 21: BRAND_S31:R2 .. BRAND_S31:R2; 1 eps; 2024-04-19]\nStarbucks CSR creative: two plays, two angles.  \n- BR S31 R2 (",
+   "tokens": 58,
+   "units": [
+    "BRAND_S31:R2"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "BRAND_S31:R2"
+    ],
+    "sessions": [
+     "BRAND_S31"
+    ],
+    "dates": [
+     "2024-04-19"
+    ]
+   },
+   "priority": 1.0085837841033936,
+   "first": 53,
+   "last": 53
+  },
+  {
+   "text": "[proto 22: BRAND_S32:R1 .. BRAND_S41:R1; 3 eps; 2024-04-23..2024-05-26]\nCommon pattern: User queries seasonal burger concepts for Burger King, seeking brand alignment or creative classification.\n\n- [PRIORITY] BK4:IMG_001 (2024-04-23) — Halloween Whopper, black sesame bun, “AT” beverage, dark moody background, tagline “A FLAVOR BAKED INTO THE BUN.”\n- [routine] BK5:IMG_001 (2024-05-26) — Surreal 3D ad, five cartoon cows stacked pyramid-style, white with black spots, pink noses, pale green",
+   "tokens": 175,
+   "units": [
+    "BRAND_S32:R1",
+    "BRAND_S33:R1",
+    "BRAND_S41:R1"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "BRAND_S32:R1",
+     "BRAND_S33:R1",
+     "BRAND_S41:R1"
+    ],
+    "sessions": [
+     "BRAND_S32",
+     "BRAND_S33",
+     "BRAND_S41"
+    ],
+    "dates": [
+     "2024-04-23",
+     "2024-04-26",
+     "2024-05-26"
+    ]
+   },
+   "priority": 0.33090028166770935,
+   "first": 54,
+   "last": 69
+  },
+  {
+   "text": "[proto 23: BRAND_S32:R2 .. BRAND_S32:R2; 1 eps; 2024-04-23]\nCommon: BK seasonal LE referenced.  \n- [BRAND_S32:",
+   "tokens": 54,
+   "units": [
+    "BRAND_S32:R2"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "BRAND_S32:R2"
+    ],
+    "sessions": [
+     "BRAND_S32"
+    ],
+    "dates": [
+     "2024-04-23"
+    ]
+   },
+   "priority": 2.279843330383301,
+   "first": 55,
+   "last": 55
+  },
+  {
+   "text": "[proto 24: BRAND_S34:R2 .. BRAND_S34:R2; 1 eps; 2024-05-02]\nBalancing consistency with differentiation key.  \n- BR S34",
+   "tokens": 51,
+   "units": [
+    "BRAND_S34:R2"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "BRAND_S34:R2"
+    ],
+    "sessions": [
+     "BRAND_S34"
+    ],
+    "dates": [
+     "2024-05-02"
+    ]
+   },
+   "priority": -0.5431749820709229,
+   "first": 58,
+   "last": 58
+  },
+  {
+   "text": "[proto 25: BRAND_S35:R1 .. BRAND_S35:R1; 1 eps; 2024-05-04]\nCommon pattern: Verify physical count over memory for product lineup.  \n- [BRAND_S35:R1] 2024-05",
+   "tokens": 70,
+   "units": [
+    "BRAND_S35:R1"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "BRAND_S35:R1"
+    ],
+    "sessions": [
+     "BRAND_S35"
+    ],
+    "dates": [
+     "2024-05-04"
+    ]
+   },
+   "priority": 0.23166579008102417,
+   "first": 59,
+   "last": 59
+  },
+  {
+   "text": "[proto 26: BRAND_S36:R1 .. BRAND_S36:R1; 1 eps; 2024-05-06]\nCommon pattern: Brand leverages service (wifi) as creative feature.  \n- BR S36 R1 (2024-05-06): McDonald’s ad; red background; fry",
+   "tokens": 80,
+   "units": [
+    "BRAND_S36:R1"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "BRAND_S36:R1"
+    ],
+    "sessions": [
+     "BRAND_S36"
+    ],
+    "dates": [
+     "2024-05-06"
+    ]
+   },
+   "priority": -0.8735181093215942,
+   "first": 60,
+   "last": 60
+  },
+  {
+   "text": "[proto 27: BRAND_S37:R2 .. BRAND_S37:R2; 1 eps; 2024-05-10]\nUser identifies pricing psychology as happiness marketing.  \n- S37",
+   "tokens": 51,
+   "units": [
+    "BRAND_S37:R2"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "BRAND_S37:R2"
+    ],
+    "sessions": [
+     "BRAND_S37"
+    ],
+    "dates": [
+     "2024-05-10"
+    ]
+   },
+   "priority": -0.153578519821167,
+   "first": 63,
+   "last": 63
+  },
+  {
+   "text": "[proto 28: BRAND_S38:R1 .. BRAND_S38:R1; 1 eps; 2024-05-13]\nCommon pattern: User queries brand attribution for Halloween snack item.  \n- [BRAND_S38:R1] 2024-05-13: Spider-shaped snack;",
+   "tokens": 78,
+   "units": [
+    "BRAND_S38:R1"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "BRAND_S38:R1"
+    ],
+    "sessions": [
+     "BRAND_S38"
+    ],
+    "dates": [
+     "2024-05-13"
+    ]
+   },
+   "priority": 3.3962011337280273,
+   "first": 64,
+   "last": 64
+  },
+  {
+   "text": "[proto 29: BRAND_S42:R1 .. BRAND_S42:R1; 1 eps; 2024-05-30]\nUser verified Coke bottle names before locking file.  \n- Episode: [BRAND_S42:R1] | 2024-05-30 | Names: unconfirmed",
+   "tokens": 78,
+   "units": [
+    "BRAND_S42:R1"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "BRAND_S42:R1"
+    ],
+    "sessions": [
+     "BRAND_S42"
+    ],
+    "dates": [
+     "2024-05-30"
+    ]
+   },
+   "priority": 0.9288413524627686,
+   "first": 71,
+   "last": 71
+  },
+  {
+   "text": "[replay 30: BRAND_S1:R1 .. BRAND_S41:R2; 14 eps; 2024-01-05..2024-05-26]\n- **EPISODE BRAND_S1:R1 (2024-01-05)**: Coca-Cola sponsorship ad with Citi. Image: CC1:IMG_001. Visual: Soccer player in blue jersey leaping, blurred stadium crowd, bright lights. Right side: bold blue background with white/yellow text promoting fuel savings and exclusive Coca-Cola gifts (April’s 4-5-litre, May’s 4-5-litre).  \n- **EPISODE BRAND_S2:R1 (2024-01-08)**: Burger King fashion crossover. Image: BK1:IMG_001. Visual: Person’s lower legs in red high-heeled shoes, stylized BK logo crown wrapped around calf. Salad dish labeled “thickened salad” in bottom right.  \n- **EPISODE BRAND_S18:R1 (2024-03-05)**: McDonald’s surreal “Filet-O-Fish®” ad. Image: M3:IMG_001. Visual: Transparent glass bowl shaped like burger, goldfish swimming in “patty” section. Soft gradient blue background. Text: “Filet-O-Fish®” top, “I’m lovin’ it” + logo bottom right.  \n- **EPISODE BRAND_S32:R1 (2024-04-23)**: BK Halloween",
+   "tokens": 347,
+   "units": [
+    "BRAND_S1:R1",
+    "BRAND_S2:R1",
+    "BRAND_S3:R2",
+    "BRAND_S5:R1",
+    "BRAND_S6:R2",
+    "BRAND_S7:R2",
+    "BRAND_S14:R2",
+    "BRAND_S18:R1",
+    "BRAND_S21:R2",
+    "BRAND_S23:R2",
+    "BRAND_S32:R1",
+    "BRAND_S32:R2",
+    "BRAND_S38:R1",
+    "BRAND_S41:R2"
+   ],
+   "kind": "replay",
+   "provenance": {
+    "units": [
+     "BRAND_S1:R1",
+     "BRAND_S2:R1",
+     "BRAND_S3:R2",
+     "BRAND_S5:R1",
+     "BRAND_S6:R2",
+     "BRAND_S7:R2",
+     "BRAND_S14:R2",
+     "BRAND_S18:R1",
+     "BRAND_S21:R2",
+     "BRAND_S23:R2",
+     "BRAND_S32:R1",
+     "BRAND_S32:R2",
+     "BRAND_S38:R1",
+     "BRAND_S41:R2"
+    ],
+    "sessions": [
+     "BRAND_S1",
+     "BRAND_S14",
+     "BRAND_S18",
+     "BRAND_S2",
+     "BRAND_S21",
+     "BRAND_S23",
+     "BRAND_S3",
+     "BRAND_S32",
+     "BRAND_S38",
+     "BRAND_S41",
+     "BRAND_S5",
+     "BRAND_S6",
+     "BRAND_S7"
+    ],
+    "dates": [
+     "2024-01-05",
+     "2024-01-08",
+     "2024-01-12",
+     "2024-01-16",
+     "2024-01-20",
+     "2024-01-22",
+     "2024-02-17",
+     "2024-03-05",
+     "2024-03-15",
+     "2024-03-22",
+     "2024-04-23",
+     "2024-05-13",
+     "2024-05-26"
+    ]
+   },
+   "priority": 2.6777007579803467,
+   "first": 0,
+   "last": 70
+  },
+  {
+   "text": "[replay 31: BRAND_S3:R1 .. BRAND_S42:R1; 13 eps; 2024-01-12..2024-05-30]\n- **BRAND_S3:R1** (2024-01-12)  \n  Dunkin’ Donuts “Flavor Radio!” campaign: white & brown background, bold red/black text. Features white coffee machine, coffee cup, coffee bean graphic. Slogan: “Flavor Radio!”. Mission: “Increase the...” (incomplete).  \n\n- **BRAND_S7:R1** (2024-01-22)  \n  Starbucks Ethos Water Fund: minimalist ad, clear plastic water bottle tilted to form translucent blue heart on white background. Text: “Your sip, their survival.”. Every purchase contributes 5% to “Ethos Water Fund”.  \n\n- **BRAND_S8:R1** (2024-01-24)  \n  User questioned if Ethos Water piece belongs in red background bucket. Assistant: “Better to check original image.”  \n\n- **BRAND_S15:R2** (2024-02-20)  \n  Starbucks “comforting mode” creative: not described visually, but contrasted with “dramatic mode”.  \n\n- **BRAND_S22:R2** (2024-03-18)  \n  BK localized phonetic creative: regional",
+   "tokens": 327,
+   "units": [
+    "BRAND_S3:R1",
+    "BRAND_S7:R1",
+    "BRAND_S8:R1",
+    "BRAND_S15:R2",
+    "BRAND_S22:R2",
+    "BRAND_S23:R1",
+    "BRAND_S27:R2",
+    "BRAND_S31:R1",
+    "BRAND_S31:R2",
+    "BRAND_S35:R1",
+    "BRAND_S36:R2",
+    "BRAND_S39:R2",
+    "BRAND_S42:R1"
+   ],
+   "kind": "replay",
+   "provenance": {
+    "units": [
+     "BRAND_S3:R1",
+     "BRAND_S7:R1",
+     "BRAND_S8:R1",
+     "BRAND_S15:R2",
+     "BRAND_S22:R2",
+     "BRAND_S23:R1",
+     "BRAND_S27:R2",
+     "BRAND_S31:R1",
+     "BRAND_S31:R2",
+     "BRAND_S35:R1",
+     "BRAND_S36:R2",
+     "BRAND_S39:R2",
+     "BRAND_S42:R1"
+    ],
+    "sessions": [
+     "BRAND_S15",
+     "BRAND_S22",
+     "BRAND_S23",
+     "BRAND_S27",
+     "BRAND_S3",
+     "BRAND_S31",
+     "BRAND_S35",
+     "BRAND_S36",
+     "BRAND_S39",
+     "BRAND_S42",
+     "BRAND_S7",
+     "BRAND_S8"
+    ],
+    "dates": [
+     "2024-01-12",
+     "2024-01-22",
+     "2024-01-24",
+     "2024-02-20",
+     "2024-03-18",
+     "2024-03-22",
+     "2024-04-04",
+     "2024-04-19",
+     "2024-05-04",
+     "2024-05-06",
+     "2024-05-18",
+     "2024-05-30"
+    ]
+   },
+   "priority": 0.7028887867927551,
+   "first": 4,
+   "last": 71
+  },
+  {
+   "text": "[replay 32: BRAND_S1:R2 .. BRAND_S40:R2; 16 eps; 2024-01-05..2024-05-22]\n- **BRAND_S13:R1** (2024-02-14): BK 2001 ad, yellow bg, red/black text “Come Back and Shake Up Your Wake Up.” Shows: black bowl w/ eggs, tomatoes, peppers, bacon; golden muffin w/ sausage. Text: “New BK Breakfast Bowl,” “New BK Breakfast Muffin.”\n- **BRAND_S34:R1** (2024-05-02): Coke variant lineup ad, red bg, white text “Good things come in fours.” Four bottles: Coke Classic, Zero, Light, Diet Coke. Staggered, labeled.\n- **BRAND_S37:R1** (2024-05-10): Dunkin’ ad, pale yellow bg,",
+   "tokens": 225,
+   "units": [
+    "BRAND_S1:R2",
+    "BRAND_S4:R2",
+    "BRAND_S10:R2",
+    "BRAND_S11:R2",
+    "BRAND_S13:R1",
+    "BRAND_S17:R2",
+    "BRAND_S19:R2",
+    "BRAND_S24:R1",
+    "BRAND_S26:R2",
+    "BRAND_S29:R1",
+    "BRAND_S33:R1",
+    "BRAND_S34:R1",
+    "BRAND_S34:R2",
+    "BRAND_S37:R1",
+    "BRAND_S37:R2",
+    "BRAND_S40:R2"
+   ],
+   "kind": "replay",
+   "provenance": {
+    "units": [
+     "BRAND_S1:R2",
+     "BRAND_S4:R2",
+     "BRAND_S10:R2",
+     "BRAND_S11:R2",
+     "BRAND_S13:R1",
+     "BRAND_S17:R2",
+     "BRAND_S19:R2",
+     "BRAND_S24:R1",
+     "BRAND_S26:R2",
+     "BRAND_S29:R1",
+     "BRAND_S33:R1",
+     "BRAND_S34:R1",
+     "BRAND_S34:R2",
+     "BRAND_S37:R1",
+     "BRAND_S37:R2",
+     "BRAND_S40:R2"
+    ],
+    "sessions": [
+     "BRAND_S1",
+     "BRAND_S10",
+     "BRAND_S11",
+     "BRAND_S13",
+     "BRAND_S17",
+     "BRAND_S19",
+     "BRAND_S24",
+     "BRAND_S26",
+     "BRAND_S29",
+     "BRAND_S33",
+     "BRAND_S34",
+     "BRAND_S37",
+     "BRAND_S4",
+     "BRAND_S40"
+    ],
+    "dates": [
+     "2024-01-05",
+     "2024-01-14",
+     "2024-02-05",
+     "2024-02-08",
+     "2024-02-14",
+     "2024-03-01",
+     "2024-03-09",
+     "2024-03-24",
+     "2024-04-01",
+     "2024-04-10",
+     "2024-04-26",
+     "2024-05-02",
+     "2024-05-10",
+     "2024-05-22"
+    ]
+   },
+   "priority": -0.34918728470802307,
+   "first": 1,
+   "last": 68
+  },
+  {
+   "text": "[replay 33: BRAND_S4:R1 .. BRAND_S36:R1; 9 eps; 2024-01-14..2024-05-06]\n- **EPISODE BRAND_S4:R1 (2024-01-14)**: McDonald’s ad (M1:IMG_001) features salad bowl, athletic woman, red background, black swirls, text “A Taste That Inspires,” checkmarks “New Trail,” “New Gear,” “New Salad.” Bottom right: “McDonald’s” logo.\n- **EPISODE BRAND_S9:R1 (2024-02-02)**: Coca-Cola ad (CC2:IMG_001) shows two hands clinking clear bottles labeled “Kylie” and “Luke,” white background, red/white branding, text “Share a",
+   "tokens": 195,
+   "units": [
+    "BRAND_S4:R1",
+    "BRAND_S9:R1",
+    "BRAND_S9:R2",
+    "BRAND_S16:R1",
+    "BRAND_S17:R1",
+    "BRAND_S22:R1",
+    "BRAND_S25:R1",
+    "BRAND_S28:R1",
+    "BRAND_S36:R1"
+   ],
+   "kind": "replay",
+   "provenance": {
+    "units": [
+     "BRAND_S4:R1",
+     "BRAND_S9:R1",
+     "BRAND_S9:R2",
+     "BRAND_S16:R1",
+     "BRAND_S17:R1",
+     "BRAND_S22:R1",
+     "BRAND_S25:R1",
+     "BRAND_S28:R1",
+     "BRAND_S36:R1"
+    ],
+    "sessions": [
+     "BRAND_S16",
+     "BRAND_S17",
+     "BRAND_S22",
+     "BRAND_S25",
+     "BRAND_S28",
+     "BRAND_S36",
+     "BRAND_S4",
+     "BRAND_S9"
+    ],
+    "dates": [
+     "2024-01-14",
+     "2024-02-02",
+     "2024-02-22",
+     "2024-03-01",
+     "2024-03-18",
+     "2024-03-25",
+     "2024-04-08",
+     "2024-05-06"
+    ]
+   },
+   "priority": -0.8714026212692261,
+   "first": 6,
+   "last": 60
+  },
+  {
+   "text": "[replay 34: BRAND_S6:R1 .. BRAND_S41:R1; 11 eps; 2024-01-20..2024-05-26]\n- **BRAND_S6:R1** (2024-01-20): Pepsi cans, deep blue bg, water splash, tagline “REFRESH YOUR...”, logo on cans, red/white branding.\n- **BRAND_S12:R1** (2024-02-10): Salad ad with running woman; anchor to original campaign image.\n- **BRAND_S15:R1** (2024-02-20): Starbucks cup, wooden table, “Enjoy your coffee”, “The best coffee For the best YOU”, “Cult of Inspiration",
+   "tokens": 182,
+   "units": [
+    "BRAND_S6:R1",
+    "BRAND_S12:R1",
+    "BRAND_S15:R1",
+    "BRAND_S18:R2",
+    "BRAND_S19:R1",
+    "BRAND_S20:R1",
+    "BRAND_S28:R2",
+    "BRAND_S30:R2",
+    "BRAND_S39:R1",
+    "BRAND_S40:R1",
+    "BRAND_S41:R1"
+   ],
+   "kind": "replay",
+   "provenance": {
+    "units": [
+     "BRAND_S6:R1",
+     "BRAND_S12:R1",
+     "BRAND_S15:R1",
+     "BRAND_S18:R2",
+     "BRAND_S19:R1",
+     "BRAND_S20:R1",
+     "BRAND_S28:R2",
+     "BRAND_S30:R2",
+     "BRAND_S39:R1",
+     "BRAND_S40:R1",
+     "BRAND_S41:R1"
+    ],
+    "sessions": [
+     "BRAND_S12",
+     "BRAND_S15",
+     "BRAND_S18",
+     "BRAND_S19",
+     "BRAND_S20",
+     "BRAND_S28",
+     "BRAND_S30",
+     "BRAND_S39",
+     "BRAND_S40",
+     "BRAND_S41",
+     "BRAND_S6"
+    ],
+    "dates": [
+     "2024-01-20",
+     "2024-02-10",
+     "2024-02-20",
+     "2024-03-05",
+     "2024-03-09",
+     "2024-03-11",
+     "2024-04-08",
+     "2024-04-15",
+     "2024-05-18",
+     "2024-05-22",
+     "2024-05-26"
+    ]
+   },
+   "priority": -1.346686601638794,
+   "first": 9,
+   "last": 69
+  },
+  {
+   "text": "[replay 35: BRAND_S2:R2 .. BRAND_S30:R1; 9 eps; 2024-01-08..2024-04-15]\n- **BRAND_S2:R2** (2024-01-08): BK creative deck; “most unusual” brand iconography entering fashion.\n- **BRAND_S10:R1** (2024-02-05): Dunkin’ menu expansion ad; minimalist food photography; tagline “more than coffee and donuts”; red tomato, pale yellow cheese on white background; logo at bottom center.\n- **BRAND_S11:R1** (2024-02-",
+   "tokens": 164,
+   "units": [
+    "BRAND_S2:R2",
+    "BRAND_S10:R1",
+    "BRAND_S11:R1",
+    "BRAND_S13:R2",
+    "BRAND_S14:R1",
+    "BRAND_S21:R1",
+    "BRAND_S26:R1",
+    "BRAND_S27:R1",
+    "BRAND_S30:R1"
+   ],
+   "kind": "replay",
+   "provenance": {
+    "units": [
+     "BRAND_S2:R2",
+     "BRAND_S10:R1",
+     "BRAND_S11:R1",
+     "BRAND_S13:R2",
+     "BRAND_S14:R1",
+     "BRAND_S21:R1",
+     "BRAND_S26:R1",
+     "BRAND_S27:R1",
+     "BRAND_S30:R1"
+    ],
+    "sessions": [
+     "BRAND_S10",
+     "BRAND_S11",
+     "BRAND_S13",
+     "BRAND_S14",
+     "BRAND_S2",
+     "BRAND_S21",
+     "BRAND_S26",
+     "BRAND_S27",
+     "BRAND_S30"
+    ],
+    "dates": [
+     "2024-01-08",
+     "2024-02-05",
+     "2024-02-08",
+     "2024-02-14",
+     "2024-02-17",
+     "2024-03-15",
+     "2024-04-01",
+     "2024-04-04",
+     "2024-04-15"
+    ]
+   },
+   "priority": -2.0424678325653076,
+   "first": 3,
+   "last": 50
+  }
+ ],
+ "h2_adj": [
+  {
+   "3": 0.5,
+   "15": 1.229186773300171,
+   "30": 2.237464725971222,
+   "32": 1.0,
+   "33": 1.5,
+   "34": 1.5,
+   "35": 1.0
+  },
+  {
+   "5": 0.5,
+   "10": 0.5,
+   "11": 0.5,
+   "12": 1.0,
+   "13": 1.0,
+   "22": 1.2269368767738342,
+   "26": 0.5,
+   "30": 2.189030349254608,
+   "32": 1.5,
+   "33": 1.5,
+   "34": 1.0,
+   "35": 1.0
+  },
+  {
+   "4": 0.6699020862579346,
+   "29": 1.0,
+   "30": 1.0,
+   "35": 1.6585388779640198
+  },
+  {
+   "0": 0.5,
+   "4": 1.5,
+   "22": 0.5,
+   "26": 1.0,
+   "30": 1.0,
+   "31": 2.282416343688965,
+   "32": 1.0,
+   "34": 1.5,
+   "35": 1.7254432439804077
+  },
+  {
+   "2": 0.6699020862579346,
+   "3": 1.5,
+   "17": 0.6453907489776611,
+   "30": 1.0,
+   "31": 1.0,
+   "33": 1.0
+  },
+  {
+   "1": 0.5,
+   "6": 1.0,
+   "31": 2.2559813261032104,
+   "34": 1.7157500982284546
+  },
+  {
+   "5": 1.0,
+   "7": 1.0,
+   "23": 0.5772395133972168,
+   "25": 0.5914332270622253,
+   "30": 1.0
+  },
+  {
+   "6": 1.0,
+   "8": 0.6438242793083191,
+   "10": 0.5,
+   "28": 1.1038554310798645,
+   "31": 1.0
+  },
+  {
+   "7": 0.6438242793083191,
+   "10": 0.6763148307800293,
+   "33": 1.0
+  },
+  {
+   "8": 0.6337070465087891,
+   "19": 0.5858249068260193,
+   "32": 1.0
+  },
+  {
+   "1": 0.5,
+   "7": 0.5,
+   "8": 0.6763148307800293,
+   "11": 0.6717801094055176,
+   "28": 0.5,
+   "32": 1.0
+  },
+  {
+   "1": 0.5,
+   "12": 0.7029492259025574,
+   "14": 0.5,
+   "25": 0.7012815475463867,
+   "30": 1.0
+  },
+  {
+   "1": 1.0,
+   "11": 0.7029492259025574,
+   "20": 0.6630592346191406,
+   "30": 1.0
+  },
+  {
+   "1": 1.0,
+   "10": 0.5896732211112976,
+   "31": 1.0,
+   "35": 0.5764980912208557
+  },
+  {
+   "5": 0.6692947149276733,
+   "11": 0.5,
+   "15": 1.0,
+   "21": 0.6970222592353821,
+   "33": 1.0
+  },
+  {
+   "0": 0.5,
+   "14": 1.0,
+   "31": 1.0,
+   "32": 2.234599769115448,
+   "34": 1.7785664200782776,
+   "35": 1.0
+  },
+  {
+   "3": 0.6577600240707397,
+   "17": 1.0,
+   "27": 1.0,
+   "32": 1.0,
+   "35": 1.7236317992210388
+  },
+  {
+   "11": 0.6725098490715027,
+   "16": 1.0,
+   "18": 1.0,
+   "31": 1.0,
+   "35": 0.6763909459114075
+  },
+  {
+   "17": 1.0,
+   "19": 1.0,
+   "32": 1.0,
+   "33": 1.6949695348739624,
+   "35": 0.6881074905395508
+  },
+  {
+   "11": 0.664940595626831,
+   "18": 1.0,
+   "20": 1.8112365007400513,
+   "35": 1.0
+  },
+  {
+   "10": 0.6696938276290894,
+   "19": 1.8112365007400513,
+   "34": 1.0,
+   "35": 1.0
+  },
+  {
+   "14": 0.6970222592353821,
+   "22": 1.0,
+   "31": 1.0,
+   "34": 0.6222941279411316
+  },
+  {
+   "1": 1.2269368767738342,
+   "3": 0.5,
+   "21": 1.0,
+   "23": 1.0,
+   "28": 0.5,
+   "30": 1.5,
+   "32": 1.0,
+   "34": 1.0,
+   "35": 0.6932150721549988
+  },
+  {
+   "11": 0.6962516903877258,
+   "22": 1.0,
+   "25": 0.699493944644928,
+   "30": 1.0
+  },
+  {
+   "11": 0.6384164094924927,
+   "25": 1.6587255597114563,
+   "32": 1.0
+  },
+  {
+   "11": 0.7012815475463867,
+   "23": 0.699493944644928,
+   "24": 1.0,
+   "26": 1.0,
+   "31": 1.0,
+   "33": 1.0
+  },
+  {
+   "1": 0.5,
+   "3": 1.0,
+   "14": 0.6313734650611877,
+   "25": 1.0,
+   "33": 1.6318261623382568
+  },
+  {
+   "7": 0.5643879771232605,
+   "12": 0.5668343305587769,
+   "16": 1.0,
+   "28": 1.0,
+   "32": 1.0
+  },
+  {
+   "7": 0.5,
+   "10": 1.1137768030166626,
+   "22": 0.5,
+   "25": 0.6338126063346863,
+   "27": 1.0,
+   "30": 1.0
+  },
+  {
+   "2": 1.0,
+   "15": 0.5811858773231506,
+   "30": 1.0,
+   "31": 1.0,
+   "33": 0.6064693331718445
+  },
+  {
+   "0": 1.5,
+   "1": 1.5,
+   "2": 1.0,
+   "3": 1.0,
+   "4": 1.0,
+   "6": 1.0,
+   "11": 1.0,
+   "12": 1.0,
+   "22": 1.5,
+   "23": 1.0,
+   "28": 1.0,
+   "29": 1.0,
+   "33": 1.310389220714569,
+   "34": 0.7584342956542969
+  },
+  {
+   "3": 2.282416343688965,
+   "4": 1.0,
+   "5": 1.5,
+   "7": 1.0,
+   "13": 1.0,
+   "15": 1.0,
+   "17": 1.0,
+   "21": 1.0,
+   "25": 1.0,
+   "29": 1.0,
+   "32": 0.5,
+   "34": 0.7687171697616577
+  },
+  {
+   "0": 1.0,
+   "1": 1.5,
+   "3": 1.0,
+   "9": 1.0,
+   "10": 1.0,
+   "15": 1.5,
+   "16": 1.0,
+   "18": 1.0,
+   "22": 1.0,
+   "24": 1.0,
+   "27": 1.0,
+   "30": 0.7386586666107178,
+   "31": 0.5,
+   "33": 0.7529489994049072
+  },
+  {
+   "0": 1.5,
+   "1": 1.5,
+   "4": 1.0,
+   "8": 1.0,
+   "14": 1.0,
+   "18": 1.0,
+   "25": 1.0,
+   "26": 1.0,
+   "30": 1.310389220714569,
+   "34": 0.8136507272720337
+  },
+  {
+   "0": 1.5,
+   "1": 1.0,
+   "3": 1.5,
+   "5": 1.0,
+   "15": 1.0,
+   "20": 1.0,
+   "22": 1.0,
+   "33": 0.8136507272720337,
+   "35": 0.8009210824966431
+  },
+  {
+   "0": 1.0,
+   "1": 1.0,
+   "2": 1.0,
+   "3": 1.0,
+   "15": 1.0,
+   "16": 1.0,
+   "19": 1.0,
+   "20": 1.0,
+   "33": 0.7679551839828491,
+   "34": 0.8009210824966431
+  }
+ ],
+ "h2_offline": {
+  "n_caption_calls": 30,
+  "caption_gen_tokens_cap": 2880,
+  "caption_s": 57.004924039998514,
+  "n_caption_cached": 30,
+  "n_consolidation_calls": 36,
+  "consolidation_prompt_tokens": 22565,
+  "consolidation_gen_tokens": 3398,
+  "consolidation_gen_tokens_cap": 3434,
+  "consolidation_s": 151.2297455780208,
+  "n_summary_cached": 36,
+  "full_tokens": 8286,
+  "store_token_ceiling": 4971,
+  "header_tokens": 1517,
+  "n_notes_trimmed": 0,
+  "budget_version": "v2",
+  "n_prototype_calls": 30,
+  "n_replay_calls": 6,
+  "h3_calls_budget": 42,
+  "h3_gen_tokens_budget": 3671,
+  "n_lines_pruned": 0,
+  "n_graph_edges": 113,
+  "cluster_tau": 0.6,
+  "budget_ok": true,
+  "budget": {
+   "store_ratio": 0.6,
+   "chunk_input_tokens": 1500,
+   "min_new_tokens": 32,
+   "version": "v2"
+  },
+  "stored_tokens": 4902,
+  "sleep_cfg": {
+   "prioritize": true,
+   "graph": true,
+   "prune": "priority",
+   "replay_frac": 0.25,
+   "replay_gain": 0.5,
+   "window": 20,
+   "taus": [
+    0.8,
+    0.7,
+    0.6,
+    0.5,
+    0.4,
+    0.3,
+    0.2,
+    0.0,
+    -1.0
+   ],
+   "min_note_tokens": 16,
+   "seed": 0,
+   "version": "h2v1"
+  },
+  "n_prototypes": 30,
+  "n_replay_notes": 6
+ },
+ "h3_offline": {
+  "n_caption_calls": 30,
+  "caption_gen_tokens_cap": 2880,
+  "caption_s": 57.004924039998514,
+  "n_caption_cached": 30,
+  "n_consolidation_calls": 42,
+  "consolidation_prompt_tokens": 13903,
+  "consolidation_gen_tokens": 3663,
+  "consolidation_gen_tokens_cap": 3671,
+  "consolidation_s": 77.15327983098541,
+  "n_summary_cached": 42,
+  "full_tokens": 8286,
+  "store_token_ceiling": 4971,
+  "header_tokens": 1284,
+  "n_notes_trimmed": 0,
+  "budget_version": "v2",
+  "budget": {
+   "store_ratio": 0.6,
+   "chunk_input_tokens": 1500,
+   "min_new_tokens": 32,
+   "version": "v2"
+  },
+  "stored_tokens": 4944
+ }
+}

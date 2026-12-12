@@ -1,0 +1,18 @@
+Q: Looking across all chats Priya appears in — is she always on the same side (left or right), or does she switch sides in different conversations? | gold: Always on the right | clue: ['CHAT_S2:R1', '
+  EV CHAT_S2:R1 | [CHAT_S2:R1] (2026-01-12) / user: Please save this chat screenshot. / assistant: I'll keep this chat screenshot for you. / image: / image_id: B1:1 / image_caption: This is a digital 
+  EV CHAT_S6:R1 | [CHAT_S6:R1] (2026-01-26) / user: Please save this chat screenshot. / assistant: I'll keep this chat screenshot for you. / image: / image_id: R1:1 / image_caption: This is a screensh
+-- h2 score 0.75 ans: Always on the right | Always on the left
+  *[14] replay units=CHAT_S1:R1,CHAT_S2:R1,CHAT_S15:R1,CHAT_S15:R2,CHAT_S23:R1,CHAT_S28:R2,CHAT_S32:R1,CHAT_S34:R1,CHAT_S36:R1
+        - **EPISODE S2:R1 (2026-01-12)**: Chat titled “Sprint Planning” (2024-01-12) between Marcus & Priya. Light gray window. Marcus’s avatar: glasses, dark shirt. Priya’s avatar: dark hair.
+        - **EPISODE S15:R1 (2026-02-23)**: Slack chat “Late-Night Slack” (2024-02-23 — apartment 1:1) between Sara & Priya. 4 messages: Sara complains about laptop pings; Priya apologizes & promises m
+   [6] proto units=CHAT_S15:R2
+        - [PRIORITY] R2/2026-02-23: Slack chat dated 2024-02-23, 1:1 AM; users Priya &
+   [10] proto units=CHAT_S32:R1
+        - [CHAT_S32:R1] 2026-04-12: Screenshot of chat between Priya & Harriet (2024-04-1
+-- h3 score 0.00 ans: She switches sides depending on the chat | Always on the left
+   [3]  units=CHAT_S4:R1,CHAT_S4:R2
+        - [CHAT_S4:R1] 2026-01-22: User requests saving chat screenshot. Assistant confirms. Image B2:1 shows 2024-01-22 “work group” chat with Marcus, Daniel, Priya; light gray background, white bubb
+   [20]  units=CHAT_S21:R1
+        - Image R3:1: Screenshot of mobile messaging app chat between Sara and Priya.
+   [34]  units=CHAT_S35:R1,CHAT_S35:R2
+        - [CHAT_S35:R1] 2026-04-19: User requests to save chat screenshot. Assistant agrees. Image R4:1 shows “Lease Renewal” chat (Sara & Priya), light gray bg, blue/white bubbles, dated 2026-04-19. 

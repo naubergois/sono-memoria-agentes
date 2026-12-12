@@ -1,0 +1,59 @@
+Q: Immediately after Player 3's visible hand size changes from 7 to 6 for the 1st time, how many green cards has Player 2 played so far? | gold: 2 | clue: ['PLAY_S1:R2', 'PLAY_S1:R3'] ['PLAY_S1']
+  EV PLAY_S1:R2 | [PLAY_S1:R2] (2026-03-30) / user: Player 0 decides to: play-(card_idx: 1) / Player 0 plays yellow-4-number. / ---------- End of Player 0's turn ---------- / Player 1 decides to: play-(card_idx: 4) / Player 1 play
+  EV PLAY_S1:R3 | [PLAY_S1:R3] (2026-03-30) / user: Player 0 decides to: play-(card_idx: 0) / Player 0 plays green-7-number. / ---------- End of Player 0's turn ---------- / Player 1 decides to: play-(card_idx: 3) / Player 1 plays
+-- h2 score 0.00 ans: 0 | 1
+   [0] proto units=PLAY_S1:R1,PLAY_S2:R1,PLAY_S3:R1,PLAY_S3:R4,PLAY_S3:R7,PLAY_S4:R1
+        - [PLAY_S3:R1] 2026-03-30: Player 0 plays yellow-4-number; Player 1 plays green-4-number; image shows “UNO - Events 6” text; dark warm-toned aesthetic; central logo prominent.
+        - [PLAY_S4:R1] 2026-03-30: Player 0 plays yellow-4-number; Player 1 plays green-4-number; Player 2 plays green-3-number; image shows full card layout with red, green, yellow, blue, black; no player labels or text beyond ga
+  *[1] proto units=PLAY_S1:R2,PLAY_S1:R3,PLAY_S1:R4,PLAY_S1:R5,PLAY_S1:R6
+        [proto 1: PLAY_S1:R2 .. PLAY_S1:R6; 5 eps; 2026-03-30]
+        - [PRIORITY] [PLAY_S1:R2] 2026-03-30: 3 players (0,1,2,3) play; Player 0 plays yellow-4, Player 1 green-4, Player 2 green-3, Player 3 green-7. Image shows red, green, yellow cards; discard pile and hand of Player 2 visible
+        - [PRIORITY] [PLAY_S1:R4] 2026-03-30: 4 players (0,1,2,3) active; Player 0 plays green-reverse, Player 3 draws, Player 2 draws, Player 1 plays yellow-reverse, Player 2 plays yellow-5, Player 3 plays yellow-3. Image shows “
+        - [routine] [PLAY_S1:R3] 2026-03-30: 3 players; Player 0 plays green-7, Player 1 green-2, Player 2 green-6, Player 3 plays black-wild-wild (chose green). Score bars: green and red. Image shows “UNO” title, symmetrical layo
+        - [routine] [PLAY_S1:R5] 2026-03-30: 3 players; Player 0 plays yellow-0, Player 1 draws, Player 2 plays yellow-7, Player 3 plays yellow-4. Image: “UNO” centered, colored stacks (red, green, yellow, blue), discard pile, thr
+   [2] proto units=PLAY_S1:R7,PLAY_S2:R2,PLAY_S2:R3,PLAY_S2:R4,PLAY_S3:R2
+        Common pattern: UNO multiplayer game on rustic wooden table, warm-toned aesthetic, four players (Player 0–3), discard pile, hand size indicators, color-coded card stacks (red, green, yellow, blue), with visible card number
+        - [PLAY_S1:R7] 2026-03-30: Four players; blue-reverse-action (Player 0), blue-1-number (Player 2), blue-2-number (Player 1); discard pile visible; “UNO” logo centered; hand sizes not shown; no wild cards or draws noted.
+        - [PRIORITY] [PLAY_S2:R2] 2026-03-30: Three players; green-4-number (Player 1), green-3-number (Player 2), green-7-number (Player 3), green-7-number (Player 0); Played Cards display shows 7,7,7 in red/green/blue; Hand Size
+        - [PLAY_S2:R3] 2026-03-30: Three players; green-2-number (Player 1), green-6-number (Player 2), black-wild-wild (Player 3, chosen green), green-reverse-action (Player 0); Player 3 draws; Player 2 draws; discard pile and ma
+        - [PRIORITY] [PLAY_S3:R2] 2026-03-30: Four players; green-3-number (Player 2), green-7-number (Player 3), green-7-number (Player 0), green-2-number (Player 1); discard pile and hand sizes visible; Player 2 holds green “7”,
+   [3] proto units=PLAY_S1:R8,PLAY_S2:R6,PLAY_S3:R8,PLAY_S4:R8
+   [4] proto units=PLAY_S2:R5,PLAY_S3:R3,PLAY_S3:R5,PLAY_S3:R6,PLAY_S4:R3
+        - [PLAY_S3:R3] (2026-03-30): Player 3 chose green for black-wild-wild; Player 0 played green-reverse-action. No score shown. Background: warm brown-toned rustic wood.
+        - [PLAY_S4:R3] (2026-03-30): Player 3 chose green for black-wild-wild; Player 0 played green-reverse-action. Player 3’s hand visible: red 2 and blue 3. Background: dark brown rustic wood. No score shown.
+   [5] proto units=PLAY_S4:R2,PLAY_S4:R4,PLAY_S4:R5,PLAY_S4:R6,PLAY_S4:R7
+        - [PLAY_S4:R2] 2026-03-30: Green 7 played by Player 3; green 7 by Player 0; green 2 by Player 1; green 6 by Player 2. Discard pile shows “Draw 4” and “Wild” cards. Table background: rustic wood. Player 1 leading.
+        - [PLAY_S4:R5] 2026-03-30: Player 3 plays yellow 3; Player 0 plays yellow 0; Player 1 draws; Player 2 plays yellow 7. Background: dark brown wood grain. “UNO” logo centered. Visible colors: red, green, yellow, blue.
+  *[6] replay units=PLAY_S1:R1,PLAY_S1:R2,PLAY_S3:R2,PLAY_S3:R8,PLAY_S4:R8
+        - Hands: visible, multi-color (red, blue, green, yellow)
+        - **Episode ID: PLAY_S1:R2 (2026-03-30)**
+        - Player 1 plays: green-4-number (card_idx: 4)
+        - Player 2 plays: green-3-number (card_idx: 1)
+        - Player 3 plays: green-7-number (card_idx: 4)
+        - Interface: rustic wooden table, dark-toned aesthetic, vibrant card colors (red, green)
+        - Player 2’s hand: visible, holding green “3”
+        - Player 3’s hand: visible, holding green “7”
+        - Player 0 plays: green-7-number (card_idx: 0)
+        - Interface: rustic wooden table, 4 players, Player 2 holds green “7”, Player 3 holds “4”
+   [7] replay units=PLAY_S1:R8,PLAY_S2:R2,PLAY_S2:R5,PLAY_S2:R6
+        - Screenshot: “UNO” centered, rustic wooden table, 4 players, color-coded piles (red, yellow, green, blue), discard pile, top-left: “Events: 109/”
+        - Player 2 plays green-3-number.
+        - Player 3 plays green-7-number.
+        - Screenshot: rustic wooden table, 3 players visible, “Played Cards” shows 7,7,7 (red, green, blue), “Hand Size” indicator: 12.
+-- h3 score 0.50 ans: 2 | 1
+  *[0]  units=PLAY_S1:R1,PLAY_S1:R2,PLAY_S1:R3,PLAY_S1:R4,PLAY_S1:R5
+        - Image: image_id: PLAY_S1:R1:IMG_1; caption: “UNO” logo on rustic wooden background; 4 players (1, 2, 3, 4); discard pile, draw pile; card colors: red, blue, green, yellow.
+        - Round/Step ID: PLAY_S1:R2
+        - Action: Player 1 plays green-4-number (card_idx: 4).
+        - Action: Player 2 plays green-3-number (card_idx: 1).
+        - Action: Player 3 plays green-7-number (card_idx: 4).
+        - Image: image_id: PLAY_S1:R2:IMG_1; caption: rustic wooden table, 3 players (1, 2, 3); vibrant card colors: red; central: UNO deck, discard pile, Player 2’s hand.
+        - Round/Step ID: PLAY_S1:R3
+        - Action: Player 0 plays green-7-number (card_idx: 0).
+        - Action: Player 1 plays green-2-number (card_idx: 3).
+        - Action: Player 2 plays green-6-number (card_idx: 1).
+        - Action: Player 3 plays black-wild-wild (card_idx: 5), chosen color: green.
+        - Image: image_id: PLAY_S1:R3:IMG_1; caption: “UNO” logo; 3 players (1, 2, 3); score tracker; visible: green and red score bars; deck of cards.
+        - Action: Player 0 plays green-reverse-action (card_idx: 4).
+        - Image: image_id: PLAY_S1:R4:IMG_1; caption: 4 players (1, 2, 3, 4) around rustic wooden table; “UNO” logo; deck of cards (red, green, yellow, blue).
+        - Image: image_id: PLAY_S1:R5:IMG_1; caption: “UNO” logo; 3 players (1, 2, 3); face-up card stacks: red, green, yellow, blue; discard pile, hands.

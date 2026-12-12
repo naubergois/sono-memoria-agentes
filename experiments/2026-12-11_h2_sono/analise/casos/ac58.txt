@@ -1,0 +1,24 @@
+Q: According to the conversation, what category is the clothing in the picture? | gold: Baroque Print Maxi Dress | clue: ['D13:2', 'D13:3', 'D13:4'] ['D13']
+  EV D13:2 | [D13:2] (2024-10-09) / user (Lena): Here’s the first Baroque Print Maxi Dress I’m looking at. / assistant: This one has a really elegant presence—structured bodice, long silhouette, and that intricate Baroqu
+  EV D13:3 | [D13:3] (2024-10-09) / user (Lena): Yeah, and here’s another version of the Baroque print in a slightly different cut. / assistant: This version looks more relaxed and summery, with a casual elegance that wo
+  EV D13:4 | [D13:4] (2024-10-09) / user (Lena): And here’s the last Baroque style—more dramatic with a mixed pattern. / assistant: Wow, this one is bold! The flowing skirt and mixed motifs make it more artistic and eye-
+-- h2 score 0.67 ans: Baroque maxi
+   [9] proto units=D8:9,D8:10,D9:1,D9:2,D9:3,D9:4,D9:5,D9:6,D9:7,D9:8,D9:9,D9:10
+   [10] proto units=D9:11,D10:1,D10:2,D10:3,D10:4,D10:5,D10:6,D10:7,D10:8,D10:9,D10:10,D10:11,D10:12
+   [13] proto units=D13:5,D13:6,D13:7,D13:8,D13:9,D13:10,D13:11,D13:12,D13:13,D13:14,D13:15,D13:16,D13:17,D13:19
+        - [PRIORITY] D13:9 — Price range: $40–$55 (Babydoll) vs. $70–$90 (Baroque maxi); Babydoll is budget-friendly.
+        - [PRIORITY] D13:14 — Occasion preference: Babydoll preferred for day-to-day use; Baroque reserved for special or semi-formal events.
+        - [PRIORITY] D13:15 — Emotional preference: Baroque maxi evokes dreamy, flowy aesthetics; Babydoll offers practical, wearable appeal.
+        - [PRIORITY] D13:17 — Final decision: Ordered first Abstract Floral Babydoll Dress; Baroque maxi kept in wishlist.
+        - [routine] D13:10–13 — Baroque maxi praised for elegance but deemed less practical; Babydoll praised for ease of movement and styling.
+        - [PRIORITY] D13:13 — Summary: Baroque = expressive; Babydoll = versatile, soft, wearable.
+        - [PRIORITY] D13:15 — Emotional contrast: Baroque = dreamy; Babydoll = practical.
+        - [PRIORITY] D13:17 — Strategy: Buy immediately, save Baroque for future self-treatments.
+-- h3 score 0.40 ans: The clothing in the picture is a maxi dress.
+   [15]  units=D11:1,D11:2,D11:3,D11:4,D11:5,D11:6,D11:7,D11:8,D11:9,D11:10,D11:11,D11:12
+  *[17]  units=D13:1,D13:2,D13:3,D13:4,D13:5,D13:6,D13:7,D13:8,D13:9,D13:10
+        - Decision: Stuck choosing between Baroque Print Maxi Dress and Abstract Floral Babydoll Dress
+   [18]  units=D13:11,D13:12,D13:13,D13:14,D13:15,D13:16,D13:17,D13:18,D13:19
+        - Maxi dresses: flowy, dreamy, Baroque prints expressive and statement-making, but trickier for petite wearers, may need hemming.
+        - Decision-making: Lena chose Babydoll over maxi for daily use; saved Baroque maxi for future “treat yourself” moments.
+        - Wishlist: Baroque maxi dress retained in wishlist.

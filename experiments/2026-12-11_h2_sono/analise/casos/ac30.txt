@@ -1,0 +1,11 @@
+Q: What breed is the dog in the attached image? | gold: Standard poodle. | clue: ['D6:3', 'D6:4'] ['D6']
+  EV D6:3 | [D6:3] (2024-07-21) / user (Lena): I’ve seen some photos of Standard Poodles — they look so tall and elegant compared to the smaller types. Their posture is really striking. / assistant: Yes! Standard Poodles have a very distinctive physi
+  EV D6:4 | [D6:4] (2024-07-21) / user (Lena): Ah, that explains why I’ve seen so many Standard Poodles in dog sports or agility videos. They seem so graceful and athletic compared to the smaller ones. / assistant: Exactly! Standard Poodles are often
+-- h2 score 0.21 ans: The dog in the image is a Poodle, likely a Standard Poodle, based on its curly, dense coat and overall build.
+   [0] proto units=D1:1,D1:2,D1:3,D1:4,D1:5,D1:6,D1:7,D1:8,D1:9,D1:10,D1:12
+   [1] proto units=D1:11,D2:1,D2:2,D2:3,D2:4,D2:5,D2:6,D2:7,D2:8,D3:10
+   [16] replay units=D3:7,D3:13,D4:2,D4:4,D7:8,D9:9,D10:6,D10:10,D11:7,D12:3,D12:10,D12:11,D13:1,D13:17,D14:4
+-- h3 score 1.00 ans: Standard Poodle
+   [2]  units=D2:1,D2:2,D2:3,D2:4,D2:5,D2:6,D2:7,D2:8,D2:9,D2:10
+   [15]  units=D11:1,D11:2,D11:3,D11:4,D11:5,D11:6,D11:7,D11:8,D11:9,D11:10,D11:11,D11:12
+   [16]  units=D12:1,D12:2,D12:3,D12:4,D12:5,D12:6,D12:7,D12:8,D12:9,D12:10,D12:11,D12:12

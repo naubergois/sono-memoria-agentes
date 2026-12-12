@@ -1,0 +1,420 @@
+===== memeye sleep_rag
+[H3>H2] Brand_Memory_T q8 0.00/0.25 | Across the 5 Coca-Cola ads, how many showed a person's FACE in the frame?
+   gold=3 | clue=['BRAND_S1:R1', 'BRAND_S9:R1', 'BRAND_S17:R1', 'BRAND_S26:R1', 'BRAND_S34:R1']
+   H2=1 | 2
+   H3=2 | 3 | 4
+   evCtx True/True goldCtx None/None goldAll None/None evAll 0.4563758389261745/0.5637583892617449 mix [7, 4, 13, 14, 8, 9] drop 0/0
+[H3>H2] Brand_Memory_T q23 0.00/0.50 | Across the 5 Dunkin' ads, how many did NOT have food as the visual centerpiece?
+   gold=1 | clue=['BRAND_S3:R1', 'BRAND_S10:R1', 'BRAND_S19:R1', 'BRAND_S27:R1', 'BRAND_S37:R1']
+   H2=0
+   H3=1 | 2 | 0
+   evCtx True/True goldCtx None/None goldAll None/None evAll 0.4740740740740741/0.6370370370370371 mix [9, 2, 12, 14, 11, 9] drop 0/0
+[H3>H2] Card_Playlog_T q11 0.25/0.50 | Immediately after Player 3's visible hand size changes from 7 to 6 for the 1st time, how many green cards has Player 2 p
+   gold=2 | clue=['PLAY_S1:R2', 'PLAY_S1:R3']
+   H2=0 | 2 | 1
+   H3=2 | 0 | 1
+   evCtx True/True goldCtx None/None goldAll None/None evAll 0.6451612903225806/0.5698924731182796 mix [1, 3] drop 0/0
+[H2>H3] Card_Playlog_T q15 0.50/0.25 | At the moment when public deck size changes from 77 to 70 for the 1st time, how many blue cards has Player 3 played so f
+   gold=1 | clue=['PLAY_S2:R5']
+   H2=0 | 1
+   H3=0 | 1
+   evCtx True/False goldCtx None/None goldAll None/None evAll 0.6619718309859155/0.6338028169014085 mix [3, 2] drop 0/0
+[H3>H2] Cartoon_Entert q11 0.75/1.00 | The tall bird character appeared in multiple Episode 2 cave scenes, including a wide group shot. What color is its outfi
+   gold=Blue | clue=['CARTOON_S7:R3', 'CARTOON_S8:R4']
+   H2=Blue | Green
+   H3=Blue
+   evCtx True/True goldCtx 1.0/1.0 goldAll 1.0/1.0 evAll 0.7755102040816326/0.9523809523809523 mix [6, 3, 8, 8] drop 0/0
+[H3>H2] Cartoon_Entert q43 0.00/0.25 | Did all the dinosaur scenes happen before the palace takeover arc, or were they mixed in?
+   gold=All dinosaur scenes came first | clue=['CARTOON_S14:R1', 'CARTOON_S17:R1', 'CARTOON_S22:R1', 'CARTOON_S40:R1']
+   H2=They were mixed in with palace scenes
+   H3=They were mixed in with palace scenes | All dinosaur scenes came first
+   evCtx True/False goldCtx 0.6/0.8 goldAll 0.8/0.8 evAll 0.7748344370860927/0.8741721854304636 mix [10, 9, 12, 11, 9, 8] drop 0/0
+[H2>H3] Home_Renovatio q12 0.50/0.00 | On the open shelf beneath the installed vanity, where is the woven basket relative to the sink drain pipe?
+   gold=To the right of the drain pipe | clue=['HOME_S9:R7']
+   H2=To the right of the drain pipe | There is no basket on the shelf
+   H3=There is no basket on the shelf
+   evCtx True/True goldCtx 0.3333333333333333/0.3333333333333333 goldAll 0.3333333333333333/0.3333333333333333 evAll 0.8125/0.953125 mix [2] drop 0/0
+[H3>H2] Home_Renovatio q38 0.25/1.00 | In that wider terracotta wall-test view, where is the tray positioned relative to the patch?
+   gold=Below the patch | clue=['HOME_S6:R8']
+   H2=To the left of the stool | Leaning against the baseboard on the right | Below the patch
+   H3=Below the patch
+   evCtx True/True goldCtx 0.5/0.5 goldAll 0.5/0.5 evAll 0.7846153846153846/0.9384615384615385 mix [3] drop 0/0
+[H3>H2] Home_Renovatio q40 0.00/0.25 | In the office photo from the other corner, where is the bookshelf divider in the frame?
+   gold=On the left side of the frame | clue=['HOME_S7:R8']
+   H2=The bookshelf divider is not visible
+   H3=On the left side of the frame | The bookshelf divider is not visible
+   evCtx True/True goldCtx 1.0/1.0 goldAll 1.0/1.0 evAll 0.7058823529411765/0.9264705882352942 mix [3] drop 0/0
+[H3>H2] Outdoor_Naviga q0 0.25/1.00 | When comparing the truck route under the elevated road with the narrow storefront truck route, which later scene detail 
+   gold=Lane arrows and multiple vehicles fan out near the intersection. | clue=['OUTDOOR_S2:R4', 'OUTDOOR_S2:R5', 'OUTDOOR_S4:R4', 'OUTDOOR_S4:R5']
+   H2=Lane arrows and multiple vehicles fan out near the intersection. | Pedestrians fill a night crosswalk beside dark taxis and storefront lights. | A green fence leads into 
+   H3=Lane arrows and multiple vehicles fan out near the intersection.
+   evCtx True/True goldCtx 0.5/0.5 goldAll 0.5/0.625 evAll 0.7647058823529411/0.7941176470588235 mix [3, 3, 7, 8] drop 0/0
+[H3>H2] Outdoor_Naviga q10 0.75/1.00 | In the sunny route identified by the row of parked trucks and vans, what road-surface detail is visible as the car passe
+   gold=Blue painted arrows and patches appear on the pavement. | clue=['OUTDOOR_S10:R2', 'OUTDOOR_S10:R3', 'OUTDOOR_S10:R4']
+   H2=A white LIFE box truck turns away from storefronts. | Blue painted arrows and patches appear on the pavement.
+   H3=Blue painted arrows and patches appear on the pavement.
+   evCtx True/False goldCtx 0.16666666666666666/0.3333333333333333 goldAll 0.3333333333333333/0.5 evAll 0.6228070175438597/0.7017543859649122 mix [4, 2, 7, 10] drop 0/0
+[H2>H3] Outdoor_Naviga q19 0.50/0.00 | When comparing the route that starts with a boxy light-blue compact car to the route with large blue direction signs ove
+   gold=It reaches a wide zebra crossing beside a dark construction-covered building. | clue=['OUTDOOR_S1:R2', 'OUTDOOR_S1:R4', 'OUTDOOR_S7:R2', 'OUTDOOR_S7:R4', 'OUTDOOR_S7:R5']
+   H2=It moves around parked trucks on a road with blue pavement markings. | It reaches a wide zebra crossing beside a dark construction-covered building.
+   H3=It stays under a broad overpass behind a white box truck.
+   evCtx False/True goldCtx 0.2222222222222222/0.2222222222222222 goldAll 0.5555555555555556/0.5555555555555556 evAll 0.7531645569620253/0.7531645569620253 mix [3, 3, 4, 4, 10, 8] drop 0/0
+[H2>H3] Personal_Healt q36 1.00/0.00 | Between the reinterpretation dashboard, the bedtime subtle summary, the metric panel grid, and the after-dinner dashboar
+   gold=The after-dinner dashboard | clue=['HEALTH_S9:R2', 'HEALTH_S10:R6', 'HEALTH_S11:R6', 'HEALTH_S12:R4']
+   H2=The after-dinner dashboard
+   H3=The metric panel grid
+   evCtx True/True goldCtx 0.3333333333333333/0.3333333333333333 goldAll 0.6666666666666666/1.0 evAll 0.7478991596638656/0.7899159663865546 mix [3, 2, 8, 7] drop 0/0
+[H2>H3] Social_Chat_Me q33 0.75/0.00 | Looking across all chats Priya appears in — is she always on the same side (left or right), or does she switch sides in 
+   gold=Always on the right | clue=['CHAT_S2:R1', 'CHAT_S6:R1']
+   H2=Always on the right | Always on the left
+   H3=She switches sides depending on the chat | Always on the left
+   evCtx True/False goldCtx 0.0/0.0 goldAll 0.5/0.5 evAll 0.7011494252873564/0.6551724137931034 mix [6, 2, 8, 9] drop 0/0
+===== memeye sleep_full
+[H3>H2] Brand_Memory_T q8 0.00/0.50 | Across the 5 Coca-Cola ads, how many showed a person's FACE in the frame?
+   gold=3 | clue=['BRAND_S1:R1', 'BRAND_S9:R1', 'BRAND_S17:R1', 'BRAND_S26:R1', 'BRAND_S34:R1']
+   H2=1 | 2
+   H3=3 | 4 | 2
+   evCtx True/True goldCtx None/None goldAll None/None evAll 0.4563758389261745/0.5637583892617449 mix [7, 4, 13, 14, 8, 9] drop 0/0
+[H2>H3] Brand_Memory_T q23 0.50/0.25 | Across the 5 Dunkin' ads, how many did NOT have food as the visual centerpiece?
+   gold=1 | clue=['BRAND_S3:R1', 'BRAND_S10:R1', 'BRAND_S19:R1', 'BRAND_S27:R1', 'BRAND_S37:R1']
+   H2=0 | 1
+   H3=2 | 1
+   evCtx True/True goldCtx None/None goldAll None/None evAll 0.4740740740740741/0.6370370370370371 mix [9, 2, 12, 14, 11, 9] drop 0/0
+[H3>H2] Card_Playlog_T q11 0.00/0.50 | Immediately after Player 3's visible hand size changes from 7 to 6 for the 1st time, how many green cards has Player 2 p
+   gold=2 | clue=['PLAY_S1:R2', 'PLAY_S1:R3']
+   H2=0 | 1
+   H3=2 | 1
+   evCtx True/True goldCtx None/None goldAll None/None evAll 0.6451612903225806/0.5698924731182796 mix [1, 3] drop 0/0
+[H2>H3] Cartoon_Entert q28 0.75/0.50 | A brown flying bird appears in the icy terrain running scene from the opening. The same type of bird later appeared in a
+   gold=In the air, on the left side of the frame | clue=['CARTOON_S1:R7', 'CARTOON_S5:R6']
+   H2=In the air, on the left side of the frame | In the air, on the right side of the frame
+   H3=In the air, on the left side of the frame | In the air, on the right side of the frame
+   evCtx True/True goldCtx 0.5/0.75 goldAll 0.75/0.75 evAll 0.7619047619047619/0.8843537414965986 mix [2, 3, 11, 8] drop 13/5
+[H3>H2] Home_Renovatio q40 0.00/0.25 | In the office photo from the other corner, where is the bookshelf divider in the frame?
+   gold=On the left side of the frame | clue=['HOME_S7:R8']
+   H2=The bookshelf divider is not visible
+   H3=On the left side of the frame | The bookshelf divider is not visible
+   evCtx True/True goldCtx 1.0/1.0 goldAll 1.0/1.0 evAll 0.7058823529411765/0.9264705882352942 mix [3] drop 0/0
+[H2>H3] Multi-Scene_Vi q4 1.00/0.25 | Which object is best described as remaining in the archive but becoming harder to see because of position and occlusion 
+   gold=The rolled yellow sticky note in the storage cabinet | clue=['SCENE_S2:R4', 'SCENE_S2:R6', 'SCENE_S3:R4']
+   H2=The rolled yellow sticky note in the storage cabinet
+   H3=The black wireless mouse on the desk | The white adhesive label near the door handle | The black backpack by the door | The rolled yellow sticky note in the storage cabin
+   evCtx True/True goldCtx 0.8333333333333334/0.8333333333333334 goldAll 0.8333333333333334/0.8333333333333334 evAll 0.7131782945736435/0.8527131782945736 mix [2, 3, 10] drop 0/0
+[H2>H3] Multi-Scene_Vi q24 0.25/0.00 | Which room contains the strongest cluster of distractors that could fool a model relying only on rough category labels l
+   gold=The maritime gallery | clue=['SCENE_S7:R2', 'SCENE_S8:R2', 'SCENE_S8:R4', 'SCENE_S8:R7']
+   H2=The maritime gallery | The restoration table
+   H3=The restoration table
+   evCtx True/True goldCtx 1.0/1.0 goldAll 1.0/1.0 evAll 0.6945812807881774/0.7487684729064039 mix [3, 4, 7, 9, 9] drop 0/0
+[H3>H2] Multi-Scene_Vi q26 0.00/0.75 | In the closer crop of the front bench area, was the missing front-left red-capped tube positioned nearer to the front ed
+   gold=Nearer to the front edge of the bench | clue=['SCENE_S10:R4']
+   H2=This cannot be determined from the provided sessions.
+   H3=This cannot be determined from the provided sessions. | Nearer to the front edge of the bench
+   evCtx True/True goldCtx 0.75/0.75 goldAll 0.75/0.75 evAll 0.7682926829268293/0.7560975609756098 mix [2] drop 0/0
+[H2>H3] Outdoor_Naviga q0 1.00/0.25 | When comparing the truck route under the elevated road with the narrow storefront truck route, which later scene detail 
+   gold=Lane arrows and multiple vehicles fan out near the intersection. | clue=['OUTDOOR_S2:R4', 'OUTDOOR_S2:R5', 'OUTDOOR_S4:R4', 'OUTDOOR_S4:R5']
+   H2=Lane arrows and multiple vehicles fan out near the intersection.
+   H3=Lane arrows and multiple vehicles fan out near the intersection. | Pedestrians fill a night crosswalk beside dark taxis and storefront lights.
+   evCtx True/True goldCtx 0.5/0.625 goldAll 0.5/0.625 evAll 0.7647058823529411/0.7941176470588235 mix [3, 3, 7, 8] drop 0/0
+[H3>H2] Outdoor_Naviga q10 0.75/1.00 | In the sunny route identified by the row of parked trucks and vans, what road-surface detail is visible as the car passe
+   gold=Blue painted arrows and patches appear on the pavement. | clue=['OUTDOOR_S10:R2', 'OUTDOOR_S10:R3', 'OUTDOOR_S10:R4']
+   H2=Pedestrians finish crossing a zebra crossing in front of red harbor cranes. | Blue painted arrows and patches appear on the pavement.
+   H3=Blue painted arrows and patches appear on the pavement.
+   evCtx True/True goldCtx 0.3333333333333333/0.5 goldAll 0.3333333333333333/0.5 evAll 0.6228070175438597/0.7017543859649122 mix [4, 2, 7, 10] drop 0/0
+[H2>H3] Personal_Healt q4 0.75/0.25 | Between the baseline overview and the updated-note dashboard, which one stacks an extra KPI on a second line instead of 
+   gold=The baseline overview | clue=['HEALTH_S1:R2', 'HEALTH_S6:R4']
+   H2=The updated-note dashboard | The baseline overview
+   H3=The updated-note dashboard | The baseline overview
+   evCtx True/True goldCtx 0.5/1.0 goldAll 0.5/1.0 evAll 0.7934782608695652/0.8369565217391305 mix [3, 5, 8, 8] drop 0/0
+[H3>H2] Personal_Healt q36 0.00/0.25 | Between the reinterpretation dashboard, the bedtime subtle summary, the metric panel grid, and the after-dinner dashboar
+   gold=The after-dinner dashboard | clue=['HEALTH_S9:R2', 'HEALTH_S10:R6', 'HEALTH_S11:R6', 'HEALTH_S12:R4']
+   H2=The bedtime subtle summary | The metric panel grid
+   H3=The bedtime subtle summary | The metric panel grid | The after-dinner dashboard
+   evCtx True/True goldCtx 0.6666666666666666/1.0 goldAll 0.6666666666666666/1.0 evAll 0.7478991596638656/0.7899159663865546 mix [3, 2, 8, 7] drop 0/0
+[H2>H3] Personal_Healt q47 0.50/0.25 | Among the baseline overview, the updated-note dashboard, the provisional threshold-band trend, and the final ring/card s
+   gold=The updated-note dashboard | clue=['HEALTH_S1:R2', 'HEALTH_S6:R4', 'HEALTH_S8:R5', 'HEALTH_S12:R9']
+   H2=The provisional threshold-band trend | The updated-note dashboard | The final ring/card screen
+   H3=The provisional threshold-band trend | The final ring/card screen | The updated-note dashboard
+   evCtx True/True goldCtx 0.6666666666666666/1.0 goldAll 0.6666666666666666/1.0 evAll 0.7559055118110236/0.7952755905511811 mix [3, 5, 3, 1, 8, 8] drop 0/0
+[H2>H3] Social_Chat_Me q4 0.50/0.00 | Which session came first chronologically?
+   gold=Helen reminding Tomas about his school project | clue=['CHAT_S1:R1']
+   H2=Helen reminding Tomas about his school project | Marcus's first sprint planning chat with Priya
+   H3=Marcus's first sprint planning chat with Priya
+   evCtx True/True goldCtx 0.6666666666666666/0.5 goldAll 0.6666666666666666/0.5 evAll 0.6842105263157895/0.7368421052631579 mix [6, 8] drop 0/0
+[H2>H3] Social_Chat_Me q19 0.50/0.25 | This guy in the photo — I want to message him about a birthday party. Across all the chats I've seen him in, who else ha
+   gold=His current partner and his ex (the designer) | clue=['CHAT_S36:R1']
+   H2=Only his current partner | His current partner and his ex (the designer)
+   H3=Only his current partner | His current partner and his ex (the designer) | His current partner, his ex, and someone from her family
+   evCtx True/True goldCtx 0.0/0.0 goldAll 0.0/0.0 evAll 0.6607142857142857/0.7857142857142857 mix [1, 8] drop 0/0
+[H2>H3] Social_Chat_Me q33 0.50/0.25 | Looking across all chats Priya appears in — is she always on the same side (left or right), or does she switch sides in 
+   gold=Always on the right | clue=['CHAT_S2:R1', 'CHAT_S6:R1']
+   H2=Always on the right | She switches sides depending on the chat
+   H3=She switches sides depending on the chat | Always on the right
+   evCtx True/True goldCtx 0.5/0.5 goldAll 0.5/0.5 evAll 0.7011494252873564/0.6551724137931034 mix [6, 2, 8, 9] drop 0/0
+===== memgallery sleep_rag
+[H3>H2] Academic_Anima q3 0.06/0.07 | Is the dog in the picture the same breed as Amy's dog?
+   gold=No. | clue=['D2:3']
+   H2=No, the dog in the picture is not the same breed as Amy's dog. The dog in the image is a Maltese, as it is Lena’s dog Lumi, while Amy’s dog is Pebble, a Cairn Terrier.
+   H3=No, the dog in the picture is not the same breed as Amy's dog. The dog in the picture is a Maltese (Lumi), while Amy's dog is a Cairn Terrier (Pebble).
+   evCtx True/True goldCtx None/None goldAll None/None evAll 0.66/0.88 mix [3] drop 0/0
+[H3>H2] Academic_Anima q4 0.14/0.44 | What breed is the dog in the attached image?
+   gold=Cairn Terrier | clue=['D2:3', 'D2:4']
+   H2=The dog in the image is a Cairn Terrier, as referenced in the dialogue where Lena researched Cairn Terrier traits and naming, and the assistant noted its energetic nature
+   H3=The dog in the attached image is a Cairn Terrier.
+   evCtx True/True goldCtx 1.0/1.0 goldAll 1.0/1.0 evAll 0.5857988165680473/0.834319526627219 mix [3] drop 0/0
+[H3>H2] Academic_Anima q30 0.21/1.00 | What breed is the dog in the attached image?
+   gold=Standard poodle. | clue=['D6:3', 'D6:4']
+   H2=The dog in the image is a Poodle, likely a Standard Poodle, based on its curly, dense coat and overall build.
+   H3=Standard Poodle
+   evCtx False/False goldCtx 0.0/0.0 goldAll 1.0/1.0 evAll 0.5503355704697986/0.9060402684563759 mix [2] drop 0/0
+[H2>H3] Academic_Anima q58 0.67/0.40 | According to the conversation, what category is the clothing in the picture?
+   gold=Baroque Print Maxi Dress | clue=['D13:2', 'D13:3', 'D13:4']
+   H2=Baroque maxi
+   H3=The clothing in the picture is a maxi dress.
+   evCtx False/True goldCtx 1.0/1.0 goldAll 1.0/1.0 evAll 0.5763888888888888/0.8541666666666666 mix [2] drop 0/0
+[H3>H2] Academic_Anima q75 0.07/0.09 | Did Lena and Lumi pass through Allentown on their way to Pittsburgh?
+   gold=No. | clue=['D14:2']
+   H2=No, Lena and Lumi did not pass through Allentown on their way to Pittsburgh. They passed through Erie and ended near CMU’s Gates–Hillman and Robotics Institute.
+   H3=No, Lena and Lumi did not pass through Allentown; they passed through Erie, which was mistakenly identified as Allentown earlier and corrected.
+   evCtx True/True goldCtx None/None goldAll None/None evAll 0.3645833333333333/0.6770833333333334 mix [2, 9] drop 0/0
+[H3>H2] Fashion_Person q5 0.57/0.73 | What nail shape was Chloe initially considering?
+   gold=She was initially considering a round nail shape, or maybe oval. | clue=['D3:4']
+   H2=Round or oval shape
+   H3=Round/D3:4  
+Chloe was initially considering round or oval nail shapes.
+   evCtx True/True goldCtx 0.7142857142857143/0.8571428571428571 goldAll 0.7142857142857143/0.8571428571428571 evAll 0.6551724137931034/0.7586206896551724 mix [3, 7] drop 0/0
+[H2>H3] Fashion_Person q10 0.35/0.28 | Why is a 3-item priority to-do list recommended over longer lists?
+   gold=A 3-item priority list prevents overwhelm and still gives structure. Finishing three meani | clue=['D4:4', 'D4:5']
+   H2=A 3-item priority to-do list is recommended because it reduces overwhelm, promotes focus, and empowers completion of meaningful tasks — as Chloe reflects, “Finishing thre
+   H3=A 3-item priority to-do list is recommended because it offers simplicity and adaptability, helping avoid overwhelm while maintaining focus on key tasks. It aligns with Ch
+   evCtx True/True goldCtx 0.5714285714285714/0.23809523809523808 goldAll 0.5714285714285714/0.47619047619047616 evAll 0.6627906976744186/0.6744186046511628 mix [2, 7, 8] drop 0/0
+[H3>H2] Fashion_Person q24 0.24/0.33 | Why are clear storage boxes recommended over regular boxes?
+   gold=Clear boxes are great because you see what's inside without digging. Adding labels makes e | clue=['D6:9', 'D6:10']
+   H2=Clear storage boxes are recommended over regular boxes because they provide better visibility, making it easier to identify contents at a glance.
+   H3=Clear storage boxes are recommended because they offer aesthetic appeal and maintainability, allowing Chloe to easily identify contents and organize her space intentional
+   evCtx True/True goldCtx 0.4375/0.3125 goldAll 0.5/0.5 evAll 0.7/0.7666666666666667 mix [2, 5] drop 0/0
+[H2>H3] Fashion_Person q35 0.18/0.12 | What birthday gifts did the user discuss?
+   gold=Lipstick, dress, scarf, Toy Rabbit, birthday cake. | clue=['D7:3', 'D7:7', 'D7:9', 'D7:11', 'D7:12', 'D7:13']
+   H2=Plush toy rabbit, birthday cake with fireworks decoration, custom necklace, skincare set, silk scarf, e-reader, book gift (Stray Birds by Rabindranath Tagore), personaliz
+   H3=A plush toy rabbit with a cream fur, dark green corduroy coat, black scarf, soft gray beret, pink nose, black button eyes, and long ears; a two-tiered sponge cake with ra
+   evCtx True/True goldCtx 1.0/0.7142857142857143 goldAll 1.0/1.0 evAll 0.5505226480836237/0.7804878048780488 mix [2, 2, 9] drop 0/0
+[H3>H2] Fashion_Person q37 0.06/0.21 | What did the user finally decide on as the birthday gift?
+   gold=The green dress and burgundy scarf. | clue=['D7:7', 'D7:11', 'D7:13']
+   H2=The user finally decided on a gold floral pendant necklace with dandelion, daisy, and star bloom design, paired with a Peony & Blush Suede candle, emphasizing elegance an
+   H3=The user finally decided on a burgundy knitted scarf paired with the olive-green trench dress, as the scarf adds versatility and elevates the outfit while complementing t
+   evCtx True/True goldCtx 1.0/1.0 goldAll 1.0/1.0 evAll 0.5973154362416108/0.825503355704698 mix [2, 2] drop 0/0
+[H3>H2] Fashion_Person q43 0.50/1.00 | Which image shows the first burgundy faux fur jacket with black collar?
+   gold=D9:IMG_001 | clue=['D9:3']
+   H2=D9:3
+   H3=D9:IMG_001
+   evCtx True/True goldCtx 0.5/1.0 goldAll 1.0/1.0 evAll 0.7386363636363636/0.8522727272727273 mix [1] drop 0/0
+[H2>H3] Fashion_Person q59 0.50/0.00 | Which image shows a snowy day from last year?
+   gold=D9:IMG_011 | clue=['D9:20']
+   H2=D9:20
+   H3=None of the images depict a snowy day from last year. The conversation mentions a snowy day from last year in the context of shoe recommendations, but no image is associa
+   evCtx True/True goldCtx 0.5/0.5 goldAll 0.5/0.5 evAll 0.5053763440860215/0.5698924731182796 mix [1] drop 0/0
+[H3>H2] Home_Repair_Ma q16 0.31/0.64 | What recommendations were given for choosing a new nonstick pan to prevent scratching?
+   gold=Look for ceramic-coated or thick-layered nonstick pans, as they are more scratch-resistant | clue=['D5:11']
+   H2=Use silicone utensils, avoid metal or abrasive tools, and opt for nonstick spray or replacement if scratches occur — as temporary fixes or long-term solutions, depending 
+   H3=Use ceramic-coated or thick-layered nonstick pans (more scratch-resistant), use wooden or silicone utensils, avoid dry heating.
+   evCtx True/True goldCtx 0.34615384615384615/0.6538461538461539 goldAll 0.6923076923076923/0.8846153846153846 evAll 0.7021276595744681/0.8936170212765957 mix [3] drop 0/0
+[H3>H2] Home_Repair_Ma q18 0.50/0.61 | What workshop organization and tool maintenance activities did Marcus perform?
+   gold=Marcus cleaned up his workshop, tried to restore hardened paint brushes by soaking them in | clue=['D6:1', 'D6:2', 'D6:3', 'D6:5', 'D6:7', 'D6:9']
+   H2=Marcus performed the following workshop organization and tool maintenance activities:
+
+1. Addressed rust on metal tools by sanding with fine sandpaper/steel wool and appl
+   H3=Marcus cleaned the workshop, sorted screws and nails into small transparent containers or jars labeled by size/type, cleaned screwdriver and plier handles using mild soap
+   evCtx True/True goldCtx 0.525/0.875 goldAll 0.925/0.95 evAll 0.6567796610169492/0.788135593220339 mix [3, 2, 9, 11, 10, 8] drop 0/0
+[H2>H3] Home_Repair_Ma q24 0.35/0.14 | What tools and products related to security door lock cylinders were mentioned in the conversation?
+   gold=The conversation mentioned "lock-specific lubricants," compressed air, cleaning agents, an | clue=['D7:1', 'D7:2', 'D7:3', 'D7:4', 'D7:9']
+   H2=Lubricant (lock-specific), compressed air, WD-40, Yili, Dibo, Yale (brands), copper, aluminum, stainless steel (materials), and professional locksmith (service).
+   H3=Lubricant (suitable for locks), Yili, Dibo, Yale (recommended brands), copper, aluminum, stainless steel (durable materials), drill-resistant cylinders (anti-drill tech),
+   evCtx True/True goldCtx 0.6363636363636364/0.5454545454545454 goldAll 0.9090909090909091/0.9090909090909091 evAll 0.6649746192893401/0.8121827411167513 mix [1, 10] drop 0/0
+[H3>H2] Home_Repair_Ma q28 0.47/0.74 | List all the issues the user encountered during the bicycle repair process.
+   gold=The user encountered a rusty chain, flat tires, a hole in the inner tube, front brakes rub | clue=['D8:3', 'D8:8', 'D8:10', 'D8:13']
+   H2=Tires won’t hold air (inner tube puncture/deterioration), front brake rubbing, gears slipping, and needing gear adjustments.
+   H3=Chain was rusty and stiff; tires were flat; brakes rubbed against the wheel; gears slipped during test ride.
+   evCtx True/True goldCtx 0.6842105263157895/0.8947368421052632 goldAll 0.9473684210526315/0.9473684210526315 evAll 0.8656716417910447/0.9402985074626866 mix [2, 4, 9, 10] drop 0/0
+[H3>H2] Home_Repair_Ma q34 0.43/0.54 | What floor treatment was suggested for long-term garage maintenance?
+   gold=Epoxy or sealant coatings can brighten the space and make it easier to maintain. They also | clue=['D9:10']
+   H2=Epoxy or sealant for moisture resistance and aesthetics.
+   H3=Epoxy or sealant coating was suggested for long-term garage maintenance to brighten the space and resist moisture.
+   evCtx True/True goldCtx 0.4/0.6666666666666666 goldAll 0.6/0.8666666666666667 evAll 0.6842105263157895/0.8157894736842105 mix [5, 8] drop 0/0
+[H2>H3] Home_Repair_Ma q59 0.30/0.14 | What is the recommended cleaning method for humidifiers to prevent mineral buildup?
+   gold=Mix equal parts white vinegar and water, fill the tank, and let it sit for about 30 minute | clue=['D16:5', 'D16:6']
+   H2=Use a vinegar-water mix (1:1) for 30 minutes, then rinse.
+   H3=The provided conversation does not contain any information about cleaning methods for humidifiers or preventing mineral buildup. Therefore, the answer cannot be derived f
+   evCtx True/False goldCtx 0.42857142857142855/0.42857142857142855 goldAll 0.7142857142857143/0.9428571428571428 evAll 0.6666666666666666/0.8888888888888888 mix [4, 9, 10] drop 0/0
+[H3>H2] Home_Repair_Ma q64 0.05/0.49 | Based on the Marcus's statements, what actions did he take to troubleshoot and potentially fix the air conditioner's coo
+   gold=He checked and cleaned the "dirty air filter", "checked the outdoor unit" and cleaned the  | clue=['D18:2', 'D18:3', 'D18:4', 'D18:5', 'D18:6', 'D18:8']
+   H2=No information in the provided memory content mentions Marcus’s actions regarding troubleshooting or fixing an air conditioner’s cooling problem.
+   H3=Marcus first complained that the AC was not cooling properly. He confirmed the air filter was dirty and hadn't been changed in a while, then cleaned it. After that, he ch
+   evCtx True/True goldCtx 0.2/0.9333333333333333 goldAll 0.8/1.0 evAll 0.6770833333333334/0.8177083333333334 mix [4, 5, 2, 10, 10, 9] drop 0/0
+[H3>H2] Home_Repair_Ma q65 0.43/0.67 | What did Marcus say was the first thing he checked when the AC wasn't cooling properly?
+   gold=He said the first thing he checked was the air filter. | clue=['D18:1', 'D18:2']
+   H2=Marcus first checked if the air filter was dirty when the AC wasn't cooling properly.
+   H3=Marcus said the first thing he checked when the AC wasn't cooling properly was the air filter.
+   evCtx True/True goldCtx 0.6666666666666666/0.6666666666666666 goldAll 0.8333333333333334/0.8333333333333334 evAll 0.6078431372549019/0.7058823529411765 mix [2, 8] drop 0/0
+[H3>H2] Landscape_Trav q12 0.67/1.00 | Which two images in the dialogue show the same landmark as this one?
+   gold=D2:IMG_001, D2:IMG_002 | clue=['D2:2', 'D2:4']
+   H2=D2:IMG_001
+   H3=D2:IMG_001, D2:IMG_002
+   evCtx True/True goldCtx 1.0/1.0 goldAll 1.0/1.0 evAll 0.6533333333333333/0.82 mix [3, 2] drop 0/0
+[H3>H2] Landscape_Trav q40 0.00/0.17 | What breed of dog did Jordan bring on the hike?
+   gold=Collie. | clue=['D8:3']
+   H2=Shetland Sheepdog
+   H3=Jordan brought a Collie, specifically identified as a Shetland Sheepdog (Sheltie) in the conversation.
+   evCtx True/True goldCtx 1.0/1.0 goldAll 1.0/1.0 evAll 0.6125/0.8625 mix [2] drop 0/0
+[H2>H3] Landscape_Trav q48 0.40/0.03 | What specific species of animal is shown in the provided image?
+   gold=Collie | clue=['D8:3', 'D8:4']
+   H2=The image shows a Border Collie.
+   H3=None of the provided memory content includes an image of a Border Collie or any other specific dog species matching the attached image. The memory contains images of Mia’
+   evCtx False/True goldCtx 1.0/1.0 goldAll 1.0/1.0 evAll 0.631578947368421/0.8721804511278195 mix [2] drop 0/0
+[H2>H3] Landscape_Trav q71 1.00/0.00 | How many images showing Suzhou local food did Ethan and the assistant discuss? Please answer using an Arabic numeral (e.
+   gold=2 | clue=['D10:11', 'D10:13']
+   H2=2
+   H3=0
+   evCtx True/False goldCtx None/None goldAll None/None evAll 0.6074074074074074/0.7925925925925926 mix [2, 8] drop 0/0
+[H3>H2] Landscape_Trav q77 0.00/0.67 | What specific species of flower is shown in the provided image?
+   gold=Mexican aster | clue=['D8:21', 'D8:22', 'D8:23', 'D8:24', 'D8:25', 'D11:1', 'D11:2']
+   H2=Cosmos bipinnatus
+   H3=Mexican aster (Cosmos bipinnatus)
+   evCtx True/True goldCtx 0.5/1.0 goldAll 0.5/1.0 evAll 0.5517241379310345/0.7460815047021944 mix [1, 3, 2] drop 0/0
+===== memgallery sleep_full
+[H2>H3] Academic_Anima q3 0.04/0.03 | Is the dog in the picture the same breed as Amy's dog?
+   gold=No. | clue=['D2:3']
+   H2=No, the dog in the picture is not the same breed as Amy's dog. The dog in the picture is a Maltese, as confirmed by the user Lena’s adoption of a Maltese dog named Lumi. 
+   H3=No, the dog in the picture is not the same breed as Amy's dog. The dog in the image is a Maltese, as it is fluffy, white, and has a silky coat, which matches Lena’s prefe
+   evCtx True/True goldCtx None/None goldAll None/None evAll 0.66/0.88 mix [3] drop 0/0
+[H3>H2] Academic_Anima q4 0.03/0.04 | What breed is the dog in the attached image?
+   gold=Cairn Terrier | clue=['D2:3', 'D2:4']
+   H2=The dog in the image is a terrier, likely a Scottish Terrier or a similar terrier breed, based on its wiry coat, alert expression, and compact build. The image is not exp
+   H3=The dog in the image is a terrier-type breed, likely a Scottish Terrier or a similar terrier variety, based on its wiry, dense coat and alert, upright ears. However, the 
+   evCtx True/True goldCtx 1.0/1.0 goldAll 1.0/1.0 evAll 0.5857988165680473/0.834319526627219 mix [3] drop 0/0
+[H2>H3] Academic_Anima q30 0.67/0.50 | What breed is the dog in the attached image?
+   gold=Standard poodle. | clue=['D6:3', 'D6:4']
+   H2=Poodle
+   H3=The dog in the image is a Standard Poodle.
+   evCtx True/True goldCtx 1.0/1.0 goldAll 1.0/1.0 evAll 0.5503355704697986/0.9060402684563759 mix [2] drop 0/0
+[H2>H3] Academic_Anima q58 0.67/0.40 | According to the conversation, what category is the clothing in the picture?
+   gold=Baroque Print Maxi Dress | clue=['D13:2', 'D13:3', 'D13:4']
+   H2=The clothing in the picture is a Baroque Print Maxi Dress.
+   H3=The clothing in the picture is a maxi dress.
+   evCtx True/True goldCtx 1.0/1.0 goldAll 1.0/1.0 evAll 0.5763888888888888/0.8541666666666666 mix [2] drop 0/0
+[H2>H3] Academic_Anima q75 0.07/0.05 | Did Lena and Lumi pass through Allentown on their way to Pittsburgh?
+   gold=No. | clue=['D14:2']
+   H2=No, Lena and Lumi did not pass through Allentown on their way to Pittsburgh. They passed through Erie and ended near CMU’s Gates–Hillman and Robotics Institute.
+   H3=No, Lena and Lumi did not pass through Allentown on their way to Pittsburgh. They traveled through Erie, which was mistakenly identified as Allentown earlier but was corr
+   evCtx True/True goldCtx None/None goldAll None/None evAll 0.3645833333333333/0.6770833333333334 mix [2, 9] drop 0/0
+[H3>H2] Fashion_Person q0 0.00/1.00 | Did the user consider purchasing Li Ning's clothing brand?
+   gold=Not mentioned. | clue=[]
+   H2=Yes, the user considered purchasing Li Ning's clothing brand, as referenced in the image D1:IMG_001, which shows a runway model wearing a black “LI-NING” hoodie, navy hat
+   H3=Not mentioned
+   evCtx False/False goldCtx 1.0/0.0 goldAll 1.0/0.0 evAll None/None mix [] drop 0/0
+[H3>H2] Fashion_Person q5 0.18/0.84 | What nail shape was Chloe initially considering?
+   gold=She was initially considering a round nail shape, or maybe oval. | clue=['D3:4']
+   H2=Oval
+   H3=Chloe was initially considering round or oval nail shapes.
+   evCtx True/True goldCtx 0.7142857142857143/0.8571428571428571 goldAll 0.7142857142857143/0.8571428571428571 evAll 0.6551724137931034/0.7586206896551724 mix [3, 7] drop 0/0
+[H2>H3] Fashion_Person q10 0.37/0.21 | Why is a 3-item priority to-do list recommended over longer lists?
+   gold=A 3-item priority list prevents overwhelm and still gives structure. Finishing three meani | clue=['D4:4', 'D4:5']
+   H2=A 3-item priority to-do list is recommended over longer lists because it helps reduce overwhelm, empowers completion by focusing on finishing meaningful tasks, and allows
+   H3=A 3-item priority to-do list is recommended over longer lists because it helps maintain focus, reduces overwhelm, and allows for manageable, actionable steps—especially b
+   evCtx True/True goldCtx 0.5714285714285714/0.47619047619047616 goldAll 0.5714285714285714/0.47619047619047616 evAll 0.6627906976744186/0.6744186046511628 mix [2, 7, 8] drop 0/0
+[H3>H2] Fashion_Person q24 0.30/0.48 | Why are clear storage boxes recommended over regular boxes?
+   gold=Clear boxes are great because you see what's inside without digging. Adding labels makes e | clue=['D6:9', 'D6:10']
+   H2=Clear storage boxes are recommended over regular boxes because they provide visibility, making it easier to identify contents at a glance and helping with organization an
+   H3=Clear storage boxes are recommended because they offer an intentional feel and make it easier to see the contents, aiding in organization and maintainability.
+   evCtx True/True goldCtx 0.5/0.5 goldAll 0.5/0.5 evAll 0.7/0.7666666666666667 mix [2, 5] drop 0/0
+[H3>H2] Fashion_Person q32 0.11/0.16 | Which came first: Chloe seeking advice on styling casual outfits or Chloe choosing a birthday gift for Jenny?
+   gold=She sought styling advice earlier. | clue=['D2:1', 'D2:25', 'D7:1']
+   H2=Chloe seeking advice on styling casual outfits came first. This occurred in D2:2 (2024-07-27), while Chloe choosing a birthday gift for Jenny happened later, in D7:6 (202
+   H3=Chloe seeking advice on styling casual outfits came first. She began this in D1:2 (2024-06-26), while choosing a birthday gift for Jenny occurred later in D7:1 (2024-09-1
+   evCtx True/True goldCtx 0.5/0.5 goldAll 0.5/0.5 evAll 0.4479166666666667/0.7291666666666666 mix [2, 3, 2] drop 0/0
+[H2>H3] Fashion_Person q35 0.16/0.09 | What birthday gifts did the user discuss?
+   gold=Lipstick, dress, scarf, Toy Rabbit, birthday cake. | clue=['D7:3', 'D7:7', 'D7:9', 'D7:11', 'D7:12', 'D7:13']
+   H2=The user discussed gift ideas for her mother, including a custom necklace, a skincare set, a silk scarf, an e-reader, and a hardcover book stack with a red ribbon bookmar
+   H3=The user discussed a birthday gift for her best friend Jenny, selecting a green trench dress, a burgundy scarf, and a Peony & Blush Suede Jo Malone London candle. She als
+   evCtx True/True goldCtx 1.0/1.0 goldAll 1.0/1.0 evAll 0.5505226480836237/0.7804878048780488 mix [2, 2, 9] drop 0/0
+[H3>H2] Fashion_Person q37 0.00/0.05 | What did the user finally decide on as the birthday gift?
+   gold=The green dress and burgundy scarf. | clue=['D7:7', 'D7:11', 'D7:13']
+   H2=The user finally decided on a custom necklace, paired with a Peony & Blush Suede candle, as the birthday gift for her mom.
+   H3=The user finally decided on a gift set consisting of a personalized necklace with a delicate floral pendant and a Peony & Blush Suede candle from Jo Malone London. The co
+   evCtx True/True goldCtx 1.0/1.0 goldAll 1.0/1.0 evAll 0.5973154362416108/0.825503355704698 mix [2, 2] drop 0/0
+[H3>H2] Fashion_Person q43 0.50/1.00 | Which image shows the first burgundy faux fur jacket with black collar?
+   gold=D9:IMG_001 | clue=['D9:3']
+   H2=D9:3
+   H3=D9:IMG_001
+   evCtx True/True goldCtx 1.0/1.0 goldAll 1.0/1.0 evAll 0.7386363636363636/0.8522727272727273 mix [1] drop 0/0
+[H3>H2] Home_Repair_Ma q16 0.32/0.49 | What recommendations were given for choosing a new nonstick pan to prevent scratching?
+   gold=Look for ceramic-coated or thick-layered nonstick pans, as they are more scratch-resistant | clue=['D5:11']
+   H2=Use silicone utensils, wooden utensils, and avoid abrasive cleaning agents. Re-season the pan with oil after washing and drying. Avoid dry heating and use nonstick spray 
+   H3=Use ceramic-coated or thick-layered nonstick pans (more scratch-resistant). Avoid metal spatulas; use wooden or silicone utensils. Cook at lower temperatures. Use food-gr
+   evCtx True/True goldCtx 0.6923076923076923/0.8846153846153846 goldAll 0.6923076923076923/0.8846153846153846 evAll 0.7021276595744681/0.8936170212765957 mix [3] drop 0/0
+[H2>H3] Home_Repair_Ma q18 0.53/0.49 | What workshop organization and tool maintenance activities did Marcus perform?
+   gold=Marcus cleaned up his workshop, tried to restore hardened paint brushes by soaking them in | clue=['D6:1', 'D6:2', 'D6:3', 'D6:5', 'D6:7', 'D6:9']
+   H2=Marcus organized his workshop by sorting screws and nails into small transparent containers or jars, labeling them by size/type. He also planned to install a pegboard for
+   H3=Marcus cleaned and organized his workshop, covering dust and old paint on tools. He sorted screws and nails into small transparent containers or jars, labeled by size/typ
+   evCtx True/True goldCtx 0.925/0.95 goldAll 0.925/0.95 evAll 0.6567796610169492/0.788135593220339 mix [3, 2, 9, 11, 10, 8] drop 0/0
+[H3>H2] Home_Repair_Ma q24 0.30/0.34 | What tools and products related to security door lock cylinders were mentioned in the conversation?
+   gold=The conversation mentioned "lock-specific lubricants," compressed air, cleaning agents, an | clue=['D7:1', 'D7:2', 'D7:3', 'D7:4', 'D7:9']
+   H2=The tools and products related to security door lock cylinders mentioned in the conversation include:
+
+1. **Lubricant** – Recommended for lubricating the lock cylinder to
+   H3=Lubricant, silicone oil, WD-40, compressed air, screwdriver, hex key, rubber mat, silicone spray, and a recommended brand of lock cylinder (Yili, Dibo, Yale) were mention
+   evCtx True/True goldCtx 0.9090909090909091/0.9090909090909091 goldAll 0.9090909090909091/0.9090909090909091 evAll 0.6649746192893401/0.8121827411167513 mix [1, 10] drop 0/0
+[H3>H2] Home_Repair_Ma q28 0.32/0.43 | List all the issues the user encountered during the bicycle repair process.
+   gold=The user encountered a rusty chain, flat tires, a hole in the inner tube, front brakes rub | clue=['D8:3', 'D8:8', 'D8:10', 'D8:13']
+   H2=1. Rusty chain
+2. Flat tires
+3. Stiff chain
+4. Gears slipping
+5. Front brake rubbing against wheel
+6. Chain not smooth after lubrication
+7. Bike not riding smoothly after
+   H3=Chain was rusty, tires were flat, chain cleaned but still stiff, new chain installed but tires didn’t hold air (found puncture in tube), brakes rubbed against wheel, gear
+   evCtx True/True goldCtx 0.9473684210526315/0.9473684210526315 goldAll 0.9473684210526315/0.9473684210526315 evAll 0.8656716417910447/0.9402985074626866 mix [2, 4, 9, 10] drop 0/0
+[H3>H2] Home_Repair_Ma q34 0.43/0.65 | What floor treatment was suggested for long-term garage maintenance?
+   gold=Epoxy or sealant coatings can brighten the space and make it easier to maintain. They also | clue=['D9:10']
+   H2=Epoxy/sealant for moisture resistance and easier maintenance.
+   H3=Epoxy or sealant coating was suggested for long-term garage maintenance, as it brightens the space and resists moisture, making it easier to maintain.
+   evCtx True/True goldCtx 0.6/0.8666666666666667 goldAll 0.6/0.8666666666666667 evAll 0.6842105263157895/0.8157894736842105 mix [5, 8] drop 0/0
+[H3>H2] Home_Repair_Ma q59 0.39/0.62 | What is the recommended cleaning method for humidifiers to prevent mineral buildup?
+   gold=Mix equal parts white vinegar and water, fill the tank, and let it sit for about 30 minute | clue=['D16:5', 'D16:6']
+   H2=The recommended cleaning method for humidifiers to prevent mineral buildup is to use a vinegar-water mix (1:1) for 30 minutes, then rinse thoroughly.
+   H3=Mix equal parts white vinegar and water, fill the humidifier tank, let it sit for 30 minutes, then rinse thoroughly. Repeat once every week or two.
+   evCtx True/True goldCtx 0.7142857142857143/0.9428571428571428 goldAll 0.7142857142857143/0.9428571428571428 evAll 0.6666666666666666/0.8888888888888888 mix [4, 9, 10] drop 0/0
+[H3>H2] Home_Repair_Ma q60 0.33/0.50 | Which image shows a computer keyboard?
+   gold=D16:IMG_002 | clue=['D16:10']
+   H2=D15:IMG_001, D15:IMG_002
+   H3=D15:IMG_001, D15:IMG_002, D16:IMG_002
+   evCtx True/True goldCtx 1.0/1.0 goldAll 1.0/1.0 evAll 0.4594594594594595/0.5540540540540541 mix [2] drop 0/0
+[H3>H2] Home_Repair_Ma q64 0.38/0.47 | Based on the Marcus's statements, what actions did he take to troubleshoot and potentially fix the air conditioner's coo
+   gold=He checked and cleaned the "dirty air filter", "checked the outdoor unit" and cleaned the  | clue=['D18:2', 'D18:3', 'D18:4', 'D18:5', 'D18:6', 'D18:8']
+   H2=Marcus first checked if the air filter was dirty and confirmed it was, leading to a filter cleaning. When the AC still failed to cool after cleaning, he checked the outdo
+   H3=Marcus first checked the air filter, which was dirty and hadn't been changed in a while; he cleaned it. Then, he checked the outdoor condenser unit and found debris (leav
+   evCtx True/True goldCtx 0.8/1.0 goldAll 0.8/1.0 evAll 0.6770833333333334/0.8177083333333334 mix [4, 5, 2, 10, 10, 9] drop 0/0
+[H3>H2] Home_Repair_Ma q65 0.59/0.67 | What did Marcus say was the first thing he checked when the AC wasn't cooling properly?
+   gold=He said the first thing he checked was the air filter. | clue=['D18:1', 'D18:2']
+   H2=Marcus said the first thing he checked when the AC wasn't cooling properly was if the air filter was checked.
+   H3=Marcus said the first thing he checked when the AC wasn't cooling properly was the air filter.
+   evCtx True/True goldCtx 0.8333333333333334/0.8333333333333334 goldAll 0.8333333333333334/0.8333333333333334 evAll 0.6078431372549019/0.7058823529411765 mix [2, 8] drop 0/0
+[H3>H2] Landscape_Trav q9 0.00/1.00 | When did Ethan travel to Istanbul for sightseeing and observation?
+   gold=Not mentioned. | clue=[]
+   H2=2024-05-12
+   H3=Not mentioned
+   evCtx False/False goldCtx 0.0/1.0 goldAll 0.0/1.0 evAll None/None mix [] drop 0/0
+[H3>H2] Landscape_Trav q12 0.50/1.00 | Which two images in the dialogue show the same landmark as this one?
+   gold=D2:IMG_001, D2:IMG_002 | clue=['D2:2', 'D2:4']
+   H2=D2:IMG_001, D4:IMG_008
+   H3=D2:IMG_002, D2:IMG_001
+   evCtx True/True goldCtx 1.0/1.0 goldAll 1.0/1.0 evAll 0.6533333333333333/0.82 mix [3, 2] drop 0/0
+[H3>H2] Landscape_Trav q48 0.04/0.18 | What specific species of animal is shown in the provided image?
+   gold=Collie | clue=['D8:3', 'D8:4']
+   H2=None of the provided memory content contains an image of a Border Collie or any other specific dog breed matching the attached image. The memory includes references to tw
+   H3=The specific species of animal shown in the image is a Border Collie.
+   evCtx True/True goldCtx 1.0/1.0 goldAll 1.0/1.0 evAll 0.631578947368421/0.8721804511278195 mix [2] drop 0/0
+[H3>H2] Landscape_Trav q72 0.00/0.04 | What quality of Suzhou's calm precision does Ethan hope to bring into his next projects?
+   gold=Subtlety. | clue=['D10:7']
+   H2=Ethan hopes to bring Suzhou’s “calm precision” into his next projects by using it as a guide for refining design principles — emphasizing quiet observation, subtle aesthe
+   H3=Ethan hopes to bring Suzhou’s calm precision into his next projects by incorporating its subtlety and restraint — specifically, the quiet, geometric courtyards and the us
+   evCtx True/True goldCtx 1.0/1.0 goldAll 1.0/1.0 evAll 0.7333333333333333/1.0 mix [2] drop 0/0

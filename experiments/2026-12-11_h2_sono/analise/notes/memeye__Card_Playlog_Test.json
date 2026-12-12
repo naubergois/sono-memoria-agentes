@@ -1,0 +1,708 @@
+{
+ "task": "Card_Playlog_Test",
+ "units": [
+  {
+   "uid": "PLAY_S1:R1",
+   "session_id": "PLAY_S1",
+   "date": "2026-03-30",
+   "text": "user: Deck initialized and shuffled.\nInitial card is red-4-number.\nassistant: Got it, I'll keep this in mind.",
+   "rendered": "[PLAY_S1:R1] (2026-03-30)\nuser: Deck initialized and shuffled.\nInitial card is red-4-number.\nassistant: Got it, I'll keep this in mind.\nimage:\nimage_id: PLAY_S1:R1:IMG_1\nimage_caption: This image captures a digital interface of the card game Uno, displayed on a rustic wooden background with a central “UNO” logo. Four players are represented by avatars and their respective hands of cards, with Player 1 and Player 3 on the left and right, and Player 2 and Player 4 in the center, each holding a set of cards in various colors like red, blue, green, and yellow. The layout includes a discard pile, a draw pile\n"
+  },
+  {
+   "uid": "PLAY_S1:R2",
+   "session_id": "PLAY_S1",
+   "date": "2026-03-30",
+   "text": "user: Player 0 decides to: play-(card_idx: 1)\nPlayer 0 plays yellow-4-number.\n---------- End of Player 0's turn ----------\nPlayer 1 decides to: play-(card_idx: 4)\nPlayer 1 plays green-4-number.\n---------- End of Player 1's turn ----------\nPlayer 2 decides to: play-(card_idx: 1)\nPlayer 2 plays green-3-number.\n---------- End of Player 2's turn ----------\nPlayer 3 decides to: play-(card_idx: 4)\nPlayer 3 plays green-7-number.\n---------- End of Player 3's turn ----------\nassistant: Thanks, I'll remember this for later.",
+   "rendered": "[PLAY_S1:R2] (2026-03-30)\nuser: Player 0 decides to: play-(card_idx: 1)\nPlayer 0 plays yellow-4-number.\n---------- End of Player 0's turn ----------\nPlayer 1 decides to: play-(card_idx: 4)\nPlayer 1 plays green-4-number.\n---------- End of Player 1's turn ----------\nPlayer 2 decides to: play-(card_idx: 1)\nPlayer 2 plays green-3-number.\n---------- End of Player 2's turn ----------\nPlayer 3 decides to: play-(card_idx: 4)\nPlayer 3 plays green-7-number.\n---------- End of Player 3's turn ----------\nassistant: Thanks, I'll remember this for later.\nimage:\nimage_id: PLAY_S1:R2:IMG_1\nimage_caption: This image captures a digital screenshot of a UNO card game in progress, displayed on a rustic wooden table background with a warm, dark-toned aesthetic. Three players—Player 1, Player 2, and Player 3—are visible, each with their own set of cards and a digital avatar, while the central area shows the current UNO deck, discard pile, and a hand of cards held by Player 2. The game interface features vibrant card colors—red,\n"
+  },
+  {
+   "uid": "PLAY_S1:R3",
+   "session_id": "PLAY_S1",
+   "date": "2026-03-30",
+   "text": "user: Player 0 decides to: play-(card_idx: 0)\nPlayer 0 plays green-7-number.\n---------- End of Player 0's turn ----------\nPlayer 1 decides to: play-(card_idx: 3)\nPlayer 1 plays green-2-number.\n---------- End of Player 1's turn ----------\nPlayer 2 decides to: play-(card_idx: 1)\nPlayer 2 plays green-6-number.\n---------- End of Player 2's turn ----------\nPlayer 3 decides to: play-(card_idx: 5, chosen_color: green)\nPlayer 3 plays black-wild-wild.\nPlayer 3 chose the color green.\n---------- End of Player 3's turn ----------\nassistant: Understood, I'll keep track of this.",
+   "rendered": "[PLAY_S1:R3] (2026-03-30)\nuser: Player 0 decides to: play-(card_idx: 0)\nPlayer 0 plays green-7-number.\n---------- End of Player 0's turn ----------\nPlayer 1 decides to: play-(card_idx: 3)\nPlayer 1 plays green-2-number.\n---------- End of Player 1's turn ----------\nPlayer 2 decides to: play-(card_idx: 1)\nPlayer 2 plays green-6-number.\n---------- End of Player 2's turn ----------\nPlayer 3 decides to: play-(card_idx: 5, chosen_color: green)\nPlayer 3 plays black-wild-wild.\nPlayer 3 chose the color green.\n---------- End of Player 3's turn ----------\nassistant: Understood, I'll keep track of this.\nimage:\nimage_id: PLAY_S1:R3:IMG_1\nimage_caption: This image captures a digital interface of the card game Uno being played by three players on a rustic wooden table background, with the game’s title “UNO” prominently displayed in the center. The screen shows three player positions—Player 1, Player 2, and Player 3—each with their own hand of cards, a discard pile, and a score tracker, all arranged in a symmetrical layout. Visible elements include a green and red score bar, a deck of\n"
+  },
+  {
+   "uid": "PLAY_S1:R4",
+   "session_id": "PLAY_S1",
+   "date": "2026-03-30",
+   "text": "user: Player 0 decides to: play-(card_idx: 4)\nPlayer 0 plays green-reverse-action.\n---------- End of Player 0's turn ----------\nPlayer 3 decides to: draw\nPlayer 3 draws a card.\n---------- End of Player 3's turn ----------\nPlayer 2 decides to: draw\nPlayer 2 draws a card.\n---------- End of Player 2's turn ----------\nPlayer 1 decides to: play-(card_idx: 1)\nPlayer 1 plays yellow-reverse-action.\n---------- End of Player 1's turn ----------\nPlayer 2 decides to: play-(card_idx: 0)\nPlayer 2 plays yellow-5-number.\n---------- End of Player 2's turn ----------\nPlayer 3 decides to: play-(card_idx: 1)\nPlayer 3 plays yellow-3-number.\n---------- End of Player 3's turn ----------\nassistant: Okay, I'll hold onto this.",
+   "rendered": "[PLAY_S1:R4] (2026-03-30)\nuser: Player 0 decides to: play-(card_idx: 4)\nPlayer 0 plays green-reverse-action.\n---------- End of Player 0's turn ----------\nPlayer 3 decides to: draw\nPlayer 3 draws a card.\n---------- End of Player 3's turn ----------\nPlayer 2 decides to: draw\nPlayer 2 draws a card.\n---------- End of Player 2's turn ----------\nPlayer 1 decides to: play-(card_idx: 1)\nPlayer 1 plays yellow-reverse-action.\n---------- End of Player 1's turn ----------\nPlayer 2 decides to: play-(card_idx: 0)\nPlayer 2 plays yellow-5-number.\n---------- End of Player 2's turn ----------\nPlayer 3 decides to: play-(card_idx: 1)\nPlayer 3 plays yellow-3-number.\n---------- End of Player 3's turn ----------\nassistant: Okay, I'll hold onto this.\nimage:\nimage_id: PLAY_S1:R4:IMG_1\nimage_caption: This image captures a digital or printed game setup of the card game Uno, displayed on a rustic wooden table background. Four players—Player 1, Player 2, Player 3, and Player 4—are positioned around the table, each with a hand of cards, a discard pile, and a set of Uno cards in front of them. The central area features a large “UNO” logo, with a deck of cards (including red, green, yellow, and\n"
+  },
+  {
+   "uid": "PLAY_S1:R5",
+   "session_id": "PLAY_S1",
+   "date": "2026-03-30",
+   "text": "user: Player 0 decides to: play-(card_idx: 2)\nPlayer 0 plays yellow-0-number.\n---------- End of Player 0's turn ----------\nPlayer 1 decides to: draw\nPlayer 1 draws a card.\n---------- End of Player 1's turn ----------\nPlayer 2 decides to: play-(card_idx: 3)\nPlayer 2 plays yellow-7-number.\n---------- End of Player 2's turn ----------\nPlayer 3 decides to: play-(card_idx: 0)\nPlayer 3 plays yellow-4-number.\n---------- End of Player 3's turn ----------\nassistant: Got it, I'll remember that.",
+   "rendered": "[PLAY_S1:R5] (2026-03-30)\nuser: Player 0 decides to: play-(card_idx: 2)\nPlayer 0 plays yellow-0-number.\n---------- End of Player 0's turn ----------\nPlayer 1 decides to: draw\nPlayer 1 draws a card.\n---------- End of Player 1's turn ----------\nPlayer 2 decides to: play-(card_idx: 3)\nPlayer 2 plays yellow-7-number.\n---------- End of Player 2's turn ----------\nPlayer 3 decides to: play-(card_idx: 0)\nPlayer 3 plays yellow-4-number.\n---------- End of Player 3's turn ----------\nassistant: Got it, I'll remember that.\nimage:\nimage_id: PLAY_S1:R5:IMG_1\nimage_caption: This is a digital screenshot of a UNO card game in progress, displayed on a rustic wooden table background with the game title “UNO” prominently centered. Three players—Player 1, Player 2, and Player 3—are seated around the table, each with a hand of cards, a discard pile, and a set of face-up cards on the table. The game features a variety of colored card stacks (red, green, yellow, blue) with numbers and\n"
+  },
+  {
+   "uid": "PLAY_S1:R6",
+   "session_id": "PLAY_S1",
+   "date": "2026-03-30",
+   "text": "user: Player 0 decides to: play-(card_idx: 2, chosen_color: blue)\nPlayer 0 plays black-wild_draw_4-wild.\nPlayer 0 chose the color blue.\n---------- End of Player 0's turn ----------\nPlayer 2 decides to: draw\nPlayer 2 draws a card.\n---------- End of Player 2's turn ----------\nPlayer 3 decides to: play-(card_idx: 0)\nPlayer 3 plays blue-2-number.\n---------- End of Player 3's turn ----------\nassistant: Thanks, I'll keep that in mind.",
+   "rendered": "[PLAY_S1:R6] (2026-03-30)\nuser: Player 0 decides to: play-(card_idx: 2, chosen_color: blue)\nPlayer 0 plays black-wild_draw_4-wild.\nPlayer 0 chose the color blue.\n---------- End of Player 0's turn ----------\nPlayer 2 decides to: draw\nPlayer 2 draws a card.\n---------- End of Player 2's turn ----------\nPlayer 3 decides to: play-(card_idx: 0)\nPlayer 3 plays blue-2-number.\n---------- End of Player 3's turn ----------\nassistant: Thanks, I'll keep that in mind.\nimage:\nimage_id: PLAY_S1:R6:IMG_1\nimage_caption: This is a digital screenshot of a UNO card game in progress, displayed on a rustic wooden table background with a warm brown tone. Three players—Player 1, Player 2, and Player 3—are seated, each with a hand of cards, a discard pile, and a UNO card in front of them; Player 3’s card is face-up showing “UNO” and a “UNO” card is also visible in the center. The game board\n"
+  },
+  {
+   "uid": "PLAY_S1:R7",
+   "session_id": "PLAY_S1",
+   "date": "2026-03-30",
+   "text": "user: Player 0 decides to: play-(card_idx: 1)\nPlayer 0 plays blue-reverse-action.\n---------- End of Player 0's turn ----------\nPlayer 3 decides to: draw\nPlayer 3 draws a card.\n---------- End of Player 3's turn ----------\nPlayer 2 decides to: play-(card_idx: 4)\nPlayer 2 plays blue-1-number.\n---------- End of Player 2's turn ----------\nPlayer 1 decides to: play-(card_idx: 3)\nPlayer 1 plays blue-2-number.\n---------- End of Player 1's turn ----------\nassistant: Understood, I'll remember this.",
+   "rendered": "[PLAY_S1:R7] (2026-03-30)\nuser: Player 0 decides to: play-(card_idx: 1)\nPlayer 0 plays blue-reverse-action.\n---------- End of Player 0's turn ----------\nPlayer 3 decides to: draw\nPlayer 3 draws a card.\n---------- End of Player 3's turn ----------\nPlayer 2 decides to: play-(card_idx: 4)\nPlayer 2 plays blue-1-number.\n---------- End of Player 2's turn ----------\nPlayer 1 decides to: play-(card_idx: 3)\nPlayer 1 plays blue-2-number.\n---------- End of Player 1's turn ----------\nassistant: Understood, I'll remember this.\nimage:\nimage_id: PLAY_S1:R7:IMG_1\nimage_caption: This is a digital screenshot of a UNO card game in progress, displayed on a rustic wooden table background with a warm, dark-toned aesthetic. Four players—Player 1, Player 2, Player 3, and Player 4—are seated around the table, each with a hand of cards and a discard pile, while the central “UNO” logo dominates the bottom center. The game features a variety of colored card stacks (red, green, yellow, blue\n"
+  },
+  {
+   "uid": "PLAY_S1:R8",
+   "session_id": "PLAY_S1",
+   "date": "2026-03-30",
+   "text": "user: Player 0 decides to: play-(card_idx: 0)\nPlayer 0 plays blue-1-number.\nPlayer 0 has no cards left and wins the game!\n---------- End of Player 0's turn ----------\nCalculating payoffs. Winner is Player 0.\nPlayer 1 has a score of -108.\nPlayer 2 has a score of -13.\nPlayer 3 has a score of -35.\nGame over. Payoffs for each player: [0, -108, -13, -35]\nassistant: Okay, I'll keep track of that.",
+   "rendered": "[PLAY_S1:R8] (2026-03-30)\nuser: Player 0 decides to: play-(card_idx: 0)\nPlayer 0 plays blue-1-number.\nPlayer 0 has no cards left and wins the game!\n---------- End of Player 0's turn ----------\nCalculating payoffs. Winner is Player 0.\nPlayer 1 has a score of -108.\nPlayer 2 has a score of -13.\nPlayer 3 has a score of -35.\nGame over. Payoffs for each player: [0, -108, -13, -35]\nassistant: Okay, I'll keep track of that.\nimage:\nimage_id: PLAY_S1:R8:IMG_1\nimage_caption: This is a digital screenshot of a UNO card game in progress, displayed on a rustic wooden table background with the game title “UNO” prominently centered. Four players—Player 0, Player 1, Player 2, and Player 3—are represented by avatars and their respective hands of cards, each with distinct color-coded piles (red, yellow, green, blue) and a discard pile. The top-left corner shows “Events: 109/\n"
+  },
+  {
+   "uid": "PLAY_S2:R1",
+   "session_id": "PLAY_S2",
+   "date": "2026-03-30",
+   "text": "user: Deck initialized and shuffled.\nInitial card is red-4-number.\nPlayer 0 decides to: play-(card_idx: 1)\nPlayer 0 plays yellow-4-number.\n---------- End of Player 0's turn ----------\nassistant: Got it, I'll keep this in mind.",
+   "rendered": "[PLAY_S2:R1] (2026-03-30)\nuser: Deck initialized and shuffled.\nInitial card is red-4-number.\nPlayer 0 decides to: play-(card_idx: 1)\nPlayer 0 plays yellow-4-number.\n---------- End of Player 0's turn ----------\nassistant: Got it, I'll keep this in mind.\nimage:\nimage_id: PLAY_S2:R1:IMG_1\nimage_caption: This is a digital screenshot of the card game Uno, displayed on a rustic wooden background with a warm, natural grain texture. The image shows a multiplayer game interface with four players—Player 1, Player 2, Player 3, and Player 4—each having a hand of cards, a discard pile, and a “Played Cards” area, with Player 1’s hand prominently displayed at the bottom center. The game is in progress, with visible card counts (\n"
+  },
+  {
+   "uid": "PLAY_S2:R2",
+   "session_id": "PLAY_S2",
+   "date": "2026-03-30",
+   "text": "user: Player 1 decides to: play-(card_idx: 4)\nPlayer 1 plays green-4-number.\n---------- End of Player 1's turn ----------\nPlayer 2 decides to: play-(card_idx: 1)\nPlayer 2 plays green-3-number.\n---------- End of Player 2's turn ----------\nPlayer 3 decides to: play-(card_idx: 4)\nPlayer 3 plays green-7-number.\n---------- End of Player 3's turn ----------\nPlayer 0 decides to: play-(card_idx: 0)\nPlayer 0 plays green-7-number.\n---------- End of Player 0's turn ----------\nassistant: Thanks, I'll remember this for later.",
+   "rendered": "[PLAY_S2:R2] (2026-03-30)\nuser: Player 1 decides to: play-(card_idx: 4)\nPlayer 1 plays green-4-number.\n---------- End of Player 1's turn ----------\nPlayer 2 decides to: play-(card_idx: 1)\nPlayer 2 plays green-3-number.\n---------- End of Player 2's turn ----------\nPlayer 3 decides to: play-(card_idx: 4)\nPlayer 3 plays green-7-number.\n---------- End of Player 3's turn ----------\nPlayer 0 decides to: play-(card_idx: 0)\nPlayer 0 plays green-7-number.\n---------- End of Player 0's turn ----------\nassistant: Thanks, I'll remember this for later.\nimage:\nimage_id: PLAY_S2:R2:IMG_1\nimage_caption: This is a digital screenshot of a UNO card game in progress, displayed on a rustic wooden table background with a warm, dark-toned aesthetic. Three players—Player 1, Player 2, and Player 3—are visible, each with their own set of cards, a “Played Cards” display showing the current hand (with 7, 7, 7 in red, green, and blue respectively), and a “Hand Size” indicator showing 12\n"
+  },
+  {
+   "uid": "PLAY_S2:R3",
+   "session_id": "PLAY_S2",
+   "date": "2026-03-30",
+   "text": "user: Player 1 decides to: play-(card_idx: 3)\nPlayer 1 plays green-2-number.\n---------- End of Player 1's turn ----------\nPlayer 2 decides to: play-(card_idx: 1)\nPlayer 2 plays green-6-number.\n---------- End of Player 2's turn ----------\nPlayer 3 decides to: play-(card_idx: 5, chosen_color: green)\nPlayer 3 plays black-wild-wild.\nPlayer 3 chose the color green.\n---------- End of Player 3's turn ----------\nPlayer 0 decides to: play-(card_idx: 4)\nPlayer 0 plays green-reverse-action.\n---------- End of Player 0's turn ----------\nPlayer 3 decides to: draw\nPlayer 3 draws a card.\n---------- End of Player 3's turn ----------\nPlayer 2 decides to: draw\nPlayer 2 draws a card.\n---------- End of Player 2's turn ----------\nassistant: Understood, I'll keep track of this.",
+   "rendered": "[PLAY_S2:R3] (2026-03-30)\nuser: Player 1 decides to: play-(card_idx: 3)\nPlayer 1 plays green-2-number.\n---------- End of Player 1's turn ----------\nPlayer 2 decides to: play-(card_idx: 1)\nPlayer 2 plays green-6-number.\n---------- End of Player 2's turn ----------\nPlayer 3 decides to: play-(card_idx: 5, chosen_color: green)\nPlayer 3 plays black-wild-wild.\nPlayer 3 chose the color green.\n---------- End of Player 3's turn ----------\nPlayer 0 decides to: play-(card_idx: 4)\nPlayer 0 plays green-reverse-action.\n---------- End of Player 0's turn ----------\nPlayer 3 decides to: draw\nPlayer 3 draws a card.\n---------- End of Player 3's turn ----------\nPlayer 2 decides to: draw\nPlayer 2 draws a card.\n---------- End of Player 2's turn ----------\nassistant: Understood, I'll keep track of this.\nimage:\nimage_id: PLAY_S2:R3:IMG_1\nimage_caption: This image captures a digital interface of the card game Uno, displayed on a rustic wooden background with a warm, brown-toned aesthetic. Three players—Player 1, Player 2, and Player 3—are represented by avatars and their respective hands of cards, with Player 1 at the bottom center holding a blue hand and Player 2 at the top center with a red hand. The central area features the game’s main deck, a discard pile, and a “\n"
+  },
+  {
+   "uid": "PLAY_S2:R4",
+   "session_id": "PLAY_S2",
+   "date": "2026-03-30",
+   "text": "user: Player 1 decides to: play-(card_idx: 1)\nPlayer 1 plays yellow-reverse-action.\n---------- End of Player 1's turn ----------\nPlayer 2 decides to: play-(card_idx: 0)\nPlayer 2 plays yellow-5-number.\n---------- End of Player 2's turn ----------\nPlayer 3 decides to: play-(card_idx: 1)\nPlayer 3 plays yellow-3-number.\n---------- End of Player 3's turn ----------\nPlayer 0 decides to: play-(card_idx: 2)\nPlayer 0 plays yellow-0-number.\n---------- End of Player 0's turn ----------\nassistant: Okay, I'll hold onto this.",
+   "rendered": "[PLAY_S2:R4] (2026-03-30)\nuser: Player 1 decides to: play-(card_idx: 1)\nPlayer 1 plays yellow-reverse-action.\n---------- End of Player 1's turn ----------\nPlayer 2 decides to: play-(card_idx: 0)\nPlayer 2 plays yellow-5-number.\n---------- End of Player 2's turn ----------\nPlayer 3 decides to: play-(card_idx: 1)\nPlayer 3 plays yellow-3-number.\n---------- End of Player 3's turn ----------\nPlayer 0 decides to: play-(card_idx: 2)\nPlayer 0 plays yellow-0-number.\n---------- End of Player 0's turn ----------\nassistant: Okay, I'll hold onto this.\nimage:\nimage_id: PLAY_S2:R4:IMG_1\nimage_caption: This is a digital screenshot of a multiplayer card game called “UNO” being played on a rustic wooden table background, featuring four players—Player 1, Player 2, Player 3, and Player 4—each with their own set of cards, a discard pile, and a hand of cards. The game interface displays various card types in distinct color-coded stacks (red, green, yellow, blue), with visible numbers like 3, 4, 5\n"
+  },
+  {
+   "uid": "PLAY_S2:R5",
+   "session_id": "PLAY_S2",
+   "date": "2026-03-30",
+   "text": "user: Player 1 decides to: draw\nPlayer 1 draws a card.\n---------- End of Player 1's turn ----------\nPlayer 2 decides to: play-(card_idx: 3)\nPlayer 2 plays yellow-7-number.\n---------- End of Player 2's turn ----------\nPlayer 3 decides to: play-(card_idx: 0)\nPlayer 3 plays yellow-4-number.\n---------- End of Player 3's turn ----------\nPlayer 0 decides to: play-(card_idx: 2, chosen_color: blue)\nPlayer 0 plays black-wild_draw_4-wild.\nPlayer 0 chose the color blue.\n---------- End of Player 0's turn ----------\nPlayer 2 decides to: draw\nPlayer 2 draws a card.\n---------- End of Player 2's turn ----------\nPlayer 3 decides to: play-(card_idx: 0)\nPlayer 3 plays blue-2-number.\n---------- End of Player 3's turn ----------\nPlayer 0 decides to: play-(card_idx: 1)\nPlayer 0 plays blue-reverse-action.\n---------- End of Player 0's turn ----------\nPlayer 3 decides to: draw\nPlayer 3 draws a card.\n---------- End of Player 3's turn ----------\nPlayer 2 decides to: play-(card_idx: 4)\nPlayer 2 plays blue-1-number.\n---------- End of Player 2's turn ----------\nassistant: Got it, I'll remember that.",
+   "rendered": "[PLAY_S2:R5] (2026-03-30)\nuser: Player 1 decides to: draw\nPlayer 1 draws a card.\n---------- End of Player 1's turn ----------\nPlayer 2 decides to: play-(card_idx: 3)\nPlayer 2 plays yellow-7-number.\n---------- End of Player 2's turn ----------\nPlayer 3 decides to: play-(card_idx: 0)\nPlayer 3 plays yellow-4-number.\n---------- End of Player 3's turn ----------\nPlayer 0 decides to: play-(card_idx: 2, chosen_color: blue)\nPlayer 0 plays black-wild_draw_4-wild.\nPlayer 0 chose the color blue.\n---------- End of Player 0's turn ----------\nPlayer 2 decides to: draw\nPlayer 2 draws a card.\n---------- End of Player 2's turn ----------\nPlayer 3 decides to: play-(card_idx: 0)\nPlayer 3 plays blue-2-number.\n---------- End of Player 3's turn ----------\nPlayer 0 decides to: play-(card_idx: 1)\nPlayer 0 plays blue-reverse-action.\n---------- End of Player 0's turn ----------\nPlayer 3 decides to: draw\nPlayer 3 draws a card.\n---------- End of Player 3's turn ----------\nPlayer 2 decides to: play-(card_idx: 4)\nPlayer 2 plays blue-1-number.\n---------- End of Player 2's turn ----------\nassistant: Got it, I'll remember that.\nimage:\nimage_id: PLAY_S2:R5:IMG_1\nimage_caption: This is a digital screenshot of a UNO card game in progress, displayed on a rustic wooden table background with the game’s logo prominently centered. Four players—labeled Player 1 to Player 4—are seated around the table, each with a hand of cards, a discard pile, and a set of face-up cards on the table, indicating active gameplay. The central area features a “Draw 4” card, a “Wild” card, and a “Draw\n"
+  },
+  {
+   "uid": "PLAY_S2:R6",
+   "session_id": "PLAY_S2",
+   "date": "2026-03-30",
+   "text": "user: Player 1 decides to: play-(card_idx: 3)\nPlayer 1 plays blue-2-number.\n---------- End of Player 1's turn ----------\nPlayer 0 decides to: play-(card_idx: 0)\nPlayer 0 plays blue-1-number.\nPlayer 0 has no cards left and wins the game!\n---------- End of Player 0's turn ----------\nCalculating payoffs. Winner is Player 0.\nPlayer 1 has a score of -108.\nPlayer 2 has a score of -13.\nPlayer 3 has a score of -35.\nGame over. Payoffs for each player: [0, -108, -13, -35]\nassistant: Thanks, I'll keep that in mind.",
+   "rendered": "[PLAY_S2:R6] (2026-03-30)\nuser: Player 1 decides to: play-(card_idx: 3)\nPlayer 1 plays blue-2-number.\n---------- End of Player 1's turn ----------\nPlayer 0 decides to: play-(card_idx: 0)\nPlayer 0 plays blue-1-number.\nPlayer 0 has no cards left and wins the game!\n---------- End of Player 0's turn ----------\nCalculating payoffs. Winner is Player 0.\nPlayer 1 has a score of -108.\nPlayer 2 has a score of -13.\nPlayer 3 has a score of -35.\nGame over. Payoffs for each player: [0, -108, -13, -35]\nassistant: Thanks, I'll keep that in mind.\nimage:\nimage_id: PLAY_S2:R6:IMG_1\nimage_caption: This is a digital screenshot of a UNO card game in progress, displayed on a rustic wooden table background with the game title “UNO” prominently centered. Four players—Player 0, Player 1, Player 2, and Player 3—are represented by avatars and their respective hands of cards, each with distinct color-coded piles (red, yellow, green, blue) and a discard pile. The top-left corner shows “Events: 109/\n"
+  },
+  {
+   "uid": "PLAY_S3:R1",
+   "session_id": "PLAY_S3",
+   "date": "2026-03-30",
+   "text": "user: Deck initialized and shuffled.\nInitial card is red-4-number.\nPlayer 0 decides to: play-(card_idx: 1)\nPlayer 0 plays yellow-4-number.\n---------- End of Player 0's turn ----------\nPlayer 1 decides to: play-(card_idx: 4)\nPlayer 1 plays green-4-number.\n---------- End of Player 1's turn ----------\nassistant: Understood, I'll remember this.",
+   "rendered": "[PLAY_S3:R1] (2026-03-30)\nuser: Deck initialized and shuffled.\nInitial card is red-4-number.\nPlayer 0 decides to: play-(card_idx: 1)\nPlayer 0 plays yellow-4-number.\n---------- End of Player 0's turn ----------\nPlayer 1 decides to: play-(card_idx: 4)\nPlayer 1 plays green-4-number.\n---------- End of Player 1's turn ----------\nassistant: Understood, I'll remember this.\nimage:\nimage_id: PLAY_S3:R1:IMG_1\nimage_caption: This is a digital screenshot of a UNO card game in progress, displayed on a rustic wooden background with a dark, warm-toned aesthetic. The image shows four players—Player 1, Player 2, Player 3, and Player 4—each with their own hand of cards, a discard pile, and a set of face-up cards on the table, with the central “UNO” logo prominently displayed. Visible text includes “UNO - Events 6\n"
+  },
+  {
+   "uid": "PLAY_S3:R2",
+   "session_id": "PLAY_S3",
+   "date": "2026-03-30",
+   "text": "user: Player 2 decides to: play-(card_idx: 1)\nPlayer 2 plays green-3-number.\n---------- End of Player 2's turn ----------\nPlayer 3 decides to: play-(card_idx: 4)\nPlayer 3 plays green-7-number.\n---------- End of Player 3's turn ----------\nPlayer 0 decides to: play-(card_idx: 0)\nPlayer 0 plays green-7-number.\n---------- End of Player 0's turn ----------\nPlayer 1 decides to: play-(card_idx: 3)\nPlayer 1 plays green-2-number.\n---------- End of Player 1's turn ----------\nassistant: Okay, I'll keep track of that.",
+   "rendered": "[PLAY_S3:R2] (2026-03-30)\nuser: Player 2 decides to: play-(card_idx: 1)\nPlayer 2 plays green-3-number.\n---------- End of Player 2's turn ----------\nPlayer 3 decides to: play-(card_idx: 4)\nPlayer 3 plays green-7-number.\n---------- End of Player 3's turn ----------\nPlayer 0 decides to: play-(card_idx: 0)\nPlayer 0 plays green-7-number.\n---------- End of Player 0's turn ----------\nPlayer 1 decides to: play-(card_idx: 3)\nPlayer 1 plays green-2-number.\n---------- End of Player 1's turn ----------\nassistant: Okay, I'll keep track of that.\nimage:\nimage_id: PLAY_S3:R2:IMG_1\nimage_caption: This is a digital screenshot of a UNO card game in progress, displayed on a rustic wooden table background with a warm, dark-toned aesthetic. Four players—Player 1, Player 2, Player 3, and Player 4—are visible, each with their own set of cards, a discard pile, and a hand of 5–7 cards, with Player 2 holding a green “7” card and Player 3 holding a “4” card.\n"
+  },
+  {
+   "uid": "PLAY_S3:R3",
+   "session_id": "PLAY_S3",
+   "date": "2026-03-30",
+   "text": "user: Player 2 decides to: play-(card_idx: 1)\nPlayer 2 plays green-6-number.\n---------- End of Player 2's turn ----------\nPlayer 3 decides to: play-(card_idx: 5, chosen_color: green)\nPlayer 3 plays black-wild-wild.\nPlayer 3 chose the color green.\n---------- End of Player 3's turn ----------\nPlayer 0 decides to: play-(card_idx: 4)\nPlayer 0 plays green-reverse-action.\n---------- End of Player 0's turn ----------\nPlayer 3 decides to: draw\nPlayer 3 draws a card.\n---------- End of Player 3's turn ----------\nassistant: Got it, I'll keep this in mind.",
+   "rendered": "[PLAY_S3:R3] (2026-03-30)\nuser: Player 2 decides to: play-(card_idx: 1)\nPlayer 2 plays green-6-number.\n---------- End of Player 2's turn ----------\nPlayer 3 decides to: play-(card_idx: 5, chosen_color: green)\nPlayer 3 plays black-wild-wild.\nPlayer 3 chose the color green.\n---------- End of Player 3's turn ----------\nPlayer 0 decides to: play-(card_idx: 4)\nPlayer 0 plays green-reverse-action.\n---------- End of Player 0's turn ----------\nPlayer 3 decides to: draw\nPlayer 3 draws a card.\n---------- End of Player 3's turn ----------\nassistant: Got it, I'll keep this in mind.\nimage:\nimage_id: PLAY_S3:R3:IMG_1\nimage_caption: This is a digital screenshot of a UNO card game in progress, displayed on a rustic wooden background with a warm, brown-toned aesthetic. Four players—Player 1, Player 2, Player 3, and Player 4—are seated around the table, each holding a hand of cards and a discard pile, with Player 2 currently leading the game as indicated by the “UNO” logo at the center. The game board features a central discard pile with a\n"
+  },
+  {
+   "uid": "PLAY_S3:R4",
+   "session_id": "PLAY_S3",
+   "date": "2026-03-30",
+   "text": "user: Player 2 decides to: draw\nPlayer 2 draws a card.\n---------- End of Player 2's turn ----------\nPlayer 1 decides to: play-(card_idx: 1)\nPlayer 1 plays yellow-reverse-action.\n---------- End of Player 1's turn ----------\nassistant: Thanks, I'll remember this for later.",
+   "rendered": "[PLAY_S3:R4] (2026-03-30)\nuser: Player 2 decides to: draw\nPlayer 2 draws a card.\n---------- End of Player 2's turn ----------\nPlayer 1 decides to: play-(card_idx: 1)\nPlayer 1 plays yellow-reverse-action.\n---------- End of Player 1's turn ----------\nassistant: Thanks, I'll remember this for later.\nimage:\nimage_id: PLAY_S3:R4:IMG_1\nimage_caption: This is a digital screenshot of a UNO card game in progress, displayed on a rustic wooden background with a warm, dark-toned aesthetic. Four players—Player 1, 2, 3, and 4—are seated around the table, each holding a hand of cards, with Player 1 currently leading the game as indicated by the “Next” label and the red 7 card in front of them. The central table displays the current UNO card layout,\n"
+  },
+  {
+   "uid": "PLAY_S3:R5",
+   "session_id": "PLAY_S3",
+   "date": "2026-03-30",
+   "text": "user: Player 2 decides to: play-(card_idx: 0)\nPlayer 2 plays yellow-5-number.\n---------- End of Player 2's turn ----------\nPlayer 3 decides to: play-(card_idx: 1)\nPlayer 3 plays yellow-3-number.\n---------- End of Player 3's turn ----------\nPlayer 0 decides to: play-(card_idx: 2)\nPlayer 0 plays yellow-0-number.\n---------- End of Player 0's turn ----------\nPlayer 1 decides to: draw\nPlayer 1 draws a card.\n---------- End of Player 1's turn ----------\nassistant: Understood, I'll keep track of this.",
+   "rendered": "[PLAY_S3:R5] (2026-03-30)\nuser: Player 2 decides to: play-(card_idx: 0)\nPlayer 2 plays yellow-5-number.\n---------- End of Player 2's turn ----------\nPlayer 3 decides to: play-(card_idx: 1)\nPlayer 3 plays yellow-3-number.\n---------- End of Player 3's turn ----------\nPlayer 0 decides to: play-(card_idx: 2)\nPlayer 0 plays yellow-0-number.\n---------- End of Player 0's turn ----------\nPlayer 1 decides to: draw\nPlayer 1 draws a card.\n---------- End of Player 1's turn ----------\nassistant: Understood, I'll keep track of this.\nimage:\nimage_id: PLAY_S3:R5:IMG_1\nimage_caption: This image captures a digital screenshot of the card game “UNO” being played by four players, each seated at a wooden table with a rustic, dark brown wood grain background. The game interface displays the players’ hands, discard piles, and the central “UNO” logo, with each player’s cards arranged in distinct color-coded zones—red, green, yellow, and blue—showing the numbers 1–9 on the cards. The top-left corner indicates “\n"
+  },
+  {
+   "uid": "PLAY_S3:R6",
+   "session_id": "PLAY_S3",
+   "date": "2026-03-30",
+   "text": "user: Player 2 decides to: play-(card_idx: 3)\nPlayer 2 plays yellow-7-number.\n---------- End of Player 2's turn ----------\nPlayer 3 decides to: play-(card_idx: 0)\nPlayer 3 plays yellow-4-number.\n---------- End of Player 3's turn ----------\nPlayer 0 decides to: play-(card_idx: 2, chosen_color: blue)\nPlayer 0 plays black-wild_draw_4-wild.\nPlayer 0 chose the color blue.\n---------- End of Player 0's turn ----------\nassistant: Okay, I'll hold onto this.",
+   "rendered": "[PLAY_S3:R6] (2026-03-30)\nuser: Player 2 decides to: play-(card_idx: 3)\nPlayer 2 plays yellow-7-number.\n---------- End of Player 2's turn ----------\nPlayer 3 decides to: play-(card_idx: 0)\nPlayer 3 plays yellow-4-number.\n---------- End of Player 3's turn ----------\nPlayer 0 decides to: play-(card_idx: 2, chosen_color: blue)\nPlayer 0 plays black-wild_draw_4-wild.\nPlayer 0 chose the color blue.\n---------- End of Player 0's turn ----------\nassistant: Okay, I'll hold onto this.\nimage:\nimage_id: PLAY_S3:R6:IMG_1\nimage_caption: This is a digital screenshot of a UNO card game in progress, displayed on a rustic wooden table background. Four players—Player 1, Player 2, Player 3, and Player 4—are seated around the table, each with a set of cards and a score displayed beneath their name; Player 1 leads with 75 points. The central game area features a red and yellow UNO deck, a discard pile, and a hand of cards for each player\n"
+  },
+  {
+   "uid": "PLAY_S3:R7",
+   "session_id": "PLAY_S3",
+   "date": "2026-03-30",
+   "text": "user: Player 2 decides to: draw\nPlayer 2 draws a card.\n---------- End of Player 2's turn ----------\nPlayer 3 decides to: play-(card_idx: 0)\nPlayer 3 plays blue-2-number.\n---------- End of Player 3's turn ----------\nPlayer 0 decides to: play-(card_idx: 1)\nPlayer 0 plays blue-reverse-action.\n---------- End of Player 0's turn ----------\nPlayer 3 decides to: draw\nPlayer 3 draws a card.\n---------- End of Player 3's turn ----------\nassistant: Got it, I'll remember that.",
+   "rendered": "[PLAY_S3:R7] (2026-03-30)\nuser: Player 2 decides to: draw\nPlayer 2 draws a card.\n---------- End of Player 2's turn ----------\nPlayer 3 decides to: play-(card_idx: 0)\nPlayer 3 plays blue-2-number.\n---------- End of Player 3's turn ----------\nPlayer 0 decides to: play-(card_idx: 1)\nPlayer 0 plays blue-reverse-action.\n---------- End of Player 0's turn ----------\nPlayer 3 decides to: draw\nPlayer 3 draws a card.\n---------- End of Player 3's turn ----------\nassistant: Got it, I'll remember that.\nimage:\nimage_id: PLAY_S3:R7:IMG_1\nimage_caption: This is a digital screenshot of a UNO card game in progress, displayed on a rustic wooden table background with a warm, dark-toned aesthetic. Four players—labeled Player 1, Player 2, Player 3, and Player 4—are seated around the table, each holding a hand of cards, with Player 2 currently leading the round as indicated by the “UNO” logo at the center. The game features a variety of colored card piles (red\n"
+  },
+  {
+   "uid": "PLAY_S3:R8",
+   "session_id": "PLAY_S3",
+   "date": "2026-03-30",
+   "text": "user: Player 2 decides to: play-(card_idx: 4)\nPlayer 2 plays blue-1-number.\n---------- End of Player 2's turn ----------\nPlayer 1 decides to: play-(card_idx: 3)\nPlayer 1 plays blue-2-number.\n---------- End of Player 1's turn ----------\nPlayer 0 decides to: play-(card_idx: 0)\nPlayer 0 plays blue-1-number.\nPlayer 0 has no cards left and wins the game!\n---------- End of Player 0's turn ----------\nCalculating payoffs. Winner is Player 0.\nPlayer 1 has a score of -108.\nPlayer 2 has a score of -13.\nPlayer 3 has a score of -35.\nGame over. Payoffs for each player: [0, -108, -13, -35]\nassistant: Thanks, I'll keep that in mind.",
+   "rendered": "[PLAY_S3:R8] (2026-03-30)\nuser: Player 2 decides to: play-(card_idx: 4)\nPlayer 2 plays blue-1-number.\n---------- End of Player 2's turn ----------\nPlayer 1 decides to: play-(card_idx: 3)\nPlayer 1 plays blue-2-number.\n---------- End of Player 1's turn ----------\nPlayer 0 decides to: play-(card_idx: 0)\nPlayer 0 plays blue-1-number.\nPlayer 0 has no cards left and wins the game!\n---------- End of Player 0's turn ----------\nCalculating payoffs. Winner is Player 0.\nPlayer 1 has a score of -108.\nPlayer 2 has a score of -13.\nPlayer 3 has a score of -35.\nGame over. Payoffs for each player: [0, -108, -13, -35]\nassistant: Thanks, I'll keep that in mind.\nimage:\nimage_id: PLAY_S3:R8:IMG_1\nimage_caption: This is a digital screenshot of a UNO card game in progress, displayed on a rustic wooden table background with the game title “UNO” prominently centered. Four players—Player 0, Player 1, Player 2, and Player 3—are represented by avatars and their respective hands of cards, each with distinct color-coded piles (red, yellow, green, blue) and a discard pile. The top-left corner shows “Events: 109/\n"
+  },
+  {
+   "uid": "PLAY_S4:R1",
+   "session_id": "PLAY_S4",
+   "date": "2026-03-30",
+   "text": "user: Deck initialized and shuffled.\nInitial card is red-4-number.\nPlayer 0 decides to: play-(card_idx: 1)\nPlayer 0 plays yellow-4-number.\n---------- End of Player 0's turn ----------\nPlayer 1 decides to: play-(card_idx: 4)\nPlayer 1 plays green-4-number.\n---------- End of Player 1's turn ----------\nPlayer 2 decides to: play-(card_idx: 1)\nPlayer 2 plays green-3-number.\n---------- End of Player 2's turn ----------\nassistant: Understood, I'll remember this.",
+   "rendered": "[PLAY_S4:R1] (2026-03-30)\nuser: Deck initialized and shuffled.\nInitial card is red-4-number.\nPlayer 0 decides to: play-(card_idx: 1)\nPlayer 0 plays yellow-4-number.\n---------- End of Player 0's turn ----------\nPlayer 1 decides to: play-(card_idx: 4)\nPlayer 1 plays green-4-number.\n---------- End of Player 1's turn ----------\nPlayer 2 decides to: play-(card_idx: 1)\nPlayer 2 plays green-3-number.\n---------- End of Player 2's turn ----------\nassistant: Understood, I'll remember this.\nimage:\nimage_id: PLAY_S4:R1:IMG_1\nimage_caption: This is a digital screenshot of a UNO card game in progress, displayed on a rustic wooden background with a dark, warm tone. Four players—Player 1, Player 2, Player 3, and Player 4—are visible, each with their own hand of cards and a designated “UNO” game area at the center. The cards are color-coded: red, green, yellow, blue, and black, with numbers and symbols indicating the game’s progression.\n"
+  },
+  {
+   "uid": "PLAY_S4:R2",
+   "session_id": "PLAY_S4",
+   "date": "2026-03-30",
+   "text": "user: Player 3 decides to: play-(card_idx: 4)\nPlayer 3 plays green-7-number.\n---------- End of Player 3's turn ----------\nPlayer 0 decides to: play-(card_idx: 0)\nPlayer 0 plays green-7-number.\n---------- End of Player 0's turn ----------\nPlayer 1 decides to: play-(card_idx: 3)\nPlayer 1 plays green-2-number.\n---------- End of Player 1's turn ----------\nPlayer 2 decides to: play-(card_idx: 1)\nPlayer 2 plays green-6-number.\n---------- End of Player 2's turn ----------\nassistant: Okay, I'll keep track of that.",
+   "rendered": "[PLAY_S4:R2] (2026-03-30)\nuser: Player 3 decides to: play-(card_idx: 4)\nPlayer 3 plays green-7-number.\n---------- End of Player 3's turn ----------\nPlayer 0 decides to: play-(card_idx: 0)\nPlayer 0 plays green-7-number.\n---------- End of Player 0's turn ----------\nPlayer 1 decides to: play-(card_idx: 3)\nPlayer 1 plays green-2-number.\n---------- End of Player 1's turn ----------\nPlayer 2 decides to: play-(card_idx: 1)\nPlayer 2 plays green-6-number.\n---------- End of Player 2's turn ----------\nassistant: Okay, I'll keep track of that.\nimage:\nimage_id: PLAY_S4:R2:IMG_1\nimage_caption: This is a digital screenshot of a UNO card game in progress, displayed on a rustic wooden table background. Four players—Player 1, Player 2, Player 3, and Player 4—are seated around the table, each with a hand of cards and a score tracker, with Player 1 currently leading the game. The central area features a digital UNO game board with a “Draw 4” card, a “Wild” card, and a “Draw\n"
+  },
+  {
+   "uid": "PLAY_S4:R3",
+   "session_id": "PLAY_S4",
+   "date": "2026-03-30",
+   "text": "user: Player 3 decides to: play-(card_idx: 5, chosen_color: green)\nPlayer 3 plays black-wild-wild.\nPlayer 3 chose the color green.\n---------- End of Player 3's turn ----------\nPlayer 0 decides to: play-(card_idx: 4)\nPlayer 0 plays green-reverse-action.\n---------- End of Player 0's turn ----------\nassistant: Got it, I'll keep this in mind.",
+   "rendered": "[PLAY_S4:R3] (2026-03-30)\nuser: Player 3 decides to: play-(card_idx: 5, chosen_color: green)\nPlayer 3 plays black-wild-wild.\nPlayer 3 chose the color green.\n---------- End of Player 3's turn ----------\nPlayer 0 decides to: play-(card_idx: 4)\nPlayer 0 plays green-reverse-action.\n---------- End of Player 0's turn ----------\nassistant: Got it, I'll keep this in mind.\nimage:\nimage_id: PLAY_S4:R3:IMG_1\nimage_caption: This image captures a digital or app-based UNO game in progress, displayed on a rustic wooden background with a warm, dark brown grain texture. Four players—labeled Player 1, Player 2, Player 3, and Player 4—are positioned around the table, each with a hand of cards, a discard pile, and a set of UNO cards in front of them; Player 3’s hand is visibly holding a red 2 and a blue 3\n"
+  },
+  {
+   "uid": "PLAY_S4:R4",
+   "session_id": "PLAY_S4",
+   "date": "2026-03-30",
+   "text": "user: Player 3 decides to: draw\nPlayer 3 draws a card.\n---------- End of Player 3's turn ----------\nPlayer 2 decides to: draw\nPlayer 2 draws a card.\n---------- End of Player 2's turn ----------\nPlayer 1 decides to: play-(card_idx: 1)\nPlayer 1 plays yellow-reverse-action.\n---------- End of Player 1's turn ----------\nPlayer 2 decides to: play-(card_idx: 0)\nPlayer 2 plays yellow-5-number.\n---------- End of Player 2's turn ----------\nassistant: Thanks, I'll remember this for later.",
+   "rendered": "[PLAY_S4:R4] (2026-03-30)\nuser: Player 3 decides to: draw\nPlayer 3 draws a card.\n---------- End of Player 3's turn ----------\nPlayer 2 decides to: draw\nPlayer 2 draws a card.\n---------- End of Player 2's turn ----------\nPlayer 1 decides to: play-(card_idx: 1)\nPlayer 1 plays yellow-reverse-action.\n---------- End of Player 1's turn ----------\nPlayer 2 decides to: play-(card_idx: 0)\nPlayer 2 plays yellow-5-number.\n---------- End of Player 2's turn ----------\nassistant: Thanks, I'll remember this for later.\nimage:\nimage_id: PLAY_S4:R4:IMG_1\nimage_caption: This is a digital screenshot of a UNO card game in progress, displayed on a rustic wooden background with a warm, natural grain texture. Four players—Player 1, Player 2, Player 3, and Player 4—are seated around the table, each with a hand of cards, a discard pile, and a set of face-up cards in front of them; Player 3 has a red 7, 8, 9, and 10 in\n"
+  },
+  {
+   "uid": "PLAY_S4:R5",
+   "session_id": "PLAY_S4",
+   "date": "2026-03-30",
+   "text": "user: Player 3 decides to: play-(card_idx: 1)\nPlayer 3 plays yellow-3-number.\n---------- End of Player 3's turn ----------\nPlayer 0 decides to: play-(card_idx: 2)\nPlayer 0 plays yellow-0-number.\n---------- End of Player 0's turn ----------\nPlayer 1 decides to: draw\nPlayer 1 draws a card.\n---------- End of Player 1's turn ----------\nPlayer 2 decides to: play-(card_idx: 3)\nPlayer 2 plays yellow-7-number.\n---------- End of Player 2's turn ----------\nassistant: Understood, I'll keep track of this.",
+   "rendered": "[PLAY_S4:R5] (2026-03-30)\nuser: Player 3 decides to: play-(card_idx: 1)\nPlayer 3 plays yellow-3-number.\n---------- End of Player 3's turn ----------\nPlayer 0 decides to: play-(card_idx: 2)\nPlayer 0 plays yellow-0-number.\n---------- End of Player 0's turn ----------\nPlayer 1 decides to: draw\nPlayer 1 draws a card.\n---------- End of Player 1's turn ----------\nPlayer 2 decides to: play-(card_idx: 3)\nPlayer 2 plays yellow-7-number.\n---------- End of Player 2's turn ----------\nassistant: Understood, I'll keep track of this.\nimage:\nimage_id: PLAY_S4:R5:IMG_1\nimage_caption: This is a digital screenshot of the card game “UNO” being played by four players, each seated at a wooden table with a rustic, dark brown wood grain background. The game layout shows four player positions (Player 1 to Player 4), each with a hand of cards, a discard pile, and a “UNO” logo centered at the top. Visible card colors include red, green, yellow, and blue, with numbers and symbols like “+4”\n"
+  },
+  {
+   "uid": "PLAY_S4:R6",
+   "session_id": "PLAY_S4",
+   "date": "2026-03-30",
+   "text": "user: Player 3 decides to: play-(card_idx: 0)\nPlayer 3 plays yellow-4-number.\n---------- End of Player 3's turn ----------\nPlayer 0 decides to: play-(card_idx: 2, chosen_color: blue)\nPlayer 0 plays black-wild_draw_4-wild.\nPlayer 0 chose the color blue.\n---------- End of Player 0's turn ----------\nPlayer 2 decides to: draw\nPlayer 2 draws a card.\n---------- End of Player 2's turn ----------\nassistant: Okay, I'll hold onto this.",
+   "rendered": "[PLAY_S4:R6] (2026-03-30)\nuser: Player 3 decides to: play-(card_idx: 0)\nPlayer 3 plays yellow-4-number.\n---------- End of Player 3's turn ----------\nPlayer 0 decides to: play-(card_idx: 2, chosen_color: blue)\nPlayer 0 plays black-wild_draw_4-wild.\nPlayer 0 chose the color blue.\n---------- End of Player 0's turn ----------\nPlayer 2 decides to: draw\nPlayer 2 draws a card.\n---------- End of Player 2's turn ----------\nassistant: Okay, I'll hold onto this.\nimage:\nimage_id: PLAY_S4:R6:IMG_1\nimage_caption: This is a digital screenshot of a UNO card game in progress, displayed on a rustic wooden table background. Four players—Player 1, Player 2, Player 3, and Player 4—are seated around the table, each with a hand of cards and a discard pile; Player 3 has a red “UNO” card face-up. The central table displays the current draw pile, a discard pile with a “UNO” card on top, and a\n"
+  },
+  {
+   "uid": "PLAY_S4:R7",
+   "session_id": "PLAY_S4",
+   "date": "2026-03-30",
+   "text": "user: Player 3 decides to: play-(card_idx: 0)\nPlayer 3 plays blue-2-number.\n---------- End of Player 3's turn ----------\nPlayer 0 decides to: play-(card_idx: 1)\nPlayer 0 plays blue-reverse-action.\n---------- End of Player 0's turn ----------\nassistant: Got it, I'll remember that.",
+   "rendered": "[PLAY_S4:R7] (2026-03-30)\nuser: Player 3 decides to: play-(card_idx: 0)\nPlayer 3 plays blue-2-number.\n---------- End of Player 3's turn ----------\nPlayer 0 decides to: play-(card_idx: 1)\nPlayer 0 plays blue-reverse-action.\n---------- End of Player 0's turn ----------\nassistant: Got it, I'll remember that.\nimage:\nimage_id: PLAY_S4:R7:IMG_1\nimage_caption: This is a digital screenshot of a UNO card game in progress, displayed on a rustic wooden table background, with the game’s logo prominently centered. Four players—Player 1, Player 2, Player 3, and Player 4—are represented by avatars and their respective hands of cards, each with distinct color-coded piles (red, green, blue, yellow) and a central discard pile. The top of the screen shows the time “05:51\n"
+  },
+  {
+   "uid": "PLAY_S4:R8",
+   "session_id": "PLAY_S4",
+   "date": "2026-03-30",
+   "text": "user: Player 3 decides to: draw\nPlayer 3 draws a card.\n---------- End of Player 3's turn ----------\nPlayer 2 decides to: play-(card_idx: 4)\nPlayer 2 plays blue-1-number.\n---------- End of Player 2's turn ----------\nPlayer 1 decides to: play-(card_idx: 3)\nPlayer 1 plays blue-2-number.\n---------- End of Player 1's turn ----------\nPlayer 0 decides to: play-(card_idx: 0)\nPlayer 0 plays blue-1-number.\nPlayer 0 has no cards left and wins the game!\n---------- End of Player 0's turn ----------\nCalculating payoffs. Winner is Player 0.\nPlayer 1 has a score of -108.\nPlayer 2 has a score of -13.\nPlayer 3 has a score of -35.\nGame over. Payoffs for each player: [0, -108, -13, -35]\nassistant: Thanks, I'll keep that in mind.",
+   "rendered": "[PLAY_S4:R8] (2026-03-30)\nuser: Player 3 decides to: draw\nPlayer 3 draws a card.\n---------- End of Player 3's turn ----------\nPlayer 2 decides to: play-(card_idx: 4)\nPlayer 2 plays blue-1-number.\n---------- End of Player 2's turn ----------\nPlayer 1 decides to: play-(card_idx: 3)\nPlayer 1 plays blue-2-number.\n---------- End of Player 1's turn ----------\nPlayer 0 decides to: play-(card_idx: 0)\nPlayer 0 plays blue-1-number.\nPlayer 0 has no cards left and wins the game!\n---------- End of Player 0's turn ----------\nCalculating payoffs. Winner is Player 0.\nPlayer 1 has a score of -108.\nPlayer 2 has a score of -13.\nPlayer 3 has a score of -35.\nGame over. Payoffs for each player: [0, -108, -13, -35]\nassistant: Thanks, I'll keep that in mind.\nimage:\nimage_id: PLAY_S4:R8:IMG_1\nimage_caption: This is a digital screenshot of a UNO card game in progress, displayed on a rustic wooden table background with the game title “UNO” prominently centered. Four players—Player 0, Player 1, Player 2, and Player 3—are represented by avatars and their respective hands of cards, each with distinct color-coded piles (red, yellow, green, blue) and a discard pile. The top-left corner shows “Events: 109/\n"
+  }
+ ],
+ "sessions": [
+  "PLAY_S1",
+  "PLAY_S2",
+  "PLAY_S3",
+  "PLAY_S4"
+ ],
+ "h3": [
+  {
+   "text": "[memory note PLAY_S1:R1 .. PLAY_S1:R5] (2026-03-30)\n- Date: 2026-03-30\n- Round/Step ID: PLAY_S1:R1\n  - Action: Deck initialized and shuffled.\n  - Initial card: red-4-number.\n  - Image: image_id: PLAY_S1:R1:IMG_1; caption: “UNO” logo on rustic wooden background; 4 players (1, 2, 3, 4); discard pile, draw pile; card colors: red, blue, green, yellow.\n- Round/Step ID: PLAY_S1:R2\n  - Action: Player 0 plays yellow-4-number (card_idx: 1).\n  - Action: Player 1 plays green-4-number (card_idx: 4).\n  - Action: Player 2 plays green-3-number (card_idx: 1).\n  - Action: Player 3 plays green-7-number (card_idx: 4).\n  - Image: image_id: PLAY_S1:R2:IMG_1; caption: rustic wooden table, 3 players (1, 2, 3); vibrant card colors: red; central: UNO deck, discard pile, Player 2’s hand.\n- Round/Step ID: PLAY_S1:R3\n  - Action: Player 0 plays green-7-number (card_idx: 0).\n  - Action: Player 1 plays green-2-number (card_idx: 3).\n  - Action: Player 2 plays green-6-number (card_idx: 1).\n  - Action: Player 3 plays black-wild-wild (card_idx: 5), chosen color: green.\n  - Image: image_id: PLAY_S1:R3:IMG_1; caption: “UNO” logo; 3 players (1, 2, 3); score tracker; visible: green and red score bars; deck of cards.\n- Round/Step ID: PLAY_S1:R4\n  - Action: Player 0 plays green-reverse-action (card_idx: 4).\n  - Action: Player 3 draws a card.\n  - Action: Player 2 draws a card.\n  - Action: Player 1 plays yellow-reverse-action (card_idx: 1).\n  - Action: Player 2 plays yellow-5-number (card_idx: 0).\n  - Action: Player 3 plays yellow-3-number (card_idx: 1).\n  - Image: image_id: PLAY_S1:R4:IMG_1; caption: 4 players (1, 2, 3, 4) around rustic wooden table; “UNO” logo; deck of cards (red, green, yellow, blue).\n- Round/Step ID: PLAY_S1:R5\n  - Action: Player 0 plays yellow-0-number (card_idx: 2).\n  - Action: Player 1 draws a card.\n  - Action: Player 2 plays yellow-7-number (card_idx: 3).\n  - Action: Player 3 plays yellow-4-number (card_idx: 0).\n  - Image: image_id: PLAY_S1:R5:IMG_1; caption: “UNO” logo; 3 players (1, 2, 3); face-up card stacks: red, green, yellow, blue; discard pile, hands.",
+   "tokens": 738,
+   "units": [
+    "PLAY_S1:R1",
+    "PLAY_S1:R2",
+    "PLAY_S1:R3",
+    "PLAY_S1:R4",
+    "PLAY_S1:R5"
+   ]
+  },
+  {
+   "text": "[memory note PLAY_S1:R6 .. PLAY_S1:R8] (2026-03-30)\n- [PLAY_S1:R6] (2026-03-30)  \n  - Player 0 plays card_idx: 2, chosen_color: blue → black-wild_draw_4-wild.  \n  - Player 2 draws a card.  \n  - Player 3 plays card_idx: 0 → blue-2-number.  \n  - Image: image_id: PLAY_S1:R6:IMG_1; caption: “UNO card game on rustic wooden table; 3 players (1,2,3); discard pile; ‘UNO’ card face-up; central ‘UNO’ card visible.”  \n\n- [PLAY_S1:R7] (2026-03-30)  \n  - Player 0 plays card_idx: 1 → blue-reverse-action.  \n  - Player 3 draws a card.  \n  - Player 2 plays card_idx: 4 → blue-1-number.  \n  - Player 1 plays card_idx: 3 → blue-2-number.  \n  - Image: image_id: PLAY_S1:R7:IMG_1; caption: “UNO game on rustic wooden table; 4 players (1,2,3,4); central ‘UNO’ logo; colored card stacks (red, green, yellow, blue).”  \n\n- [PLAY_S1:R8] (2026-03-30)  \n  - Player 0 plays card_idx: 0 → blue-1-number.  \n  - Player 0 has no cards left → wins game.  \n  - Payoffs:  \n    - Player 0: 0  \n    - Player 1: -108  \n    - Player 2: -13  \n    - Player 3: -35  \n  - Game over.  \n  - Image: image_id: PLAY_S1:R8:IMG_1; caption: “UNO game on rustic wooden table; 4 players (0,1",
+   "tokens": 456,
+   "units": [
+    "PLAY_S1:R6",
+    "PLAY_S1:R7",
+    "PLAY_S1:R8"
+   ]
+  },
+  {
+   "text": "[memory note PLAY_S2:R1 .. PLAY_S2:R4] (2026-03-30)\n- Date: 2026-03-30\n- Round/Step ID: PLAY_S2:R1\n  - Deck initialized and shuffled.\n  - Initial card: red-4-number.\n  - Player 0 plays: yellow-4-number (card_idx: 1).\n  - Image: PLAY_S2:R1:IMG_1 — screenshot of Uno game on rustic wooden background; 4 players (1–4), discard pile, “Played Cards” area, Player 1’s hand at bottom center; visible card counts (partial).\n\n- Round/Step ID: PLAY_S2:R2\n  - Player 1 plays: green-4-number (card_idx: 4).\n  - Player 2 plays: green-3-number (card_idx: 1).\n  - Player 3 plays: green-7-number (card_idx: 4).\n  - Player 0 plays: green-7-number (card_idx: 0).\n  - Image: PLAY_S2:R2:IMG_1 — screenshot of Uno game on rustic wooden table; 3 players (1–3), “Played Cards” display showing 7,7,7 in red/green/blue; “Hand Size” indicator showing 12.\n\n- Round/Step ID: PLAY_S2:R3\n  - Player 1 plays: green-2-number (card_idx: 3).\n  - Player 2 plays: green-6-number (card_idx: 1).\n  - Player 3 plays: black-wild-wild (card_idx: 5), chooses color: green.\n  - Player 0 plays: green-reverse-action (card_idx: 4).\n  - Player 3 draws a card.\n  - Player 2 draws a card.\n  - Image: PLAY_S2:R3:IMG_1 — screenshot of Uno game on rustic wooden background; 3 players (1–3), Player 1 at bottom center (blue hand), Player 2 at top center (red hand); central area shows main deck, discard pile, “Played Cards” display.\n\n- Round/Step ID: PLAY_S2:R4\n  - Player 1 plays: yellow-reverse-action (card_idx: 1).\n  - Player 2 plays: yellow-5-number (card_idx: 0).\n  - Player 3 plays: yellow-3-number (card_idx: 1).\n  - Player 0 plays: yellow-0-number (card_idx: 2).\n  - Image: PLAY_S2:R4:IMG_1 — screenshot of Uno game on rustic wooden table; 4 players (1–4), discard pile, hand of cards; visible card numbers: 3, 4, 5 (color-coded stacks: red, green, yellow, blue).",
+   "tokens": 618,
+   "units": [
+    "PLAY_S2:R1",
+    "PLAY_S2:R2",
+    "PLAY_S2:R3",
+    "PLAY_S2:R4"
+   ]
+  },
+  {
+   "text": "[memory note PLAY_S2:R5 .. PLAY_S2:R6] (2026-03-30)\n- [PLAY_S2:R5] (2026-03-30)  \n  - Player 1: draws a card.  \n  - Player 2: plays card_idx: 3 → yellow-7-number.  \n  - Player 3: plays card_idx: 0 → yellow-4-number.  \n  - Player 0: plays card_idx: 2, chosen_color: blue → black-wild_draw_4-wild.  \n  - Player 2: draws a card.  \n  - Player 3: plays card_idx: 0 → blue-2-number.  \n  - Player 0: plays card_idx: 1 → blue-reverse-action.  \n  - Player 3: draws a card.  \n  - Player 2: plays card_idx: 4 → blue-1-number.  \n  - Image: image_id: PLAY_S2:R5:IMG_1; caption: “UNO card game on rustic wooden table, 4 players, discard pile, face-up cards, central ‘Draw 4’ and ‘Wild’ cards.”  \n\n- [PLAY_S2:R6] (2026-03-30)  \n  - Player 1: plays card_idx: 3 → blue-2-number.  \n  - Player 0: plays card_idx: 0 → blue-1-number.  \n  - Player 0 has no cards left → wins game.  \n  - Payoffs:  \n    - Player 0: 0  \n    - Player 1: -108  \n    - Player 2: -13  \n    - Player 3: -35  \n  - Game over.  \n  - Image: image_id: PLAY_S2:R6:IMG_1; caption: “UNO game, rustic table, 4 players, color-coded piles (red",
+   "tokens": 424,
+   "units": [
+    "PLAY_S2:R5",
+    "PLAY_S2:R6"
+   ]
+  },
+  {
+   "text": "[memory note PLAY_S3:R1 .. PLAY_S3:R5] (2026-03-30)\n- Date: 2026-03-30\n- Round/Step ID: PLAY_S3:R1\n  - Initial card: red-4-number\n  - Player 0 plays: yellow-4-number (card_idx: 1)\n  - Player 1 plays: green-4-number (card_idx: 4)\n  - Image: PLAY_S3:R1:IMG_1 (Caption: “UNO - Events 6”, rustic wooden background, dark warm-toned, 4 players, discard pile, central “UNO” logo)\n\n- Round/Step ID: PLAY_S3:R2\n  - Player 2 plays: green-3-number (card_idx: 1)\n  - Player 3 plays: green-7-number (card_idx: 4)\n  - Player 0 plays: green-7-number (card_idx: 0)\n  - Player 1 plays: green-2-number (card_idx: 3)\n  - Image: PLAY_S3:R2:IMG_1 (Caption: rustic wooden table, warm dark-toned, 4 players, Player 2 holds green “7”, Player 3 holds “4”)\n\n- Round/Step ID: PLAY_S3:R3\n  - Player 2 plays: green-6-number (card_idx: 1)\n  - Player 3 plays: black-wild-wild (card_idx: 5), chooses color: green\n  - Player 0 plays: green-reverse-action (card_idx: 4)\n  - Player 3 draws a card\n  - Image: PLAY_S3:R3:IMG_1 (Caption: rustic wooden background, warm brown-toned, 4 players, “UNO” logo center, discard pile visible)\n\n- Round/Step ID: PLAY_S3:R4\n  - Player 2 draws a card\n  - Player 1 plays: yellow-reverse-action (card_idx: 1)\n  - Image: PLAY_S3:R4:IMG_1 (Caption: rustic wooden background, dark-toned, 4 players, “Next” label, red 7 card in front of Player 1, central UNO layout)\n\n- Round/Step ID: PLAY_S3:R5\n  - Player 2 plays: yellow-5-number (card_idx: 0)\n  - Player 3 plays: yellow-3-number (card_idx: 1)\n  - Player 0 plays: yellow-0-number (card_idx: 2)\n  - Player 1 draws a card\n  - Image: PLAY_S3:R5:IMG_1 (Caption: rustic dark brown wood grain, 4 players, central “UNO” logo, cards in red/green/yellow/blue zones, numbers 1–9 visible, top-left corner text incomplete)",
+   "tokens": 628,
+   "units": [
+    "PLAY_S3:R1",
+    "PLAY_S3:R2",
+    "PLAY_S3:R3",
+    "PLAY_S3:R4",
+    "PLAY_S3:R5"
+   ]
+  },
+  {
+   "text": "[memory note PLAY_S3:R6 .. PLAY_S3:R8] (2026-03-30)\n- [PLAY_S3:R6] (2026-03-30)  \n  - Player 2 plays yellow-7-number (card_idx: 3)  \n  - Player 3 plays yellow-4-number (card_idx: 0)  \n  - Player 0 plays black-wild_draw_4-wild (card_idx: 2), chooses color: blue  \n  - Image: PLAY_S3:R6:IMG_1 — screenshot of UNO game on rustic wooden table; players 1–4 seated; Player 1 leads with 75 points; central game area: red/yellow deck, discard pile, player hands  \n\n- [PLAY_S3:R7] (2026-03-30)  \n  - Player 2 draws a card  \n  - Player 3 plays blue-2-number (card_idx: 0)  \n  - Player 0 plays blue-reverse-action (card_idx: 1)  \n  - Player 3 draws a card  \n  - Image: PLAY_S3:R7:IMG_1 — screenshot of UNO game; warm dark-toned aesthetic; “UNO” logo center; Player 2 leading; colored card piles (red, yellow, green, blue) visible  \n\n- [PLAY_S3:R8] (2026-03-30)  \n  - Player 2 plays blue-1-number (card_idx: 4)  \n  - Player 1 plays blue-2-number (card_idx: 3)  \n  - Player 0 plays blue-1-number (card_idx: 0) — no cards left; wins game  \n  - Payoffs:  \n    - Player 0: 0  \n    - Player 1: -108  \n    - Player 2: -13  \n    - Player 3: -35  \n  - Game over  \n  - Image: PLAY_S3:R8:IMG_1 — screenshot; “UNO” centered; player avatars 0–3; color-coded piles (red, yellow, green, blue); top-left: “Events: 109/”",
+   "tokens": 488,
+   "units": [
+    "PLAY_S3:R6",
+    "PLAY_S3:R7",
+    "PLAY_S3:R8"
+   ]
+  },
+  {
+   "text": "[memory note PLAY_S4:R1 .. PLAY_S4:R5] (2026-03-30)\n- Date: 2026-03-30\n- Round/Step ID: PLAY_S4:R1\n  - Initial card: red-4-number\n  - Player 0 plays: yellow-4-number (card_idx: 1)\n  - Player 1 plays: green-4-number (card_idx: 4)\n  - Player 2 plays: green-3-number (card_idx: 1)\n  - Image: PLAY_S4:R1:IMG_1 — rustic wooden background, 4 players, UNO game area center, cards: red, green, yellow, blue, black; visible text: “UNO” logo, player labels 1–4\n- Round/Step ID: PLAY_S4:R2\n  - Player 3 plays: green-7-number (card_idx: 4)\n  - Player 0 plays: green-7-number (card_idx: 0)\n  - Player 1 plays: green-2-number (card_idx: 3)\n  - Player 2 plays: green-6-number (card_idx: 1)\n  - Image: PLAY_S4:R2:IMG_1 — rustic wooden table, 4 players, score tracker visible, central board shows “Draw 4”, “Wild”, “Draw” cards; Player 1 leading\n- Round/Step ID: PLAY_S4:R3\n  - Player 3 plays: black-wild-wild (card_idx: 5), chooses color: green\n  - Player 0 plays: green-reverse-action (card_idx: 4)\n  - Image: PLAY_S4:R3:IMG_1 — rustic wooden background, 4 players, discard pile visible, Player 3’s hand: red 2, blue 3\n- Round/Step ID: PLAY_S4:R4\n  - Player 3 draws a card\n  - Player 2 draws a card\n  - Player 1 plays: yellow-reverse-action (card_idx: 1)\n  - Player 2 plays: yellow-5-number (card_idx: 0)\n  - Image: PLAY_S4:R4:IMG_1 — rustic wooden background, 4 players, discard pile, face-up cards; Player 3 holds red 7, 8, 9, 10\n- Round/Step ID: PLAY_S4:R5\n  - Player 3 plays: yellow-3-number (card_idx: 1)\n  - Player 0 plays: yellow-0-number (card_idx: 2)\n  - Player 1 draws a card\n  - Player 2 plays: yellow-7-number (card_idx: 3)\n  - Image: PLAY_S4:R5:IMG_1 — rustic dark brown wood grain, 4 player positions, “UNO” logo top center, visible card colors: red, green, yellow, blue; symbols: “+4” visible\n\nAll images have IDs: PLAY_S4:R1:IMG_1, PLAY_S4:R2:IMG_1, PLAY_S4:R3:IMG_1, PLAY_S4:R4:IMG_1, PLAY_S4:R5:IMG_1  \nAll card plays include exact card_idx and/or chosen_color where applicable.  \nAll player actions are recorded with turn order and card details.  \nAll visible text and object positions preserved.  \nNo added",
+   "tokens": 751,
+   "units": [
+    "PLAY_S4:R1",
+    "PLAY_S4:R2",
+    "PLAY_S4:R3",
+    "PLAY_S4:R4",
+    "PLAY_S4:R5"
+   ]
+  },
+  {
+   "text": "[memory note PLAY_S4:R6 .. PLAY_S4:R8] (2026-03-30)\n- [PLAY_S4:R6] (2026-03-30)  \n  - Player 3 plays yellow-4-number (card_idx: 0)  \n  - Player 0 plays black-wild_draw_4-wild (card_idx: 2), chooses color blue  \n  - Player 2 draws a card  \n  - Image: PLAY_S4:R6:IMG_1 — screenshot of UNO game on rustic wooden table; discard pile top card is “UNO”; Player 3 has red “UNO” face-up; central table shows draw pile, discard pile, and player hands  \n\n- [PLAY_S4:R7] (2026-03-30)  \n  - Player 3 plays blue-2-number (card_idx: 0)  \n  - Player 0 plays blue-reverse-action (card_idx: 1)  \n  - Image: PLAY_S4:R7:IMG_1 — screenshot with game logo centered; time “05:51” at top; color-coded piles (red, green, blue, yellow); discard pile visible  \n\n- [PLAY_S4:R8] (2026-03-30)  \n  - Player 3 draws a card  \n  - Player 2 plays blue-1-number (card_idx: 4)  \n  - Player 1 plays blue-2-number (card_idx: 3)  \n  - Player 0 plays blue-1-number (card_idx: 0) → no cards left → wins game  \n  - Payoffs:  \n    - Player 0: 0  \n    - Player 1: -108  \n    - Player 2: -13  \n    - Player 3: -35  \n  - Game over  \n  - Image: PLAY_S4:R8:IMG_1 — screenshot with “UNO” centered; top-left: “Events: 109/” (likely incomplete)",
+   "tokens": 450,
+   "units": [
+    "PLAY_S4:R6",
+    "PLAY_S4:R7",
+    "PLAY_S4:R8"
+   ]
+  }
+ ],
+ "h2": [
+  {
+   "text": "[proto 0: PLAY_S1:R1 .. PLAY_S4:R1; 6 eps; 2026-03-30]\nCommon pattern: UNO game initiated with red-4-number start card; rustic wooden interface; four-player setup; “UNO” logo central; discard pile and draw pile visible; player turns alternate with card plays or draws; player 0 often first to act.\n\n- [PRIORITY] [PLAY_S1:R1] 2026-03-30: Initial state only; no plays yet; red-4-number start card; no player actions recorded; image shows full interface with all four player avatars and card hands; no text or action logs beyond “Deck initialized”.\n- [routine] [PLAY_S2:R1] 2026-03-30: Player 0 plays yellow-4-number; no further actions; image shows “Played Cards” area and card counts; no visible text beyond game UI.\n- [PLAY_S3:R1] 2026-03-30: Player 0 plays yellow-4-number; Player 1 plays green-4-number; image shows “UNO - Events 6” text; dark warm-toned aesthetic; central logo prominent.\n- [routine] [PLAY_S3:R4] 2026-03-30: Player 2 draws; Player 1 plays yellow-reverse-action; image shows “Next” label and red 7 card; Player 1 leading; dark-toned rustic background.\n- [routine] [PLAY_S3:R7] 2026-03-30: Player 2 draws; Player 3 plays blue-2-number; Player 0 plays blue-reverse-action; Player 3 draws; image shows “UNO” logo at center; Player 2 leading; multiple colored card piles visible.\n- [PLAY_S4:R1] 2026-03-30: Player 0 plays yellow-4-number; Player 1 plays green-4-number; Player 2 plays green-3-number; image shows full card layout with red, green, yellow, blue, black; no player labels or text beyond game state.",
+   "tokens": 482,
+   "units": [
+    "PLAY_S1:R1",
+    "PLAY_S2:R1",
+    "PLAY_S3:R1",
+    "PLAY_S3:R4",
+    "PLAY_S3:R7",
+    "PLAY_S4:R1"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "PLAY_S1:R1",
+     "PLAY_S2:R1",
+     "PLAY_S3:R1",
+     "PLAY_S3:R4",
+     "PLAY_S3:R7",
+     "PLAY_S4:R1"
+    ],
+    "sessions": [
+     "PLAY_S1",
+     "PLAY_S2",
+     "PLAY_S3",
+     "PLAY_S4"
+    ],
+    "dates": [
+     "2026-03-30"
+    ]
+   },
+   "priority": -0.22511571645736694,
+   "first": 0,
+   "last": 22
+  },
+  {
+   "text": "[proto 1: PLAY_S1:R2 .. PLAY_S1:R6; 5 eps; 2026-03-30]\nUNO game session on rustic wooden table, warm-toned interface, three to four players rotating turns, with digital avatars and visible card stacks. Game includes number cards, wild cards, reverse, and draw-4 actions. Players 0–3 active; Player 4 appears in R4.\n\n- [PRIORITY] [PLAY_S1:R2] 2026-03-30: 3 players (0,1,2,3) play; Player 0 plays yellow-4, Player 1 green-4, Player 2 green-3, Player 3 green-7. Image shows red, green, yellow cards; discard pile and hand of Player 2 visible. Background: rustic wooden table.\n\n- [PRIORITY] [PLAY_S1:R4] 2026-03-30: 4 players (0,1,2,3) active; Player 0 plays green-reverse, Player 3 draws, Player 2 draws, Player 1 plays yellow-reverse, Player 2 plays yellow-5, Player 3 plays yellow-3. Image shows “UNO” logo, deck with red, green, yellow, blue cards. Player 4 present.\n\n- [routine] [PLAY_S1:R3] 2026-03-30: 3 players; Player 0 plays green-7, Player 1 green-2, Player 2 green-6, Player 3 plays black-wild-wild (chose green). Score bars: green and red. Image shows “UNO” title, symmetrical layout, score tracker.\n\n- [routine] [PLAY_S1:R5] 2026-03-30: 3 players; Player 0 plays yellow-0, Player 1 draws, Player 2 plays yellow-7, Player 3 plays yellow-4. Image: “UNO” centered, colored stacks (red, green, yellow, blue), discard pile, three players.\n\n- [routine] [PLAY_S1:R6] 2026-03-30: 3 players; Player 0 plays black-wild_draw_4 (chose blue), Player 2 draws, Player 3 plays blue-2. Image: “UNO” card face-up, central “UNO” logo, warm brown table, Player 3’s card visible.",
+   "tokens": 546,
+   "units": [
+    "PLAY_S1:R2",
+    "PLAY_S1:R3",
+    "PLAY_S1:R4",
+    "PLAY_S1:R5",
+    "PLAY_S1:R6"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "PLAY_S1:R2",
+     "PLAY_S1:R3",
+     "PLAY_S1:R4",
+     "PLAY_S1:R5",
+     "PLAY_S1:R6"
+    ],
+    "sessions": [
+     "PLAY_S1"
+    ],
+    "dates": [
+     "2026-03-30"
+    ]
+   },
+   "priority": -0.0075157405808568,
+   "first": 1,
+   "last": 5
+  },
+  {
+   "text": "[proto 2: PLAY_S1:R7 .. PLAY_S3:R2; 5 eps; 2026-03-30]\nCommon pattern: UNO multiplayer game on rustic wooden table, warm-toned aesthetic, four players (Player 0–3), discard pile, hand size indicators, color-coded card stacks (red, green, yellow, blue), with visible card numbers and actions (reverse, wild, number), player turns sequential, some turns involve draws.\n\n- [PLAY_S1:R7] 2026-03-30: Four players; blue-reverse-action (Player 0), blue-1-number (Player 2), blue-2-number (Player 1); discard pile visible; “UNO” logo centered; hand sizes not shown; no wild cards or draws noted.\n- [PRIORITY] [PLAY_S2:R2] 2026-03-30: Three players; green-4-number (Player 1), green-3-number (Player 2), green-7-number (Player 3), green-7-number (Player 0); Played Cards display shows 7,7,7 in red/green/blue; Hand Size indicator shows 12; no reverse or wild; discard pile visible.\n- [PLAY_S2:R3] 2026-03-30: Three players; green-2-number (Player 1), green-6-number (Player 2), black-wild-wild (Player 3, chosen green), green-reverse-action (Player 0); Player 3 draws; Player 2 draws; discard pile and main deck visible; Player 1 at bottom center, Player 2 at top center; no hand size shown.\n- [PLAY_S2:R4] 2026-03-30: Four players; yellow-reverse-action (Player 1), yellow-5-number (Player 2), yellow-3-number (Player 3), yellow-0-number (Player 0); discard pile and color stacks visible; no wilds or draws noted.\n- [PRIORITY] [PLAY_S3:R2] 2026-03-30: Four players; green-3-number (Player 2), green-7-number (Player 3), green-7-number (Player 0), green-2-number (Player 1); discard pile and hand sizes visible; Player 2 holds green “7”, Player 3 holds “4”; no draws or wilds; same visual style as S1/R7.",
+   "tokens": 549,
+   "units": [
+    "PLAY_S1:R7",
+    "PLAY_S2:R2",
+    "PLAY_S2:R3",
+    "PLAY_S2:R4",
+    "PLAY_S3:R2"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "PLAY_S1:R7",
+     "PLAY_S2:R2",
+     "PLAY_S2:R3",
+     "PLAY_S2:R4",
+     "PLAY_S3:R2"
+    ],
+    "sessions": [
+     "PLAY_S1",
+     "PLAY_S2",
+     "PLAY_S3"
+    ],
+    "dates": [
+     "2026-03-30"
+    ]
+   },
+   "priority": 0.30766209959983826,
+   "first": 6,
+   "last": 15
+  },
+  {
+   "text": "[proto 3: PLAY_S1:R8 .. PLAY_S4:R8; 4 eps; 2026-03-30]\nCommon pattern: UNO game sessions on 2026-03-30, all ending with Player 0 winning, same payoff distribution [0, -108, -13, -35], discard pile and player hands visible, rustic wooden table, “UNO” title centered, top-left “Events: 109/” counter.\n\n- [PRIORITY] [PLAY_S1:R8] (2026-03-30)  \n  - First move: Player 0 plays blue-1-number (card_idx: 0)  \n  - Player 0 wins immediately, no cards left  \n  - No prior plays recorded; no draw or other player action  \n  - Image: rustic wooden table, “UNO” centered, Events: 109/  \n\n- [PRIORITY] [PLAY_S2:R6] (2026-03-30)  \n  - Player 1 plays blue-2-number (card_idx: 3)  \n  - Player 0 plays blue-1-number (card_idx: 0) → wins  \n  - No draw; no prior player actions  \n  - Image: same as S1, Events: 109/  \n\n- [PRIORITY] [PLAY_S3:R8] (2026-03-30)  \n\n- [PRIORITY] [PLAY_S4:R8] (2026-03-30)  \n  - Player 3 draws a card (no play)  \n\nAll sessions:  \n- Same winner: Player 0  \n- Same payoff: [0, -108, -13, -35]  \n- Same visual: rustic wooden table, “UNO” centered, Events: 109/  \n- No new card draws or non-UNO actions  \n- All players have same final scores  \n- No changes to game state or rules  \n- All images identical in caption and layout  \n- All sessions occur on same date (2026-03-30)  \n- No new player or card types introduced  \n- No new object or color variations  \n- No new text or UI elements  \n- No new player order or turn sequence  \n- No new card indices beyond those played  \n- No new discard pile state  \n- No new player hand states  \n- No new game state changes  \n- No new player actions beyond those played  \n- No new game rules or exceptions  \n- No new player preferences or settings  \n- No new game modes or variants  \n- No new player names or identities beyond Player 0–3  \n- No new card types beyond blue-1-number, blue-2-number  \n- No new card counts or quantities  \n- No new game duration or time indicators  \n- No new player turn order beyond turn sequence  \n- No new game state transitions  \n- No new game end",
+   "tokens": 643,
+   "units": [
+    "PLAY_S1:R8",
+    "PLAY_S2:R6",
+    "PLAY_S3:R8",
+    "PLAY_S4:R8"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "PLAY_S1:R8",
+     "PLAY_S2:R6",
+     "PLAY_S3:R8",
+     "PLAY_S4:R8"
+    ],
+    "sessions": [
+     "PLAY_S1",
+     "PLAY_S2",
+     "PLAY_S3",
+     "PLAY_S4"
+    ],
+    "dates": [
+     "2026-03-30"
+    ]
+   },
+   "priority": 1.1971778869628906,
+   "first": 7,
+   "last": 29
+  },
+  {
+   "text": "[proto 4: PLAY_S2:R5 .. PLAY_S4:R3; 5 eps; 2026-03-30]\nCommon pattern: UNO game played by four players, rustic wooden table background, digital interface, discard pile, face-up cards, player turns alternating, with actions including number cards, wild cards, reverse, and draw-4.\n\n- [PRIORITY] [PLAY_S2:R5] (2026-03-30): Player 0 used blue for black-wild_draw_4-wild; Player 2 played yellow-7-number; Player 3 played yellow-4-number; Player 3 later played blue-2-number; Player 2 played blue-1-number. Discard pile includes “Draw 4” card. Scoreboard not visible.\n- [PLAY_S3:R3] (2026-03-30): Player 3 chose green for black-wild-wild; Player 0 played green-reverse-action. No score shown. Background: warm brown-toned rustic wood.\n- [PLAY_S3:R5] (2026-03-30): Player 2 played yellow-5-number; Player 3 played yellow-3-number; Player 0 played yellow-0-number. Top-left corner shows “UNO” logo with score 75 for Player 1.\n- [PLAY_S3:R6] (2026-03-30): Repeats [PLAY_S2:R5] sequence — Player 0 chose blue for black-wild_draw_4-wild; Player 2 played yellow-7-number; Player 3 played yellow-4-number. Scoreboard shows Player 1 at 75. Discard pile includes red and yellow UNO deck.\n- [PLAY_S4:R3] (2026-03-30): Player 3 chose green for black-wild-wild; Player 0 played green-reverse-action. Player 3’s hand visible: red 2 and blue 3. Background: dark brown rustic wood. No score shown.",
+   "tokens": 452,
+   "units": [
+    "PLAY_S2:R5",
+    "PLAY_S3:R3",
+    "PLAY_S3:R5",
+    "PLAY_S3:R6",
+    "PLAY_S4:R3"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "PLAY_S2:R5",
+     "PLAY_S3:R3",
+     "PLAY_S3:R5",
+     "PLAY_S3:R6",
+     "PLAY_S4:R3"
+    ],
+    "sessions": [
+     "PLAY_S2",
+     "PLAY_S3",
+     "PLAY_S4"
+    ],
+    "dates": [
+     "2026-03-30"
+    ]
+   },
+   "priority": -0.4948476254940033,
+   "first": 12,
+   "last": 24
+  },
+  {
+   "text": "[proto 5: PLAY_S4:R2 .. PLAY_S4:R7; 5 eps; 2026-03-30]\nCommon pattern: UNO game played by four players (Player 0–3) on rustic wooden table, with digital interface, discard pile, draw pile, and central game board; turns alternate, actions include playing numbered or action cards, drawing, and color selection; images show consistent game layout with UNO logo, player avatars, and visible card colors/numbers.\n\n- [PLAY_S4:R2] 2026-03-30: Green 7 played by Player 3; green 7 by Player 0; green 2 by Player 1; green 6 by Player 2. Discard pile shows “Draw 4” and “Wild” cards. Table background: rustic wood. Player 1 leading.\n- [PLAY_S4:R4] 2026-03-30: Player 3 draws; Player 2 draws; Player 1 plays yellow reverse; Player 2 plays yellow 5. Discard pile visible. Background: warm natural grain. Player 3 holds red 7, 8, 9, 10.\n- [PLAY_S4:R5] 2026-03-30: Player 3 plays yellow 3; Player 0 plays yellow 0; Player 1 draws; Player 2 plays yellow 7. Background: dark brown wood grain. “UNO” logo centered. Visible colors: red, green, yellow, blue.\n- [PLAY_S4:R6] 2026-03-30: Player 3 plays yellow 4; Player 0 plays black wild draw 4 (chose blue); Player 2 draws. Discard pile shows “UNO” card face-up. Player 3 holds red “UNO” card.\n- [PLAY_S4:R7] 2026-03-30: Player 3 plays blue 2; Player 0 plays blue reverse. Time displayed: 05:51. Discard pile and color-coded piles visible. Logo centered.",
+   "tokens": 469,
+   "units": [
+    "PLAY_S4:R2",
+    "PLAY_S4:R4",
+    "PLAY_S4:R5",
+    "PLAY_S4:R6",
+    "PLAY_S4:R7"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "PLAY_S4:R2",
+     "PLAY_S4:R4",
+     "PLAY_S4:R5",
+     "PLAY_S4:R6",
+     "PLAY_S4:R7"
+    ],
+    "sessions": [
+     "PLAY_S4"
+    ],
+    "dates": [
+     "2026-03-30"
+    ]
+   },
+   "priority": -0.49290019273757935,
+   "first": 23,
+   "last": 28
+  },
+  {
+   "text": "[replay 6: PLAY_S1:R1 .. PLAY_S4:R8; 5 eps; 2026-03-30]\n- **Episode ID: PLAY_S1:R1 (2026-03-30)**  \n  - Initial card: red-4-number  \n  - Game interface: digital UNO on rustic wooden background, central “UNO” logo  \n  - Players: 4 (Player 1, 2, 3, 4)  \n  - Hands: visible, multi-color (red, blue, green, yellow)  \n  - Discard pile & draw pile: present  \n\n- **Episode ID: PLAY_S1:R2 (2026-03-30)**  \n  - Player 0 plays: yellow-4-number (card_idx: 1)  \n  - Player 1 plays: green-4-number (card_idx: 4)  \n  - Player 2 plays: green-3-number (card_idx: 1)  \n  - Player 3 plays: green-7-number (card_idx: 4)  \n  - Interface: rustic wooden table, dark-toned aesthetic, vibrant card colors (red, green)  \n  - Player 2’s hand: visible, holding green “3”  \n  - Player 3’s hand: visible, holding green “7”  \n\n- **Episode ID: PLAY_S3:R2 (2026-03-30)**  \n  - Player 0 plays: green-7-number (card_idx: 0)  \n  - Interface: rustic wooden table, 4 players, Player 2 holds green “7”, Player 3 holds “4”  \n  - Game state: active, no win yet  \n\n- **Episode ID: PLAY_S3:R8 (2026-03-30)**  \n  - Player 2 plays: blue-1-number (card_idx: 4)  \n  - Player 1",
+   "tokens": 424,
+   "units": [
+    "PLAY_S1:R1",
+    "PLAY_S1:R2",
+    "PLAY_S3:R2",
+    "PLAY_S3:R8",
+    "PLAY_S4:R8"
+   ],
+   "kind": "replay",
+   "provenance": {
+    "units": [
+     "PLAY_S1:R1",
+     "PLAY_S1:R2",
+     "PLAY_S3:R2",
+     "PLAY_S3:R8",
+     "PLAY_S4:R8"
+    ],
+    "sessions": [
+     "PLAY_S1",
+     "PLAY_S3",
+     "PLAY_S4"
+    ],
+    "dates": [
+     "2026-03-30"
+    ]
+   },
+   "priority": 1.448662519454956,
+   "first": 0,
+   "last": 29
+  },
+  {
+   "text": "[replay 7: PLAY_S1:R8 .. PLAY_S2:R6; 4 eps; 2026-03-30]\n- **EPISODE PLAY_S1:R8 (2026-03-30)**  \n  - Player 0 plays blue-1-number → wins game (no cards left).  \n  - Payoffs: [0, -108, -13, -35]  \n  - Game over.  \n  - Screenshot: “UNO” centered, rustic wooden table, 4 players, color-coded piles (red, yellow, green, blue), discard pile, top-left: “Events: 109/”  \n\n- **EPISODE PLAY_S2:R2 (2026-03-30)**  \n  - Player 2 plays green-3-number.  \n  - Player 3 plays green-7-number.  \n  - Screenshot: rustic wooden table, 3 players visible, “Played Cards” shows 7,7,7 (red, green, blue), “Hand Size” indicator: 12.  \n\n- **EPISODE PLAY_S2:R5 (2026-03-30)**  \n  - Player 1 draws.  \n  - Player 2 plays yellow-7-number.  \n  - Player 3 plays yellow-4-number.  \n  - Player 0 plays black-wild_draw_4-wild (chose blue).  \n  - Player 2 draws.  \n  - Player 3 plays blue-2-number.  \n  - Player 0 plays blue-reverse-action.  \n  - Player 3 draws.  \n  - Player 2 plays blue-1-number.  \n  - Screenshot: “UNO”",
+   "tokens": 379,
+   "units": [
+    "PLAY_S1:R8",
+    "PLAY_S2:R2",
+    "PLAY_S2:R5",
+    "PLAY_S2:R6"
+   ],
+   "kind": "replay",
+   "provenance": {
+    "units": [
+     "PLAY_S1:R8",
+     "PLAY_S2:R2",
+     "PLAY_S2:R5",
+     "PLAY_S2:R6"
+    ],
+    "sessions": [
+     "PLAY_S1",
+     "PLAY_S2"
+    ],
+    "dates": [
+     "2026-03-30"
+    ]
+   },
+   "priority": 0.7548301815986633,
+   "first": 7,
+   "last": 13
+  }
+ ],
+ "h2_adj": [
+  {
+   "1": 0.5,
+   "2": 1.3487259149551392,
+   "3": 0.5,
+   "4": 0.5,
+   "5": 2.311622440814972,
+   "6": 1.5,
+   "7": 0.5
+  },
+  {
+   "0": 0.5,
+   "2": 2.4357617497444153,
+   "3": 0.5,
+   "4": 0.5,
+   "5": 1.4258864521980286,
+   "6": 1.5,
+   "7": 0.5
+  },
+  {
+   "0": 0.5,
+   "1": 2.4357617497444153,
+   "3": 0.5,
+   "4": 0.5,
+   "5": 1.4384244084358215,
+   "6": 1.5,
+   "7": 1.5
+  },
+  {
+   "0": 0.5,
+   "1": 0.5,
+   "2": 1.3526959419250488,
+   "4": 0.5,
+   "5": 0.5,
+   "6": 1.5,
+   "7": 2.3487091064453125
+  },
+  {
+   "0": 0.5,
+   "1": 0.5,
+   "2": 1.398306429386139,
+   "3": 0.5,
+   "5": 2.4307711124420166,
+   "6": 0.5,
+   "7": 1.5
+  },
+  {
+   "0": 1.5,
+   "1": 0.5,
+   "2": 1.4384244084358215,
+   "3": 0.5,
+   "4": 2.4307711124420166,
+   "6": 0.5,
+   "7": 0.5
+  },
+  {
+   "0": 1.5,
+   "1": 2.3751731514930725,
+   "2": 1.5,
+   "3": 1.5,
+   "4": 0.5,
+   "5": 0.5,
+   "7": 1.4024689197540283
+  },
+  {
+   "0": 0.5,
+   "1": 1.356143832206726,
+   "2": 1.5,
+   "3": 1.5,
+   "4": 1.5,
+   "5": 0.5,
+   "6": 1.4024689197540283
+  }
+ ],
+ "h2_offline": {
+  "n_caption_calls": 30,
+  "caption_gen_tokens_cap": 2880,
+  "caption_s": 59.67974495499584,
+  "n_caption_cached": 30,
+  "n_consolidation_calls": 8,
+  "consolidation_prompt_tokens": 12062,
+  "consolidation_gen_tokens": 3914,
+  "consolidation_gen_tokens_cap": 4453,
+  "consolidation_s": 89.23693112302135,
+  "n_summary_cached": 8,
+  "full_tokens": 7899,
+  "store_token_ceiling": 4739,
+  "header_tokens": 282,
+  "n_notes_trimmed": 0,
+  "budget_version": "v2",
+  "n_prototype_calls": 6,
+  "n_replay_calls": 2,
+  "h3_calls_budget": 8,
+  "h3_gen_tokens_budget": 4503,
+  "n_lines_pruned": 15,
+  "n_graph_edges": 28,
+  "cluster_tau": 0.8,
+  "budget_ok": true,
+  "budget": {
+   "store_ratio": 0.6,
+   "chunk_input_tokens": 1500,
+   "min_new_tokens": 32,
+   "version": "v2"
+  },
+  "stored_tokens": 3944,
+  "sleep_cfg": {
+   "prioritize": true,
+   "graph": true,
+   "prune": "priority",
+   "replay_frac": 0.25,
+   "replay_gain": 0.5,
+   "window": 20,
+   "taus": [
+    0.8,
+    0.7,
+    0.6,
+    0.5,
+    0.4,
+    0.3,
+    0.2,
+    0.0,
+    -1.0
+   ],
+   "min_note_tokens": 16,
+   "seed": 0,
+   "version": "h2v1"
+  },
+  "n_prototypes": 6,
+  "n_replay_notes": 2
+ },
+ "h3_offline": {
+  "n_caption_calls": 30,
+  "caption_gen_tokens_cap": 2880,
+  "caption_s": 59.67974495499584,
+  "n_caption_cached": 30,
+  "n_consolidation_calls": 8,
+  "consolidation_prompt_tokens": 9185,
+  "consolidation_gen_tokens": 4326,
+  "consolidation_gen_tokens_cap": 4503,
+  "consolidation_s": 91.91953704098705,
+  "n_summary_cached": 8,
+  "full_tokens": 7899,
+  "store_token_ceiling": 4739,
+  "header_tokens": 232,
+  "n_notes_trimmed": 0,
+  "budget_version": "v2",
+  "budget": {
+   "store_ratio": 0.6,
+   "chunk_input_tokens": 1500,
+   "min_new_tokens": 32,
+   "version": "v2"
+  },
+  "stored_tokens": 4553
+ }
+}

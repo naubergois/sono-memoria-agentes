@@ -1,0 +1,1755 @@
+{
+ "task": "Social_Chat_Memory_Test",
+ "units": [
+  {
+   "uid": "CHAT_S1:R1",
+   "session_id": "CHAT_S1",
+   "date": "2026-01-09",
+   "text": "user: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.",
+   "rendered": "[CHAT_S1:R1] (2026-01-09)\nuser: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.\nimage:\nimage_id: F1:1\nimage_caption: This is a digital screenshot of a messaging app interface titled “Project Reminder” dated “2024-01-09 — family: 1:1,” showing a conversation between two users, Helen and Tomas. The interface features a light gray background with two circular profile pictures — one of a woman with dark hair and a smiling face, and one of a man with short dark hair — positioned at the top right of each message bubble. The messages are displayed in\n"
+  },
+  {
+   "uid": "CHAT_S2:R1",
+   "session_id": "CHAT_S2",
+   "date": "2026-01-12",
+   "text": "user: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.",
+   "rendered": "[CHAT_S2:R1] (2026-01-12)\nuser: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.\nimage:\nimage_id: B1:1\nimage_caption: This is a digital screenshot of a messaging interface, likely from a team communication app, showing a conversation thread titled “Sprint Planning” dated 2024-01-12, with work item #1. Two users, Marcus and Priya, are exchanging messages in a light gray chat window with circular profile pictures on the left and right; Marcus’s avatar is a man with glasses and a dark shirt, while Priya’s is a woman with dark hair\n"
+  },
+  {
+   "uid": "CHAT_S2:R2",
+   "session_id": "CHAT_S2",
+   "date": "2026-01-12",
+   "text": "user: Here is another screenshot from the same chat.\nassistant: I'll treat this as part of the same chat.",
+   "rendered": "[CHAT_S2:R2] (2026-01-12)\nuser: Here is another screenshot from the same chat.\nassistant: I'll treat this as part of the same chat.\nimage:\nimage_id: B1:2\nimage_caption: This is a screenshot of a digital chat interface from a sprint planning meeting dated “2024-01-12, work 1.1,” featuring two participants, Marcus and Priya, with circular profile pictures on either side of the screen. The interface displays a light gray background with two message bubbles — one blue and one light blue — containing text exchanges about prioritizing a legacy module and shipping a new feature. The visible text includes dialogue like “One more\n"
+  },
+  {
+   "uid": "CHAT_S3:R1",
+   "session_id": "CHAT_S3",
+   "date": "2026-01-18",
+   "text": "user: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.",
+   "rendered": "[CHAT_S3:R1] (2026-01-18)\nuser: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.\nimage:\nimage_id: T1:1\nimage_caption: This is a screenshot of a digital chat interface, likely from a messaging app, showing a conversation between two individuals named Ryan and Elena, dated “Six Months” with a timestamp of “2024-01-18” and a “1:1” private chat indicator. The interface features a light gray background with two circular profile pictures — one of a man (Ryan) on the left and one of a woman (Elena) on the right — positioned\n"
+  },
+  {
+   "uid": "CHAT_S3:R2",
+   "session_id": "CHAT_S3",
+   "date": "2026-01-18",
+   "text": "user: Here is another screenshot from the same chat.\nassistant: I'll treat this as part of the same chat.",
+   "rendered": "[CHAT_S3:R2] (2026-01-18)\nuser: Here is another screenshot from the same chat.\nassistant: I'll treat this as part of the same chat.\nimage:\nimage_id: T1:2\nimage_caption: This is a screenshot of a digital chat interface from a messaging app, displaying a conversation between two individuals, Ryan and Elena, dated June 2024-06-18 at 1:18 PM. The interface features a light gray background with two circular profile pictures — one of a man (Ryan) on the left and one of a woman (Elena) on the right — positioned at the top of the screen. The visible text includes a message\n"
+  },
+  {
+   "uid": "CHAT_S4:R1",
+   "session_id": "CHAT_S4",
+   "date": "2026-01-22",
+   "text": "user: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.",
+   "rendered": "[CHAT_S4:R1] (2026-01-22)\nuser: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.\nimage:\nimage_id: B2:1\nimage_caption: This is a digital screenshot of a messaging interface, likely from a workplace communication app, dated “2024-01-22” under the “work group” label. The interface displays a conversation between three individuals — Marcus, Daniel, and Priya — with profile pictures visible next to each message. The messages are arranged vertically in a chat window, with a light gray background and white message bubbles containing text like “Welcome Daniel!”, “Thanks both. Exc\n"
+  },
+  {
+   "uid": "CHAT_S4:R2",
+   "session_id": "CHAT_S4",
+   "date": "2026-01-22",
+   "text": "user: Here is another screenshot from the same chat.\nassistant: I'll treat this as part of the same chat.",
+   "rendered": "[CHAT_S4:R2] (2026-01-22)\nuser: Here is another screenshot from the same chat.\nassistant: I'll treat this as part of the same chat.\nimage:\nimage_id: B2:2\nimage_caption: This is a screenshot of a digital workplace chat interface, likely from a messaging app, showing a conversation between two users, Daniel and Marcus, within a “work group” context dated “2024-01-22.” The interface features circular profile pictures of both users — Daniel on the left and Marcus on the right — with a clean, light-colored background and a message input bar at the bottom. The visible text includes a private message from Marcus stating, “\n"
+  },
+  {
+   "uid": "CHAT_S5:R1",
+   "session_id": "CHAT_S5",
+   "date": "2026-01-25",
+   "text": "user: I might be mixing up that detail.\nassistant: Please do not rely on that until we check the saved chats.",
+   "rendered": "[CHAT_S5:R1] (2026-01-25)\nuser: I might be mixing up that detail.\nassistant: Please do not rely on that until we check the saved chats."
+  },
+  {
+   "uid": "CHAT_S6:R1",
+   "session_id": "CHAT_S6",
+   "date": "2026-01-26",
+   "text": "user: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.",
+   "rendered": "[CHAT_S6:R1] (2026-01-26)\nuser: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.\nimage:\nimage_id: R1:1\nimage_caption: This is a screenshot of a mobile messaging app interface, displaying a chat conversation titled “Rent + Utilities” dated January 26, 2022, under the “apartment” group. The interface features a light gray background with three circular profile pictures of smiling women on the right side, each corresponding to a message sent by a different participant. The visible text includes messages from Priya, who mentions a $40 rent split, and Sara, who adds that\n"
+  },
+  {
+   "uid": "CHAT_S7:R1",
+   "session_id": "CHAT_S7",
+   "date": "2026-01-30",
+   "text": "user: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.",
+   "rendered": "[CHAT_S7:R1] (2026-01-30)\nuser: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.\nimage:\nimage_id: F2:1\nimage_caption: This is a screenshot of a mobile messaging app interface, likely from a platform like WhatsApp or iMessage, showing a conversation between two users, “Helen” and “Mia,” with a timestamp of “2024-01-30” and a family count of “1:1.” The interface features a light gray background with two circular profile pictures — one of a woman with dark hair and a light-colored top, and another of a woman with lighter\n"
+  },
+  {
+   "uid": "CHAT_S8:R1",
+   "session_id": "CHAT_S8",
+   "date": "2026-02-02",
+   "text": "user: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.",
+   "rendered": "[CHAT_S8:R1] (2026-02-02)\nuser: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.\nimage:\nimage_id: T2:1\nimage_caption: This is a digital screenshot of a mobile messaging app interface, displaying a late text conversation between two individuals, Elena and Ryan, dated 2024-02-02 at 1:11 AM. The screen shows three message bubbles with profile pictures of both users — Elena on the right with a dark-haired profile picture and Ryan on the left with a light-haired profile picture — positioned at the top and bottom of the chat window. The visible text includes Elena\n"
+  },
+  {
+   "uid": "CHAT_S8:R2",
+   "session_id": "CHAT_S8",
+   "date": "2026-02-02",
+   "text": "user: Here is another screenshot from the same chat.\nassistant: I'll treat this as part of the same chat.",
+   "rendered": "[CHAT_S8:R2] (2026-02-02)\nuser: Here is another screenshot from the same chat.\nassistant: I'll treat this as part of the same chat.\nimage:\nimage_id: T2:2\nimage_caption: This is a screenshot of a mobile messaging app interface, displaying a conversation between two individuals named Eleana and Ryan, dated “2024-02-02” and labeled “personal: 1:1.” The interface features a light gray background with two circular profile pictures — one of a woman with dark hair and one of a man with short dark hair — positioned at the top right and bottom right corners respectively. The chat contains four messages: Elean\n"
+  },
+  {
+   "uid": "CHAT_S9:R1",
+   "session_id": "CHAT_S9",
+   "date": "2026-02-05",
+   "text": "user: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.",
+   "rendered": "[CHAT_S9:R1] (2026-02-05)\nuser: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.\nimage:\nimage_id: B3:1\nimage_caption: This is a screenshot of a messaging interface, likely from a mobile or desktop application, showing a conversation between two users, Daniel and Priya, dated May 2, 2024, at 02:05. The interface features a light gray background with two circular profile pictures — one of a man (Daniel) on the left and one of a woman (Priya) on the right — positioned at the top of each message bubble. The messages are\n"
+  },
+  {
+   "uid": "CHAT_S10:R1",
+   "session_id": "CHAT_S10",
+   "date": "2026-02-08",
+   "text": "user: I might be mixing up that detail.\nassistant: Please do not rely on that until we check the saved chats.",
+   "rendered": "[CHAT_S10:R1] (2026-02-08)\nuser: I might be mixing up that detail.\nassistant: Please do not rely on that until we check the saved chats."
+  },
+  {
+   "uid": "CHAT_S11:R1",
+   "session_id": "CHAT_S11",
+   "date": "2026-02-14",
+   "text": "user: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.",
+   "rendered": "[CHAT_S11:R1] (2026-02-14)\nuser: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.\nimage:\nimage_id: F3:1\nimage_caption: This is a digital screenshot of a messaging app conversation dated “2024-02-14” at “14:14,” featuring a chat titled “Driving Lessons” between two users, Tomas and Helen, with a third participant, presumably a parent, visible in a profile picture. The interface displays a light gray background with rounded message bubbles in white and light blue, containing text messages discussing the possibility of signing up for driving lessons in February, with Tomas\n"
+  },
+  {
+   "uid": "CHAT_S11:R2",
+   "session_id": "CHAT_S11",
+   "date": "2026-02-14",
+   "text": "user: Here is another screenshot from the same chat.\nassistant: I'll treat this as part of the same chat.",
+   "rendered": "[CHAT_S11:R2] (2026-02-14)\nuser: Here is another screenshot from the same chat.\nassistant: I'll treat this as part of the same chat.\nimage:\nimage_id: F3:2\nimage_caption: This is a screenshot of a messaging app interface, likely from a mobile device, showing a conversation between two individuals in a chat titled “Driving Lessons” with the date “2024-02-14” and category “family | 1:1.” The interface features a light gray background with two circular profile pictures — one of a man on the left and one of a woman on the right — positioned at the top corners of the chat window. The messages\n"
+  },
+  {
+   "uid": "CHAT_S12:R1",
+   "session_id": "CHAT_S12",
+   "date": "2026-02-16",
+   "text": "user: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.",
+   "rendered": "[CHAT_S12:R1] (2026-02-16)\nuser: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.\nimage:\nimage_id: T3:1\nimage_caption: This is a screenshot of a digital chat interface from a messaging app, dated “2024-02-16” under the “personal” tab, showing a conversation between two users, Jordan and Ryan, with a third participant, Elena, mentioned in the chat. The interface features a light gray background with a white message bubble layout, displaying four messages in a vertical sequence, each with a circular profile picture of the sender on the left. The visible text includes\n"
+  },
+  {
+   "uid": "CHAT_S12:R2",
+   "session_id": "CHAT_S12",
+   "date": "2026-02-16",
+   "text": "user: Here is another screenshot from the same chat.\nassistant: I'll treat this as part of the same chat.",
+   "rendered": "[CHAT_S12:R2] (2026-02-16)\nuser: Here is another screenshot from the same chat.\nassistant: I'll treat this as part of the same chat.\nimage:\nimage_id: T3:2\nimage_caption: This is a screenshot of a digital chat interface from a messaging app, dated February 16, 2024, at 1:16 AM, under the conversation title “Boundary.” The interface displays three profile pictures of a person named Jordan, each with a corresponding message bubble: the first says, “For what it’s worth — I’m not trying to mess up for you,” the second, “I know. But Elena needs to feel safe,” and\n"
+  },
+  {
+   "uid": "CHAT_S13:R1",
+   "session_id": "CHAT_S13",
+   "date": "2026-02-19",
+   "text": "user: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.",
+   "rendered": "[CHAT_S13:R1] (2026-02-19)\nuser: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.\nimage:\nimage_id: B4:1\nimage_caption: This is a screenshot of a digital chat interface, likely from a messaging app, showing a conversation between two individuals, Marcus and Daniel, regarding a work-related topic titled “Setting in.” The interface displays a light gray background with a top bar indicating the time “2024-02-19” and a “work 1:1” label, suggesting a private professional chat. On the left side, three circular profile pictures of Marcus are stacked vertically, each\n"
+  },
+  {
+   "uid": "CHAT_S14:R1",
+   "session_id": "CHAT_S14",
+   "date": "2026-02-21",
+   "text": "user: I might be mixing up that detail.\nassistant: Please do not rely on that until we check the saved chats.",
+   "rendered": "[CHAT_S14:R1] (2026-02-21)\nuser: I might be mixing up that detail.\nassistant: Please do not rely on that until we check the saved chats."
+  },
+  {
+   "uid": "CHAT_S15:R1",
+   "session_id": "CHAT_S15",
+   "date": "2026-02-23",
+   "text": "user: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.",
+   "rendered": "[CHAT_S15:R1] (2026-02-23)\nuser: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.\nimage:\nimage_id: R2:1\nimage_caption: This is a screenshot of a Slack chat interface titled “Late-Night Slack” dated “2024-02-23” at “apartment 1:1,” showing a private conversation between two users, Sara and Priya. The chat contains four messages: Sara’s initial complaint about laptop pings and notifications, Priya’s apology and promise to mute, Sara’s follow-up plea about the thin wall, and Priya’s final confirmation “Done.\n"
+  },
+  {
+   "uid": "CHAT_S15:R2",
+   "session_id": "CHAT_S15",
+   "date": "2026-02-23",
+   "text": "user: Here is another screenshot from the same chat.\nassistant: I'll treat this as part of the same chat.",
+   "rendered": "[CHAT_S15:R2] (2026-02-23)\nuser: Here is another screenshot from the same chat.\nassistant: I'll treat this as part of the same chat.\nimage:\nimage_id: R2:2\nimage_caption: This is a screenshot of a Slack chat interface, dated “2024-02-23” at “1:1,” showing a conversation between users Priya and Sera. The chat window displays three messages: Priya asks if anyone knows a manager who messages at midnight, Sera responds with a question about Marcus’s calmness, and Priya replies that Marcus is “just sometimes.” The interface features a light gray background with blue-tinted message\n"
+  },
+  {
+   "uid": "CHAT_S16:R1",
+   "session_id": "CHAT_S16",
+   "date": "2026-03-02",
+   "text": "user: I might be mixing up that detail.\nassistant: Please do not rely on that until we check the saved chats.",
+   "rendered": "[CHAT_S16:R1] (2026-03-02)\nuser: I might be mixing up that detail.\nassistant: Please do not rely on that until we check the saved chats."
+  },
+  {
+   "uid": "CHAT_S17:R1",
+   "session_id": "CHAT_S17",
+   "date": "2026-03-04",
+   "text": "user: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.",
+   "rendered": "[CHAT_S17:R1] (2026-03-04)\nuser: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.\nimage:\nimage_id: B5:1\nimage_caption: This is a screenshot of a digital messaging interface, likely from a team chat application, showing a PTO request conversation dated March 4, 2024, at work 1:1. The interface features a light gray background with three message bubbles: two from Priya (with a smiling woman’s avatar) and one from Marcus (with a smiling man’s avatar), all positioned in a top-to-bottom chronological order. The visible text includes a PTO request for\n"
+  },
+  {
+   "uid": "CHAT_S18:R1",
+   "session_id": "CHAT_S18",
+   "date": "2026-03-08",
+   "text": "user: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.",
+   "rendered": "[CHAT_S18:R1] (2026-03-08)\nuser: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.\nimage:\nimage_id: F4:1\nimage_caption: This is a screenshot of a digital messaging interface, likely from a mobile or desktop app, showing a group chat titled “Family chat — what’s everyone doing Saturday?” dated 2024-03-08. The interface features three user avatars—two women and one man—displayed in circular profile pictures at the top right of each message bubble, with the messages arranged vertically in chronological order. The visible text includes a conversation between three participants: Hellen\n"
+  },
+  {
+   "uid": "CHAT_S18:R2",
+   "session_id": "CHAT_S18",
+   "date": "2026-03-08",
+   "text": "user: Here is another screenshot from the same chat.\nassistant: I'll treat this as part of the same chat.",
+   "rendered": "[CHAT_S18:R2] (2026-03-08)\nuser: Here is another screenshot from the same chat.\nassistant: I'll treat this as part of the same chat.\nimage:\nimage_id: F4:2\nimage_caption: This is a screenshot of a digital messaging app interface, likely from a mobile device, showing a group chat titled “Weekend Plans” dated “2024-03-08” under the “family - group” category. The chat contains three visible participants: Mia (with a “yay” message), Tomas (with “thanks mom”), and Helen (with “ok loves”), each represented by a circular profile picture. The interface features a light gray background\n"
+  },
+  {
+   "uid": "CHAT_S19:R1",
+   "session_id": "CHAT_S19",
+   "date": "2026-03-11",
+   "text": "user: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.",
+   "rendered": "[CHAT_S19:R1] (2026-03-11)\nuser: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.\nimage:\nimage_id: T4:1\nimage_caption: This is a screenshot of a digital chat interface from an app called “Truce,” dated 2024-03-11, showing a personal conversation between two users, Jordan and Elena. The interface features a light gray background with three message bubbles: two from Jordan (with a circular profile photo of a smiling woman) and one from Elena (with a circular profile photo of a woman with dark hair), arranged vertically in a left-to-right conversation flow. The\n"
+  },
+  {
+   "uid": "CHAT_S19:R2",
+   "session_id": "CHAT_S19",
+   "date": "2026-03-11",
+   "text": "user: Here is another screenshot from the same chat.\nassistant: I'll treat this as part of the same chat.",
+   "rendered": "[CHAT_S19:R2] (2026-03-11)\nuser: Here is another screenshot from the same chat.\nassistant: I'll treat this as part of the same chat.\nimage:\nimage_id: T4:2\nimage_caption: This is a screenshot of a digital messaging interface from the app “Truce,” dated March 11, 2024, showing a personal chat between two users, Jordan and Elena. The interface features a light gray background with two circular profile pictures — one of a smiling woman on the left and one of a woman with a neutral expression on the right — positioned at the top of the screen. The visible text includes a message from Jordan: “if we ever cross\n"
+  },
+  {
+   "uid": "CHAT_S20:R1",
+   "session_id": "CHAT_S20",
+   "date": "2026-03-13",
+   "text": "user: I might be mixing up that detail.\nassistant: Please do not rely on that until we check the saved chats.",
+   "rendered": "[CHAT_S20:R1] (2026-03-13)\nuser: I might be mixing up that detail.\nassistant: Please do not rely on that until we check the saved chats."
+  },
+  {
+   "uid": "CHAT_S21:R1",
+   "session_id": "CHAT_S21",
+   "date": "2026-03-15",
+   "text": "user: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.",
+   "rendered": "[CHAT_S21:R1] (2026-03-15)\nuser: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.\nimage:\nimage_id: R3:1\nimage_caption: This image is a screenshot of a mobile messaging app interface, displaying a conversation between two individuals, Sara and Priya, regarding a gallery opening event. The chat is timestamped “2024-03-15” and shows a dialogue with three messages exchanged, including a time of “6pm” and a location “Hayes Valley.” The interface features a light gray background with rounded profile pictures of two women—Sara and Priya—positioned at\n"
+  },
+  {
+   "uid": "CHAT_S22:R1",
+   "session_id": "CHAT_S22",
+   "date": "2026-03-18",
+   "text": "user: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.",
+   "rendered": "[CHAT_S22:R1] (2026-03-18)\nuser: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.\nimage:\nimage_id: B6:1\nimage_caption: This is a screenshot of a digital messaging interface, likely from a collaboration tool, showing a conversation titled “Marketing Refresh Kickoff” dated March 18, 2024, at 11:00 AM, with a “cross-team” label. The interface features a light gray background with a top bar displaying the title and time, followed by a vertical list of four message bubbles, each accompanied by a circular profile picture of a different person. The messages\n"
+  },
+  {
+   "uid": "CHAT_S22:R2",
+   "session_id": "CHAT_S22",
+   "date": "2026-03-18",
+   "text": "user: Here is another screenshot from the same chat.\nassistant: I'll treat this as part of the same chat.",
+   "rendered": "[CHAT_S22:R2] (2026-03-18)\nuser: Here is another screenshot from the same chat.\nassistant: I'll treat this as part of the same chat.\nimage:\nimage_id: B6:2\nimage_caption: This is a digital screenshot of a messaging interface, likely from a team chat application, showing a conversation titled “Marketing Refresh Kickoff” dated March 18, 2024, at 11:00 AM. The interface features three circular profile pictures on the left, each belonging to a participant in the chat — Jordan, Daniel, and another unnamed user — with their messages displayed in gray speech bubbles on the right. The visible text includes a discussion about\n"
+  },
+  {
+   "uid": "CHAT_S23:R1",
+   "session_id": "CHAT_S23",
+   "date": "2026-03-19",
+   "text": "user: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.",
+   "rendered": "[CHAT_S23:R1] (2026-03-19)\nuser: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.\nimage:\nimage_id: R3b:1\nimage_caption: This is a screenshot of a digital messaging interface, likely from a mobile or desktop app, showing a conversation titled “Gallery Rescheduled” dated March 19, 2024, at 6:19 PM. The chat involves two individuals, Sara and Priya, discussing the rescheduling of a gallery event from an earlier date to April 4, with the new time set for 6 PM at Hayes Valley. The interface features a light gray background,\n"
+  },
+  {
+   "uid": "CHAT_S24:R1",
+   "session_id": "CHAT_S24",
+   "date": "2026-03-22",
+   "text": "user: I might be mixing up that detail.\nassistant: Please do not rely on that until we check the saved chats.",
+   "rendered": "[CHAT_S24:R1] (2026-03-22)\nuser: I might be mixing up that detail.\nassistant: Please do not rely on that until we check the saved chats."
+  },
+  {
+   "uid": "CHAT_S25:R1",
+   "session_id": "CHAT_S25",
+   "date": "2026-03-25",
+   "text": "user: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.",
+   "rendered": "[CHAT_S25:R1] (2026-03-25)\nuser: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.\nimage:\nimage_id: F3b:1\nimage_caption: This is a screenshot of a digital messaging interface, likely from a mobile or desktop application, showing a conversation between two individuals named Helen and Tomas regarding driving lessons. The interface features a light gray background with two circular profile pictures — one of a woman with dark hair and one of a man with short dark hair — positioned at the top right and bottom right respectively. The visible text includes a message from Helen stating she changed her mind on driving lessons, followed by Tomas’s response “wait\n"
+  },
+  {
+   "uid": "CHAT_S26:R1",
+   "session_id": "CHAT_S26",
+   "date": "2026-03-29",
+   "text": "user: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.",
+   "rendered": "[CHAT_S26:R1] (2026-03-29)\nuser: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.\nimage:\nimage_id: T5:1\nimage_caption: This is a screenshot of a digital chat interface titled “Awkward Coincidence” dated 2024-03-29, showing a personal conversation between two individuals, Elena and Ryan, with a third person, Daniel, referenced in the dialogue. The interface features a light gray background with two circular profile pictures — one of a man with dark hair and a beard, and one of a woman with dark hair — positioned at the top right and bottom right\n"
+  },
+  {
+   "uid": "CHAT_S26:R2",
+   "session_id": "CHAT_S26",
+   "date": "2026-03-29",
+   "text": "user: Here is another screenshot from the same chat.\nassistant: I'll treat this as part of the same chat.",
+   "rendered": "[CHAT_S26:R2] (2026-03-29)\nuser: Here is another screenshot from the same chat.\nassistant: I'll treat this as part of the same chat.\nimage:\nimage_id: T5:2\nimage_caption: This is a screenshot of a digital chat interface titled “Awkward Coincidence,” dated March 29, 2024, with a 1:1 personal conversation between two users, Elena and Ryan. The interface features a light gray background with two circular profile pictures — one of a woman (Elena) on the top right and one of a man (Ryan) on the bottom left — each accompanied by their respective messages in blue speech bubbles. The\n"
+  },
+  {
+   "uid": "CHAT_S27:R1",
+   "session_id": "CHAT_S27",
+   "date": "2026-03-30",
+   "text": "user: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.",
+   "rendered": "[CHAT_S27:R1] (2026-03-30)\nuser: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.\nimage:\nimage_id: B6b:1\nimage_caption: This is a screenshot of a digital messaging interface from an app called “Mentor Switch,” dated March 1, 2024, with a work-related conversation between two individuals, Marcus and Daniel. The interface features a light gray background with a top bar displaying the app name and date, and a bottom message input field. Four circular profile pictures are visible, each belonging to one of the participants, arranged vertically on the left side of the chat window. The visible\n"
+  },
+  {
+   "uid": "CHAT_S28:R1",
+   "session_id": "CHAT_S28",
+   "date": "2026-04-02",
+   "text": "user: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.",
+   "rendered": "[CHAT_S28:R1] (2026-04-02)\nuser: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.\nimage:\nimage_id: B7:1\nimage_caption: This is a screenshot of a digital chat interface from a project review conversation dated 2026-04-02, likely within a work group or team collaboration platform. The interface displays a vertical list of user avatars on the left, each paired with a message bubble on the right, showing a dialogue between Marcus, Daniel, and Jordan discussing project progress, including design token migration and upcoming tasks. The color scheme is minimalistic, with a light gray background and\n"
+  },
+  {
+   "uid": "CHAT_S28:R2",
+   "session_id": "CHAT_S28",
+   "date": "2026-04-02",
+   "text": "user: Here is another screenshot from the same chat.\nassistant: I'll treat this as part of the same chat.",
+   "rendered": "[CHAT_S28:R2] (2026-04-02)\nuser: Here is another screenshot from the same chat.\nassistant: I'll treat this as part of the same chat.\nimage:\nimage_id: B7:2\nimage_caption: This is a screenshot of a digital chat interface from a work group conversation dated April 2, 2026, titled “Project Review.” The interface displays three circular profile pictures on the left, each belonging to a participant—Daniel, Jordan, and Marcus—whose names appear above their respective messages. The messages are in light gray bubbles against a pale blue-gray background, with visible text indicating a quick team update: Daniel notes no blockers after verifying colors with Jordan, Jordan\n"
+  },
+  {
+   "uid": "CHAT_S29:R1",
+   "session_id": "CHAT_S29",
+   "date": "2026-04-05",
+   "text": "user: I might be mixing up that detail.\nassistant: Please do not rely on that until we check the saved chats.",
+   "rendered": "[CHAT_S29:R1] (2026-04-05)\nuser: I might be mixing up that detail.\nassistant: Please do not rely on that until we check the saved chats."
+  },
+  {
+   "uid": "CHAT_S30:R1",
+   "session_id": "CHAT_S30",
+   "date": "2026-04-09",
+   "text": "user: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.",
+   "rendered": "[CHAT_S30:R1] (2026-04-09)\nuser: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.\nimage:\nimage_id: B7b:1\nimage_caption: This is a screenshot of a digital chat interface from a project management or messaging platform, dated April 9, 2026, under the “Project Delay” conversation within a “work” group. Four participants are visible: Daniel, Jordan, Marcus, and another unnamed user, each with a circular profile picture, arranged vertically on the left side of the screen. The chat contains four messages discussing a critical bug in a component library, confirming a delay in the hero section\n"
+  },
+  {
+   "uid": "CHAT_S31:R1",
+   "session_id": "CHAT_S31",
+   "date": "2026-04-10",
+   "text": "user: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.",
+   "rendered": "[CHAT_S31:R1] (2026-04-10)\nuser: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.\nimage:\nimage_id: F5:1\nimage_caption: This is a digital screenshot of a mobile messaging app interface dated April 10, 2024, showing a conversation between two users, Tomas and Helen, regarding Tomas’s passing of a learner’s permit test. The interface features a light gray background with two circular profile pictures — one of a man (Tomas) on the left and one of a woman (Helen) on the right — positioned at the top of the screen. The visible text includes celebratory\n"
+  },
+  {
+   "uid": "CHAT_S32:R1",
+   "session_id": "CHAT_S32",
+   "date": "2026-04-12",
+   "text": "user: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.",
+   "rendered": "[CHAT_S32:R1] (2026-04-12)\nuser: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.\nimage:\nimage_id: B5b:1\nimage_caption: This is a screenshot of a digital chat conversation between two individuals, Priya and Harriet, displayed in a light gray-themed messaging interface with a timestamp of “2024-04-12 work: 1:1” at the top. The chat contains three messages: Priya informs Harriet that her PTO request is canceled due to a family rescheduling, Harriet responds with a “no, sorry to hear” and mentions she’ll resub\n"
+  },
+  {
+   "uid": "CHAT_S33:R1",
+   "session_id": "CHAT_S33",
+   "date": "2026-04-13",
+   "text": "user: I might be mixing up that detail.\nassistant: Please do not rely on that until we check the saved chats.",
+   "rendered": "[CHAT_S33:R1] (2026-04-13)\nuser: I might be mixing up that detail.\nassistant: Please do not rely on that until we check the saved chats."
+  },
+  {
+   "uid": "CHAT_S34:R1",
+   "session_id": "CHAT_S34",
+   "date": "2026-04-15",
+   "text": "user: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.",
+   "rendered": "[CHAT_S34:R1] (2026-04-15)\nuser: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.\nimage:\nimage_id: B8:1\nimage_caption: This is a screenshot of a digital chat interface from a PR Review Help application, dated June 4, 2024, at 15:15, with a work label “work 1.” The interface features two users, Daniel and Priya, engaged in a professional dialogue about handling harsh feedback on a PR. The chat displays two messages from Daniel and two from Priya, with a light blue background and a white message input bar at the bottom.\n"
+  },
+  {
+   "uid": "CHAT_S35:R1",
+   "session_id": "CHAT_S35",
+   "date": "2026-04-19",
+   "text": "user: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.",
+   "rendered": "[CHAT_S35:R1] (2026-04-19)\nuser: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.\nimage:\nimage_id: R4:1\nimage_caption: This is a screenshot of a digital chat interface, likely from a messaging app, showing a conversation titled “Lease Renewal” dated 2026-04-19, between two users, Sara and Priya. The interface features a light gray background with rounded message bubbles in blue and white, containing text exchanges about a landlord’s desire to renew a lease and Priya’s tentative agreement. Four circular profile pictures of a smiling woman with brown hair are aligned\n"
+  },
+  {
+   "uid": "CHAT_S35:R2",
+   "session_id": "CHAT_S35",
+   "date": "2026-04-19",
+   "text": "user: Here is another screenshot from the same chat.\nassistant: I'll treat this as part of the same chat.",
+   "rendered": "[CHAT_S35:R2] (2026-04-19)\nuser: Here is another screenshot from the same chat.\nassistant: I'll treat this as part of the same chat.\nimage:\nimage_id: R4:2\nimage_caption: This is a digital screenshot of a text message conversation from a mobile chat interface, dated June 4, 2022, under the title “Lease Renewal” for apartment 1.1. The interface displays three messages exchanged between two users, Priya and Sara, with three circular profile pictures of women on the right side of the screen, each corresponding to a message sent by Priya. The messages are in a clean, light gray background with white text\n"
+  },
+  {
+   "uid": "CHAT_S36:R1",
+   "session_id": "CHAT_S36",
+   "date": "2026-04-22",
+   "text": "user: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.",
+   "rendered": "[CHAT_S36:R1] (2026-04-22)\nuser: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.\nimage:\nimage_id: T6:1\nimage_caption: This is a screenshot of a group chat interface from a messaging app, dated June 4, 2022, titled “Friend Birthday.” The chat involves three participants—Elena, Ryan, and Jordan—discussing a friend’s birthday party on Saturday, with the group’s name being “personal” and the message thread appearing in a light gray background with blue circular profile pictures. The visible text includes a birthday announcement, confirmations of attendance, and a note\n"
+  },
+  {
+   "uid": "CHAT_S36:R2",
+   "session_id": "CHAT_S36",
+   "date": "2026-04-22",
+   "text": "user: Here is another screenshot from the same chat.\nassistant: I'll treat this as part of the same chat.",
+   "rendered": "[CHAT_S36:R2] (2026-04-22)\nuser: Here is another screenshot from the same chat.\nassistant: I'll treat this as part of the same chat.\nimage:\nimage_id: T6:2\nimage_caption: This is a screenshot of a group chat titled “Friend Birthday” dated “2024-04-22” from a personal group, featuring three participants: Jordan, Elena, and Ryan. The interface displays a light gray background with a white message input bar at the bottom, and the messages are arranged in a vertical timeline with user avatars to the left of each message. The visible text includes a conversation about coordinating gifts and wine for a birthday, with Jordan\n"
+  },
+  {
+   "uid": "CHAT_S37:R1",
+   "session_id": "CHAT_S37",
+   "date": "2026-04-23",
+   "text": "user: I might be mixing up that detail.\nassistant: Please do not rely on that until we check the saved chats.",
+   "rendered": "[CHAT_S37:R1] (2026-04-23)\nuser: I might be mixing up that detail.\nassistant: Please do not rely on that until we check the saved chats."
+  },
+  {
+   "uid": "CHAT_S38:R1",
+   "session_id": "CHAT_S38",
+   "date": "2026-04-26",
+   "text": "user: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.",
+   "rendered": "[CHAT_S38:R1] (2026-04-26)\nuser: Please save this chat screenshot.\nassistant: I'll keep this chat screenshot for you.\nimage:\nimage_id: R4b:1\nimage_caption: This is a screenshot of a mobile messaging app interface, displaying a conversation between two individuals, Priya and Sara, regarding a lease renewal. The chat window is set against a light gray background with a white message input bar at the bottom, and the timestamp “2026-04-26” and “1:1” indicating the date and time of the message. The visible text includes messages like “Let’s renew,” “Wait really?”, “Was\n"
+  },
+  {
+   "uid": "CHAT_S39:R1",
+   "session_id": "CHAT_S39",
+   "date": "2026-04-28",
+   "text": "user: I might be mixing up that detail.\nassistant: Please do not rely on that until we check the saved chats.",
+   "rendered": "[CHAT_S39:R1] (2026-04-28)\nuser: I might be mixing up that detail.\nassistant: Please do not rely on that until we check the saved chats."
+  }
+ ],
+ "sessions": [
+  "CHAT_S1",
+  "CHAT_S10",
+  "CHAT_S11",
+  "CHAT_S12",
+  "CHAT_S13",
+  "CHAT_S14",
+  "CHAT_S15",
+  "CHAT_S16",
+  "CHAT_S17",
+  "CHAT_S18",
+  "CHAT_S19",
+  "CHAT_S2",
+  "CHAT_S20",
+  "CHAT_S21",
+  "CHAT_S22",
+  "CHAT_S23",
+  "CHAT_S24",
+  "CHAT_S25",
+  "CHAT_S26",
+  "CHAT_S27",
+  "CHAT_S28",
+  "CHAT_S29",
+  "CHAT_S3",
+  "CHAT_S30",
+  "CHAT_S31",
+  "CHAT_S32",
+  "CHAT_S33",
+  "CHAT_S34",
+  "CHAT_S35",
+  "CHAT_S36",
+  "CHAT_S37",
+  "CHAT_S38",
+  "CHAT_S39",
+  "CHAT_S4",
+  "CHAT_S5",
+  "CHAT_S6",
+  "CHAT_S7",
+  "CHAT_S8",
+  "CHAT_S9"
+ ],
+ "h3": [
+  {
+   "text": "[memory note CHAT_S1:R1 .. CHAT_S1:R1] (2026-01-09)\n- S1:R1, 2026-01-09: User requests to save chat screenshot.\n- Assistant responds: “I’ll keep this chat screenshot for you.”\n- Image F1:1: Screenshot of",
+   "tokens": 81,
+   "units": [
+    "CHAT_S1:R1"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S2:R1 .. CHAT_S2:R2] (2026-01-12)\n- [CHAT_S2:R1] 2026-01-12: User requests to save chat screenshot. Assistant confirms retention. Image B1:1 shows “Sprint Planning” chat (2024-01-12, work item #1) between Marcus (glasses, dark shirt) and Priya (dark hair), in light gray window.\n- [CHAT_S2:R2] 2026-01-12: User provides another screenshot. Assistant treats as continuation. Image B1:2 shows same chat (2024-01-12, work",
+   "tokens": 165,
+   "units": [
+    "CHAT_S2:R1",
+    "CHAT_S2:R2"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S3:R1 .. CHAT_S3:R2] (2026-01-18)\n- [CHAT_S3:R1] 2026-01-18: User requests saving chat screenshot. Assistant confirms retention. Image T1:1 shows chat between Ryan (left) and Elena (right), dated “Six Months” (2024-01-18), 1:1 private chat, light gray background.\n- [CHAT_S3:R2] 2026-01-18: User provides second screenshot. Assistant treats as continuation. Image T1:2 shows same chat, dated 2024-06-18 at 1:18",
+   "tokens": 165,
+   "units": [
+    "CHAT_S3:R1",
+    "CHAT_S3:R2"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S4:R1 .. CHAT_S4:R2] (2026-01-22)\n- [CHAT_S4:R1] 2026-01-22: User requests saving chat screenshot. Assistant confirms. Image B2:1 shows 2024-01-22 “work group” chat with Marcus, Daniel, Priya; light gray background, white bubbles; messages: “Welcome Daniel!”, “Thanks both.”  \n- [CHAT_S4:R2] 2026-01-22: User provides another screenshot. Assistant treats as same chat. Image B2:2 shows 2024-01-22 “work group” chat with",
+   "tokens": 165,
+   "units": [
+    "CHAT_S4:R1",
+    "CHAT_S4:R2"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S5:R1 .. CHAT_S5:R1] (2026-0",
+   "tokens": 26,
+   "units": [
+    "CHAT_S5:R1"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S6:R1 .. CHAT_S6:R1] (2026-01-26)\n- 2026-01-26: User requested to save chat screenshot.\n- Assistant responded: “I’ll keep this chat screenshot for you.”\n- Image R1:1: Screenshot of mobile messaging app chat titled “",
+   "tokens": 81,
+   "units": [
+    "CHAT_S6:R1"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S7:R1 .. CHAT_S7:R1] (2026-01-30)\n- S7:R1, 2026-01-30: User requested saving chat screenshot.\n- Image F2:1: Screenshot of mobile messaging app (likely WhatsApp/iMessage) between “Helen” and",
+   "tokens": 81,
+   "units": [
+    "CHAT_S7:R1"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S8:R1 .. CHAT_S8:R2] (2026-02-02)\n- [CHAT_S8:R1] 2026-02-02: User requests saving screenshot; assistant agrees. Image T2:1 shows chat between Elena (dark hair) and Ryan (light hair), dated 2024-02-02 1:11 AM. \n- [CHAT_S8:R2] 2026-02-02: User provides another screenshot; assistant treats as same chat. Image T2:2 shows chat between Eleana (dark hair) and Ryan (short dark hair), dated 2024-02-02",
+   "tokens": 165,
+   "units": [
+    "CHAT_S8:R1",
+    "CHAT_S8:R2"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S9:R1 .. CHAT_S9:R1] (2026-02-05)\n- [S9:R1] 2026-02-05: User requested saving chat screenshot.\n- Assistant responded: “I’ll keep this chat screenshot for you.”\n- Image B3:1: Screenshot of",
+   "tokens": 81,
+   "units": [
+    "CHAT_S9:R1"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S10:R1 .. CHAT_S10:R1] (2026",
+   "tokens": 26,
+   "units": [
+    "CHAT_S10:R1"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S11:R1 .. CHAT_S11:R2] (2026-02-14)\n- [CHAT_S11:R1] 2026-02-14: User requests saving chat screenshot. Assistant confirms retention. Image F3:1 shows messaging app chat “Driving Lessons” dated 2024-02-14 14:14, between Tomas and Helen (parent visible via profile pic). Light gray bg, white/light blue bubbles. Discusses driving lessons signup in Feb.\n- [CHAT_S11:R2] 2026-02-14: User provides another screenshot. Assistant treats as continuation. Image F3:2 shows same chat,",
+   "tokens": 166,
+   "units": [
+    "CHAT_S11:R1",
+    "CHAT_S11:R2"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S12:R1 .. CHAT_S12:R2] (2026-02-16)\n- [CHAT_S12:R1] 2026-02-16: User requests saving chat screenshot. Assistant confirms retention. Image T3:1 shows 2024-02-16 chat between Jordan, Ryan, Elena; light gray background, white bubbles, 4 messages, circular profile pics.\n- [CHAT_S12:R2] 2026-02-16: User provides another screenshot. Assistant treats as continuation. Image T3:2 shows 2024-02-16 1:16 AM chat titled “Boundary”; three",
+   "tokens": 166,
+   "units": [
+    "CHAT_S12:R1",
+    "CHAT_S12:R2"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S13:R1 .. CHAT_S13:R1] (2026-02-19)\n- S13:R1, 2026-02-19: User requests saving chat screenshot.\n- Assistant responds: “I’ll keep this chat screenshot for you.”\n- Image B4:1: S",
+   "tokens": 81,
+   "units": [
+    "CHAT_S13:R1"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S14:R1 .. CHAT_S14:R1] (2026",
+   "tokens": 26,
+   "units": [
+    "CHAT_S14:R1"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S15:R1 .. CHAT_S15:R2] (2026-02-23)\n- [CHAT_S15:R1] 2026-02-23: User requests to save chat screenshot. Assistant confirms retention.  \n  Image R2:1: Slack chat “Late-Night Slack” (2024-02-23, 1:1), users Sara & Priya. 4 messages: Sara (laptop pings), Priya (apology/mute), Sara (thin wall plea), Priya (Done).  \n- [CHAT_S15:R2] 2026-02-23: User uploads second screenshot. Assistant treats as",
+   "tokens": 166,
+   "units": [
+    "CHAT_S15:R1",
+    "CHAT_S15:R2"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S16:R1 .. CHAT_S16:R1] (2026",
+   "tokens": 26,
+   "units": [
+    "CHAT_S16:R1"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S17:R1 .. CHAT_S17:R1] (2026-03-04)\n- S17:R1, 2026-03-04: User requested saving chat screenshot.\n- Assistant responded: “I’ll keep this chat screenshot for you.”\n- Image B5:1: S",
+   "tokens": 81,
+   "units": [
+    "CHAT_S17:R1"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S18:R1 .. CHAT_S18:R2] (2026-03-08)\n- [CHAT_S18:R1] 2026-03-08: User requests saving chat screenshot. Assistant confirms. Image F4:1 shows “Family chat — what’s everyone doing Saturday?” (2024-03-08) with avatars of two women, one man. Messages include Hellen’s text.\n- [CHAT_S18:R2] 2026-03-08: User sends another screenshot. Assistant treats as same chat. Image F4:2 shows “Weekend Plans” (2024-03-08) under",
+   "tokens": 166,
+   "units": [
+    "CHAT_S18:R1",
+    "CHAT_S18:R2"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S19:R1 .. CHAT_S19:R2] (2026-03-11)\n- [CHAT_S19:R1] 2026-03-11: User requests to save chat screenshot. Assistant confirms retention. Image T4:1 shows “Truce” app chat (2024-03-11) between Jordan & Elena; light gray background, 3 message bubbles, Jordan’s profile (smiling woman), Elena’s (dark hair), left-to-right flow.\n- [CHAT_S19:R2] 2026-03-11: User provides another screenshot. Assistant treats as continuation. Image T4:2 shows “Truce” app",
+   "tokens": 166,
+   "units": [
+    "CHAT_S19:R1",
+    "CHAT_S19:R2"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S20:R1 .. CHAT_S20:R1] (2026",
+   "tokens": 26,
+   "units": [
+    "CHAT_S20:R1"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S21:R1 .. CHAT_S21:R1] (2026-03-15)\n- S21:R1, 2026-03-15: User requests to save chat screenshot.\n- Image R3:1: Screenshot of mobile messaging app chat between Sara and Priya.\n-",
+   "tokens": 81,
+   "units": [
+    "CHAT_S21:R1"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S22:R1 .. CHAT_S22:R2] (2026-03-18)\n- [CHAT_S22:R1] 2026-03-18: User requests to save chat screenshot. Assistant confirms retention. Image B6:1 shows “Marketing Refresh Kickoff” chat, March 18, 2024, 11:00 AM, cross-team, light gray background, 4 message bubbles, 4 profile pics.\n- [CHAT_S22:R2] 2026-03-18: User provides another screenshot. Assistant treats as part of same chat. Image B6:2 shows same chat, 3 profile pics (Jordan",
+   "tokens": 166,
+   "units": [
+    "CHAT_S22:R1",
+    "CHAT_S22:R2"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S23:R1 .. CHAT_S23:R1] (2026-03-19)\n- S23:R1, 2026-03-19: User requests saving chat screenshot.\n- Image R3b:1: Screenshot of “Gallery Rescheduled” chat (March 19",
+   "tokens": 81,
+   "units": [
+    "CHAT_S23:R1"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S24:R1 .. CHAT_S24:R1] (2026",
+   "tokens": 26,
+   "units": [
+    "CHAT_S24:R1"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S25:R1 .. CHAT_S25:R1] (2026-03-25)\n- S25:R1, 2026-03-25: User requests to save chat screenshot.\n- Assistant responds: “I’ll keep this chat screenshot for you.”\n- Image F3b:1",
+   "tokens": 81,
+   "units": [
+    "CHAT_S25:R1"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S26:R1 .. CHAT_S26:R2] (2026-03-29)\n- [CHAT_S26:R1] 2026-03-29: User requests saving chat screenshot. Assistant confirms retention. Image T5:1 shows “Awkward Coincidence” (2024-03-29) chat between Elena, Ryan, Daniel; light gray background; profile pics: man (top right), woman (bottom right).\n- [CHAT_S26:R2] 2026-03-29: User uploads second screenshot. Assistant treats as continuation. Image T5:2 shows same chat; profile pics: woman (Elena, top",
+   "tokens": 166,
+   "units": [
+    "CHAT_S26:R1",
+    "CHAT_S26:R2"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S27:R1 .. CHAT_S27:R1] (2026-03-30)\n- S27:R1, 2026-03-30: User requested saving chat screenshot.\n- Image B6b:1: Screenshot from “Mentor Switch” app, dated March",
+   "tokens": 80,
+   "units": [
+    "CHAT_S27:R1"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S28:R1 .. CHAT_S28:R2] (2026-04-02)\n- [CHAT_S28:R1] 2026-04-02: User requests saving chat screenshot; assistant agrees. Image B7:1 shows chat interface with avatars of Marcus, Daniel, Jordan; discusses design token migration; light gray background.\n- [CHAT_S28:R2] 2026-04-02: User uploads second screenshot; assistant treats as continuation. Image B7:2 shows same chat, titled “Project Review”; profile pics of Daniel, Jordan, Marcus; pale blue-gray background; Daniel notes no blockers after color verification with Jordan.",
+   "tokens": 161,
+   "units": [
+    "CHAT_S28:R1",
+    "CHAT_S28:R2"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S29:R1 .. CHAT_S29:R1] (2026",
+   "tokens": 26,
+   "units": [
+    "CHAT_S29:R1"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S30:R1 .. CHAT_S30:R1] (2026-04-09)\n- S30:R1, 2026-04-09: User requests saving chat screenshot.\n- Assistant responds: “I’ll keep this chat screenshot for you.”\n- Image B7b:1:",
+   "tokens": 81,
+   "units": [
+    "CHAT_S30:R1"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S31:R1 .. CHAT_S31:R1] (2026-04-10)\n- S31:R1, 2026-04-10: User requests to save chat screenshot.\n- Image F5:1: Screenshot dated April 10, 2024,",
+   "tokens": 81,
+   "units": [
+    "CHAT_S31:R1"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S32:R1 .. CHAT_S32:R1] (2026-04-12)\n- S32:R1, 2026-04-12: User requests saving chat screenshot.\n- Assistant responds: “I’ll keep this chat screenshot for you.”\n- Image B5b:1:",
+   "tokens": 81,
+   "units": [
+    "CHAT_S32:R1"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S33:R1 .. CHAT_S33:R1] (2026",
+   "tokens": 26,
+   "units": [
+    "CHAT_S33:R1"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S34:R1 .. CHAT_S34:R1] (2026-04-15)\n- S34:R1, 2026-04-15: User requests saving chat screenshot.\n- Image B8:1: Screenshot from PR Review Help app, June 4, 20",
+   "tokens": 81,
+   "units": [
+    "CHAT_S34:R1"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S35:R1 .. CHAT_S35:R2] (2026-04-19)\n- [CHAT_S35:R1] 2026-04-19: User requests to save chat screenshot. Assistant agrees. Image R4:1 shows “Lease Renewal” chat (Sara & Priya), light gray bg, blue/white bubbles, dated 2026-04-19. Four circular profile pics of smiling woman with brown hair.\n- [CHAT_S35:R2] 2026-04-19: User sends another screenshot. Assistant treats as part of same chat. Image R4:2 shows “Lease Renewal” chat",
+   "tokens": 166,
+   "units": [
+    "CHAT_S35:R1",
+    "CHAT_S35:R2"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S36:R1 .. CHAT_S36:R2] (2026-04-22)\n- [CHAT_S36:R1] 2026-04-22: User requests saving chat screenshot. Assistant agrees. Image T6:1: Group chat “Friend Birthday” (June 4, 2022), participants Elena, Ryan, Jordan. Light gray bg, blue circular avatars. Messages: birthday party Sat, attendance confirmations, group name “personal”.  \n- [CHAT_S36:R2] 2026-04-22: User provides another screenshot. Assistant treats as part of same chat. Image T6:2: Same group chat “Friend Birthday",
+   "tokens": 166,
+   "units": [
+    "CHAT_S36:R1",
+    "CHAT_S36:R2"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S37:R1 .. CHAT_S37:R1] (2026",
+   "tokens": 26,
+   "units": [
+    "CHAT_S37:R1"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S38:R1 .. CHAT_S38:R1] (2026-04-26)\n- 2026-04-26: User requested to save chat screenshot.\n- Assistant responded: “I’ll keep this chat screenshot for you.”\n- Image R4b:1: Screenshot of mobile messaging app",
+   "tokens": 81,
+   "units": [
+    "CHAT_S38:R1"
+   ]
+  },
+  {
+   "text": "[memory note CHAT_S39:R1 .. CHAT_S39:R1] (2026",
+   "tokens": 26,
+   "units": [
+    "CHAT_S39:R1"
+   ]
+  }
+ ],
+ "h2": [
+  {
+   "text": "[proto 0: CHAT_S1:R1 .. CHAT_S8:R1; 9 eps; 2026-01-09..2026-02-02]\nUser consistently requests screenshot saving; assistant responds with “I’ll keep this chat screenshot for you.”  \n- [PRIORITY] [CHAT_S1:R1] 2026-01-09: Helen & Tomas, “Project Reminder” 2024-01-09, 1:1, light gray, dark-haired woman, dark-haired man.  \n- [PRIORITY] [CHAT_S2:R1] 2026-01-12: Marcus & Priya, “Sprint Planning” 2024-01-12, work item #1, light gray, Marcus (glasses/dark shirt), Priya (dark hair).  \n- [PRIORITY] [CHAT_S3:R1] 2026-01-18: Ryan & Elena, “Six Months” 2024-01-18, 1:1, light gray, Ryan (left, man), Elena (right, woman).  \n- [PRIORITY] [CHAT_S4:R1] 2026-01-22: Marcus, Daniel, Priya, “work group” 2024-01-22, light gray, three users, profile pics, messages: “Welcome Daniel!”  \n- [CHAT_S7:R1] 2026-01-30: Helen & Mia, “2024-01-30”, 1:1, light gray, dark-haired woman (top), lighter-haired woman (bottom",
+   "tokens": 386,
+   "units": [
+    "CHAT_S1:R1",
+    "CHAT_S2:R1",
+    "CHAT_S2:R2",
+    "CHAT_S3:R1",
+    "CHAT_S3:R2",
+    "CHAT_S4:R1",
+    "CHAT_S4:R2",
+    "CHAT_S7:R1",
+    "CHAT_S8:R1"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "CHAT_S1:R1",
+     "CHAT_S2:R1",
+     "CHAT_S2:R2",
+     "CHAT_S3:R1",
+     "CHAT_S3:R2",
+     "CHAT_S4:R1",
+     "CHAT_S4:R2",
+     "CHAT_S7:R1",
+     "CHAT_S8:R1"
+    ],
+    "sessions": [
+     "CHAT_S1",
+     "CHAT_S2",
+     "CHAT_S3",
+     "CHAT_S4",
+     "CHAT_S7",
+     "CHAT_S8"
+    ],
+    "dates": [
+     "2026-01-09",
+     "2026-01-12",
+     "2026-01-18",
+     "2026-01-22",
+     "2026-01-30",
+     "2026-02-02"
+    ]
+   },
+   "priority": 0.0762300118803978,
+   "first": 0,
+   "last": 10
+  },
+  {
+   "text": "[proto 1: CHAT_S5:R1 .. CHAT_S39:R1; 10 eps; 2026-01-25..2026-04-28]\nPattern: User repeatedly expresses doubt about a detail.  \n- [PRIORITY] [CHAT_S5:R1] 2026-01-25 — Explicitly flagged as surprising; no other episode mirrors this priority flag.  \n- All other episodes (routine) share identical user/assistant exchange across dates:  \n  - [CHAT_S10:R1]–[CHAT_S39:R1] — Dates span 2026-02-08 to",
+   "tokens": 154,
+   "units": [
+    "CHAT_S5:R1",
+    "CHAT_S10:R1",
+    "CHAT_S14:R1",
+    "CHAT_S16:R1",
+    "CHAT_S20:R1",
+    "CHAT_S24:R1",
+    "CHAT_S29:R1",
+    "CHAT_S33:R1",
+    "CHAT_S37:R1",
+    "CHAT_S39:R1"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "CHAT_S5:R1",
+     "CHAT_S10:R1",
+     "CHAT_S14:R1",
+     "CHAT_S16:R1",
+     "CHAT_S20:R1",
+     "CHAT_S24:R1",
+     "CHAT_S29:R1",
+     "CHAT_S33:R1",
+     "CHAT_S37:R1",
+     "CHAT_S39:R1"
+    ],
+    "sessions": [
+     "CHAT_S10",
+     "CHAT_S14",
+     "CHAT_S16",
+     "CHAT_S20",
+     "CHAT_S24",
+     "CHAT_S29",
+     "CHAT_S33",
+     "CHAT_S37",
+     "CHAT_S39",
+     "CHAT_S5"
+    ],
+    "dates": [
+     "2026-01-25",
+     "2026-02-08",
+     "2026-02-21",
+     "2026-03-02",
+     "2026-03-13",
+     "2026-03-22",
+     "2026-04-05",
+     "2026-04-13",
+     "2026-04-23",
+     "2026-04-28"
+    ]
+   },
+   "priority": -0.3967561721801758,
+   "first": 7,
+   "last": 52
+  },
+  {
+   "text": "[proto 2: CHAT_S6:R1 .. CHAT_S35:R2; 3 eps; 2026-01-26..2026-04-19]\n- [PRIORITY] R1 (2026-01-26): Chat titled “Rent + Utilities” (Jan 26, 2022), group “apartment”, 3 profile pics, messages from Priya ($40 split) and Sara.\n- [PRIORITY] R4:1 (2026-04-19): Chat “Lease Renewal”, 2 users (Sara, Priya), 4 profile pics (brown-haired woman), blue/white bubbles.\n- [routine]",
+   "tokens": 165,
+   "units": [
+    "CHAT_S6:R1",
+    "CHAT_S35:R1",
+    "CHAT_S35:R2"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "CHAT_S6:R1",
+     "CHAT_S35:R1",
+     "CHAT_S35:R2"
+    ],
+    "sessions": [
+     "CHAT_S35",
+     "CHAT_S6"
+    ],
+    "dates": [
+     "2026-01-26",
+     "2026-04-19"
+    ]
+   },
+   "priority": 0.32444360852241516,
+   "first": 8,
+   "last": 47
+  },
+  {
+   "text": "[proto 3: CHAT_S8:R2 .. CHAT_S18:R2; 9 eps; 2026-02-02..2026-03-08]\nCommon pattern: User requests screenshot saving or continuity of chat context; assistant responds with retention or consolidation of chat context.\n\n- [CHAT_S8:R2] 2026-02-02: Chat between Eleana & Ryan, dated 2024-02-02, “personal: 1:1”; light gray background; dark-haired woman & man profile pics top-right/bottom-right.\n- [CHAT_S9:R1] 2026-02-05: Daniel & Priya, May 2, 2024, 02:05; man-left/woman-right profile pics atop message bubbles.\n- [CHAT_S11:R2] 2026-02-14: “Driving Lessons” chat, family | 1:1; man-left/woman-right profile pics at top corners.\n- [CHAT_S12:R1] 2026-02-16: Jordan & Ryan, Elena mentioned; white bubbles, sender avatars left; “personal” tab.\n- [CHAT_S12:R2] 2026-02-16: “Boundary” chat, 1:16 AM; three Jordan profile pics stacked vertically; messages about safety & boundaries.\n- [CHAT_S13:",
+   "tokens": 335,
+   "units": [
+    "CHAT_S8:R2",
+    "CHAT_S9:R1",
+    "CHAT_S11:R2",
+    "CHAT_S12:R1",
+    "CHAT_S12:R2",
+    "CHAT_S13:R1",
+    "CHAT_S17:R1",
+    "CHAT_S18:R1",
+    "CHAT_S18:R2"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "CHAT_S8:R2",
+     "CHAT_S9:R1",
+     "CHAT_S11:R2",
+     "CHAT_S12:R1",
+     "CHAT_S12:R2",
+     "CHAT_S13:R1",
+     "CHAT_S17:R1",
+     "CHAT_S18:R1",
+     "CHAT_S18:R2"
+    ],
+    "sessions": [
+     "CHAT_S11",
+     "CHAT_S12",
+     "CHAT_S13",
+     "CHAT_S17",
+     "CHAT_S18",
+     "CHAT_S8",
+     "CHAT_S9"
+    ],
+    "dates": [
+     "2026-02-02",
+     "2026-02-05",
+     "2026-02-14",
+     "2026-02-16",
+     "2026-02-19",
+     "2026-03-04",
+     "2026-03-08"
+    ]
+   },
+   "priority": -0.7065892219543457,
+   "first": 11,
+   "last": 25
+  },
+  {
+   "text": "[proto 4: CHAT_S11:R1 .. CHAT_S31:R1; 3 eps; 2026-02-14..2026-04-10]\n- [CHAT_S11:R1] 2026-02-14: Chat titled “Driving Lessons” between Tomas & Helen; parent visible in profile pic; light gray bg, white/light blue bubbles; timestamp 2024-02-14 14:14.\n- [CHAT_S25:R1] 2",
+   "tokens": 129,
+   "units": [
+    "CHAT_S11:R1",
+    "CHAT_S25:R1",
+    "CHAT_S31:R1"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "CHAT_S11:R1",
+     "CHAT_S25:R1",
+     "CHAT_S31:R1"
+    ],
+    "sessions": [
+     "CHAT_S11",
+     "CHAT_S25",
+     "CHAT_S31"
+    ],
+    "dates": [
+     "2026-02-14",
+     "2026-03-25",
+     "2026-04-10"
+    ]
+   },
+   "priority": -0.5281110405921936,
+   "first": 14,
+   "last": 42
+  },
+  {
+   "text": "[proto 5: CHAT_S15:R1 .. CHAT_S15:R1; 1 eps; 2026-02-23]\nCommon pattern: User requests screenshot preservation; assistant confirms retention.\n\n- [CHAT_S15:R1] 2026-02-23: User requested screenshot save; assistant confirmed. Image shows Slack chat “Late-Night Slack” (2024",
+   "tokens": 96,
+   "units": [
+    "CHAT_S15:R1"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "CHAT_S15:R1"
+    ],
+    "sessions": [
+     "CHAT_S15"
+    ],
+    "dates": [
+     "2026-02-23"
+    ]
+   },
+   "priority": 4.502820014953613,
+   "first": 20,
+   "last": 20
+  },
+  {
+   "text": "[proto 6: CHAT_S15:R2 .. CHAT_S15:R2; 1 eps; 2026-02-23]\nCommon pattern: User shares screenshot; assistant confirms chat continuity.  \n- [PRIORITY] R2/2026-02-23: Slack chat dated 2024-02-23, 1:1 AM; users Priya &",
+   "tokens": 96,
+   "units": [
+    "CHAT_S15:R2"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "CHAT_S15:R2"
+    ],
+    "sessions": [
+     "CHAT_S15"
+    ],
+    "dates": [
+     "2026-02-23"
+    ]
+   },
+   "priority": 1.39393150806427,
+   "first": 21,
+   "last": 21
+  },
+  {
+   "text": "[proto 7: CHAT_S19:R1 .. CHAT_S27:R1; 9 eps; 2026-03-11..2026-03-30]\nCommon pattern: User requests screenshot saving; assistant confirms retention; images show chat interfaces with light gray backgrounds, circular profile pics, and timestamps.\n\n- [CHAT_S19:R1] (2026-03-11) — “Truce” app, Jordan & Elena, 2024-03-11, 3 messages, light gray, profile pics: smiling woman (Jordan), dark-haired woman (Elena).\n- [CHAT_S19:R2] (2026-03-11) — “Truce” app, Jordan & Elena, 2024-03-11, 2 profile pics (smiling vs neutral), partial message: “if we ever cross…”\n- [CHAT_S21:R1] (2026-03-15) — Mobile app, Sara & Priya, 2024-03-15, 3 messages, 6pm, Hayes Valley, profile pics: rounded, light gray.\n- [CHAT_S22:R1] (2026-03-18) — Collaboration tool, “Marketing Refresh Kickoff,” 11:00 AM, 4 messages, cross-team, 3 profile pics (Jordan, Daniel, unnamed), light gray.\n- [CHAT_S22:R2] (2026-03-",
+   "tokens": 352,
+   "units": [
+    "CHAT_S19:R1",
+    "CHAT_S19:R2",
+    "CHAT_S21:R1",
+    "CHAT_S22:R1",
+    "CHAT_S22:R2",
+    "CHAT_S23:R1",
+    "CHAT_S26:R1",
+    "CHAT_S26:R2",
+    "CHAT_S27:R1"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "CHAT_S19:R1",
+     "CHAT_S19:R2",
+     "CHAT_S21:R1",
+     "CHAT_S22:R1",
+     "CHAT_S22:R2",
+     "CHAT_S23:R1",
+     "CHAT_S26:R1",
+     "CHAT_S26:R2",
+     "CHAT_S27:R1"
+    ],
+    "sessions": [
+     "CHAT_S19",
+     "CHAT_S21",
+     "CHAT_S22",
+     "CHAT_S23",
+     "CHAT_S26",
+     "CHAT_S27"
+    ],
+    "dates": [
+     "2026-03-11",
+     "2026-03-15",
+     "2026-03-18",
+     "2026-03-19",
+     "2026-03-29",
+     "2026-03-30"
+    ]
+   },
+   "priority": -0.21135419607162476,
+   "first": 26,
+   "last": 37
+  },
+  {
+   "text": "[proto 8: CHAT_S28:R1 .. CHAT_S28:R2; 2 eps; 2026-04-02]\n- [CHAT_S28:R1] 2026-04-02: Screenshot B7:1; participants Marcus, Daniel, Jordan; topic: project review; light gray background; mentions design token migration.\n- [PRIORITY] [CHAT_S28:R2] 2026-04-02: Screenshot B7",
+   "tokens": 119,
+   "units": [
+    "CHAT_S28:R1",
+    "CHAT_S28:R2"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "CHAT_S28:R1",
+     "CHAT_S28:R2"
+    ],
+    "sessions": [
+     "CHAT_S28"
+    ],
+    "dates": [
+     "2026-04-02"
+    ]
+   },
+   "priority": 0.6975849270820618,
+   "first": 38,
+   "last": 39
+  },
+  {
+   "text": "[proto 9: CHAT_S30:R1 .. CHAT_S30:R1; 1 eps; 2026-04-09]\n- [CHAT_S30:R1] 2026-04-09: Screenshot saved; chat titled “Project Delay”; participants: Daniel, Jordan, Marcus, unnamed; topic",
+   "tokens": 82,
+   "units": [
+    "CHAT_S30:R1"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "CHAT_S30:R1"
+    ],
+    "sessions": [
+     "CHAT_S30"
+    ],
+    "dates": [
+     "2026-04-09"
+    ]
+   },
+   "priority": 1.357100009918213,
+   "first": 41,
+   "last": 41
+  },
+  {
+   "text": "[proto 10: CHAT_S32:R1 .. CHAT_S32:R1; 1 eps; 2026-04-12]\n- [CHAT_S32:R1] 2026-04-12: Screenshot of chat between Priya & Harriet (2024-04-1",
+   "tokens": 82,
+   "units": [
+    "CHAT_S32:R1"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "CHAT_S32:R1"
+    ],
+    "sessions": [
+     "CHAT_S32"
+    ],
+    "dates": [
+     "2026-04-12"
+    ]
+   },
+   "priority": 1.4162423610687256,
+   "first": 43,
+   "last": 43
+  },
+  {
+   "text": "[proto 11: CHAT_S34:R1 .. CHAT_S34:R1; 1 eps; 2026-04-15]\n- [CHAT_S34:R1] 2026-04-15: Screenshot saved; image B8:1 shows PR Review Help chat dated June 4, 2",
+   "tokens": 83,
+   "units": [
+    "CHAT_S34:R1"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "CHAT_S34:R1"
+    ],
+    "sessions": [
+     "CHAT_S34"
+    ],
+    "dates": [
+     "2026-04-15"
+    ]
+   },
+   "priority": 1.6714930534362793,
+   "first": 45,
+   "last": 45
+  },
+  {
+   "text": "[proto 12: CHAT_S36:R1 .. CHAT_S36:R2; 2 eps; 2026-04-22]\nCommon pattern: User requests saving screenshots of group chat “Friend Birthday” with participants Elena, Ryan, Jordan.\n\n- [PRIORITY] T6:1 (2026-04-22): Screenshot dated June 4, 2022; messages about birthday party on Saturday; light gray background, blue avatars.\n- [routine] T6:2",
+   "tokens": 119,
+   "units": [
+    "CHAT_S36:R1",
+    "CHAT_S36:R2"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "CHAT_S36:R1",
+     "CHAT_S36:R2"
+    ],
+    "sessions": [
+     "CHAT_S36"
+    ],
+    "dates": [
+     "2026-04-22"
+    ]
+   },
+   "priority": 0.46127623319625854,
+   "first": 48,
+   "last": 49
+  },
+  {
+   "text": "[proto 13: CHAT_S38:R1 .. CHAT_S38:R1; 1 eps; 2026-04-26]\n- [CHAT_S38:R1] 2026-0",
+   "tokens": 57,
+   "units": [
+    "CHAT_S38:R1"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "CHAT_S38:R1"
+    ],
+    "sessions": [
+     "CHAT_S38"
+    ],
+    "dates": [
+     "2026-04-26"
+    ]
+   },
+   "priority": -0.505337119102478,
+   "first": 51,
+   "last": 51
+  },
+  {
+   "text": "[replay 14: CHAT_S1:R1 .. CHAT_S36:R1; 9 eps; 2026-01-09..2026-04-22]\n- **EPISODE S1:R1 (2026-01-09)**: Chat titled “Project Reminder” (2024-01-09 — family: 1:1) between Helen & Tomas. Light gray background. Circular profile pics: Helen (dark hair, smiling), Tomas (short dark hair).\n- **EPISODE S2:R1 (2026-01-12)**: Chat titled “Sprint Planning” (2024-01-12) between Marcus & Priya. Light gray window. Marcus’s avatar: glasses, dark shirt. Priya’s avatar: dark hair.\n- **EPISODE S15:R1 (2026-02-23)**: Slack chat “Late-Night Slack” (2024-02-23 — apartment 1:1) between Sara & Priya. 4 messages: Sara complains about laptop pings; Priya apologizes & promises mute; Sara pleads for thin wall; Priya confirms “Done.”\n- **EPISODE S15:R2 (2026-02-23)**: Same chat.",
+   "tokens": 305,
+   "units": [
+    "CHAT_S1:R1",
+    "CHAT_S2:R1",
+    "CHAT_S15:R1",
+    "CHAT_S15:R2",
+    "CHAT_S23:R1",
+    "CHAT_S28:R2",
+    "CHAT_S32:R1",
+    "CHAT_S34:R1",
+    "CHAT_S36:R1"
+   ],
+   "kind": "replay",
+   "provenance": {
+    "units": [
+     "CHAT_S1:R1",
+     "CHAT_S2:R1",
+     "CHAT_S15:R1",
+     "CHAT_S15:R2",
+     "CHAT_S23:R1",
+     "CHAT_S28:R2",
+     "CHAT_S32:R1",
+     "CHAT_S34:R1",
+     "CHAT_S36:R1"
+    ],
+    "sessions": [
+     "CHAT_S1",
+     "CHAT_S15",
+     "CHAT_S2",
+     "CHAT_S23",
+     "CHAT_S28",
+     "CHAT_S32",
+     "CHAT_S34",
+     "CHAT_S36"
+    ],
+    "dates": [
+     "2026-01-09",
+     "2026-01-12",
+     "2026-02-23",
+     "2026-03-19",
+     "2026-04-02",
+     "2026-04-12",
+     "2026-04-15",
+     "2026-04-22"
+    ]
+   },
+   "priority": 2.346695899963379,
+   "first": 0,
+   "last": 48
+  },
+  {
+   "text": "[replay 15: CHAT_S3:R1 .. CHAT_S35:R1; 10 eps; 2026-01-18..2026-04-19]\n- **S3:R1** (2026-01-18): Chat between Ryan & Elena, “1:1” private, dated “Six Months” (2024-01-18). Light gray background, circular profile pics (Ryan left, Elena right).\n- **S4:R1** (2026-01-22): Workplace chat “work group” with Marcus, Daniel, Priya. Light gray background, white message bubbles. Messages: “Welcome Daniel!”, “Thanks both.”.\n- **S5:R1** (2026-01-25): User notes: “I might be mixing up that detail.” — no saved chat data.\n- **S6:R1** (2026-01-26): Chat “Rent + Utilities” (Jan 26, 2022), “apartment” group. Three smiling women profile pics. Messages: Priya says “$40 rent split”; Sara adds “.\n- **S9:R",
+   "tokens": 280,
+   "units": [
+    "CHAT_S3:R1",
+    "CHAT_S4:R1",
+    "CHAT_S5:R1",
+    "CHAT_S6:R1",
+    "CHAT_S9:R1",
+    "CHAT_S17:R1",
+    "CHAT_S22:R1",
+    "CHAT_S22:R2",
+    "CHAT_S30:R1",
+    "CHAT_S35:R1"
+   ],
+   "kind": "replay",
+   "provenance": {
+    "units": [
+     "CHAT_S3:R1",
+     "CHAT_S4:R1",
+     "CHAT_S5:R1",
+     "CHAT_S6:R1",
+     "CHAT_S9:R1",
+     "CHAT_S17:R1",
+     "CHAT_S22:R1",
+     "CHAT_S22:R2",
+     "CHAT_S30:R1",
+     "CHAT_S35:R1"
+    ],
+    "sessions": [
+     "CHAT_S17",
+     "CHAT_S22",
+     "CHAT_S3",
+     "CHAT_S30",
+     "CHAT_S35",
+     "CHAT_S4",
+     "CHAT_S5",
+     "CHAT_S6",
+     "CHAT_S9"
+    ],
+    "dates": [
+     "2026-01-18",
+     "2026-01-22",
+     "2026-01-25",
+     "2026-01-26",
+     "2026-02-05",
+     "2026-03-04",
+     "2026-03-18",
+     "2026-04-09",
+     "2026-04-19"
+    ]
+   },
+   "priority": 0.7391385436058044,
+   "first": 3,
+   "last": 46
+  },
+  {
+   "text": "[replay 16: CHAT_S7:R1 .. CHAT_S33:R1; 11 eps; 2026-01-30..2026-04-13]\n- **S7:R1 (2026-01-30)**: Chat screenshot saved; users “Helen” and “Mia”; timestamp “2024-01-30”; family count “1:1”; light gray background; two circular profile pics (dark-haired woman, lighter-haired woman).\n- **S11:R1 (2026-02-14)**: Chat titled “Driving Lessons”; users “Tomas” and “Helen”; third participant (parent); timestamp “14:14”; light gray background; white/light blue bubbles.\n- **S13:R1 (2026-02-19)**: Chat “",
+   "tokens": 205,
+   "units": [
+    "CHAT_S7:R1",
+    "CHAT_S10:R1",
+    "CHAT_S11:R1",
+    "CHAT_S12:R2",
+    "CHAT_S13:R1",
+    "CHAT_S18:R2",
+    "CHAT_S21:R1",
+    "CHAT_S24:R1",
+    "CHAT_S26:R2",
+    "CHAT_S28:R1",
+    "CHAT_S33:R1"
+   ],
+   "kind": "replay",
+   "provenance": {
+    "units": [
+     "CHAT_S7:R1",
+     "CHAT_S10:R1",
+     "CHAT_S11:R1",
+     "CHAT_S12:R2",
+     "CHAT_S13:R1",
+     "CHAT_S18:R2",
+     "CHAT_S21:R1",
+     "CHAT_S24:R1",
+     "CHAT_S26:R2",
+     "CHAT_S28:R1",
+     "CHAT_S33:R1"
+    ],
+    "sessions": [
+     "CHAT_S10",
+     "CHAT_S11",
+     "CHAT_S12",
+     "CHAT_S13",
+     "CHAT_S18",
+     "CHAT_S21",
+     "CHAT_S24",
+     "CHAT_S26",
+     "CHAT_S28",
+     "CHAT_S33",
+     "CHAT_S7"
+    ],
+    "dates": [
+     "2026-01-30",
+     "2026-02-08",
+     "2026-02-14",
+     "2026-02-16",
+     "2026-02-19",
+     "2026-03-08",
+     "2026-03-15",
+     "2026-03-22",
+     "2026-03-29",
+     "2026-04-02",
+     "2026-04-13"
+    ]
+   },
+   "priority": -0.28988128900527954,
+   "first": 9,
+   "last": 44
+  },
+  {
+   "text": "[replay 17: CHAT_S4:R2 .. CHAT_S39:R1; 14 eps; 2026-01-22..2026-04-28]\n- **S4-R2 (2026-01-22)**: Chat between Daniel & Marcus (work group, 2024-01-22). Marcus’s message visible. Light background, circular avatars (Daniel left, Marcus right).\n- **S8-R1 (2026-02-02)**: Elena & Ryan chat (2024-02-02, 1:11 AM). Elena’s profile pic (dark hair), Ryan’s (light hair). Light background.\n- **S18-R1 (2026-03-08",
+   "tokens": 187,
+   "units": [
+    "CHAT_S4:R2",
+    "CHAT_S8:R1",
+    "CHAT_S14:R1",
+    "CHAT_S16:R1",
+    "CHAT_S18:R1",
+    "CHAT_S20:R1",
+    "CHAT_S26:R1",
+    "CHAT_S27:R1",
+    "CHAT_S29:R1",
+    "CHAT_S31:R1",
+    "CHAT_S35:R2",
+    "CHAT_S37:R1",
+    "CHAT_S38:R1",
+    "CHAT_S39:R1"
+   ],
+   "kind": "replay",
+   "provenance": {
+    "units": [
+     "CHAT_S4:R2",
+     "CHAT_S8:R1",
+     "CHAT_S14:R1",
+     "CHAT_S16:R1",
+     "CHAT_S18:R1",
+     "CHAT_S20:R1",
+     "CHAT_S26:R1",
+     "CHAT_S27:R1",
+     "CHAT_S29:R1",
+     "CHAT_S31:R1",
+     "CHAT_S35:R2",
+     "CHAT_S37:R1",
+     "CHAT_S38:R1",
+     "CHAT_S39:R1"
+    ],
+    "sessions": [
+     "CHAT_S14",
+     "CHAT_S16",
+     "CHAT_S18",
+     "CHAT_S20",
+     "CHAT_S26",
+     "CHAT_S27",
+     "CHAT_S29",
+     "CHAT_S31",
+     "CHAT_S35",
+     "CHAT_S37",
+     "CHAT_S38",
+     "CHAT_S39",
+     "CHAT_S4",
+     "CHAT_S8"
+    ],
+    "dates": [
+     "2026-01-22",
+     "2026-02-02",
+     "2026-02-21",
+     "2026-03-02",
+     "2026-03-08",
+     "2026-03-13",
+     "2026-03-29",
+     "2026-03-30",
+     "2026-04-05",
+     "2026-04-10",
+     "2026-04-19",
+     "2026-04-23",
+     "2026-04-26",
+     "2026-04-28"
+    ]
+   },
+   "priority": -0.704427182674408,
+   "first": 6,
+   "last": 52
+  },
+  {
+   "text": "[replay 18: CHAT_S2:R2 .. CHAT_S36:R2; 9 eps; 2026-01-12..2026-04-22]\n- EPISODE B1:2 (2024-01-12) — Chat: Marcus & Priya, sprint planning, legacy module, new feature. Light gray bg, blue/light blue bubbles.\n- EPISODE T1:2 (2024-06-18) — Chat: Ryan & Elena, 1:1, 1:18 PM. Light gray bg, man/woman avatars.\n- EP",
+   "tokens": 146,
+   "units": [
+    "CHAT_S2:R2",
+    "CHAT_S3:R2",
+    "CHAT_S8:R2",
+    "CHAT_S11:R2",
+    "CHAT_S12:R1",
+    "CHAT_S19:R1",
+    "CHAT_S19:R2",
+    "CHAT_S25:R1",
+    "CHAT_S36:R2"
+   ],
+   "kind": "replay",
+   "provenance": {
+    "units": [
+     "CHAT_S2:R2",
+     "CHAT_S3:R2",
+     "CHAT_S8:R2",
+     "CHAT_S11:R2",
+     "CHAT_S12:R1",
+     "CHAT_S19:R1",
+     "CHAT_S19:R2",
+     "CHAT_S25:R1",
+     "CHAT_S36:R2"
+    ],
+    "sessions": [
+     "CHAT_S11",
+     "CHAT_S12",
+     "CHAT_S19",
+     "CHAT_S2",
+     "CHAT_S25",
+     "CHAT_S3",
+     "CHAT_S36",
+     "CHAT_S8"
+    ],
+    "dates": [
+     "2026-01-12",
+     "2026-01-18",
+     "2026-02-02",
+     "2026-02-14",
+     "2026-02-16",
+     "2026-03-11",
+     "2026-03-25",
+     "2026-04-22"
+    ]
+   },
+   "priority": -1.7178874015808105,
+   "first": 2,
+   "last": 49
+  }
+ ],
+ "h2_adj": [
+  {
+   "1": 0.5,
+   "2": 0.5,
+   "3": 2.3185198307037354,
+   "6": 0.5,
+   "7": 1.2594311237335205,
+   "8": 0.5,
+   "9": 0.5,
+   "12": 0.5,
+   "14": 1.5,
+   "15": 1.5,
+   "16": 1.5,
+   "17": 1.5,
+   "18": 1.5
+  },
+  {
+   "0": 0.5,
+   "3": 0.6465252637863159,
+   "6": 1.1874048113822937,
+   "12": 0.5,
+   "13": 1.0,
+   "15": 1.5,
+   "16": 1.0,
+   "17": 1.0
+  },
+  {
+   "0": 0.5,
+   "3": 0.5,
+   "4": 1.2178736329078674,
+   "6": 0.5,
+   "7": 0.5,
+   "8": 0.5,
+   "11": 0.5,
+   "12": 1.5,
+   "14": 0.5,
+   "15": 2.315528392791748,
+   "17": 1.0,
+   "18": 0.5
+  },
+  {
+   "0": 2.3185198307037354,
+   "2": 0.5,
+   "4": 0.5,
+   "5": 0.5,
+   "6": 0.5,
+   "7": 2.3440091609954834,
+   "8": 0.5,
+   "9": 0.5,
+   "12": 0.5,
+   "14": 0.5,
+   "15": 1.5,
+   "16": 1.5,
+   "17": 1.5,
+   "18": 1.5
+  },
+  {
+   "2": 0.5,
+   "3": 0.5,
+   "7": 0.5,
+   "9": 1.0,
+   "10": 1.0,
+   "11": 0.7703595161437988,
+   "14": 0.5,
+   "16": 2.33562833070755,
+   "17": 1.0,
+   "18": 1.0
+  },
+  {
+   "3": 1.2252142429351807,
+   "6": 2.3362746834754944,
+   "12": 0.5,
+   "14": 1.5
+  },
+  {
+   "0": 0.5,
+   "1": 0.5,
+   "2": 0.5,
+   "3": 0.5,
+   "5": 2.3362746834754944,
+   "7": 1.2058667540550232,
+   "12": 0.5,
+   "14": 1.5,
+   "15": 0.5
+  },
+  {
+   "0": 0.5,
+   "2": 0.5,
+   "3": 2.3440091609954834,
+   "4": 0.5,
+   "6": 0.5,
+   "8": 1.5,
+   "9": 0.5,
+   "12": 0.5,
+   "14": 1.5,
+   "15": 2.278641641139984,
+   "16": 1.0,
+   "17": 1.0,
+   "18": 1.5
+  },
+  {
+   "0": 0.5,
+   "2": 0.5,
+   "3": 0.5,
+   "7": 1.5,
+   "9": 1.1970398426055908,
+   "11": 1.1835719347000122,
+   "12": 0.5,
+   "14": 1.0,
+   "16": 1.0
+  },
+  {
+   "0": 0.5,
+   "3": 0.5,
+   "4": 1.7169685363769531,
+   "7": 0.5,
+   "8": 0.5,
+   "11": 0.7603289484977722,
+   "12": 0.5,
+   "14": 0.5,
+   "15": 1.0
+  },
+  {
+   "4": 1.0,
+   "11": 0.8109735250473022,
+   "13": 0.7900810241699219,
+   "14": 1.0,
+   "16": 1.0
+  },
+  {
+   "2": 0.5,
+   "8": 0.5,
+   "10": 0.8109735250473022,
+   "12": 0.5,
+   "13": 0.8090352416038513,
+   "14": 1.0,
+   "15": 1.0,
+   "16": 1.0
+  },
+  {
+   "0": 0.5,
+   "1": 0.5,
+   "2": 1.5,
+   "3": 1.2174929976463318,
+   "5": 0.5,
+   "6": 0.5,
+   "7": 1.2496671676635742,
+   "8": 0.5,
+   "9": 0.5,
+   "11": 0.5,
+   "14": 1.0,
+   "15": 0.5,
+   "18": 1.5
+  },
+  {
+   "1": 1.0,
+   "10": 0.7900810241699219,
+   "11": 0.8090352416038513,
+   "17": 1.0
+  },
+  {
+   "0": 1.5,
+   "2": 0.5,
+   "3": 0.5,
+   "4": 0.5,
+   "5": 1.5,
+   "6": 1.5,
+   "7": 1.5,
+   "8": 1.0,
+   "9": 0.5,
+   "10": 1.0,
+   "11": 1.0,
+   "12": 1.0,
+   "15": 0.5,
+   "16": 0.5,
+   "17": 1.2379488945007324,
+   "18": 1.2443017959594727
+  },
+  {
+   "0": 1.5,
+   "1": 1.5,
+   "2": 2.315528392791748,
+   "3": 2.287477672100067,
+   "6": 0.5,
+   "7": 1.5,
+   "9": 1.0,
+   "11": 1.0,
+   "12": 0.5,
+   "14": 0.5,
+   "17": 0.5,
+   "18": 0.5
+  },
+  {
+   "0": 1.5,
+   "1": 1.0,
+   "3": 1.5,
+   "4": 2.33562833070755,
+   "7": 1.0,
+   "8": 1.0,
+   "10": 1.0,
+   "11": 1.0,
+   "14": 0.5,
+   "17": 0.7827494144439697
+  },
+  {
+   "0": 1.5,
+   "1": 1.0,
+   "2": 1.0,
+   "3": 1.5,
+   "4": 1.0,
+   "7": 1.0,
+   "13": 1.0,
+   "14": 0.5,
+   "15": 1.2750633358955383,
+   "16": 0.7827494144439697,
+   "18": 0.5
+  },
+  {
+   "0": 1.5,
+   "2": 0.5,
+   "3": 1.5,
+   "4": 1.0,
+   "7": 1.5,
+   "12": 1.5,
+   "14": 1.2443017959594727,
+   "15": 0.5,
+   "17": 1.2342622876167297
+  }
+ ],
+ "h2_offline": {
+  "n_caption_calls": 43,
+  "caption_gen_tokens_cap": 4128,
+  "caption_s": 91.50543225100046,
+  "n_caption_cached": 43,
+  "n_consolidation_calls": 19,
+  "consolidation_prompt_tokens": 16988,
+  "consolidation_gen_tokens": 2595,
+  "consolidation_gen_tokens_cap": 2595,
+  "consolidation_s": 58.847799045011925,
+  "n_summary_cached": 19,
+  "full_tokens": 6365,
+  "store_token_ceiling": 3819,
+  "header_tokens": 870,
+  "n_notes_trimmed": 0,
+  "budget_version": "v2",
+  "n_prototype_calls": 14,
+  "n_replay_calls": 5,
+  "h3_calls_budget": 39,
+  "h3_gen_tokens_budget": 2604,
+  "n_lines_pruned": 7,
+  "n_graph_edges": 94,
+  "cluster_tau": 0.8,
+  "budget_ok": true,
+  "budget": {
+   "store_ratio": 0.6,
+   "chunk_input_tokens": 1500,
+   "min_new_tokens": 32,
+   "version": "v2"
+  },
+  "stored_tokens": 3378,
+  "sleep_cfg": {
+   "prioritize": true,
+   "graph": true,
+   "prune": "priority",
+   "replay_frac": 0.25,
+   "replay_gain": 0.5,
+   "window": 20,
+   "taus": [
+    0.8,
+    0.7,
+    0.6,
+    0.5,
+    0.4,
+    0.3,
+    0.2,
+    0.0,
+    -1.0
+   ],
+   "min_note_tokens": 16,
+   "seed": 0,
+   "version": "h2v1"
+  },
+  "n_prototypes": 14,
+  "n_replay_notes": 5
+ },
+ "h3_offline": {
+  "n_caption_calls": 43,
+  "caption_gen_tokens_cap": 4128,
+  "caption_s": 91.50543225100046,
+  "n_caption_cached": 43,
+  "n_consolidation_calls": 39,
+  "consolidation_prompt_tokens": 12079,
+  "consolidation_gen_tokens": 2600,
+  "consolidation_gen_tokens_cap": 2604,
+  "consolidation_s": 55.17734408401884,
+  "n_summary_cached": 39,
+  "full_tokens": 6365,
+  "store_token_ceiling": 3819,
+  "header_tokens": 1211,
+  "n_notes_trimmed": 10,
+  "budget_version": "v2",
+  "budget": {
+   "store_ratio": 0.6,
+   "chunk_input_tokens": 1500,
+   "min_new_tokens": 32,
+   "version": "v2"
+  },
+  "stored_tokens": 3789
+ }
+}

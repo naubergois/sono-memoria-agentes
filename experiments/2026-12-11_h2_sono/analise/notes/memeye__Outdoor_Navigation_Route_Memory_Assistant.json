@@ -1,0 +1,1233 @@
+{
+ "task": "Outdoor_Navigation_Route_Memory_Assistant",
+ "units": [
+  {
+   "uid": "OUTDOOR_S1:R1",
+   "session_id": "OUTDOOR_S1",
+   "date": "2025-03-22",
+   "text": "user: I'm saving another route now.\nassistant: Okay, I'm ready.",
+   "rendered": "[OUTDOOR_S1:R1] (2025-03-22)\nuser: I'm saving another route now.\nassistant: Okay, I'm ready."
+  },
+  {
+   "uid": "OUTDOOR_S1:R2",
+   "session_id": "OUTDOOR_S1",
+   "date": "2025-03-22",
+   "text": "user: Here's checkpoint 1 on this route.\nassistant: Got it, that's checkpoint 1.",
+   "rendered": "[OUTDOOR_S1:R2] (2025-03-22)\nuser: Here's checkpoint 1 on this route.\nassistant: Got it, that's checkpoint 1.\nimage:\nimage_id: OUTDOOR_S1:R2:IMG_1\nimage_caption: This is a daytime urban street scene captured in a wide-angle photograph, likely from a vehicle’s perspective, showing a multi-lane road with heavy traffic. A white Mercedes-Benz SUV is prominently centered in the foreground, facing away from the camera, with other cars including a beige SUV and a silver minivan visible nearby. The background features modern high-rise buildings with glass facades, a blue traffic sign indicating “30” speed limit, and a red circular “P” parking\n"
+  },
+  {
+   "uid": "OUTDOOR_S1:R3",
+   "session_id": "OUTDOOR_S1",
+   "date": "2025-03-22",
+   "text": "user: Here's checkpoint 2 on this route.\nassistant: Got it, that's checkpoint 2.",
+   "rendered": "[OUTDOOR_S1:R3] (2025-03-22)\nuser: Here's checkpoint 2 on this route.\nassistant: Got it, that's checkpoint 2.\nimage:\nimage_id: OUTDOOR_S1:R3:IMG_1\nimage_caption: This is a daytime urban street scene captured in a high-resolution photograph, likely from a modern city with a mix of contemporary and older architecture. In the foreground, three vehicles are prominently visible: a black SUV on the left, a white hatchback in the center, and a silver minivan on the right, all positioned in a multi-lane road with clear lane markings. A few pedestrians can be seen walking on the sidewalk to the left, near a blue circular “No Parking\n"
+  },
+  {
+   "uid": "OUTDOOR_S1:R4",
+   "session_id": "OUTDOOR_S1",
+   "date": "2025-03-22",
+   "text": "user: Here's checkpoint 3 on this route.\nassistant: Got it, that's checkpoint 3.",
+   "rendered": "[OUTDOOR_S1:R4] (2025-03-22)\nuser: Here's checkpoint 3 on this route.\nassistant: Got it, that's checkpoint 3.\nimage:\nimage_id: OUTDOOR_S1:R4:IMG_1\nimage_caption: This is a daytime street-level photograph capturing a bustling urban intersection in a modern city, likely in East Asia, judging by the Chinese characters on the blue traffic sign that reads “江戸川区” (Edogawa Ward) and “東京” (Tokyo). A silver minivan and a dark green sedan are parked on the left side of the road, while a white SUV and a black sedan are driving ahead, with a pedestrian in a light-colored jacket walking\n"
+  },
+  {
+   "uid": "OUTDOOR_S1:R5",
+   "session_id": "OUTDOOR_S1",
+   "date": "2025-03-22",
+   "text": "user: Here's checkpoint 4 on this route.\nassistant: Got it, that's checkpoint 4.",
+   "rendered": "[OUTDOOR_S1:R5] (2025-03-22)\nuser: Here's checkpoint 4 on this route.\nassistant: Got it, that's checkpoint 4.\nimage:\nimage_id: OUTDOOR_S1:R5:IMG_1\nimage_caption: This is a wide-angle, daytime street-level photograph capturing a bustling urban intersection in a modern city, likely in Japan, given the visible “JR” and “JR East” signage and the architectural style. The scene features a multi-lane road with several vehicles—including a silver minivan, a white sedan, and a dark blue sedan—moving in both directions, while pedestrians walk along a sidewalk lined with greenery and a red metal fence. Bright blue skies and clear sunlight illuminate\n"
+  },
+  {
+   "uid": "OUTDOOR_S1:R6",
+   "session_id": "OUTDOOR_S1",
+   "date": "2025-03-22",
+   "text": "user: Please keep this route in my notes.\nassistant: I'll keep it in your notes.",
+   "rendered": "[OUTDOOR_S1:R6] (2025-03-22)\nuser: Please keep this route in my notes.\nassistant: I'll keep it in your notes."
+  },
+  {
+   "uid": "OUTDOOR_S2:R1",
+   "session_id": "OUTDOOR_S2",
+   "date": "2025-03-26",
+   "text": "user: I'm saving another route now.\nassistant: Okay, I'm ready.",
+   "rendered": "[OUTDOOR_S2:R1] (2025-03-26)\nuser: I'm saving another route now.\nassistant: Okay, I'm ready."
+  },
+  {
+   "uid": "OUTDOOR_S2:R2",
+   "session_id": "OUTDOOR_S2",
+   "date": "2025-03-26",
+   "text": "user: Here's checkpoint 1 on this route.\nassistant: Got it, that's checkpoint 1.",
+   "rendered": "[OUTDOOR_S2:R2] (2025-03-26)\nuser: Here's checkpoint 1 on this route.\nassistant: Got it, that's checkpoint 1.\nimage:\nimage_id: OUTDOOR_S2:R2:IMG_1\nimage_caption: This is a daytime urban street scene captured from the rear of a white Volvo box truck, parked on the side of a multi-lane road beneath a large, green-striped elevated highway bridge. A lone pedestrian in a red top and dark pants walks on the sidewalk to the left, while several cars, including a dark SUV, are visible on the road ahead. The image features a clear blue sky, green foliage along the roadside, and a prominent red-and-blue circular traffic sign on\n"
+  },
+  {
+   "uid": "OUTDOOR_S2:R3",
+   "session_id": "OUTDOOR_S2",
+   "date": "2025-03-26",
+   "text": "user: Here's checkpoint 2 on this route.\nassistant: Got it, that's checkpoint 2.",
+   "rendered": "[OUTDOOR_S2:R3] (2025-03-26)\nuser: Here's checkpoint 2 on this route.\nassistant: Got it, that's checkpoint 2.\nimage:\nimage_id: OUTDOOR_S2:R3:IMG_1\nimage_caption: This is a daytime urban street scene captured from a low-angle perspective, showing a white delivery van parked on the right side of a multi-lane road beneath a large, modern elevated highway bridge with green and gray stripes. The bridge spans across the top of the frame, with traffic including a black SUV and a dark-colored sedan visible ahead on the road. A green metal railing lines the left side of the curb, and a small pink sign with illegible text stands near the van\n"
+  },
+  {
+   "uid": "OUTDOOR_S2:R4",
+   "session_id": "OUTDOOR_S2",
+   "date": "2025-03-26",
+   "text": "user: Here's checkpoint 3 on this route.\nassistant: Got it, that's checkpoint 3.",
+   "rendered": "[OUTDOOR_S2:R4] (2025-03-26)\nuser: Here's checkpoint 3 on this route.\nassistant: Got it, that's checkpoint 3.\nimage:\nimage_id: OUTDOOR_S2:R4:IMG_1\nimage_caption: This is a daytime urban street scene captured under a large, modern elevated highway bridge with green and white stripes, featuring a white delivery van parked on the right shoulder with a prominent white arrow painted on the asphalt directing traffic. Several cars are visible in motion on the multi-lane road, including a dark SUV and a black sedan, while a few pedestrians can be seen in the distance near a sidewalk lined with greenery and a small signpost. The image is a wide-angle photograph\n"
+  },
+  {
+   "uid": "OUTDOOR_S2:R5",
+   "session_id": "OUTDOOR_S2",
+   "date": "2025-03-26",
+   "text": "user: Here's checkpoint 4 on this route.\nassistant: Got it, that's checkpoint 4.",
+   "rendered": "[OUTDOOR_S2:R5] (2025-03-26)\nuser: Here's checkpoint 4 on this route.\nassistant: Got it, that's checkpoint 4.\nimage:\nimage_id: OUTDOOR_S2:R5:IMG_1\nimage_caption: This is a daytime urban traffic scene captured from a low-angle perspective under a modern elevated pedestrian bridge with a green and gray facade. Several vehicles are visible on the road, including a white delivery van, a dark gray SUV, and a green minivan, all moving in the same direction, while a motorcycle with a rider in a dark jacket navigates the lane to the left. A few pedestrians are seen on the sidewalk, and a green metal railing lines the edge of the road\n"
+  },
+  {
+   "uid": "OUTDOOR_S2:R6",
+   "session_id": "OUTDOOR_S2",
+   "date": "2025-03-26",
+   "text": "user: Please keep this route in my notes.\nassistant: I'll keep it in your notes.",
+   "rendered": "[OUTDOOR_S2:R6] (2025-03-26)\nuser: Please keep this route in my notes.\nassistant: I'll keep it in your notes."
+  },
+  {
+   "uid": "OUTDOOR_S3:R1",
+   "session_id": "OUTDOOR_S3",
+   "date": "2025-03-30",
+   "text": "user: I'm saving another route now.\nassistant: Okay, I'm ready.",
+   "rendered": "[OUTDOOR_S3:R1] (2025-03-30)\nuser: I'm saving another route now.\nassistant: Okay, I'm ready."
+  },
+  {
+   "uid": "OUTDOOR_S3:R2",
+   "session_id": "OUTDOOR_S3",
+   "date": "2025-03-30",
+   "text": "user: Here's checkpoint 1 on this route.\nassistant: Got it, that's checkpoint 1.",
+   "rendered": "[OUTDOOR_S3:R2] (2025-03-30)\nuser: Here's checkpoint 1 on this route.\nassistant: Got it, that's checkpoint 1.\nimage:\nimage_id: OUTDOOR_S3:R2:IMG_1\nimage_caption: This is a daytime street-level photograph capturing a busy urban intersection in a densely populated city, likely in East Asia, judging by the architecture and signage. A white SUV dominates the foreground, driving on the right side of the road, while a dark gray SUV and a black sedan are visible ahead, with a few pedestrians walking along the sidewalk. Prominent signage includes a blue “45” speed limit sign on a pole, a red “REB” sign atop a building,\n"
+  },
+  {
+   "uid": "OUTDOOR_S3:R3",
+   "session_id": "OUTDOOR_S3",
+   "date": "2025-03-30",
+   "text": "user: Here's checkpoint 2 on this route.\nassistant: Got it, that's checkpoint 2.",
+   "rendered": "[OUTDOOR_S3:R3] (2025-03-30)\nuser: Here's checkpoint 2 on this route.\nassistant: Got it, that's checkpoint 2.\nimage:\nimage_id: OUTDOOR_S3:R3:IMG_1\nimage_caption: This is a daytime street-level photograph capturing a busy urban intersection in a densely populated city, likely in East Asia given the Japanese signage. A white SUV is prominently positioned in the foreground, driving down the center of the road, while a dark-colored SUV and a sedan are visible further back, with pedestrians and cyclists in motion on the sidewalks. Visible text includes “漢方薬” (a traditional Chinese medicine sign) and “新宿” (Shinjuku), suggesting\n"
+  },
+  {
+   "uid": "OUTDOOR_S3:R4",
+   "session_id": "OUTDOOR_S3",
+   "date": "2025-03-30",
+   "text": "user: Here's checkpoint 3 on this route.\nassistant: Got it, that's checkpoint 3.",
+   "rendered": "[OUTDOOR_S3:R4] (2025-03-30)\nuser: Here's checkpoint 3 on this route.\nassistant: Got it, that's checkpoint 3.\nimage:\nimage_id: OUTDOOR_S3:R4:IMG_1\nimage_caption: This is a daytime street-level photograph capturing a narrow urban road flanked by multi-story residential buildings with varied facades, including beige, orange, and gray tones. Several cars are visible in motion or parked: a white sedan ahead, a black sedan to the right, and a dark-colored vehicle partially visible on the far right. A few pedestrians can be seen walking along the sidewalk, and a prominent blue and white “No Parking” sign is mounted on a pole near the curb\n"
+  },
+  {
+   "uid": "OUTDOOR_S3:R5",
+   "session_id": "OUTDOOR_S3",
+   "date": "2025-03-30",
+   "text": "user: Here's checkpoint 4 on this route.\nassistant: Got it, that's checkpoint 4.",
+   "rendered": "[OUTDOOR_S3:R5] (2025-03-30)\nuser: Here's checkpoint 4 on this route.\nassistant: Got it, that's checkpoint 4.\nimage:\nimage_id: OUTDOOR_S3:R5:IMG_1\nimage_caption: This is a daytime urban street scene captured from a low-angle perspective, likely from a vehicle or pedestrian viewpoint, showing a crosswalk with white stripes, a self-driving or robotic delivery scooter in the center, and several cars waiting at a traffic light. A green traffic light hangs above the intersection, and a red awning with a white sign is visible on the left, while a brick building with multiple windows and balconies dominates the right side. A few pedestrians are visible on the\n"
+  },
+  {
+   "uid": "OUTDOOR_S3:R6",
+   "session_id": "OUTDOOR_S3",
+   "date": "2025-03-30",
+   "text": "user: Please keep this route in my notes.\nassistant: I'll keep it in your notes.",
+   "rendered": "[OUTDOOR_S3:R6] (2025-03-30)\nuser: Please keep this route in my notes.\nassistant: I'll keep it in your notes."
+  },
+  {
+   "uid": "OUTDOOR_S4:R1",
+   "session_id": "OUTDOOR_S4",
+   "date": "2025-03-31",
+   "text": "user: I'm saving another route now.\nassistant: Okay, I'm ready.",
+   "rendered": "[OUTDOOR_S4:R1] (2025-03-31)\nuser: I'm saving another route now.\nassistant: Okay, I'm ready."
+  },
+  {
+   "uid": "OUTDOOR_S4:R2",
+   "session_id": "OUTDOOR_S4",
+   "date": "2025-03-31",
+   "text": "user: Here's checkpoint 1 on this route.\nassistant: Got it, that's checkpoint 1.",
+   "rendered": "[OUTDOOR_S4:R2] (2025-03-31)\nuser: Here's checkpoint 1 on this route.\nassistant: Got it, that's checkpoint 1.\nimage:\nimage_id: OUTDOOR_S4:R2:IMG_1\nimage_caption: This is a daytime street-level photograph capturing a bustling urban alleyway in an Asian city, likely Japan, judging by the architecture, signage, and pedestrians. A large white delivery truck with “JAPAN” and “JAL” logos is parked on the right side of the road, while a black sedan drives away on the left, with a yellow road marking visible on the asphalt. Several pedestrians are scattered along the sidewalks — one person in a blue jacket walks toward the camera\n"
+  },
+  {
+   "uid": "OUTDOOR_S4:R3",
+   "session_id": "OUTDOOR_S4",
+   "date": "2025-03-31",
+   "text": "user: Here's checkpoint 2 on this route.\nassistant: Got it, that's checkpoint 2.",
+   "rendered": "[OUTDOOR_S4:R3] (2025-03-31)\nuser: Here's checkpoint 2 on this route.\nassistant: Got it, that's checkpoint 2.\nimage:\nimage_id: OUTDOOR_S4:R3:IMG_1\nimage_caption: This is a daytime street-level photograph capturing a bustling urban intersection in a Japanese city, featuring a white UFI delivery truck driving down the center of the road, flanked by pedestrians and storefronts. On the right, a man in a dark jacket pushes a yellow and black cart, while several pedestrians walk along the sidewalks, some near a brightly lit orange storefront with a “MORI” sign. Visible signage includes “ハマス” (Hamas) on a blue\n"
+  },
+  {
+   "uid": "OUTDOOR_S4:R4",
+   "session_id": "OUTDOOR_S4",
+   "date": "2025-03-31",
+   "text": "user: Here's checkpoint 3 on this route.\nassistant: Got it, that's checkpoint 3.",
+   "rendered": "[OUTDOOR_S4:R4] (2025-03-31)\nuser: Here's checkpoint 3 on this route.\nassistant: Got it, that's checkpoint 3.\nimage:\nimage_id: OUTDOOR_S4:R4:IMG_1\nimage_caption: This is a daytime street-level photograph capturing a narrow, cobblestone-lined urban alleyway in Japan, flanked by modern and traditional storefronts, including a visible “三の丸食店” (San no Maru Soba Shop) and a “LIFE” delivery truck parked on the left. Several pedestrians are scattered along the sidewalks, with one person in a blue jacket walking toward the camera and others near the shops, while a lone figure in a white shirt stands\n"
+  },
+  {
+   "uid": "OUTDOOR_S4:R5",
+   "session_id": "OUTDOOR_S4",
+   "date": "2025-03-31",
+   "text": "user: Here's checkpoint 4 on this route.\nassistant: Got it, that's checkpoint 4.",
+   "rendered": "[OUTDOOR_S4:R5] (2025-03-31)\nuser: Here's checkpoint 4 on this route.\nassistant: Got it, that's checkpoint 4.\nimage:\nimage_id: OUTDOOR_S4:R5:IMG_1\nimage_caption: This is a daytime street-level photograph capturing a narrow urban alleyway flanked by modern buildings, with a prominent white “Life Atlas” delivery truck parked on the right side of the road, its rear facing the camera. To the left, a silver van and a maroon SUV are parked along the curb, while a few pedestrians are visible in the distance, one walking away from the camera near a green “LIFE” sign. The scene is detailed with urban textures: brick\n"
+  },
+  {
+   "uid": "OUTDOOR_S4:R6",
+   "session_id": "OUTDOOR_S4",
+   "date": "2025-03-31",
+   "text": "user: Please keep this route in my notes.\nassistant: I'll keep it in your notes.",
+   "rendered": "[OUTDOOR_S4:R6] (2025-03-31)\nuser: Please keep this route in my notes.\nassistant: I'll keep it in your notes."
+  },
+  {
+   "uid": "OUTDOOR_S5:R1",
+   "session_id": "OUTDOOR_S5",
+   "date": "2025-03-31",
+   "text": "user: I'm saving another route now.\nassistant: Okay, I'm ready.",
+   "rendered": "[OUTDOOR_S5:R1] (2025-03-31)\nuser: I'm saving another route now.\nassistant: Okay, I'm ready."
+  },
+  {
+   "uid": "OUTDOOR_S5:R2",
+   "session_id": "OUTDOOR_S5",
+   "date": "2025-03-31",
+   "text": "user: Here's checkpoint 1 on this route.\nassistant: Got it, that's checkpoint 1.",
+   "rendered": "[OUTDOOR_S5:R2] (2025-03-31)\nuser: Here's checkpoint 1 on this route.\nassistant: Got it, that's checkpoint 1.\nimage:\nimage_id: OUTDOOR_S5:R2:IMG_1\nimage_caption: This is a nighttime urban street photograph capturing a multi-lane road flanked by modern high-rise buildings with illuminated windows, under a hazy, foggy atmosphere that softens the scene’s clarity. Several vehicles are visible, including a silver minivan on the right, a white sedan ahead of it, and a red car further down the road, all appearing to be in motion or stopped at a traffic light. A few pedestrians can be seen walking on the sidewalk to the left\n"
+  },
+  {
+   "uid": "OUTDOOR_S5:R3",
+   "session_id": "OUTDOOR_S5",
+   "date": "2025-03-31",
+   "text": "user: Here's checkpoint 2 on this route.\nassistant: Got it, that's checkpoint 2.",
+   "rendered": "[OUTDOOR_S5:R3] (2025-03-31)\nuser: Here's checkpoint 2 on this route.\nassistant: Got it, that's checkpoint 2.\nimage:\nimage_id: OUTDOOR_S5:R3:IMG_1\nimage_caption: This is a nighttime urban street photograph capturing a wide, multi-lane road flanked by modern high-rise buildings with illuminated windows and balconies. A pedestrian overpass spans the street, connecting the buildings, while a lone red car with its brake lights on drives away from the camera’s perspective, and a few other vehicles are visible in the distance. The scene is lit by streetlights and vehicle headlights, casting a cool blue-gray glow over the asphalt, with sparse trees and a\n"
+  },
+  {
+   "uid": "OUTDOOR_S5:R4",
+   "session_id": "OUTDOOR_S5",
+   "date": "2025-03-31",
+   "text": "user: Here's checkpoint 3 on this route.\nassistant: Got it, that's checkpoint 3.",
+   "rendered": "[OUTDOOR_S5:R4] (2025-03-31)\nuser: Here's checkpoint 3 on this route.\nassistant: Got it, that's checkpoint 3.\nimage:\nimage_id: OUTDOOR_S5:R4:IMG_1\nimage_caption: This is a nighttime urban street photograph taken under a modern, metallic pedestrian overpass with Japanese text (“西新宿2丁目” — Nishi-Shinjuku 2-chōme) clearly visible on its underside, indicating the location. A single white sedan is driving forward in the center of the road, while orange emergency vehicles and other cars are visible further down the street, suggesting traffic or a response scene. The scene is illuminated by streetlights and vehicle headlights,\n"
+  },
+  {
+   "uid": "OUTDOOR_S5:R5",
+   "session_id": "OUTDOOR_S5",
+   "date": "2025-03-31",
+   "text": "user: Here's checkpoint 4 on this route.\nassistant: Got it, that's checkpoint 4.",
+   "rendered": "[OUTDOOR_S5:R5] (2025-03-31)\nuser: Here's checkpoint 4 on this route.\nassistant: Got it, that's checkpoint 4.\nimage:\nimage_id: OUTDOOR_S5:R5:IMG_1\nimage_caption: This is a nighttime urban street scene captured from a low-angle perspective, likely from a vehicle’s dashboard camera, showing a multi-lane road flanked by tall, modern glass-and-steel buildings under artificial lighting. The road features clear white lane markings, a designated bicycle lane on the left with a “B” symbol, and a prominent “30” speed limit sign on a pole near the curb. Several cars with illuminated taillights are visible ahead, along with a\n"
+  },
+  {
+   "uid": "OUTDOOR_S5:R6",
+   "session_id": "OUTDOOR_S5",
+   "date": "2025-03-31",
+   "text": "user: Please keep this route in my notes.\nassistant: I'll keep it in your notes.",
+   "rendered": "[OUTDOOR_S5:R6] (2025-03-31)\nuser: Please keep this route in my notes.\nassistant: I'll keep it in your notes."
+  },
+  {
+   "uid": "OUTDOOR_S6:R1",
+   "session_id": "OUTDOOR_S6",
+   "date": "2025-03-26",
+   "text": "user: I'm saving another route now.\nassistant: Okay, I'm ready.",
+   "rendered": "[OUTDOOR_S6:R1] (2025-03-26)\nuser: I'm saving another route now.\nassistant: Okay, I'm ready."
+  },
+  {
+   "uid": "OUTDOOR_S6:R2",
+   "session_id": "OUTDOOR_S6",
+   "date": "2025-03-26",
+   "text": "user: Here's checkpoint 1 on this route.\nassistant: Got it, that's checkpoint 1.",
+   "rendered": "[OUTDOOR_S6:R2] (2025-03-26)\nuser: Here's checkpoint 1 on this route.\nassistant: Got it, that's checkpoint 1.\nimage:\nimage_id: OUTDOOR_S6:R2:IMG_1\nimage_caption: This is a nighttime street photograph capturing a bustling urban scene in a modern city, likely in Japan, with illuminated signage and parked vehicles. A white van is parked on the left side of the road, while a dark blue SUV occupies the right, both facing away from the camera, suggesting a traffic flow or parking situation. In the background, tall buildings with glowing blue and white signs—some displaying Japanese characters like “24H” and “24H” again—ind\n"
+  },
+  {
+   "uid": "OUTDOOR_S6:R3",
+   "session_id": "OUTDOOR_S6",
+   "date": "2025-03-26",
+   "text": "user: Here's checkpoint 2 on this route.\nassistant: Got it, that's checkpoint 2.",
+   "rendered": "[OUTDOOR_S6:R3] (2025-03-26)\nuser: Here's checkpoint 2 on this route.\nassistant: Got it, that's checkpoint 2.\nimage:\nimage_id: OUTDOOR_S6:R3:IMG_1\nimage_caption: This is a nighttime street photograph capturing a moderately busy urban intersection in a modern city, likely in Japan, judging by the architecture and signage. A dark blue SUV and a red car are driving forward in the center lane, while a cyclist in a light-colored top and dark pants rides on the left side of the road, and a pedestrian walks nearby. The scene is illuminated by streetlights and vehicle headlights, casting a cool, artificial glow over the asphalt, with buildings featuring glowing windows\n"
+  },
+  {
+   "uid": "OUTDOOR_S6:R4",
+   "session_id": "OUTDOOR_S6",
+   "date": "2025-03-26",
+   "text": "user: Here's checkpoint 3 on this route.\nassistant: Got it, that's checkpoint 3.",
+   "rendered": "[OUTDOOR_S6:R4] (2025-03-26)\nuser: Here's checkpoint 3 on this route.\nassistant: Got it, that's checkpoint 3.\nimage:\nimage_id: OUTDOOR_S6:R4:IMG_1\nimage_caption: This is a nighttime urban street scene captured in a wide-angle photograph, likely from a vehicle or a fixed camera, showing a busy intersection with illuminated signage and traffic. A cyclist wearing a light-colored jacket rides down the center of the road, while a black taxi is parked on the right side, and several pedestrians are visible on the sidewalk to the left near a blue “Mitsubishi” sign. Brightly lit buildings with Japanese signage, including a prominent “Mitsubishi”\n"
+  },
+  {
+   "uid": "OUTDOOR_S6:R5",
+   "session_id": "OUTDOOR_S6",
+   "date": "2025-03-26",
+   "text": "user: Here's checkpoint 4 on this route.\nassistant: Got it, that's checkpoint 4.",
+   "rendered": "[OUTDOOR_S6:R5] (2025-03-26)\nuser: Here's checkpoint 4 on this route.\nassistant: Got it, that's checkpoint 4.\nimage:\nimage_id: OUTDOOR_S6:R5:IMG_1\nimage_caption: This is a nighttime urban street scene captured in a wide-angle, low-light photograph, likely from a dashcam or smartphone, showing a busy intersection with multiple vehicles and pedestrians. A dark red SUV is prominently positioned in the foreground, stopped at a crosswalk, while a cyclist and a few pedestrians navigate the cross street under illuminated signage and streetlights. Visible text includes “TOKYO” on a building facade and “TOKYO” on a digital display, suggesting a location\n"
+  },
+  {
+   "uid": "OUTDOOR_S6:R6",
+   "session_id": "OUTDOOR_S6",
+   "date": "2025-03-26",
+   "text": "user: Please keep this route in my notes.\nassistant: I'll keep it in your notes.",
+   "rendered": "[OUTDOOR_S6:R6] (2025-03-26)\nuser: Please keep this route in my notes.\nassistant: I'll keep it in your notes."
+  },
+  {
+   "uid": "OUTDOOR_S7:R1",
+   "session_id": "OUTDOOR_S7",
+   "date": "2025-04-24",
+   "text": "user: I'm saving another route now.\nassistant: Okay, I'm ready.",
+   "rendered": "[OUTDOOR_S7:R1] (2025-04-24)\nuser: I'm saving another route now.\nassistant: Okay, I'm ready."
+  },
+  {
+   "uid": "OUTDOOR_S7:R2",
+   "session_id": "OUTDOOR_S7",
+   "date": "2025-04-24",
+   "text": "user: Here's checkpoint 1 on this route.\nassistant: Got it, that's checkpoint 1.",
+   "rendered": "[OUTDOOR_S7:R2] (2025-04-24)\nuser: Here's checkpoint 1 on this route.\nassistant: Got it, that's checkpoint 1.\nimage:\nimage_id: OUTDOOR_S7:R2:IMG_1\nimage_caption: This is a daytime, wide-angle photograph capturing a multi-lane urban road with moderate traffic, featuring a prominent silver Lexus RX SUV in the foreground, facing away from the camera, and a light blue van to its left. Behind the Lexus, a black sedan and a white van are visible, with several pedestrians walking on the sidewalk to the right, near a modern building with greenery. The scene is characterized by muted gray skies, lush green trees lining the street, and a\n"
+  },
+  {
+   "uid": "OUTDOOR_S7:R3",
+   "session_id": "OUTDOOR_S7",
+   "date": "2025-04-24",
+   "text": "user: Here's checkpoint 2 on this route.\nassistant: Got it, that's checkpoint 2.",
+   "rendered": "[OUTDOOR_S7:R3] (2025-04-24)\nuser: Here's checkpoint 2 on this route.\nassistant: Got it, that's checkpoint 2.\nimage:\nimage_id: OUTDOOR_S7:R3:IMG_1\nimage_caption: This is a daytime, wide-angle photograph capturing a multi-lane urban street with moderate traffic, featuring a white Lexus SUV in the foreground, a light blue van to its left, and a white van to the right, all positioned on a paved road with clear white lane markings. Lush green trees with spring blossoms line the sidewalks, and a few pedestrians are visible near the curb, one in a yellow shirt and another in a blue shirt, suggesting a calm, everyday city\n"
+  },
+  {
+   "uid": "OUTDOOR_S7:R4",
+   "session_id": "OUTDOOR_S7",
+   "date": "2025-04-24",
+   "text": "user: Here's checkpoint 3 on this route.\nassistant: Got it, that's checkpoint 3.",
+   "rendered": "[OUTDOOR_S7:R4] (2025-04-24)\nuser: Here's checkpoint 3 on this route.\nassistant: Got it, that's checkpoint 3.\nimage:\nimage_id: OUTDOOR_S7:R4:IMG_1\nimage_caption: This is a wide-angle, daytime street-level photograph capturing a busy urban intersection with multiple lanes of traffic, including a silver Lexus sedan in the foreground, a light blue van to its left, and a dark SUV behind it. The scene features tall buildings, lush green trees lining the sidewalks, and a mix of modern and traditional architecture under a gray, overcast sky. Visible signage includes a green “3” traffic light and a “3” on a pole, suggesting a countdown\n"
+  },
+  {
+   "uid": "OUTDOOR_S7:R5",
+   "session_id": "OUTDOOR_S7",
+   "date": "2025-04-24",
+   "text": "user: Here's checkpoint 4 on this route.\nassistant: Got it, that's checkpoint 4.",
+   "rendered": "[OUTDOOR_S7:R5] (2025-04-24)\nuser: Here's checkpoint 4 on this route.\nassistant: Got it, that's checkpoint 4.\nimage:\nimage_id: OUTDOOR_S7:R5:IMG_1\nimage_caption: This is a wide-angle, daytime street-level photograph capturing a busy urban intersection with multiple vehicles, including a black SUV, a silver sedan, and a green taxi on the left, all stopped or moving through a crosswalk marked with bold white stripes. Several pedestrians are visible on the right sidewalk, some walking while others appear to be waiting, with a few individuals near a blue street sign and a traffic light. The scene is framed by lush green trees and modern buildings, including a\n"
+  },
+  {
+   "uid": "OUTDOOR_S7:R6",
+   "session_id": "OUTDOOR_S7",
+   "date": "2025-04-24",
+   "text": "user: Please keep this route in my notes.\nassistant: I'll keep it in your notes.",
+   "rendered": "[OUTDOOR_S7:R6] (2025-04-24)\nuser: Please keep this route in my notes.\nassistant: I'll keep it in your notes."
+  },
+  {
+   "uid": "OUTDOOR_S8:R1",
+   "session_id": "OUTDOOR_S8",
+   "date": "2025-04-29",
+   "text": "user: I'm saving another route now.\nassistant: Okay, I'm ready.",
+   "rendered": "[OUTDOOR_S8:R1] (2025-04-29)\nuser: I'm saving another route now.\nassistant: Okay, I'm ready."
+  },
+  {
+   "uid": "OUTDOOR_S8:R2",
+   "session_id": "OUTDOOR_S8",
+   "date": "2025-04-29",
+   "text": "user: Here's checkpoint 1 on this route.\nassistant: Got it, that's checkpoint 1.",
+   "rendered": "[OUTDOOR_S8:R2] (2025-04-29)\nuser: Here's checkpoint 1 on this route.\nassistant: Got it, that's checkpoint 1.\nimage:\nimage_id: OUTDOOR_S8:R2:IMG_1\nimage_caption: This is a nighttime street photograph capturing a quiet urban scene in Japan, with two police vehicles—likely a patrol car and a smaller utility vehicle—parked or moving slowly on the right side of a two-lane road. The street is lined with illuminated buildings, including a bank with visible Japanese text “みずほ銀行” (Mizuho Bank) on the right, and a red sign for “KOKUSAI” (International) on the left. Several pedestrians\n"
+  },
+  {
+   "uid": "OUTDOOR_S8:R3",
+   "session_id": "OUTDOOR_S8",
+   "date": "2025-04-29",
+   "text": "user: Here's checkpoint 2 on this route.\nassistant: Got it, that's checkpoint 2.",
+   "rendered": "[OUTDOOR_S8:R3] (2025-04-29)\nuser: Here's checkpoint 2 on this route.\nassistant: Got it, that's checkpoint 2.\nimage:\nimage_id: OUTDOOR_S8:R3:IMG_1\nimage_caption: This is a nighttime street-level photograph capturing a wet urban intersection in a densely populated city, likely in Japan, given the visible signage and architecture. Several vehicles, including a black sedan and a dark SUV, are stopped or moving slowly at the crosswalk, while pedestrians are scattered across the scene—some waiting at the curb, others crossing the street or standing near a white railing. Brightly lit storefronts and tall buildings line both sides of the road, with glowing red and green\n"
+  },
+  {
+   "uid": "OUTDOOR_S8:R4",
+   "session_id": "OUTDOOR_S8",
+   "date": "2025-04-29",
+   "text": "user: Here's checkpoint 3 on this route.\nassistant: Got it, that's checkpoint 3.",
+   "rendered": "[OUTDOOR_S8:R4] (2025-04-29)\nuser: Here's checkpoint 3 on this route.\nassistant: Got it, that's checkpoint 3.\nimage:\nimage_id: OUTDOOR_S8:R4:IMG_1\nimage_caption: This is a nighttime street-level photograph capturing a bustling urban intersection in a city, likely in East Asia, judging by the architecture and signage. Several pedestrians are crossing the wide, zebra-striped crosswalk, with one person in a dark jacket and another in a lighter top, both positioned near the center of the frame. Visible text includes “ACCEA” on a red and white storefront sign, a “24H” sign indicating 24-hour service, and a\n"
+  },
+  {
+   "uid": "OUTDOOR_S8:R5",
+   "session_id": "OUTDOOR_S8",
+   "date": "2025-04-29",
+   "text": "user: Here's checkpoint 4 on this route.\nassistant: Got it, that's checkpoint 4.",
+   "rendered": "[OUTDOOR_S8:R5] (2025-04-29)\nuser: Here's checkpoint 4 on this route.\nassistant: Got it, that's checkpoint 4.\nimage:\nimage_id: OUTDOOR_S8:R5:IMG_1\nimage_caption: This is a nighttime street photograph capturing a bustling urban scene in Japan, likely in a city like Tokyo or Osaka, with illuminated signage and a mix of modern and traditional architecture. A black taxi with a visible “TAXI” sign and Japanese characters on its side is prominently positioned in the foreground, driving on the right-hand side of a two-lane road marked with a white “バス停” (bus stop) sign. Several pedestrians are seen walking along the sidewalk on the\n"
+  },
+  {
+   "uid": "OUTDOOR_S8:R6",
+   "session_id": "OUTDOOR_S8",
+   "date": "2025-04-29",
+   "text": "user: Please keep this route in my notes.\nassistant: I'll keep it in your notes.",
+   "rendered": "[OUTDOOR_S8:R6] (2025-04-29)\nuser: Please keep this route in my notes.\nassistant: I'll keep it in your notes."
+  },
+  {
+   "uid": "OUTDOOR_S9:R1",
+   "session_id": "OUTDOOR_S9",
+   "date": "2025-05-13",
+   "text": "user: I'm saving another route now.\nassistant: Okay, I'm ready.",
+   "rendered": "[OUTDOOR_S9:R1] (2025-05-13)\nuser: I'm saving another route now.\nassistant: Okay, I'm ready."
+  },
+  {
+   "uid": "OUTDOOR_S9:R2",
+   "session_id": "OUTDOOR_S9",
+   "date": "2025-05-13",
+   "text": "user: Here's checkpoint 1 on this route.\nassistant: Got it, that's checkpoint 1.",
+   "rendered": "[OUTDOOR_S9:R2] (2025-05-13)\nuser: Here's checkpoint 1 on this route.\nassistant: Got it, that's checkpoint 1.\nimage:\nimage_id: OUTDOOR_S9:R2:IMG_1\nimage_caption: This is a wide-angle, daytime photograph capturing a pedestrian crossing on a paved road with bold white stripes, under a clear sky. A person wearing a dark jacket, carrying a shoulder bag, and wearing a helmet walks across the crosswalk from left to right, positioned in the foreground. In the background, a large industrial port with red cranes and green fencing dominates the horizon, while a few cars and a parked van are visible on the road. The scene is bathed in\n"
+  },
+  {
+   "uid": "OUTDOOR_S9:R3",
+   "session_id": "OUTDOOR_S9",
+   "date": "2025-05-13",
+   "text": "user: Here's checkpoint 2 on this route.\nassistant: Got it, that's checkpoint 2.",
+   "rendered": "[OUTDOOR_S9:R3] (2025-05-13)\nuser: Here's checkpoint 2 on this route.\nassistant: Got it, that's checkpoint 2.\nimage:\nimage_id: OUTDOOR_S9:R3:IMG_1\nimage_caption: This is a wide-angle, daytime photograph of a paved urban intersection featuring a prominent white crosswalk, with a curved sidewalk and a low green fence lining the left side. In the background, a large industrial port with red cranes dominates the skyline, while lush green trees and a few scattered pedestrians (including one in a blue shirt near the right edge) add life to the scene. The sky is a pale blue-gray, suggesting a clear but overcast day, and the dominant\n"
+  },
+  {
+   "uid": "OUTDOOR_S9:R4",
+   "session_id": "OUTDOOR_S9",
+   "date": "2025-05-13",
+   "text": "user: Here's checkpoint 3 on this route.\nassistant: Got it, that's checkpoint 3.",
+   "rendered": "[OUTDOOR_S9:R4] (2025-05-13)\nuser: Here's checkpoint 3 on this route.\nassistant: Got it, that's checkpoint 3.\nimage:\nimage_id: OUTDOOR_S9:R4:IMG_1\nimage_caption: This is a wide-angle, daytime photograph capturing a quiet, paved road intersection with clear crosswalk markings, flanked by a green fence and lush trees under a bright blue sky. In the background, a large red and white port crane dominates the horizon, suggesting an industrial or shipping district nearby, while a few vehicles — including a white van and a couple of cars — are parked or moving along the road. Two people on a scooter are visible on the right side, near the\n"
+  },
+  {
+   "uid": "OUTDOOR_S9:R5",
+   "session_id": "OUTDOOR_S9",
+   "date": "2025-05-13",
+   "text": "user: Here's checkpoint 4 on this route.\nassistant: Got it, that's checkpoint 4.",
+   "rendered": "[OUTDOOR_S9:R5] (2025-05-13)\nuser: Here's checkpoint 4 on this route.\nassistant: Got it, that's checkpoint 4.\nimage:\nimage_id: OUTDOOR_S9:R5:IMG_1\nimage_caption: This is a wide-angle, daytime photograph capturing a modern urban street scene with a prominent pedestrian crosswalk painted in bold white and blue stripes, leading toward a curved road bordered by lush green trees and shrubs. In the background, towering glass-and-steel skyscrapers rise against a clear blue sky, while a chain-link fence separates the road from a vibrant green sports field. No people are visible, emphasizing the stillness of the environment, and the image is devoid of any\n"
+  },
+  {
+   "uid": "OUTDOOR_S9:R6",
+   "session_id": "OUTDOOR_S9",
+   "date": "2025-05-13",
+   "text": "user: Please keep this route in my notes.\nassistant: I'll keep it in your notes.",
+   "rendered": "[OUTDOOR_S9:R6] (2025-05-13)\nuser: Please keep this route in my notes.\nassistant: I'll keep it in your notes."
+  },
+  {
+   "uid": "OUTDOOR_S10:R1",
+   "session_id": "OUTDOOR_S10",
+   "date": "2025-05-16",
+   "text": "user: I'm saving another route now.\nassistant: Okay, I'm ready.",
+   "rendered": "[OUTDOOR_S10:R1] (2025-05-16)\nuser: I'm saving another route now.\nassistant: Okay, I'm ready."
+  },
+  {
+   "uid": "OUTDOOR_S10:R2",
+   "session_id": "OUTDOOR_S10",
+   "date": "2025-05-16",
+   "text": "user: Here's checkpoint 1 on this route.\nassistant: Got it, that's checkpoint 1.",
+   "rendered": "[OUTDOOR_S10:R2] (2025-05-16)\nuser: Here's checkpoint 1 on this route.\nassistant: Got it, that's checkpoint 1.\nimage:\nimage_id: OUTDOOR_S10:R2:IMG_1\nimage_caption: This is a daytime urban street scene captured in a wide-angle, real-world photograph, likely taken from a roadside perspective, showing a curved asphalt road with painted directional arrows and lane markings. Several vehicles are visible, including a dark sedan in the foreground, a white van, and a blue pickup truck, all positioned along the right side of the road, with a large white delivery truck further back. Lush green trees line the street, contrasting with the gray concrete and the tall,\n"
+  },
+  {
+   "uid": "OUTDOOR_S10:R3",
+   "session_id": "OUTDOOR_S10",
+   "date": "2025-05-16",
+   "text": "user: Here's checkpoint 2 on this route.\nassistant: Got it, that's checkpoint 2.",
+   "rendered": "[OUTDOOR_S10:R3] (2025-05-16)\nuser: Here's checkpoint 2 on this route.\nassistant: Got it, that's checkpoint 2.\nimage:\nimage_id: OUTDOOR_S10:R3:IMG_1\nimage_caption: This is a daytime urban street scene captured in a wide-angle, real-world photograph, likely taken from a roadside perspective, showing a curved asphalt road flanked by lush green trees and tall residential buildings. A dark sedan is driving in the center lane, with a white van and a blue pickup truck behind it, while a white sedan waits ahead on the right, suggesting moderate traffic flow. On the left, a dense hedge lines the curb, and a few pedestrians are visible in the\n"
+  },
+  {
+   "uid": "OUTDOOR_S10:R4",
+   "session_id": "OUTDOOR_S10",
+   "date": "2025-05-16",
+   "text": "user: Here's checkpoint 3 on this route.\nassistant: Got it, that's checkpoint 3.",
+   "rendered": "[OUTDOOR_S10:R4] (2025-05-16)\nuser: Here's checkpoint 3 on this route.\nassistant: Got it, that's checkpoint 3.\nimage:\nimage_id: OUTDOOR_S10:R4:IMG_1\nimage_caption: This is a wide-angle, daytime photograph capturing a modern urban street scene with a dedicated bike lane marked by blue arrows and white directional lines. On the left, a sleek black Lexus sedan is parked beside a row of lush green trees, while a blue van and a white delivery truck are parked further down the road. In the background, tall residential and commercial buildings rise against a pale sky, with a distinctive red curved structure visible on a high-rise. A few pedestrians are seen walking\n"
+  },
+  {
+   "uid": "OUTDOOR_S10:R5",
+   "session_id": "OUTDOOR_S10",
+   "date": "2025-05-16",
+   "text": "user: Here's checkpoint 4 on this route.\nassistant: Got it, that's checkpoint 4.",
+   "rendered": "[OUTDOOR_S10:R5] (2025-05-16)\nuser: Here's checkpoint 4 on this route.\nassistant: Got it, that's checkpoint 4.\nimage:\nimage_id: OUTDOOR_S10:R5:IMG_1\nimage_caption: This is a wide-angle, daytime street-level photograph capturing a modern urban scene with a paved road flanked by lush green trees and tall residential buildings. On the left, a white and blue delivery truck is parked beside a row of parked vehicles, including a blue van and several sedans, while on the right, a metal railing separates the road from a sidewalk where a few pedestrians are walking. A striking pink and red abstract sculpture stands out among the greenery, adding a pop\n"
+  },
+  {
+   "uid": "OUTDOOR_S10:R6",
+   "session_id": "OUTDOOR_S10",
+   "date": "2025-05-16",
+   "text": "user: Please keep this route in my notes.\nassistant: I'll keep it in your notes.",
+   "rendered": "[OUTDOOR_S10:R6] (2025-05-16)\nuser: Please keep this route in my notes.\nassistant: I'll keep it in your notes."
+  }
+ ],
+ "sessions": [
+  "OUTDOOR_S1",
+  "OUTDOOR_S10",
+  "OUTDOOR_S2",
+  "OUTDOOR_S3",
+  "OUTDOOR_S4",
+  "OUTDOOR_S5",
+  "OUTDOOR_S6",
+  "OUTDOOR_S7",
+  "OUTDOOR_S8",
+  "OUTDOOR_S9"
+ ],
+ "h3": [
+  {
+   "text": "[memory note OUTDOOR_S1:R1 .. OUTDOOR_S1:R6] (2025-03-22)\n- Date: 2025-03-22  \n- Session: OUTDOOR_S1  \n- Step R1: User saves route; assistant: “Okay, I'm ready.”  \n- Step R2: User provides checkpoint 1; assistant: “Got it, that's checkpoint 1.”  \n  - Image: OUTDOOR_S1:R2:IMG_1  \n  - Caption: Daytime urban street, wide-angle, multi-lane road, heavy traffic.  \n    - Foreground: White Mercedes-Benz SUV (center, facing away).  \n    - Nearby: Beige SUV, silver minivan.  \n    - Background: Modern high-rise buildings, glass facades.  \n    - Signage: Blue “30” speed limit, red circular “P” parking sign.  \n- Step R3: User provides checkpoint 2; assistant: “Got it, that's checkpoint 2.”  \n  - Image: OUTDOOR_S1:R3:IMG_1  \n  - Caption: Daytime urban street, high-res, mix of contemporary/older architecture.  \n    - Foreground: Black SUV (left), white hatchback (center), silver minivan (right).  \n    - Lane markings visible.  \n    - Pedestrians: Walking sidewalk left.  \n    - Sign: Blue circular “No Parking” sign.  \n- Step R4: User provides checkpoint 3; assistant: “Got it, that's checkpoint 3.”  \n  - Image: OUTDOOR_S1:R4:IMG_1  \n  - Caption: Daytime street-level, bustling intersection, likely East Asia.  \n    - Sign: Blue with Chinese characters “江戸川区” (Edogawa Ward) and “東京” (Tokyo).  \n    - Parked: Silver",
+   "tokens": 413,
+   "units": [
+    "OUTDOOR_S1:R1",
+    "OUTDOOR_S1:R2",
+    "OUTDOOR_S1:R3",
+    "OUTDOOR_S1:R4",
+    "OUTDOOR_S1:R5",
+    "OUTDOOR_S1:R6"
+   ]
+  },
+  {
+   "text": "[memory note OUTDOOR_S2:R1 .. OUTDOOR_S2:R6] (2025-03-26)\n- Date: 2025-03-26\n- Session: OUTDOOR_S2\n- Step R1: User saves a route; assistant responds: “Okay, I'm ready.”\n- Step R2: User provides checkpoint 1; assistant: “Got it, that's checkpoint 1.”  \n  → Image: OUTDOOR_S2:R2:IMG_1  \n  → Caption: Daytime urban street scene; white Volvo box truck rear view; parked under green-striped elevated highway bridge; lone pedestrian in red top and dark pants on sidewalk left; dark SUV ahead; clear blue sky; green foliage; red-and-blue circular traffic sign prominent.\n- Step R3: User provides checkpoint 2; assistant: “Got it, that's checkpoint 2.”  \n  → Image: OUTDOOR_S2:R3:IMG_1  \n  → Caption: Low-angle daytime urban street; white delivery van parked right side; under modern elevated bridge (green and gray stripes); black SUV and dark sedan ahead; green metal railing left; small pink sign with illegible text near van.\n- Step R4: User provides checkpoint 3; assistant: “Got it, that's checkpoint 3.”  \n  → Image: OUTDOOR_S2:R4:IMG_1  \n  → Caption: Daytime under green-and-white striped bridge; white delivery van on right shoulder; white arrow painted on asphalt; dark SUV and black sedan in motion; pedestrians distant near sidewalk; greenery and signpost visible; wide-angle photo.\n- Step R5: User provides checkpoint 4; assistant: “Got it, that's checkpoint 4.”  \n  → Image: OUTDOOR_S2:R5:IMG_1  \n  → Caption: Low-angle daytime traffic under green-and-gray pedestrian bridge; white van",
+   "tokens": 413,
+   "units": [
+    "OUTDOOR_S2:R1",
+    "OUTDOOR_S2:R2",
+    "OUTDOOR_S2:R3",
+    "OUTDOOR_S2:R4",
+    "OUTDOOR_S2:R5",
+    "OUTDOOR_S2:R6"
+   ]
+  },
+  {
+   "text": "[memory note OUTDOOR_S3:R1 .. OUTDOOR_S3:R6] (2025-03-30)\n- Date: 2025-03-30\n- Session: OUTDOOR_S3\n- Step R1: User saves route; assistant: “Okay, I'm ready.”\n- Step R2: User provides checkpoint 1; assistant: “Got it, that's checkpoint 1.”  \n  → Image: OUTDOOR_S3:R2:IMG_1  \n  → Caption: Daytime street-level photo, urban intersection, East Asia. White SUV foreground, dark gray SUV and black sedan ahead. Blue “45” speed limit sign, red “REB” sign atop building.\n- Step R3: User provides checkpoint 2; assistant: “Got it, that's checkpoint 2.”  \n  → Image: OUTDOOR_S3:R3:IMG_1  \n  → Caption: Daytime street-level, East Asia (Japanese signage). White SUV center road, dark SUV and sedan behind. Text: “漢方薬” (traditional Chinese medicine), “新宿” (Shinjuku).\n- Step R4: User provides checkpoint 3; assistant: “Got it, that's checkpoint 3.”  \n  → Image: OUTDOOR_S3:R4:IMG_1  \n  → Caption: Daytime narrow urban road, multi-story residential buildings (beige, orange, gray). Cars: white sedan ahead, black sedan right, dark vehicle far right. Blue/white “No Parking” sign near curb.\n- Step R5: User provides checkpoint 4; assistant: “Got it, that's checkpoint 4.”  \n  → Image: OUTDOOR_S3:R5:IMG_1  \n  → Caption: Low-angle daytime urban street, crosswalk with white stripes. Self-driving/robotic delivery scooter center. Green traffic light. Red aw",
+   "tokens": 413,
+   "units": [
+    "OUTDOOR_S3:R1",
+    "OUTDOOR_S3:R2",
+    "OUTDOOR_S3:R3",
+    "OUTDOOR_S3:R4",
+    "OUTDOOR_S3:R5",
+    "OUTDOOR_S3:R6"
+   ]
+  },
+  {
+   "text": "[memory note OUTDOOR_S4:R1 .. OUTDOOR_S4:R6] (2025-03-31)\n- Date: 2025-03-31\n- Route ID: OUTDOOR_S4\n- Step R1: User saves route; assistant confirms readiness.\n- Step R2: User provides checkpoint 1; assistant confirms.  \n  Image: OUTDOOR_S4:R2:IMG_1  \n  Caption: Daytime street-level photo, Asian city (likely Japan). Large white “JAPAN”/“JAL” delivery truck parked right; black sedan drives left; yellow road marking visible. Pedestrian in blue jacket walks toward camera.\n- Step R3: User provides checkpoint 2; assistant confirms.  \n  Image: OUTDOOR_S4:R3:IMG_1  \n  Caption: Daytime street-level photo, Japanese city intersection. White UFI truck center road; man in dark jacket pushes yellow/black cart right; pedestrians near orange “MORI” sign; “ハマス” (Hamas) sign on blue background.\n- Step R4: User provides checkpoint 3; assistant confirms.  \n  Image: OUTDOOR_S4:R4:IMG_1  \n  Caption: Daytime street-level photo, narrow cobblestone alley. “三の丸食店” (San no Maru Soba Shop) visible; “LIFE” delivery truck parked left. Pedestrian in blue jacket walks toward camera; lone figure in white shirt stands.\n- Step R5: User provides checkpoint 4; assistant confirms.  \n  Image: OUTDOOR_S4:R5:IMG_1  \n  Caption: Daytime street-level photo, narrow alley flanked by modern buildings. White “Life Atlas” truck parked right (rear facing camera); silver van and maroon SUV parked left; pedestrian walks away near green “LIFE” sign; brick textures visible",
+   "tokens": 413,
+   "units": [
+    "OUTDOOR_S4:R1",
+    "OUTDOOR_S4:R2",
+    "OUTDOOR_S4:R3",
+    "OUTDOOR_S4:R4",
+    "OUTDOOR_S4:R5",
+    "OUTDOOR_S4:R6"
+   ]
+  },
+  {
+   "text": "[memory note OUTDOOR_S5:R1 .. OUTDOOR_S5:R6] (2025-03-31)\n- Date: 2025-03-31\n- Session: OUTDOOR_S5\n- Step R1: User saves route; assistant: “Okay, I'm ready.”\n- Step R2: User uploads checkpoint 1; assistant: “Got it, that's checkpoint 1.”  \n  → Image: OUTDOOR_S5:R2:IMG_1  \n  → Caption: Nighttime urban street; multi-lane road; foggy; modern high-rises with lit windows; silver minivan (right), white sedan (ahead), red car (farther down); pedestrians on sidewalk (left).\n- Step R3: User uploads checkpoint 2; assistant: “Got it, that's checkpoint 2.”  \n  → Image: OUTDOOR_S5:R3:IMG_1  \n  → Caption: Nighttime urban street; wide multi-lane road; high-rises with lit windows/balconies; pedestrian overpass; lone red car (brake lights on) driving away; distant vehicles; cool blue-gray glow; sparse trees.\n- Step R4: User uploads checkpoint 3; assistant: “Got it, that's checkpoint 3.”  \n  → Image: OUTDOOR_S5:R4:IMG_1  \n  → Caption: Nighttime urban street; modern metallic pedestrian overpass; Japanese text “西新宿2丁目” (Nishi-Shinjuku 2-chōme) visible below; white sedan center road; orange emergency vehicles; streetlights/vehicle headlights.\n- Step R5: User uploads checkpoint 4; assistant: “Got it, that's checkpoint 4.”  \n  → Image: OUTDOOR_S5:R5:IMG_1  \n  → Caption: Low-angle nighttime street; multi-lane road; tall glass-and",
+   "tokens": 413,
+   "units": [
+    "OUTDOOR_S5:R1",
+    "OUTDOOR_S5:R2",
+    "OUTDOOR_S5:R3",
+    "OUTDOOR_S5:R4",
+    "OUTDOOR_S5:R5",
+    "OUTDOOR_S5:R6"
+   ]
+  },
+  {
+   "text": "[memory note OUTDOOR_S6:R1 .. OUTDOOR_S6:R6] (2025-03-26)\n- Date: 2025-03-26\n- Route ID: OUTDOOR_S6\n- Step R1: User saves route; assistant responds: “Okay, I'm ready.”\n- Step R2: User uploads checkpoint 1; assistant: “Got it, that's checkpoint 1.”  \n  → Image ID: OUTDOOR_S6:R2:IMG_1  \n  → Caption: Nighttime urban street photo, Japan; white van (left), dark blue SUV (right); background: tall buildings with glowing blue/white signs, including “24H” (twice).\n- Step R3: User uploads checkpoint 2; assistant: “Got it, that's checkpoint 2.”  \n  → Image ID: OUTDOOR_S6:R3:IMG_1  \n  → Caption: Nighttime intersection, Japan; dark blue SUV & red car in center lane; cyclist (light top/dark pants) left; pedestrian nearby; buildings with glowing windows.\n- Step R4: User uploads checkpoint 3; assistant: “Got it, that's checkpoint 3.”  \n  → Image ID: OUTDOOR_S6:R4:IMG_1  \n  → Caption: Wide-angle nighttime street; cyclist (light jacket) center; black taxi (right); pedestrians (left) near blue “Mitsubishi” sign; brightly lit buildings with “Mitsubishi” signage.\n- Step R5: User uploads checkpoint 4; assistant: “Got it, that's checkpoint 4.”  \n  → Image ID: OUTDOOR_S6:R5:IMG_1  \n  → Caption: Low-light wide-angle dashcam/smartphone shot; dark red SUV foreground (crosswalk); cyclist & pedestrians; “TOKYO” on building facade & digital display.\n- Step",
+   "tokens": 413,
+   "units": [
+    "OUTDOOR_S6:R1",
+    "OUTDOOR_S6:R2",
+    "OUTDOOR_S6:R3",
+    "OUTDOOR_S6:R4",
+    "OUTDOOR_S6:R5",
+    "OUTDOOR_S6:R6"
+   ]
+  },
+  {
+   "text": "[memory note OUTDOOR_S7:R1 .. OUTDOOR_S7:R6] (2025-04-24)\n- Date: 2025-04-24\n- Route ID: OUTDOOR_S7\n- Step R1: User saves route; assistant: “Okay, I'm ready.”\n- Step R2: User uploads checkpoint 1; assistant: “Got it, that's checkpoint 1.”  \n  → Image ID: OUTDOOR_S7:R2:IMG_1  \n  → Caption: Daytime, wide-angle photo; multi-lane urban road; silver Lexus RX SUV foreground, light blue van to left; black sedan, white van behind; pedestrians on sidewalk right; modern building with greenery; muted gray skies; lush green trees; visible text: none.\n- Step R3: User uploads checkpoint 2; assistant: “Got it, that's checkpoint 2.”  \n  → Image ID: OUTDOOR_S7:R3:IMG_1  \n  → Caption: Daytime, wide-angle photo; multi-lane street; white Lexus SUV foreground; light blue van left; white van right; clear white lane markings; lush green trees with spring blossoms; pedestrians near curb (yellow and blue shirts); calm city vibe.\n- Step R4: User uploads checkpoint 3; assistant: “Got it, that's checkpoint 3.”  \n  → Image ID: OUTDOOR_S7:R4:IMG_1  \n  → Caption: Wide-angle, daytime street-level; busy intersection; silver Lexus sedan foreground; light blue van left; dark SUV behind; tall buildings; lush green trees; gray overcast sky; green “3” traffic light; “3” on pole (countdown).\n- Step R5: User uploads checkpoint 4; assistant: “Got it, that's checkpoint 4.”  \n  → Image ID: OUTDOOR_S7:R5:IMG",
+   "tokens": 413,
+   "units": [
+    "OUTDOOR_S7:R1",
+    "OUTDOOR_S7:R2",
+    "OUTDOOR_S7:R3",
+    "OUTDOOR_S7:R4",
+    "OUTDOOR_S7:R5",
+    "OUTDOOR_S7:R6"
+   ]
+  },
+  {
+   "text": "[memory note OUTDOOR_S8:R1 .. OUTDOOR_S8:R6] (2025-04-29)\n- Date: 2025-04-29\n- Route ID: OUTDOOR_S8\n- Step R1: User saves route; assistant responds: “Okay, I'm ready.”\n- Step R2: User provides checkpoint 1; assistant: “Got it, that's checkpoint 1.”  \n  → Image: OUTDOOR_S8:R2:IMG_1  \n  → Caption: Nighttime street photo, Japan; two police vehicles on right; “みずほ銀行” (Mizuho Bank) on right; “KOKUSAI” red sign on left.\n- Step R3: User provides checkpoint 2; assistant: “Got it, that's checkpoint 2.”  \n  → Image: OUTDOOR_S8:R3:IMG_1  \n  → Caption: Wet urban intersection, Japan; black sedan, dark SUV; pedestrians; lit storefronts; glowing red/green signs.\n- Step R4: User provides checkpoint 3; assistant: “Got it, that's checkpoint 3.”  \n  → Image: OUTDOOR_S8:R4:IMG_1  \n  → Caption: Nighttime bustling intersection, East Asia; pedestrians crossing zebra crosswalk; “ACCEA” sign; “24H” sign.\n- Step R5: User provides checkpoint 4; assistant: “Got it, that's checkpoint 4.”  \n  → Image: OUTDOOR_S8:R5:IMG_1  \n  → Caption: Nighttime urban scene, Japan (Tokyo/Osaka); black taxi with “TAXI” sign; “バス停” (bus stop) sign; pedestrians on sidewalk.\n- Step R6: User requests: “Please keep this route in my notes.”  \n  → Assistant: “I'll keep it",
+   "tokens": 413,
+   "units": [
+    "OUTDOOR_S8:R1",
+    "OUTDOOR_S8:R2",
+    "OUTDOOR_S8:R3",
+    "OUTDOOR_S8:R4",
+    "OUTDOOR_S8:R5",
+    "OUTDOOR_S8:R6"
+   ]
+  },
+  {
+   "text": "[memory note OUTDOOR_S9:R1 .. OUTDOOR_S9:R6] (2025-05-13)\n- Date: 2025-05-13\n- Session: OUTDOOR_S9\n- Step R1: User saves route; assistant: “Okay, I'm ready.”\n- Step R2: User provides checkpoint 1; assistant: “Got it, that's checkpoint 1.”  \n  → Image: OUTDOOR_S9:R2:IMG_1  \n  → Caption: Wide-angle, daytime; pedestrian crossing with white stripes; person in dark jacket, shoulder bag, helmet walking left to right foreground; background: industrial port with red cranes, green fencing; sky clear; cars and parked van on road.\n- Step R3: User provides checkpoint 2; assistant: “Got it, that's checkpoint 2.”  \n  → Image: OUTDOOR_S9:R3:IMG_1  \n  → Caption: Wide-angle, daytime; urban intersection with white crosswalk; curved sidewalk, low green fence left; background: industrial port with red cranes; green trees, scattered pedestrians (one in blue shirt near right edge); pale blue-gray sky, overcast.\n- Step R4: User provides checkpoint 3; assistant: “Got it, that's checkpoint 3.”  \n  → Image: OUTDOOR_S9:R4:IMG_1  \n  → Caption: Wide-angle, daytime; quiet road intersection; clear crosswalk markings; green fence, lush trees; bright blue sky; background: red and white port crane; parked/moving vehicles (white van, cars); two people on scooter right.\n- Step R5: User provides checkpoint 4; assistant: “Got it, that's checkpoint 4.”  \n  → Image: OUTDOOR_S9:R5:IMG_1  \n  → Caption: Wide-angle, daytime; modern street; pedestrian crosswalk",
+   "tokens": 413,
+   "units": [
+    "OUTDOOR_S9:R1",
+    "OUTDOOR_S9:R2",
+    "OUTDOOR_S9:R3",
+    "OUTDOOR_S9:R4",
+    "OUTDOOR_S9:R5",
+    "OUTDOOR_S9:R6"
+   ]
+  },
+  {
+   "text": "[memory note OUTDOOR_S10:R1 .. OUTDOOR_S10:R6] (2025-05-16)\n- Date: 2025-05-16\n- Session: OUTDOOR_S10\n- Step R1: User saves route; assistant: “Okay, I'm ready.”\n- Step R2: User provides checkpoint 1; assistant: “Got it, that's checkpoint 1.”  \n  → Image: OUTDOOR_S10:R2:IMG_1  \n  → Caption: Daytime urban street; curved asphalt; painted arrows/lane markings; dark sedan (fg), white van, blue pickup truck; large white delivery truck (bg); lush green trees; gray concrete; tall structures.\n- Step R3: User provides checkpoint 2; assistant: “Got it, that's checkpoint 2.”  \n  → Image: OUTDOOR_S10:R3:IMG_1  \n  → Caption: Daytime urban street; curved asphalt; lush green trees; tall residential buildings; dark sedan (center lane); white van, blue pickup truck (behind); white sedan (right, ahead); dense hedge (left); pedestrians visible.\n- Step R4: User provides checkpoint 3; assistant: “Got it, that's checkpoint 3.”  \n  → Image: OUTDOOR_S10:R4:IMG_1  \n  → Caption: Wide-angle daytime photo; modern street; dedicated bike lane (blue arrows, white lines); black Lexus sedan (parked, left); blue van, white delivery truck (further down); tall buildings; red curved structure (bg); pale sky; pedestrians walking.\n- Step R5: User provides checkpoint 4; assistant: “Got it, that's checkpoint 4.”  \n  → Image: OUTDOOR_S10:R5:IMG_1  \n  → Caption: Wide-angle daytime photo; paved road; lush green trees;",
+   "tokens": 417,
+   "units": [
+    "OUTDOOR_S10:R1",
+    "OUTDOOR_S10:R2",
+    "OUTDOOR_S10:R3",
+    "OUTDOOR_S10:R4",
+    "OUTDOOR_S10:R5",
+    "OUTDOOR_S10:R6"
+   ]
+  }
+ ],
+ "h2": [
+  {
+   "text": "[proto 0: OUTDOOR_S1:R1 .. OUTDOOR_S10:R6; 20 eps; 2025-03-22..2025-05-16]\nUser consistently saves routes and requests retention in notes.  \n- [PRIORITY] OUTDOOR_S1:R1 (2025-03-22) — First instance of “saving another route”; assistant confirms readiness.  \n- [PRIORITY] OUTDOOR_S1:R6 (2025-03-22) — User requests note retention; assistant affirms.  \n- All other episodes (OUTDOOR_S2–S10) follow same pattern: “saving another route” → “Okay, I’m ready” (R1), then “Please keep this route in my notes” → “I’ll keep it in your notes” (R6), with no variation in date, object, or response.  \n- Dates span March–May 2025; no names, colors, or objects involved.  \n- Routine behavior: identical user prompts, identical assistant replies, no deviations.",
+   "tokens": 247,
+   "units": [
+    "OUTDOOR_S1:R1",
+    "OUTDOOR_S1:R6",
+    "OUTDOOR_S2:R1",
+    "OUTDOOR_S2:R6",
+    "OUTDOOR_S3:R1",
+    "OUTDOOR_S3:R6",
+    "OUTDOOR_S4:R1",
+    "OUTDOOR_S4:R6",
+    "OUTDOOR_S5:R1",
+    "OUTDOOR_S5:R6",
+    "OUTDOOR_S6:R1",
+    "OUTDOOR_S6:R6",
+    "OUTDOOR_S7:R1",
+    "OUTDOOR_S7:R6",
+    "OUTDOOR_S8:R1",
+    "OUTDOOR_S8:R6",
+    "OUTDOOR_S9:R1",
+    "OUTDOOR_S9:R6",
+    "OUTDOOR_S10:R1",
+    "OUTDOOR_S10:R6"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "OUTDOOR_S1:R1",
+     "OUTDOOR_S1:R6",
+     "OUTDOOR_S2:R1",
+     "OUTDOOR_S2:R6",
+     "OUTDOOR_S3:R1",
+     "OUTDOOR_S3:R6",
+     "OUTDOOR_S4:R1",
+     "OUTDOOR_S4:R6",
+     "OUTDOOR_S5:R1",
+     "OUTDOOR_S5:R6",
+     "OUTDOOR_S6:R1",
+     "OUTDOOR_S6:R6",
+     "OUTDOOR_S7:R1",
+     "OUTDOOR_S7:R6",
+     "OUTDOOR_S8:R1",
+     "OUTDOOR_S8:R6",
+     "OUTDOOR_S9:R1",
+     "OUTDOOR_S9:R6",
+     "OUTDOOR_S10:R1",
+     "OUTDOOR_S10:R6"
+    ],
+    "sessions": [
+     "OUTDOOR_S1",
+     "OUTDOOR_S10",
+     "OUTDOOR_S2",
+     "OUTDOOR_S3",
+     "OUTDOOR_S4",
+     "OUTDOOR_S5",
+     "OUTDOOR_S6",
+     "OUTDOOR_S7",
+     "OUTDOOR_S8",
+     "OUTDOOR_S9"
+    ],
+    "dates": [
+     "2025-03-22",
+     "2025-03-26",
+     "2025-03-30",
+     "2025-03-31",
+     "2025-04-24",
+     "2025-04-29",
+     "2025-05-13",
+     "2025-05-16"
+    ]
+   },
+   "priority": -0.2688385546207428,
+   "first": 0,
+   "last": 59
+  },
+  {
+   "text": "[proto 1: OUTDOOR_S1:R2 .. OUTDOOR_S3:R2; 9 eps; 2025-03-22..2025-03-30]\nCommon pattern: User presents checkpoint X on a route; assistant confirms and acknowledges; images depict urban street scenes with vehicles, pedestrians, and traffic signage.\n\n- [PRIORITY] OUTDOOR_S1:R2 (2025-03-22): White Mercedes-Benz SUV centered; blue “30” speed limit sign; red “P” parking sign; modern high-rise buildings; background includes beige SUV and silver minivan.\n- [PRIORITY] OUTDOOR_S1:R3 (2025-03-22): Black SUV, white hatchback, silver minivan in multi-lane road; blue “No Parking” sign; pedestrians on sidewalk; architectural mix of contemporary and older styles.\n- [PRIORITY] OUTDOOR_S1:R4 (2025-03-22): Silver minivan and dark green sedan parked left; white SUV and black sedan driving ahead; pedestrian in light jacket; blue sign with Chinese characters “江戸川区” and “東京” (Tokyo); likely East Asia.\n- [PRIORITY] OUTDOOR_S1:R5 (2025-03-22): Multi-lane road with silver minivan, white sedan, dark blue sedan; pedestrians on sidewalk with greenery; red metal fence; blue skies; “JR” and “JR East” signage; likely Japan.\n- [routine] OUTDOOR_S2:R2 (2025-03-26): White Volvo box truck rear view; green-striped elevated bridge; lone pedestrian in red top; dark SUV ahead; red-and-blue circular traffic sign; clear blue sky; green foliage.\n- [routine] OUTDOOR_S2:R3 (2025-03-26): White delivery van parked right; low-angle view; green-gray striped bridge; black SUV and dark sedan ahead; green railing left; small pink sign with illegible text.\n- [routine] OUTDOOR_S2:R4 (2025-03-26): White delivery van on right shoulder; white arrow painted on asphalt; dark SUV and black sedan in motion; pedestrians distant; greenery and signpost; wide-angle view.\n- [routine] OUTDOOR_S2:R5 (2025-03-26): Low-angle under pedestrian bridge; white van, dark gray SUV, green minivan;",
+   "tokens": 559,
+   "units": [
+    "OUTDOOR_S1:R2",
+    "OUTDOOR_S1:R3",
+    "OUTDOOR_S1:R4",
+    "OUTDOOR_S1:R5",
+    "OUTDOOR_S2:R2",
+    "OUTDOOR_S2:R3",
+    "OUTDOOR_S2:R4",
+    "OUTDOOR_S2:R5",
+    "OUTDOOR_S3:R2"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "OUTDOOR_S1:R2",
+     "OUTDOOR_S1:R3",
+     "OUTDOOR_S1:R4",
+     "OUTDOOR_S1:R5",
+     "OUTDOOR_S2:R2",
+     "OUTDOOR_S2:R3",
+     "OUTDOOR_S2:R4",
+     "OUTDOOR_S2:R5",
+     "OUTDOOR_S3:R2"
+    ],
+    "sessions": [
+     "OUTDOOR_S1",
+     "OUTDOOR_S2",
+     "OUTDOOR_S3"
+    ],
+    "dates": [
+     "2025-03-22",
+     "2025-03-26",
+     "2025-03-30"
+    ]
+   },
+   "priority": 0.2671678364276886,
+   "first": 1,
+   "last": 13
+  },
+  {
+   "text": "[proto 2: OUTDOOR_S3:R3 .. OUTDOOR_S5:R3; 9 eps; 2025-03-30..2025-03-31]\nCommon pattern: User presents checkpoint X on a route; assistant confirms and responds with image caption details.\n\n- [PRIORITY] OUTDOOR_S3:R3 (2025-03-30): Urban intersection, daytime, East Asian city (hinted by “新宿” and “漢方薬” signage). White SUV foreground, dark SUV and sedan behind. Pedestrians/cyclists on sidewalks.  \n- [PRIORITY] OUTDOOR_S3:R4 (2025-03-30): Narrow road, daytime, multi-story residential buildings (beige, orange, gray). White sedan ahead, black sedan right, dark vehicle far right. Blue/white “No Parking” sign near curb.  \n- [PRIORITY] OUTDOOR_S3:R5 (2025-03-30): Low-angle street scene, daytime, crosswalk with white stripes. Self-driving scooter center. Green traffic light. Red awning with white sign left. Brick building with balconies right.  \n- [PRIORITY] OUTDOOR_S4:R2 (2025-03-31): Bustling alleyway, daytime, Japanese city (architecture, signage). Large white delivery truck with “JAPAN” and “JAL” logos parked right. Black sedan driving left. Yellow road marking.  \n- [PRIORITY] OUTDOOR_S4:R3 (2025-03-31): Urban intersection, daytime, Japanese city. White UFI truck center. Man in dark jacket pushes yellow/black cart. Orange “MORI” sign. “ハマス” sign on blue background.  \n- [PRIORITY] OUTDOOR_S4:R4 (2025-03-31): Cobblestone alley, daytime, Japan. “三の丸食店” and “LIFE” delivery truck parked left. Pedestrians scattered; one in blue jacket toward camera; lone figure in white shirt.  \n- [routine] OUTDOOR_S4:R5 (2025-03-31): Narrow alley, daytime. White “Life Atlas” truck parked right, rear facing camera. Silver van and maroon SUV parked left. Green “LIFE” sign. Brick textures.  \n- [routine] OUTDOOR_S5:R2 (2025-03-31): Nighttime, multi-lane road, foggy. Silver minivan",
+   "tokens": 575,
+   "units": [
+    "OUTDOOR_S3:R3",
+    "OUTDOOR_S3:R4",
+    "OUTDOOR_S3:R5",
+    "OUTDOOR_S4:R2",
+    "OUTDOOR_S4:R3",
+    "OUTDOOR_S4:R4",
+    "OUTDOOR_S4:R5",
+    "OUTDOOR_S5:R2",
+    "OUTDOOR_S5:R3"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "OUTDOOR_S3:R3",
+     "OUTDOOR_S3:R4",
+     "OUTDOOR_S3:R5",
+     "OUTDOOR_S4:R2",
+     "OUTDOOR_S4:R3",
+     "OUTDOOR_S4:R4",
+     "OUTDOOR_S4:R5",
+     "OUTDOOR_S5:R2",
+     "OUTDOOR_S5:R3"
+    ],
+    "sessions": [
+     "OUTDOOR_S3",
+     "OUTDOOR_S4",
+     "OUTDOOR_S5"
+    ],
+    "dates": [
+     "2025-03-30",
+     "2025-03-31"
+    ]
+   },
+   "priority": 0.19450879096984863,
+   "first": 14,
+   "last": 26
+  },
+  {
+   "text": "[proto 3: OUTDOOR_S5:R4 .. OUTDOOR_S7:R4; 9 eps; 2025-03-26..2025-04-24]\nCheckpoint progression across urban routes, with consistent “Got it, that’s checkpoint X” responses indicating route-based navigation.\n\n- [PRIORITY] OUTDOOR_S5:R4 (2025-03-31): Nighttime urban street under metallic pedestrian overpass with Japanese text “西新宿2丁目” — white sedan center road, orange emergency vehicles ahead, streetlights and headlights illuminating scene.\n\n- [PRIORITY] OUTDOOR_S5:R5 (2025-03-31): Low-angle nighttime street, multi-lane road flanked by glass-and-steel buildings, white lane markings, bicycle lane with “B” symbol, “30” speed limit sign near curb, taillights of several cars ahead.\n\n- [PRIORITY] OUTDOOR_S6:R2 (2025-03-26): Nighttime street with white van left, dark blue SUV right, glowing blue/white signs with “24H” text, likely Japanese cityscape.\n\n- [OUTDOOR_S6:R3] (2025-03-26): Nighttime intersection, dark blue SUV and red car center lane, cyclist light top/dark pants left, pedestrian nearby, streetlights and vehicle headlights, buildings with glowing windows.\n\n- [PRIORITY] OUTDOOR_S6:R4 (2025-03-26): Wide-angle nighttime street, cyclist light jacket center road, black taxi parked right, pedestrians sidewalk left near blue “Mitsubishi” sign, brightly lit buildings with “Mitsubishi” signage.\n\n- [PRIORITY] OUTDOOR_S6:R5 (2025-03-26): Wide-angle low-light street, dark red SUV foreground at crosswalk, cyclist and pedestrians under signage, “TOKYO” text on building facade and digital display.\n\n- [routine] OUTDOOR_S7:R2 (2025-04-24): Daytime multi-lane road, silver Lexus RX SUV foreground, light blue van left, black sedan and white van behind, pedestrians sidewalk right, greenery, muted gray skies, modern building.\n\n- [routine] OUTDOOR_S7:R3 (2025-04-24): Daytime multi-lane street, white Lexus SUV foreground, light blue van left, white van right, spring blossoms, pedestrians in yellow/blue shirts, calm city atmosphere.\n\n- [routine] OUTDOOR_S",
+   "tokens": 576,
+   "units": [
+    "OUTDOOR_S5:R4",
+    "OUTDOOR_S5:R5",
+    "OUTDOOR_S6:R2",
+    "OUTDOOR_S6:R3",
+    "OUTDOOR_S6:R4",
+    "OUTDOOR_S6:R5",
+    "OUTDOOR_S7:R2",
+    "OUTDOOR_S7:R3",
+    "OUTDOOR_S7:R4"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "OUTDOOR_S5:R4",
+     "OUTDOOR_S5:R5",
+     "OUTDOOR_S6:R2",
+     "OUTDOOR_S6:R3",
+     "OUTDOOR_S6:R4",
+     "OUTDOOR_S6:R5",
+     "OUTDOOR_S7:R2",
+     "OUTDOOR_S7:R3",
+     "OUTDOOR_S7:R4"
+    ],
+    "sessions": [
+     "OUTDOOR_S5",
+     "OUTDOOR_S6",
+     "OUTDOOR_S7"
+    ],
+    "dates": [
+     "2025-03-26",
+     "2025-03-31",
+     "2025-04-24"
+    ]
+   },
+   "priority": 0.10978683829307556,
+   "first": 27,
+   "last": 39
+  },
+  {
+   "text": "[proto 4: OUTDOOR_S7:R5 .. OUTDOOR_S10:R3; 9 eps; 2025-04-24..2025-05-16]\nCommon pattern: User identifies checkpoint number on route; assistant confirms; image caption describes urban street scene with crosswalk, vehicles, pedestrians, and environmental context.\n\n- [PRIORITY] OUTDOOR_S7:R5 (2025-04-24): Daytime, urban intersection; black SUV, silver sedan, green taxi; pedestrians on right sidewalk; blue street sign, traffic light; lush green trees, modern buildings; crosswalk marked with bold white stripes.\n- [PRIORITY] OUTDOOR_S8:R3 (2025-04-29): Nighttime, wet urban intersection; black sedan, dark SUV; pedestrians scattered; glowing red/green lights; storefronts, tall buildings; signage suggests Japan.\n- [PRIORITY] OUTDOOR_S8:R4 (2025-04-29): Nighttime, East Asian city; pedestrians crossing zebra-striped crosswalk; “ACCEA” red/white sign, “24H” sign; architectural style suggests East Asia.\n- [routine] OUTDOOR_S9:R2 (2025-05-13): Daytime, pedestrian crossing; person in dark jacket, helmet, shoulder bag; background: red cranes, green fencing, industrial port; clear sky.\n- [routine] OUTDOOR_S9:R3 (2025-05-13): Daytime, curved sidewalk, green fence; background: industrial port, green trees; pedestrian in blue shirt near right edge; pale blue-gray sky.\n- [routine] OUTDOOR_S9:R4 (2025-05-13): Daytime, quiet road; two scooter riders; parked white van and cars; red/white port crane in background; bright blue sky.\n- [routine] OUTDOOR_S9:R5 (2025-05-13): Daytime, pedestrian crosswalk (white/blue stripes); skyscrapers, chain-link fence, green sports field; no people; clear blue sky.\n- [OUTDOOR_S10:R2] (2025-05-16): Daytime, curved asphalt road; dark sedan,",
+   "tokens": 518,
+   "units": [
+    "OUTDOOR_S7:R5",
+    "OUTDOOR_S8:R3",
+    "OUTDOOR_S8:R4",
+    "OUTDOOR_S9:R2",
+    "OUTDOOR_S9:R3",
+    "OUTDOOR_S9:R4",
+    "OUTDOOR_S9:R5",
+    "OUTDOOR_S10:R2",
+    "OUTDOOR_S10:R3"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "OUTDOOR_S7:R5",
+     "OUTDOOR_S8:R3",
+     "OUTDOOR_S8:R4",
+     "OUTDOOR_S9:R2",
+     "OUTDOOR_S9:R3",
+     "OUTDOOR_S9:R4",
+     "OUTDOOR_S9:R5",
+     "OUTDOOR_S10:R2",
+     "OUTDOOR_S10:R3"
+    ],
+    "sessions": [
+     "OUTDOOR_S10",
+     "OUTDOOR_S7",
+     "OUTDOOR_S8",
+     "OUTDOOR_S9"
+    ],
+    "dates": [
+     "2025-04-24",
+     "2025-04-29",
+     "2025-05-13",
+     "2025-05-16"
+    ]
+   },
+   "priority": -0.17678691446781158,
+   "first": 40,
+   "last": 56
+  },
+  {
+   "text": "[proto 5: OUTDOOR_S8:R2 .. OUTDOOR_S10:R5; 4 eps; 2025-04-29..2025-05-16]\nCommon pattern: User identifies checkpoint number on route; assistant confirms; image caption describes urban scene with specific visual markers.\n\n- [PRIORITY] OUTDOOR_S8:R2 (2025-04-29): Nighttime photo; two police vehicles (patrol + utility), Mizuho Bank sign (right), red “KOKUSAI” sign (left), pedestrians on street.\n- [PRIORITY] OUTDOOR_S8:R5 (2025-04-29): Nighttime photo; black taxi with “TAXI” sign, “バス停” (bus stop) sign on road, pedestrians on sidewalk.\n- [routine] OUTDOOR_S10:R4 (2025-05-16): Daytime photo; black Lexus sedan, blue van, white delivery truck, red curved high-rise structure, green trees, pedestrians.\n- [routine] OUTDOOR_S10:R5 (2025-05-16): Daytime photo; white/blue delivery truck, blue van, sedans",
+   "tokens": 280,
+   "units": [
+    "OUTDOOR_S8:R2",
+    "OUTDOOR_S8:R5",
+    "OUTDOOR_S10:R4",
+    "OUTDOOR_S10:R5"
+   ],
+   "kind": "proto",
+   "provenance": {
+    "units": [
+     "OUTDOOR_S8:R2",
+     "OUTDOOR_S8:R5",
+     "OUTDOOR_S10:R4",
+     "OUTDOOR_S10:R5"
+    ],
+    "sessions": [
+     "OUTDOOR_S10",
+     "OUTDOOR_S8"
+    ],
+    "dates": [
+     "2025-04-29",
+     "2025-05-16"
+    ]
+   },
+   "priority": 0.456167995929718,
+   "first": 43,
+   "last": 58
+  },
+  {
+   "text": "[replay 6: OUTDOOR_S1:R1 .. OUTDOOR_S8:R5; 10 eps; 2025-03-22..2025-04-29]\n- **EPISODE OUTDOOR_S1:R2 (2025-03-22)**  \n  - Image: OUTDOOR_S1:R2:IMG_1  \n  - Scene: Daytime urban street, multi-lane road, heavy traffic.  \n  - Foreground: White Mercedes-Benz SUV, facing away from camera.  \n  - Nearby: Beige SUV, silver minivan.  \n  - Background: Modern high-rise buildings, blue “30” speed limit sign, red circular “P” parking sign.\n\n- **EPISODE OUTDOOR_S1:R4 (2025-03-22)**  \n  - Image: OUTDOOR_S1:R4:IMG_1  \n  - Scene: Daytime urban intersection, likely East Asia.  \n  - Signage: Blue sign with Chinese characters “江戸川区” (Edogawa Ward) and “東京” (Tokyo).  \n  - Parked: Silver minivan, dark green sedan (left side).  \n  - Driving: White SUV, black sedan (ahead).  \n  - Pedestrian: Light-colored jacket, walking.\n\n- **EPISODE OUTDOOR_S3:R2 (2025-03-30)**  \n  - Image: OUTDOOR_S3:R2:IMG_1  \n  - Scene: Daytime urban intersection, densely populated, likely East Asia.  \n  - Foreground: White SUV, driving right.  \n  - Ahead: Dark gray SUV, black sedan.  \n  - Signage: Blue “45” speed limit sign, red “REB” sign atop building.\n\n- **EPISODE OUTDOOR_S3:R3 (2025-03-30)**  \n  - Image: OUTDOOR_S3:",
+   "tokens": 439,
+   "units": [
+    "OUTDOOR_S1:R1",
+    "OUTDOOR_S1:R2",
+    "OUTDOOR_S1:R4",
+    "OUTDOOR_S3:R2",
+    "OUTDOOR_S3:R3",
+    "OUTDOOR_S6:R2",
+    "OUTDOOR_S6:R4",
+    "OUTDOOR_S8:R2",
+    "OUTDOOR_S8:R4",
+    "OUTDOOR_S8:R5"
+   ],
+   "kind": "replay",
+   "provenance": {
+    "units": [
+     "OUTDOOR_S1:R1",
+     "OUTDOOR_S1:R2",
+     "OUTDOOR_S1:R4",
+     "OUTDOOR_S3:R2",
+     "OUTDOOR_S3:R3",
+     "OUTDOOR_S6:R2",
+     "OUTDOOR_S6:R4",
+     "OUTDOOR_S8:R2",
+     "OUTDOOR_S8:R4",
+     "OUTDOOR_S8:R5"
+    ],
+    "sessions": [
+     "OUTDOOR_S1",
+     "OUTDOOR_S3",
+     "OUTDOOR_S6",
+     "OUTDOOR_S8"
+    ],
+    "dates": [
+     "2025-03-22",
+     "2025-03-26",
+     "2025-03-30",
+     "2025-04-29"
+    ]
+   },
+   "priority": 2.8480944633483887,
+   "first": 0,
+   "last": 46
+  },
+  {
+   "text": "[replay 7: OUTDOOR_S1:R5 .. OUTDOOR_S10:R2; 9 eps; 2025-03-22..2025-05-16]\n- **OUTDOOR_S1:R5** (2025-03-22): Urban intersection, daytime, Japan. Visible “JR” and “JR East” signage. Vehicles: silver minivan, white sedan, dark blue sedan. Pedestrians on sidewalk with greenery and red metal fence. Blue sky, clear sunlight.\n- **OUTDOOR_S3:R4** (2025-03-30): Narrow urban road, daytime. Residential buildings (beige, orange, gray). Cars: white sedan ahead, black sedan right, dark vehicle far right. Blue/white “No Parking” sign on pole near curb. Pedestrians on sidewalk.\n- **OUTDOOR_S4:R2** (2025-03-31): Urban alleyway, daytime, Japan. Large white delivery truck with “JAPAN” and “JAL” logos parked right. Black sedan driving left. Yellow road marking on asphalt. Pedestrian in blue jacket walking toward camera.\n- **OUTDOOR_S4:R4** (2025-03-31): Cobblestone alleyway, daytime, Japan. “三の丸食店” (San no Maru Soba Shop) visible. “LIFE” delivery truck parked left. Pedestrian in blue jacket toward camera. Lone figure in white shirt standing.\n- **OUTDOOR_S5:R2** (2025-03-31): Nighttime street, foggy. High-rise buildings lit. Vehicles: silver minivan",
+   "tokens": 385,
+   "units": [
+    "OUTDOOR_S1:R5",
+    "OUTDOOR_S3:R4",
+    "OUTDOOR_S4:R2",
+    "OUTDOOR_S4:R4",
+    "OUTDOOR_S5:R2",
+    "OUTDOOR_S5:R5",
+    "OUTDOOR_S6:R5",
+    "OUTDOOR_S8:R3",
+    "OUTDOOR_S10:R2"
+   ],
+   "kind": "replay",
+   "provenance": {
+    "units": [
+     "OUTDOOR_S1:R5",
+     "OUTDOOR_S3:R4",
+     "OUTDOOR_S4:R2",
+     "OUTDOOR_S4:R4",
+     "OUTDOOR_S5:R2",
+     "OUTDOOR_S5:R5",
+     "OUTDOOR_S6:R5",
+     "OUTDOOR_S8:R3",
+     "OUTDOOR_S10:R2"
+    ],
+    "sessions": [
+     "OUTDOOR_S1",
+     "OUTDOOR_S10",
+     "OUTDOOR_S3",
+     "OUTDOOR_S4",
+     "OUTDOOR_S5",
+     "OUTDOOR_S6",
+     "OUTDOOR_S8"
+    ],
+    "dates": [
+     "2025-03-22",
+     "2025-03-26",
+     "2025-03-30",
+     "2025-03-31",
+     "2025-04-29",
+     "2025-05-16"
+    ]
+   },
+   "priority": 0.8049143552780151,
+   "first": 4,
+   "last": 55
+  },
+  {
+   "text": "[replay 8: OUTDOOR_S1:R3 .. OUTDOOR_S10:R3; 16 eps; 2025-03-22..2025-05-16]\n- **OUTDOOR_S1:R3** (2025-03-22): Urban street; black SUV, white hatchback, silver minivan on multi-lane road; blue “No Parking” sign visible; pedestrians on left sidewalk.\n- **OUTDOOR_S4:R3** (2025-03-31): Japanese city intersection; white UFI delivery truck center; man in dark jacket pushing yellow/black cart right; “MORI” sign (orange storefront); “ハマス” (Hamas) sign on blue background.\n- **OUTDOOR_S6:R3** (2025-03-26): Nighttime intersection; dark blue SUV, red car center; cyclist in light top/dark pants left; pedestrian nearby; streetlights/vehicle headlights",
+   "tokens": 228,
+   "units": [
+    "OUTDOOR_S1:R3",
+    "OUTDOOR_S1:R6",
+    "OUTDOOR_S2:R1",
+    "OUTDOOR_S3:R1",
+    "OUTDOOR_S3:R5",
+    "OUTDOOR_S4:R1",
+    "OUTDOOR_S4:R3",
+    "OUTDOOR_S5:R1",
+    "OUTDOOR_S6:R1",
+    "OUTDOOR_S6:R3",
+    "OUTDOOR_S7:R1",
+    "OUTDOOR_S7:R5",
+    "OUTDOOR_S8:R1",
+    "OUTDOOR_S9:R1",
+    "OUTDOOR_S10:R1",
+    "OUTDOOR_S10:R3"
+   ],
+   "kind": "replay",
+   "provenance": {
+    "units": [
+     "OUTDOOR_S1:R3",
+     "OUTDOOR_S1:R6",
+     "OUTDOOR_S2:R1",
+     "OUTDOOR_S3:R1",
+     "OUTDOOR_S3:R5",
+     "OUTDOOR_S4:R1",
+     "OUTDOOR_S4:R3",
+     "OUTDOOR_S5:R1",
+     "OUTDOOR_S6:R1",
+     "OUTDOOR_S6:R3",
+     "OUTDOOR_S7:R1",
+     "OUTDOOR_S7:R5",
+     "OUTDOOR_S8:R1",
+     "OUTDOOR_S9:R1",
+     "OUTDOOR_S10:R1",
+     "OUTDOOR_S10:R3"
+    ],
+    "sessions": [
+     "OUTDOOR_S1",
+     "OUTDOOR_S10",
+     "OUTDOOR_S2",
+     "OUTDOOR_S3",
+     "OUTDOOR_S4",
+     "OUTDOOR_S5",
+     "OUTDOOR_S6",
+     "OUTDOOR_S7",
+     "OUTDOOR_S8",
+     "OUTDOOR_S9"
+    ],
+    "dates": [
+     "2025-03-22",
+     "2025-03-26",
+     "2025-03-30",
+     "2025-03-31",
+     "2025-04-24",
+     "2025-04-29",
+     "2025-05-13",
+     "2025-05-16"
+    ]
+   },
+   "priority": -0.04930894821882248,
+   "first": 2,
+   "last": 56
+  },
+  {
+   "text": "[replay 9: OUTDOOR_S3:R6 .. OUTDOOR_S10:R6; 15 eps; 2025-03-26..2025-05-16]\n- **OUTDOOR_S3:R6** (2025-03-30): User instructed to keep route in notes.\n- **OUTDOOR_S4:R5** (2025-03-31): Checkpoint 4; image shows white “Life Atlas” truck, silver van, maroon SUV, green “LIFE” sign.\n- **OUTDOOR_S4:R6** (2025-03-31): User instructed to keep route in notes.\n- **OUTDOOR_S5:R4** (2025-03-31): Checkpoint 3; image shows Japanese text “西新宿2丁目”, white sedan, orange emergency vehicles",
+   "tokens": 212,
+   "units": [
+    "OUTDOOR_S3:R6",
+    "OUTDOOR_S4:R5",
+    "OUTDOOR_S4:R6",
+    "OUTDOOR_S5:R4",
+    "OUTDOOR_S5:R6",
+    "OUTDOOR_S6:R6",
+    "OUTDOOR_S7:R2",
+    "OUTDOOR_S7:R4",
+    "OUTDOOR_S7:R6",
+    "OUTDOOR_S8:R6",
+    "OUTDOOR_S9:R2",
+    "OUTDOOR_S9:R4",
+    "OUTDOOR_S9:R6",
+    "OUTDOOR_S10:R5",
+    "OUTDOOR_S10:R6"
+   ],
+   "kind": "replay",
+   "provenance": {
+    "units": [
+     "OUTDOOR_S3:R6",
+     "OUTDOOR_S4:R5",
+     "OUTDOOR_S4:R6",
+     "OUTDOOR_S5:R4",
+     "OUTDOOR_S5:R6",
+     "OUTDOOR_S6:R6",
+     "OUTDOOR_S7:R2",
+     "OUTDOOR_S7:R4",
+     "OUTDOOR_S7:R6",
+     "OUTDOOR_S8:R6",
+     "OUTDOOR_S9:R2",
+     "OUTDOOR_S9:R4",
+     "OUTDOOR_S9:R6",
+     "OUTDOOR_S10:R5",
+     "OUTDOOR_S10:R6"
+    ],
+    "sessions": [
+     "OUTDOOR_S10",
+     "OUTDOOR_S3",
+     "OUTDOOR_S4",
+     "OUTDOOR_S5",
+     "OUTDOOR_S6",
+     "OUTDOOR_S7",
+     "OUTDOOR_S8",
+     "OUTDOOR_S9"
+    ],
+    "dates": [
+     "2025-03-26",
+     "2025-03-30",
+     "2025-03-31",
+     "2025-04-24",
+     "2025-04-29",
+     "2025-05-13",
+     "2025-05-16"
+    ]
+   },
+   "priority": -1.1222790479660034,
+   "first": 17,
+   "last": 59
+  }
+ ],
+ "h2_adj": [
+  {
+   "1": 0.5,
+   "6": 1.0,
+   "8": 1.0,
+   "9": 1.6114853024482727
+  },
+  {
+   "0": 0.5,
+   "2": 2.3576008081436157,
+   "3": 0.5,
+   "4": 0.5,
+   "5": 0.5,
+   "6": 2.401432156562805,
+   "7": 1.5,
+   "8": 1.5
+  },
+  {
+   "1": 1.5,
+   "3": 1.5,
+   "4": 1.3712890148162842,
+   "5": 0.5,
+   "6": 1.5,
+   "7": 2.3652854561805725,
+   "8": 1.5,
+   "9": 1.5
+  },
+  {
+   "1": 0.5,
+   "2": 2.356928765773773,
+   "4": 2.3534481525421143,
+   "5": 0.5,
+   "6": 1.0,
+   "7": 1.5,
+   "8": 1.5,
+   "9": 1.5
+  },
+  {
+   "1": 0.5,
+   "2": 1.3712890148162842,
+   "3": 1.5,
+   "5": 1.3679664731025696,
+   "6": 1.5,
+   "7": 1.5,
+   "8": 1.0,
+   "9": 1.5
+  },
+  {
+   "1": 1.3417447805404663,
+   "2": 0.5,
+   "3": 0.5,
+   "4": 1.3679664731025696,
+   "6": 1.0,
+   "9": 1.0
+  },
+  {
+   "0": 1.0,
+   "1": 2.401432156562805,
+   "2": 1.5,
+   "3": 1.0,
+   "4": 1.5,
+   "5": 1.0,
+   "7": 1.3296824097633362
+  },
+  {
+   "1": 1.5,
+   "2": 2.3652854561805725,
+   "3": 1.5,
+   "4": 1.5,
+   "6": 0.5,
+   "8": 1.3574519753456116,
+   "9": 0.5
+  },
+  {
+   "0": 1.0,
+   "1": 2.3295488357543945,
+   "2": 1.5,
+   "3": 1.5,
+   "4": 1.0,
+   "7": 1.3574519753456116
+  },
+  {
+   "0": 1.0,
+   "2": 1.5,
+   "3": 2.2523991465568542,
+   "4": 1.5,
+   "5": 1.0,
+   "7": 0.5,
+   "8": 0.7122477293014526
+  }
+ ],
+ "h2_offline": {
+  "n_caption_calls": 40,
+  "caption_gen_tokens_cap": 3840,
+  "caption_s": 84.62742624700059,
+  "n_caption_cached": 40,
+  "n_consolidation_calls": 10,
+  "consolidation_prompt_tokens": 14740,
+  "consolidation_gen_tokens": 3568,
+  "consolidation_gen_tokens_cap": 3619,
+  "consolidation_s": 78.44959912699414,
+  "n_summary_cached": 10,
+  "full_tokens": 6896,
+  "store_token_ceiling": 4137,
+  "header_tokens": 514,
+  "n_notes_trimmed": 0,
+  "budget_version": "v2",
+  "n_prototype_calls": 6,
+  "n_replay_calls": 4,
+  "h3_calls_budget": 10,
+  "h3_gen_tokens_budget": 3802,
+  "n_lines_pruned": 1,
+  "n_graph_edges": 34,
+  "cluster_tau": 0.7,
+  "budget_ok": true,
+  "budget": {
+   "store_ratio": 0.6,
+   "chunk_input_tokens": 1500,
+   "min_new_tokens": 32,
+   "version": "v2"
+  },
+  "stored_tokens": 4019,
+  "sleep_cfg": {
+   "prioritize": true,
+   "graph": true,
+   "prune": "priority",
+   "replay_frac": 0.25,
+   "replay_gain": 0.5,
+   "window": 20,
+   "taus": [
+    0.8,
+    0.7,
+    0.6,
+    0.5,
+    0.4,
+    0.3,
+    0.2,
+    0.0,
+    -1.0
+   ],
+   "min_note_tokens": 16,
+   "seed": 0,
+   "version": "h2v1"
+  },
+  "n_prototypes": 6,
+  "n_replay_notes": 4
+ },
+ "h3_offline": {
+  "n_caption_calls": 40,
+  "caption_gen_tokens_cap": 3840,
+  "caption_s": 84.62742624700059,
+  "n_caption_cached": 40,
+  "n_consolidation_calls": 10,
+  "consolidation_prompt_tokens": 8617,
+  "consolidation_gen_tokens": 3802,
+  "consolidation_gen_tokens_cap": 3802,
+  "consolidation_s": 78.68287187600072,
+  "n_summary_cached": 10,
+  "full_tokens": 6896,
+  "store_token_ceiling": 4137,
+  "header_tokens": 332,
+  "n_notes_trimmed": 0,
+  "budget_version": "v2",
+  "budget": {
+   "store_ratio": 0.6,
+   "chunk_input_tokens": 1500,
+   "min_new_tokens": 32,
+   "version": "v2"
+  },
+  "stored_tokens": 4134
+ }
+}
