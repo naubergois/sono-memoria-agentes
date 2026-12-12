@@ -3,3 +3,5 @@ done emembench/sleep_rag rc=0 2026-12-11 22:04:48
 start memeye/sleep_rag 2026-12-11 22:04:48
 done memeye/sleep_rag rc=0 2026-12-11 22:27:31
 start memgallery/sleep_rag 2026-12-11 22:27:31
+done memgallery/sleep_rag rc=0 2026-12-11 22:45:30
+start emembench/sleep_full 2026-12-11 22:45:30

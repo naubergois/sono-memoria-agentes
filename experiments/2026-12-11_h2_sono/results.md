@@ -19,6 +19,7 @@ VLM: Qwen3-VL-4B-Instruct-4bit (MLX), decodificação gulosa. Custo: US$ 0 (tudo
 | memgallery | full_context | Fase 1 | 40 | 0.506 | — | 40.85 | 92050 | 0.0 % | — | — | — | — | — | — | — |
 | memgallery | dense_rag | Fase 1 | 40 | 0.599 | — | 1.81 | 92050 | 0.0 % | — | — | — | — | — | — | — |
 | memgallery | summ_rag | H3 v2 (= v1) | 40 | 0.443 | — | 1.83 | 48989 | 46.8 % | sim | 189 + 88 | 0 + 0 | 46698 (55196) | 389 + 1016 | 0 | 0 |
+| memgallery | sleep_rag | H2 | 40 | 0.393 | — | 1.68 | 49468 | 46.3 % | sim | 189 + 88 | 66 + 22 | 45802 (51442) | 389 + 1002 | 0 | 3 |
 | memgallery | summ_full | H3 v2 (= v1) | 40 | 0.449 | — | 10.11 | 48989 | 46.8 % | sim | 189 + 88 | 0 + 0 | 46698 (55196) | 389 + 1016 | 0 | 0 |
 
 Mem-Gallery: F1 (fórmula oficial). MemEye: EM de múltipla escolha com viés removido (4 rotações); strict = todas certas. EMemBench: acc oficial.

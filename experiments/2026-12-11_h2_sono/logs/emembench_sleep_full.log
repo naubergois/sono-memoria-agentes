@@ -1,0 +1,17 @@
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 26289.38it/s]
+/Users/naubergois/Projetos/sono-memoria-agentes/src/sono/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  self.dim = self.m.get_sentence_embedding_dimension()
+[sleep_full] DIF_-1 batch 0 lat=6.2s ptok=6705 parsed=1/1
+[sleep_full] DIF_-1 batch 1 lat=6.5s ptok=6703 parsed=1/1
+[sleep_full] DIF_-1 batch 2 lat=6.1s ptok=6703 parsed=1/1
+[sleep_full] DIF_-1 batch 3 lat=6.3s ptok=6705 parsed=1/1
+[sleep_full] DIF_-1 batch 4 lat=6.3s ptok=6704 parsed=1/1
+[sleep_full] DIF_-1 batch 5 lat=6.7s ptok=6706 parsed=1/1
+[sleep_full] DIF_-1 batch 6 lat=6.9s ptok=6705 parsed=1/1
+[sleep_full] DIF_-1 batch 7 lat=6.7s ptok=6705 parsed=1/1
+[sleep_full] DIF_-1 batch 8 lat=6.1s ptok=6708 parsed=1/1
+[sleep_full] DIF_-1 batch 9 lat=6.4s ptok=6706 parsed=1/1
+[sleep_full] DIF_-1 batch 10 lat=6.6s ptok=6710 parsed=1/1
+[sleep_full] DIF_-1 batch 11 lat=6.4s ptok=6711 parsed=1/1
+[sleep_full] DIF_-1 batch 12 lat=6.4s ptok=6709 parsed=1/1
+[sleep_full] DIF_-1 batch 13 lat=6.5s ptok=6714 parsed=1/1
