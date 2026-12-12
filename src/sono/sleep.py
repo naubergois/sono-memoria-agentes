@@ -59,14 +59,14 @@ REPLAY_PROMPT = (
 PROTO_PROMPT_V2 = (
     "You are the sleep-consolidation process of an assistant's long-term memory. Below are related past episodes "
     "(dialogue rounds or agent steps; images are given as captions with their image_id). Write ONE episodic memory note "
-    "of AT MOST {words} words as terse bullets, one per episode, each starting with the episode id in brackets and the "
-    "image id(s) it shows, e.g. '[D9:3 | D9:IMG_001] ...'. Keep the concrete details that distinguish each episode "
+    "of AT MOST {words} words as terse bullets, one per episode, each starting with the episode id in brackets exactly as "
+    "written in the input (plus the image id it shows, if any), e.g. '[{ex}] ...'. Keep the concrete details that distinguish each episode "
     "(names exactly as said in the dialogue, numbers, counts, colors, objects, positions, visible text, actions, "
     "decisions). Do NOT write a generic 'common pattern' line. Episodes marked [PRIORITY] are surprising or uncertain: "
     "keep all their details; [routine] ones may be compressed. Do not invent anything.\n\n"
     "=== EPISODES ===\n{chunk}\n=== END ===\nMemory note:")
 REPLAY_PROMPT_V2 = REPLAY_PROMPT.replace("one or more per episode with its id/date,",
-                                         "one or more per episode starting with '[episode id | image id(s)]',")
+                                         "one or more per episode starting with its episode id in brackets exactly as written in the input (plus its image id, if any),")
 
 _STOP = set("""the a an and or of to in on at for with from by as is are was were be been it its this that these those
 there here i you he she we they me my your his her our their what which who when where how not no yes can could would
@@ -169,8 +169,8 @@ class SleepMemory(SummaryMemory):
         return cl
 
     # ---------------------------------------------------------------- generation
-    def _gen(self, prompt_tmpl: str, chunk_text: str, max_new: int) -> Dict[str, Any]:
-        prompt = prompt_tmpl.format(words=max(12, int(max_new * 0.7)), chunk=chunk_text)
+    def _gen(self, prompt_tmpl: str, chunk_text: str, max_new: int, ex: str = "") -> Dict[str, Any]:
+        prompt = prompt_tmpl.format(words=max(12, int(max_new * 0.7)), chunk=chunk_text, ex=ex)
         key = hashlib.sha1(f"{self.cfg.version}|{getattr(self.vlm,'model_path','fake')}|{max_new}|{prompt}".encode()).hexdigest()[:20]
         os.makedirs(self.summary_cache, exist_ok=True)
         cp = os.path.join(self.summary_cache, key + ".json")
@@ -394,7 +394,10 @@ class SleepMemory(SummaryMemory):
                     tmpl = PROTO_PROMPT_V2 if kind == "proto" else REPLAY_PROMPT_V2
                 else:
                     tmpl = PROTO_PROMPT if kind == "proto" else REPLAY_PROMPT
-                d = self._gen(tmpl, "\n\n".join(body), mx)
+                u0 = units[idx[0]]
+                im0 = [x for x in (getattr(u0, "image_ids", None) or []) if not str(x).startswith("frame_")]
+                ex = u0.uid + (f" | {im0[0]}" if im0 else "")
+                d = self._gen(tmpl, "\n\n".join(body), mx, ex=ex)
                 o["n_consolidation_calls"] += 1
                 o["n_prototype_calls" if kind == "proto" else "n_replay_calls"] += 1
                 o["consolidation_prompt_tokens"] += int(d.get("prompt_tokens", 0))
