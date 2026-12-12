@@ -36,6 +36,9 @@ AGENT_PROMPT = ("\nYour task is to answer the question about the conversation be
                 "Generate answers primarily concise, yet complete enough to accurately answer the questions.\n"
                 "The current question is as follows:\n{observation} {format_constraint}\n")
 Q_IMG = "\nHere is the attached image of the question:\n"
+SHORT_HINT = ("Answer with the shortest phrase that fully answers the question, using the exact names/terms used in the "
+              "conversation (not synonyms or scientific names). If the question asks which image, answer only with "
+              "image id(s) such as D9:IMG_001. If the memory does not contain the information, answer 'Not mentioned.'\n")
 
 
 def options_block(question, opts):  # MemEye runner._format_options_block (verbatim logic)
@@ -89,12 +92,13 @@ def build_memory(name, vlm, args):
         from sono.summary import SummaryBudget
         te = TextEmbedder(str(ROOT / "models/all-MiniLM-L6-v2"))
         cfg = SleepConfig(prioritize=not args.sleep_no_prio, graph=not args.sleep_no_graph, prune=args.sleep_prune,
-                          seed=args.seed)
+                          seed=args.seed, version=args.sleep_version, separation=args.sleep_separation)
         return SleepMemory(vlm, SummaryBudget(store_ratio=args.store_ratio, chunk_input_tokens=args.chunk_input_tokens),
                            cfg=cfg, token_budget=args.summ_token_budget, retrieval=(name == "sleep_rag"), text_emb=te,
                            top_k=args.summ_top_k,
                            caption_cache=(tempfile.mkdtemp() if args.fake_vlm else str(ROOT / "data/cache/captions")),
-                           summary_cache=(tempfile.mkdtemp() if args.fake_vlm else str(ROOT / "data/cache/sleep_h2")))
+                           summary_cache=(tempfile.mkdtemp() if args.fake_vlm else
+                                          str(ROOT / ("data/cache/sleep_h2" if args.sleep_version == "h2v1" else "data/cache/sleep_h2v2"))))
     raise ValueError(name)
 
 
@@ -105,6 +109,10 @@ def main():
     ap.add_argument("--sleep-no-prio", action="store_true"); ap.add_argument("--sleep-no-graph", action="store_true")
     ap.add_argument("--sleep-prune", default="priority", choices=["priority", "oldest"])
     ap.add_argument("--tag", default="", help="suffix for the output folder (ablations)")
+    ap.add_argument("--sleep-version", default="h2v1", choices=["h2v1", "h2v2"])
+    ap.add_argument("--sleep-separation", default="session", choices=["session", "label"])
+    ap.add_argument("--answer-style", default="default", choices=["default", "short"],
+                    help="short: Mem-Gallery prompt asks for the shortest answer, dialogue names and image ids (H2 v2)")
     ap.add_argument("--tasks", nargs="*", default=None, help="task stems; default all")
     ap.add_argument("--n-per-task", type=int, default=0, help="0 = all questions")
     ap.add_argument("--seed", type=int, default=0)
@@ -167,6 +175,8 @@ def main():
                 fc = fmt.get(cat)
                 qp = AGENT_PROMPT.format(speaker_a=spk_a, speaker_b="assistant", observation=qtext,
                                          format_constraint=("\n\n" + fc) if fc else "")
+                if args.answer_style == "short":
+                    qp += SHORT_HINT
                 calls.append((None, mg_sys, qp))
             else:
                 opts = qa.get("options")
@@ -202,6 +212,11 @@ def main():
             preds_f.write(json.dumps(row, ensure_ascii=False) + "\n"); preds_f.flush()
             rows.append(row); tq.append(row)
             print(f"[{args.baseline}] {task.name} q{i} em={row['em']:.2f} lat={row['latency_s']:.1f}s ctx~{info['est_context_tokens']}", flush=True)
+        if hasattr(mem, "summaries") and getattr(mem, "cfg", None) is not None:
+            (out / "notes").mkdir(exist_ok=True)
+            json.dump(dict(task=task.name, notes=mem.summaries,
+                           units=[dict(uid=u.uid, session_id=u.session_id, image_ids=list(u.image_ids)) for u in task.units]),
+                      open(out / "notes" / f"{task.name}.json", "w"), ensure_ascii=False)
         per_task[task.name] = dict(n_questions=len(tq), n_total_questions=len(task.qas), store_s=ts.s,
                                    footprint=mem.fp.as_dict(),
                                    caption_stats=getattr(mem, "caption_stats", None),

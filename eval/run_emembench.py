@@ -204,10 +204,12 @@ def cmd_answer(a):
                 from sono.sleep import SleepConfig, SleepMemory
                 sm = SleepMemory(vlm, SummaryBudget(store_ratio=a.store_ratio, chunk_input_tokens=a.chunk_input_tokens),
                                  cfg=SleepConfig(prioritize=not a.sleep_no_prio, graph=not a.sleep_no_graph,
-                                                 prune=a.sleep_prune, seed=a.sample_seed),
+                                                 prune=a.sleep_prune, seed=a.sample_seed, version=a.sleep_version,
+                                                 separation=a.sleep_separation),
                                  token_budget=a.summ_token_budget, retrieval=(a.baseline == "sleep_rag"), text_emb=te,
                                  top_k=a.summ_top_k, captioner=cm,
-                                 summary_cache=(tempfile.mkdtemp() if a.fake_vlm else str(ROOT / "data/cache/sleep_h2")))
+                                 summary_cache=(tempfile.mkdtemp() if a.fake_vlm else
+                                                str(ROOT / ("data/cache/sleep_h2" if a.sleep_version == "h2v1" else "data/cache/sleep_h2v2"))))
             else:
               sm = SummaryMemory(vlm, SummaryBudget(store_ratio=a.store_ratio, chunk_input_tokens=a.chunk_input_tokens),
                                token_budget=a.summ_token_budget, retrieval=(a.baseline == "summ_rag"), text_emb=te,
@@ -219,6 +221,10 @@ def cmd_answer(a):
             ft_int = [int(round(x)) for x in ftok]
             ft_int[-1] += fc_tokens - sum(ft_int)
             sm.store(units, full_tokens=ft_int)
+            if hasattr(sm, "cfg"):
+                (Path(a.out) / (a.baseline + a.tag)).mkdir(parents=True, exist_ok=True)
+                json.dump(dict(notes=sm.summaries, units=[dict(uid=u.uid, text=u.text) for u in units]),
+                          open(Path(a.out) / (a.baseline + a.tag) / f"notes_dif{dif}.json", "w"), ensure_ascii=False)
             fp = dict(sm.fp.as_dict()); fp["offline"] = sm.offline_report()
             fp["full_context_tokens"] = vlm.count_text_tokens(timeline) + mos_tok
         store.__exit__()
@@ -323,6 +329,8 @@ def main():
     s.add_argument("--baseline", choices=["full_context", "dense_rag", "caption_only", "summ_rag", "summ_full", "sleep_rag", "sleep_full"], required=True)
     s.add_argument("--sleep-no-prio", action="store_true"); s.add_argument("--sleep-no-graph", action="store_true")
     s.add_argument("--sleep-prune", default="priority", choices=["priority", "oldest"]); s.add_argument("--tag", default="")
+    s.add_argument("--sleep-version", default="h2v1", choices=["h2v1", "h2v2"])
+    s.add_argument("--sleep-separation", default="session", choices=["session", "label"])
     s.add_argument("--store-ratio", type=float, default=0.6); s.add_argument("--chunk-input-tokens", type=int, default=1500)
     s.add_argument("--summ-top-k", type=int, default=3); s.add_argument("--summ-token-budget", type=int, default=16000)
     s.add_argument("--model", default=str(ROOT / "models/Qwen3-VL-4B-Instruct-4bit"))

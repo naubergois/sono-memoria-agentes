@@ -95,3 +95,72 @@ def test_sleep_full_context_drops_low_priority_first(tmp_path):
     dropped = [i for i in range(len(m.summaries)) if i not in kept]
     assert min(m.summaries[i]["priority"] for i in kept) >= max(m.summaries[i]["priority"] for i in dropped) - 1e-9 \
         or len(kept) == 0
+
+
+# ---------------------------------------------------------------- H2 v2
+def _units_img():
+    us = _units()
+    for k, u in enumerate(us):
+        u.image_ids = [f"{u.session_id}:IMG_{k:03d}"]
+        u.image_paths = []          # ids only (no caption calls needed for the test)
+        u.text += f" action=MOVE_LEFT" if k % 7 == 0 else ""
+    return us
+
+
+def _v2(tmp, vlm, **kw):
+    return _mem(tmp, vlm, cfg=SleepConfig(version="h2v2", **kw))
+
+
+def test_v2_budget_compliance(tmp_path):
+    us = _units_img(); vlm = _Verbose()
+    for sep in ("session", "label"):
+        m = _v2(tmp_path / sep, vlm, separation=sep); m.store(us)
+        full = FullContextMemory(vlm); full.store(us)
+        h3 = SummaryMemory(vlm, budget=SummaryBudget(chunk_input_tokens=150), retrieval=False,
+                           caption_cache=str(tmp_path / "c2"), summary_cache=str(tmp_path / "s2")); h3.store(us)
+        o, o3 = m.offline_report(), h3.offline_report()
+        assert m.fp.tokens <= math.floor(0.6 * sum(m._full_tokens(u) for u in us))
+        assert o["n_consolidation_calls"] <= o3["n_consolidation_calls"]
+        assert o["consolidation_gen_tokens_cap"] <= o3["consolidation_gen_tokens_cap"]
+        assert o["budget_ok"] and o["key_tokens"] > 0
+
+
+def test_v2_within_session_prototypes(tmp_path):
+    m = _v2(tmp_path, _Verbose(), separation="session"); m.store(_units_img())
+    for s in m.summaries:
+        if s["kind"] == "proto":
+            assert len(s["provenance"]["sessions"]) == 1
+
+
+def test_v2_key_lines_keep_image_ids_and_actions(tmp_path):
+    us = _units_img()
+    m = _v2(tmp_path, _Verbose()); m.store(us)
+    alltext = "\n".join(s["text"] for s in m.summaries)
+    kept = sum(1 for u in us if u.image_ids[0] in alltext)
+    assert kept >= 0.9 * len(us)
+    assert "MOVE_LEFT" in alltext
+    for s in m.summaries:           # key lines sit right after the header, before generated text
+        lines = s["text"].split("\n")
+        if len(lines) > 1:
+            assert lines[1].startswith("- [") or lines[1].startswith("# session")
+
+
+def test_v2_label_mode_groups_by_session(tmp_path):
+    m = _v2(tmp_path, _Verbose(), separation="label"); m.store(_units_img())
+    for s in m.summaries:
+        if len(s["provenance"]["sessions"]) > 1:
+            assert "# session" in s["text"]
+
+
+def test_v2_same_session_neighbour(tmp_path):
+    m = _v2(tmp_path, _Verbose()); m.store(_units_img())
+    for q in ["red thing", "zebra Paris", "dog number 12"]:
+        idx = m.select(q)
+        assert len(idx) == 3
+
+
+def test_v1_unchanged_by_v2_fields(tmp_path):
+    us = _units(); vlm = _Verbose()
+    a = _mem(tmp_path / "a", vlm); a.store(us)
+    b = _mem(tmp_path / "b", vlm, cfg=SleepConfig(separation="label", key_frac=0.9, neighbor="similarity")); b.store(us)
+    assert [s["text"] for s in a.summaries] == [s["text"] for s in b.summaries]

@@ -56,6 +56,26 @@ REPLAY_PROMPT = (
     "later (names, numbers, counts, colors, objects, positions, visible text, decisions). Do not invent anything.\n\n"
     "=== EPISODES ===\n{chunk}\n=== END ===\nEpisodic note:")
 
+PROTO_PROMPT_V2 = (
+    "You are the sleep-consolidation process of an assistant's long-term memory. Below are related past episodes "
+    "(dialogue rounds or agent steps; images are given as captions with their image_id). Write ONE episodic memory note "
+    "of AT MOST {words} words as terse bullets, one per episode, each starting with the episode id in brackets and the "
+    "image id(s) it shows, e.g. '[D9:3 | D9:IMG_001] ...'. Keep the concrete details that distinguish each episode "
+    "(names exactly as said in the dialogue, numbers, counts, colors, objects, positions, visible text, actions, "
+    "decisions). Do NOT write a generic 'common pattern' line. Episodes marked [PRIORITY] are surprising or uncertain: "
+    "keep all their details; [routine] ones may be compressed. Do not invent anything.\n\n"
+    "=== EPISODES ===\n{chunk}\n=== END ===\nMemory note:")
+REPLAY_PROMPT_V2 = REPLAY_PROMPT.replace("one or more per episode with its id/date,",
+                                         "one or more per episode starting with '[episode id | image id(s)]',")
+
+_STOP = set("""the a an and or of to in on at for with from by as is are was were be been it its this that these those
+there here i you he she we they me my your his her our their what which who when where how not no yes can could would
+should will just also very so but if then than into about over under up down out more most some any all each other such
+only own same too s t don now image image_id image_caption caption user assistant photo photograph shows visible
+background featuring features""".split())
+_TOK = re.compile(r"[A-Za-z][A-Za-z'\-]{2,}|\d[\d.,:/%-]*")
+_ACT = re.compile(r"action=([A-Z_]+)")
+
 
 @dataclass
 class SleepConfig:
@@ -69,6 +89,15 @@ class SleepConfig:
     min_note_tokens: int = 16
     seed: int = 0
     version: str = "h2v1"
+    # ---- H2 v2 (ANALISE_ERROS.md): ignored when version == "h2v1"
+    separation: str = "session"      # "session": prototypes never cross sessions (H1 pattern separation)
+    #                                  "label": cross-session prototypes allowed, lines grouped/labelled by session+date
+    key_frac: float = 0.35           # share of each note's generated budget reserved for deterministic key lines
+    neighbor: str = "session"        # retrieval 1-hop expansion: "session" (same-session temporal) | "similarity"
+
+    @property
+    def v2(self) -> bool:
+        return self.version != "h2v1"
 
 
 def _z(x: np.ndarray) -> np.ndarray:
@@ -169,6 +198,95 @@ class SleepMemory(SummaryMemory):
             G += max(1, min(self.budget.max_new(cft), cap - self._ntok(head + "\n")))
         return chunks, G
 
+    # ---------------------------------------------------------------- v2 helpers
+    @staticmethod
+    def _cluster_sessions(E, tin, sess, max_in, tau):
+        """Pattern separation: greedy similarity clustering run independently inside each session."""
+        out, order = [], []
+        for sid in dict.fromkeys(sess):
+            ids = [i for i, x in enumerate(sess) if x == sid]
+            for c in SleepMemory._cluster(E[ids], [tin[i] for i in ids], max_in, tau):
+                out.append([ids[j] for j in c])
+        return out
+
+    def _key_vocab(self, units, rin):
+        """Document frequency of candidate detail tokens over the task (rare = low df)."""
+        df: Dict[str, int] = {}
+        toks = []
+        for t in rin:
+            ts = []
+            for w_ in _TOK.findall(t):
+                lw = w_.lower().strip("'-.,:/")
+                if len(lw) < 3 or lw in _STOP:
+                    continue
+                ts.append((lw, w_))
+            toks.append(ts)
+            for lw in {a for a, _ in ts}:
+                df[lw] = df.get(lw, 0) + 1
+        return df, toks
+
+    def _key_line(self, u, toks_u, df, n, budget_tok, with_date):
+        """Deterministic key line: episode id, image ids, action, rarest detail tokens (copied, not generated)."""
+        imgs = [i for i in u.image_ids if not i.startswith("frame_")]
+        acts = _ACT.findall(u.text)
+        base = f"- [{u.uid}" + (f" | {', '.join(dict.fromkeys(imgs))}" if imgs else "") + "]"
+        if with_date and u.date:
+            base += f" ({u.date})"
+        if acts:
+            base += " " + " ".join(acts)
+        seen, cand = set(), []
+        skip = {a.lower() for a in acts} | {x.lower() for x in imgs} | {u.uid.lower()}
+        for lw, w_ in toks_u:
+            if lw in seen or lw in skip or lw.startswith("action") or lw in u.uid.lower() \
+                    or re.fullmatch(r"\d+:\d+", lw) or lw.startswith("img_"):
+                continue
+            seen.add(lw)
+            idf = math.log((n + 1) / (df.get(lw, 0) + 0.5))
+            bonus = 1.5 if (w_[0].isdigit() or w_[0].isupper()) else 0.0
+            cand.append((idf + bonus, len(cand), w_))
+        cand.sort(key=lambda x: (-x[0], x[1]))
+        line = base
+        if self._ntok(base) >= budget_tok:
+            return line
+        picked = []
+        for _, pos, w_ in cand:
+            trial = base + ": " + " ".join(w for _, w in sorted(picked + [(pos, w_)]))
+            if self._ntok(trial) > budget_tok:
+                break
+            picked.append((pos, w_))
+        if picked:
+            line = base + ": " + " ".join(w for _, w in sorted(picked))
+        return line
+
+    def _key_block(self, idx, units, w, ft, df, toks, key_tok, label):
+        """Key lines for one note, within key_tok tokens (shares proportional to full_tokens*w)."""
+        idx = sorted(idx)
+        sess = list(dict.fromkeys(units[i].session_id for i in idx))
+        multi_date = len({units[i].date for i in idx}) > 1
+        tot = sum(ft[i] * w[i] for i in idx) or 1.0
+        n = len(units)
+        lines = []
+        for sid in sess:
+            mem_ = [i for i in idx if units[i].session_id == sid]
+            if label and len(sess) > 1:
+                ds = sorted({units[i].date for i in mem_ if units[i].date})
+                lines.append(f"# session {sid}" + (f" ({ds[0]}{'..' + ds[-1] if len(ds) > 1 else ''})" if ds else ""))
+            for i in mem_:
+                share = max(4, int(key_tok * ft[i] * w[i] / tot))
+                lines.append(self._key_line(units[i], toks[i], df, n, share,
+                                            with_date=(multi_date and not (label and len(sess) > 1))))
+        block = "\n".join(lines)
+        # hard cap: drop rare tokens of the lowest-weight lines first, then whole lines
+        while lines and self._ntok(block) > key_tok:
+            j = min(range(len(lines)), key=lambda k: (":" not in lines[k], len(lines[k])))
+            if ": " in lines[j] and not lines[j].startswith("# "):
+                lines[j] = lines[j].rsplit(" ", 1)[0] if lines[j].count(" ") > lines[j].split(": ")[0].count(" ") + 1 \
+                    else lines[j].split(": ")[0]
+            else:
+                lines.pop(j)
+            block = "\n".join(lines)
+        return block
+
     # ---------------------------------------------------------------- write
     def store(self, units: List[Unit], full_tokens: Optional[List[int]] = None):
         self.units = []
@@ -202,12 +320,16 @@ class SleepMemory(SummaryMemory):
         max_in = self.budget.chunk_input_tokens
         R_target = int(math.ceil(cfg.replay_frac * N_h3)) if N_h3 > 1 else 0
         clusters, tau_used = None, None
+        sess = [u.session_id for u in units]
+        sep = cfg.v2 and cfg.separation == "session"
+        clf = (lambda tau: self._cluster_sessions(E, tin, sess, max_in, tau)) if sep else \
+            (lambda tau: self._cluster(E, tin, max_in, tau))
         for tau in cfg.taus:
-            cl = self._cluster(E, tin, max_in, tau)
+            cl = clf(tau)
             if len(cl) <= N_h3 - R_target:
                 clusters, tau_used = cl, tau; break
         if clusters is None:
-            cl = self._cluster(E, tin, max_in, -1.0)
+            cl = clf(-1.0)
             if len(cl) <= N_h3:
                 clusters, tau_used = cl, -1.0
             else:  # fallback: the H3 chunks themselves (still prioritised token allocation + graph)
@@ -247,7 +369,20 @@ class SleepMemory(SummaryMemory):
         alloc = [int(math.floor(avail * x / W)) for x in wt]
         # ---- generate
         notes = []
+        if cfg.v2:
+            df, ktoks = self._key_vocab(units, rin)
+        o.setdefault("key_tokens", 0)
         for k, ((kind, idx), head, htok, mx) in enumerate(zip(items, heads, htoks, alloc)):
+            keyb = ""
+            if cfg.v2 and mx >= 1:
+                ktarget = max(int(cfg.key_frac * mx), min(mx, 8 * len(idx)))   # at least room for ids + action
+                keyb = self._key_block(idx, units, w, ft, df, ktoks, min(mx, ktarget),
+                                       label=(cfg.separation == "label"))
+                kt = self._ntok(keyb + "\n") if keyb else 0
+                o["key_tokens"] += kt
+                mx = max(0, mx - kt)
+                if mx < cfg.min_note_tokens:
+                    mx = 0
             if mx < 1:
                 text, d = head, dict(summary="", prompt_tokens=0, gen_tokens=0, latency_s=0.0, cached=False)
             else:
@@ -255,7 +390,11 @@ class SleepMemory(SummaryMemory):
                 for i in idx:
                     tag = "[PRIORITY] " if w[i] >= 1.2 else ("[routine] " if w[i] <= 0.8 else "")
                     body.append(tag + rin[i])
-                d = self._gen(PROTO_PROMPT if kind == "proto" else REPLAY_PROMPT, "\n\n".join(body), mx)
+                if cfg.v2:
+                    tmpl = PROTO_PROMPT_V2 if kind == "proto" else REPLAY_PROMPT_V2
+                else:
+                    tmpl = PROTO_PROMPT if kind == "proto" else REPLAY_PROMPT
+                d = self._gen(tmpl, "\n\n".join(body), mx)
                 o["n_consolidation_calls"] += 1
                 o["n_prototype_calls" if kind == "proto" else "n_replay_calls"] += 1
                 o["consolidation_prompt_tokens"] += int(d.get("prompt_tokens", 0))
@@ -265,7 +404,8 @@ class SleepMemory(SummaryMemory):
                 o["n_summary_cached"] += int(bool(d.get("cached")))
                 text = None
             us = [units[i] for i in idx]
-            notes.append(dict(kind=kind, head=head, htok=htok, cap=htok + mx, body=(d["summary"] or "").strip(),
+            notes.append(dict(kind=kind, head=head, htok=htok, keyb=keyb,
+                              cap=htok + mx + (self._ntok(keyb + "\n") if keyb else 0), body=(d["summary"] or "").strip(),
                               idx=idx, priority=float(np.mean([pr[i] for i in idx])),
                               provenance=dict(units=[u.uid for u in us], sessions=sorted({u.session_id for u in us}),
                                               dates=sorted({u.date for u in us if u.date}))))
@@ -283,12 +423,14 @@ class SleepMemory(SummaryMemory):
             nt["body"] = "\n".join(out).strip()
         self.summaries = []
         for nt in notes:
-            text = nt["head"] + ("\n" + nt["body"] if nt["body"] else "")
+            hd = nt["head"] + ("\n" + nt["keyb"] if nt.get("keyb") else "")
+            hk = self._ntok(hd + "\n")
+            text = hd + ("\n" + nt["body"] if nt["body"] else "")
             if self._ntok(text) > nt["cap"]:
-                body = self._trim_to(nt["body"], max(0, nt["cap"] - nt["htok"]))
-                text = nt["head"] + ("\n" + body if body else "")
+                body = self._trim_to(nt["body"], max(0, nt["cap"] - hk))
+                text = hd + ("\n" + body if body else "")
                 while self._ntok(text) > nt["cap"] and body:
-                    body = body[:-1].rstrip(); text = nt["head"] + ("\n" + body if body else "")
+                    body = body[:-1].rstrip(); text = hd + ("\n" + body if body else "")
                 if self._ntok(text) > nt["cap"]:
                     text = self._trim_to(text, nt["cap"])
                 o["n_notes_trimmed"] += 1
@@ -343,14 +485,37 @@ class SleepMemory(SummaryMemory):
             pick = rank[: self.top_k - 1]
             while len(pick) < min(self.top_k, m):
                 cand = {}
+                same = self.cfg.v2 and self.cfg.neighbor == "session"
                 for a in pick:
-                    for b, wgt in self.adj[a].items():
+                    nbrs = ({b: self.adj[a].get(b, 0.0) for b in range(m) if b != a}.items() if same
+                            else self.adj[a].items())
+                    for b, wgt in nbrs:
+                        if same and not self._temporal_same_session(a, b):
+                            continue          # v2: same-session temporal neighbour only
                         if b not in pick:
                             cand[b] = max(cand.get(b, -9), float(s[b]) + 0.1 * wgt)
                 if not cand:
                     pick.append(next(i for i in rank if i not in pick)); continue
                 pick.append(max(cand, key=lambda b: (cand[b], -b)))
         return sorted(pick, key=lambda i: self.summaries[i]["first"])
+
+    def _temporal_same_session(self, a: int, b: int) -> bool:
+        ia, ib = self.summaries[a], self.summaries[b]
+        if not set(ia["provenance"]["sessions"]) & set(ib["provenance"]["sessions"]):
+            return False
+        return bool(set(ia["units"]) & set(ib["units"])) or abs(ia["first"] - ib["last"]) <= 1 \
+            or abs(ib["first"] - ia["last"]) <= 1 or self._adjacent_in_session(a, b)
+
+    def _adjacent_in_session(self, a: int, b: int) -> bool:
+        """Notes a, b are consecutive (in unit order) among the notes of a shared session."""
+        sa = set(self.summaries[a]["provenance"]["sessions"]) & set(self.summaries[b]["provenance"]["sessions"])
+        for sid in sa:
+            ids = sorted((i for i, s in enumerate(self.summaries) if sid in s["provenance"]["sessions"]),
+                         key=lambda i: self.summaries[i]["first"])
+            pa, pb = ids.index(a), ids.index(b)
+            if abs(pa - pb) == 1:
+                return True
+        return False
 
     def context_parts(self, query: str):
         idx = self.select(query)
