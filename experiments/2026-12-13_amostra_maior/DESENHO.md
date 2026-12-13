@@ -1,6 +1,6 @@
 # Amostra maior — H2 v4 contra H3 v2 (desenho pré-registrado), 12–13/12/2026
 
-Escrito em 12/12/2026 22:30 (Fortaleza), **antes de rodar qualquer pergunta nova**. Nada aqui foi escolhido olhando resultados novos.
+Escrito em 12/12/2026 por volta de 22:28 (Fortaleza, relógio do Mac mini), **antes de rodar qualquer pergunta nova**. Nada aqui foi escolhido olhando resultados novos.
 
 ## 1. Por que
 Com n = 161 (EMemBench), 32 (MemEye) e 40 (Mem-Gallery), a menor diferença detectável (MDD, α = 0,05, poder 80 %) de H2 v4 contra H3 v2 ficava em 0,07–0,22: o experimento não distinguia "H2 v4 = H3" de "H2 v4 melhor ou pior". Aqui só se aumenta a amostra. Nada no método muda.
@@ -49,7 +49,7 @@ Estimativa (latências por pergunta medidas nas execuções anteriores):
 | T3 | H2 v2 rag ≈ 1,0 h; cenários extras do Mem-Gallery (lojas ≈ 0,8 h + perguntas ≈ 2,5 h) ≈ 3,3 h | ≈ 4,3 |
 | **Total** | | **≈ 17 h** (≤ 24 h) |
 
-Margem de segurança para o Mac mini ser usado por outros processos do dono: ≈ 40 %. Iniciada em 12/12 ≈ 22:35; término esperado ≈ 13/12 16:00–19:00 (Fortaleza).
+Margem de segurança para o Mac mini ser usado por outros processos do dono: ≈ 40 %. Iniciada em 12/12 22:28; término esperado ≈ 13/12 16:00–19:00 (Fortaleza).
 
 ## 6. Teste primário (pré-registrado)
 - **Hipótese:** H2 v4 e H3 v2 diferem na métrica principal de cada benchmark (EMemBench: acurácia; MemEye: EM desviciado, estrita como secundária; Mem-Gallery: F1), bicaudal.
