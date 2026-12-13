@@ -82,3 +82,12 @@ Consolidação com o mesmo número de chamadas e teto de tokens da H3: ≈ 2 min
 - **Critério de sucesso declarado:** H2 v5 melhor que H3 v2 em **≥ 1 teste primário com Holm < 0,05** **E** **sem perda no agregado full** (agregado full sem diferença negativa significativa após Holm).
 - Carga limitada no Mac: nice, ≤ 2 threads, uma etapa por vez. Só rodar depois do T3 (e, por decisão operacional, depois da fila de ablações já registrada).
 - **Não fazer:** aumentar o orçamento de memória; trocar o VLM.
+
+## 8. Adendo de implementação (13/12/2026, antes de qualquer inferência da v5)
+Esclarecimentos surgidos ao implementar e testar com modelos falsos; nada disso olhou resultados:
+- `replay_gain` da v5 = 1,0 (na v1–v4 era 0,5): com 0,5, notas de replay recebiam teto menor que o mínimo de 16 tokens e não geravam texto (o mesmo problema que zerou o replay da v4). As notas de replay passam a ter o mesmo peso por token que os protótipos.
+- A divisão 70/30 é garantida **por construção** no teto: âncoras + registro ≤ `A = ⌊0,30·avail⌋` e geração ≤ `avail − A`. A fração realizada (`anchor_frac`) é registrada, mas pode passar de 0,30 quando o modelo gera menos que o teto ou quando a verificação descarta linhas; por isso o `assert budget_ok` verifica o teto (`anchor_tokens + ledger_tokens ≤ A`), não a fração realizada.
+- Âncoras escolhem a frase de maior idf que tenha conteúdo além de ids e datas.
+- Respostas sem palavras de conteúdo (por exemplo "No") passam na verificação; a negação não é checada termo a termo nesta versão.
+- Sinais de erro: sonda MiniLM por unidade (`n_probe_embeddings` registrado) e falha de fundamentação de P/R autogerados. Nenhum sinal usa perguntas ou respostas de teste (teste `test_v5_leakage_guard_no_test_question_visible`).
+- `SleepConfig.v4` passa a valer para `h2v4` e `h2v5` (a v5 herda a consulta da v4); v1–v4 e as flags de ablação não mudam (todos os testes antigos passam).
