@@ -93,6 +93,7 @@ def build_memory(name, vlm, args):
         te = TextEmbedder(str(ROOT / "models/all-MiniLM-L6-v2"))
         cfg = SleepConfig(prioritize=not args.sleep_no_prio, graph=not args.sleep_no_graph, prune=args.sleep_prune,
                           seed=args.seed, version=args.sleep_version, separation=args.sleep_separation)
+        cfg = _abl(cfg, args)
         return SleepMemory(vlm, SummaryBudget(store_ratio=args.store_ratio, chunk_input_tokens=args.chunk_input_tokens),
                            cfg=cfg, token_budget=args.summ_token_budget, retrieval=(name == "sleep_rag"), text_emb=te,
                            top_k=args.summ_top_k,
@@ -102,10 +103,17 @@ def build_memory(name, vlm, args):
     raise ValueError(name)
 
 
+
+def _abl(cfg, a):
+    """--sleep-ablation NAME (sono.sleep.ABLATIONS) and --sleep-seed on top of the chosen sleep version."""
+    from sono.sleep import apply_ablation
+    return apply_ablation(cfg, getattr(a, "sleep_ablation", ""), getattr(a, "sleep_seed", None))
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--benchmark", choices=list(BENCH), required=True)
     ap.add_argument("--baseline", choices=["full_context", "dense_rag", "caption_only", "summ_rag", "summ_full", "sleep_rag", "sleep_full"], required=True)
+    ap.add_argument("--sleep-ablation", default=""); ap.add_argument("--sleep-seed", type=int, default=None)
     ap.add_argument("--sleep-no-prio", action="store_true"); ap.add_argument("--sleep-no-graph", action="store_true")
     ap.add_argument("--sleep-prune", default="priority", choices=["priority", "oldest"])
     ap.add_argument("--tag", default="", help="suffix for the output folder (ablations)")

@@ -103,6 +103,14 @@ class SleepConfig:
     id_boost: float = 1.0            # added to the fused score of notes containing an id cited in the question
     # ---- H2 v4 (experiments/2026-12-12_h2v4_sono/DESENHO.md): ignored unless version == "h2v4"
     bm25_idf_min: float = 2.0        # BM25 idf a query term must reach (and match >=1 note) to switch fusion on
+    # ---- ablations (experiments/2026-12-14_ablacoes/DESENHO.md); defaults reproduce v1-v4 exactly
+    replay_force: bool = False       # merge prototype clusters until ceil(replay_frac*N_h3) calls are left for replay
+    replay_order: str = "priority"   # "priority" (surprise/uncertainty order) | "random" (seeded uniform order)
+    cluster_mode: str = "sim"        # "sim" (similarity prototypes) | "h3chunks" (no prototypes: H3 chunks as notes)
+    prune_lines: bool = True         # homeostatic pruning of redundant lines
+    keylines: bool = True            # v2+ deterministic key lines
+    cap_v4: bool = True              # v4 shorten-before-drop cap (False = v2 cap)
+    fusion: bool = True              # v3/v4 BM25+RRF fusion and cited-id boost
 
     @property
     def v2(self) -> bool:
@@ -115,6 +123,30 @@ class SleepConfig:
     @property
     def v4(self) -> bool:
         return self.version == "h2v4"
+
+
+ABLATIONS = {   # name -> SleepConfig overrides on top of H2 v4 (pre-registered in experiments/2026-12-14_ablacoes)
+    "replay_prio": dict(replay_force=True, replay_order="priority"),
+    "replay_rand": dict(replay_force=True, replay_order="random"),
+    "sep_off": dict(separation="none"),
+    "no_prio": dict(prioritize=False),
+    "no_proto": dict(cluster_mode="h3chunks"),
+    "no_graph": dict(graph=False),
+    "no_prune": dict(prune_lines=False, prune="oldest"),
+    "no_keylines": dict(keylines=False),
+    "no_capv4": dict(cap_v4=False),
+    "no_bm25": dict(fusion=False),
+}
+
+
+def apply_ablation(cfg: "SleepConfig", name: str = "", seed: int = None) -> "SleepConfig":
+    from dataclasses import replace
+    if not name or name == "none":
+        return cfg
+    if name not in ABLATIONS:
+        raise ValueError(f"unknown ablation {name}")
+    cfg = replace(cfg, **ABLATIONS[name])
+    return replace(cfg, seed=seed) if seed is not None else cfg
 
 
 def _z(x: np.ndarray) -> np.ndarray:
@@ -400,7 +432,7 @@ class SleepMemory(SummaryMemory):
                 else:
                     lines.append(self._key_line(units[i], toks[i], df, n, share, with_date=wd))
         block = "\n".join(lines)
-        if self.cfg.v4:
+        if self.cfg.v4 and self.cfg.cap_v4:
             return self._cap_block_v4(lines, key_tok)
         # hard cap: drop rare tokens of the lowest-weight lines first, then whole lines
         while lines and self._ntok(block) > key_tok:
@@ -412,6 +444,21 @@ class SleepMemory(SummaryMemory):
                 lines.pop(j)
             block = "\n".join(lines)
         return block
+
+    @staticmethod
+    def _merge_for_replay(clusters, sess, tin, target):
+        """Ablation 'forced replay': merge temporally adjacent clusters (same session first, then smallest input)
+        until at most `target` prototypes remain, freeing calls for replay notes. Call/token budget unchanged."""
+        cl = sorted([sorted(c) for c in clusters], key=lambda c: c[0])
+        while len(cl) > max(1, target):
+            best = None
+            for j in range(len(cl) - 1):
+                cost = (0 if sess[cl[j][-1]] == sess[cl[j + 1][0]] else 1, sum(tin[i] for i in cl[j] + cl[j + 1]), j)
+                if best is None or cost < best:
+                    best = cost
+            j = best[2]
+            cl[j:j + 2] = [sorted(cl[j] + cl[j + 1])]
+        return cl
 
     def _cap_block_v4(self, lines, key_tok):
         """v4 hard cap: trim rare words from the longest line first until every line is its prefix
@@ -469,20 +516,25 @@ class SleepMemory(SummaryMemory):
         sep = cfg.v2 and cfg.separation == "session"
         clf = (lambda tau: self._cluster_sessions(E, tin, sess, max_in, tau)) if sep else \
             (lambda tau: self._cluster(E, tin, max_in, tau))
-        for tau in cfg.taus:
+        for tau in (cfg.taus if cfg.cluster_mode == "sim" else ()):
             cl = clf(tau)
             if len(cl) <= N_h3 - R_target:
                 clusters, tau_used = cl, tau; break
+        if clusters is None and cfg.cluster_mode == "h3chunks":
+            clusters, tau_used = [list(c) for c in h3_chunks], "h3_chunks_ablation"
         if clusters is None:
             cl = clf(-1.0)
             if len(cl) <= N_h3:
                 clusters, tau_used = cl, -1.0
             else:  # fallback: the H3 chunks themselves (still prioritised token allocation + graph)
                 clusters, tau_used = [list(c) for c in h3_chunks], "h3_chunks"
+        if cfg.replay_force and R_target > 0 and len(clusters) > N_h3 - R_target:
+            clusters = self._merge_for_replay(clusters, sess, tin, max(1, N_h3 - R_target))
+            o["n_forced_merges"] = 1
         o["cluster_tau"] = tau_used
         R = max(0, N_h3 - len(clusters))
         # ---- replay selection (priority order, or seeded uniform order)
-        order = list(np.argsort(-pr, kind="stable")) if cfg.prioritize else \
+        order = list(np.argsort(-pr, kind="stable")) if (cfg.prioritize and cfg.replay_order == "priority") else \
             random.Random(cfg.seed).sample(range(n), n)
         replay: List[List[int]] = []
         cur, tot = [], 0
@@ -519,7 +571,7 @@ class SleepMemory(SummaryMemory):
         o.setdefault("key_tokens", 0)
         for k, ((kind, idx), head, htok, mx) in enumerate(zip(items, heads, htoks, alloc)):
             keyb = ""
-            if cfg.v2 and mx >= 1:
+            if cfg.v2 and cfg.keylines and mx >= 1 and not (cfg.replay_force and kind == "replay"):
                 kf, kmin = (cfg.key_frac_v3, cfg.key_min_per_ep_v3) if cfg.v3 else (cfg.key_frac, 8)
                 ktarget = max(int(kf * mx), min(mx, kmin * len(idx)))   # at least room for ids + action
                 keyb = self._key_block(idx, units, w, ft, df, ktoks, min(mx, ktarget),
@@ -560,7 +612,7 @@ class SleepMemory(SummaryMemory):
                                               dates=sorted({u.date for u in us if u.date}))))
         # ---- homeostatic pruning: redundant lines, low-priority notes first
         kept_lines: List[set] = []
-        for nt in sorted(notes, key=lambda x: -x["priority"]):
+        for nt in (sorted(notes, key=lambda x: -x["priority"]) if cfg.prune_lines else []):
             out = []
             for ln in nt["body"].split("\n"):
                 ts = set(re.findall(r"\w+", ln.lower()))
@@ -640,7 +692,7 @@ class SleepMemory(SummaryMemory):
         if self.cfg.v3:
             s = self._fused(query, s)
         elif self.cfg.v4:
-            trig = self._bm25_trigger(query)
+            trig = self._bm25_trigger(query) if self.cfg.fusion else dict(on=False, cited=[], rare=[], ablated=True)
             self.last_bm25 = trig
             if trig["on"]:
                 s = self._fused(query, s)

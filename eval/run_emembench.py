@@ -203,9 +203,9 @@ def cmd_answer(a):
             if a.baseline.startswith("sleep"):
                 from sono.sleep import SleepConfig, SleepMemory
                 sm = SleepMemory(vlm, SummaryBudget(store_ratio=a.store_ratio, chunk_input_tokens=a.chunk_input_tokens),
-                                 cfg=SleepConfig(prioritize=not a.sleep_no_prio, graph=not a.sleep_no_graph,
+                                 cfg=_abl(SleepConfig(prioritize=not a.sleep_no_prio, graph=not a.sleep_no_graph,
                                                  prune=a.sleep_prune, seed=a.sample_seed, version=a.sleep_version,
-                                                 separation=a.sleep_separation),
+                                                 separation=a.sleep_separation), a),
                                  token_budget=a.summ_token_budget, retrieval=(a.baseline == "sleep_rag"), text_emb=te,
                                  top_k=a.summ_top_k, captioner=cm,
                                  summary_cache=(tempfile.mkdtemp() if a.fake_vlm else
@@ -318,6 +318,12 @@ def cmd_answer(a):
     print(json.dumps({k: m[k] for k in ["baseline", "n_questions", "primary", "f1_na_aware", "latency_per_question_s", "wall_clock_s", "peak_rss_gb"]}))
 
 
+
+def _abl(cfg, a):
+    """--sleep-ablation NAME (sono.sleep.ABLATIONS) and --sleep-seed on top of the chosen sleep version."""
+    from sono.sleep import apply_ablation
+    return apply_ablation(cfg, getattr(a, "sleep_ablation", ""), getattr(a, "sleep_seed", None))
+
 def main():
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -327,6 +333,7 @@ def main():
     s = sub.add_parser("answer")
     s.add_argument("--seed", type=int, default=1); s.add_argument("--difficulties", nargs="+", type=int, default=[-1, 50])
     s.add_argument("--baseline", choices=["full_context", "dense_rag", "caption_only", "summ_rag", "summ_full", "sleep_rag", "sleep_full"], required=True)
+    s.add_argument("--sleep-ablation", default=""); s.add_argument("--sleep-seed", type=int, default=None)
     s.add_argument("--sleep-no-prio", action="store_true"); s.add_argument("--sleep-no-graph", action="store_true")
     s.add_argument("--sleep-prune", default="priority", choices=["priority", "oldest"]); s.add_argument("--tag", default="")
     s.add_argument("--sleep-version", default="h2v1", choices=["h2v1", "h2v2", "h2v3", "h2v4"])
