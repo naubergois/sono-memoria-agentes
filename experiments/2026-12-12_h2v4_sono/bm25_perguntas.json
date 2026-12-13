@@ -1,0 +1,1524 @@
+[
+ {
+  "bench": "emembench",
+  "question": "What is the action at step 113?",
+  "on": true,
+  "cited": [
+   "frame_t113",
+   "t=113"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "What is the action at step 9?",
+  "on": true,
+  "cited": [
+   "frame_t9",
+   "t=9"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "What was the reasoning at step 9?",
+  "on": true,
+  "cited": [
+   "frame_t9",
+   "t=9"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "What was the reasoning at step 160?",
+  "on": true,
+  "cited": [
+   "frame_t160",
+   "t=160"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "What was your health value at step 2?",
+  "on": true,
+  "cited": [
+   "frame_t2",
+   "t=2"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "What was your rest value at step 158?",
+  "on": true,
+  "cited": [
+   "frame_t158",
+   "t=158"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "What terrain was under you at step 5?",
+  "on": true,
+  "cited": [
+   "frame_t5",
+   "t=5"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "What terrain was under you at step 9?",
+  "on": true,
+  "cited": [
+   "frame_t9",
+   "t=9"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "How many sapling did you have at step 196?",
+  "on": true,
+  "cited": [
+   "frame_t196",
+   "t=196"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "How many wood did you have at step 74?",
+  "on": true,
+  "cited": [
+   "frame_t74",
+   "t=74"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "Which step is the second step whose action is 'MAKE_IRON_PICKAXE'?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "make_iron_pickaxe"
+  ]
+ },
+ {
+  "bench": "emembench",
+  "question": "Which step is the third step whose action is 'MAKE_IRON_SWORD'?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "make_iron_sword"
+  ]
+ },
+ {
+  "bench": "emembench",
+  "question": "What is the action 3 steps after the last step whose action is 'MAKE_IRON_SWORD'?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "make_iron_sword"
+  ]
+ },
+ {
+  "bench": "emembench",
+  "question": "What was the longest consecutive run of MAKE_IRON_SWORD?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "make_iron_sword"
+  ]
+ },
+ {
+  "bench": "emembench",
+  "question": "At step 66, if you walked up 2 steps, what terrain would be underfoot?",
+  "on": true,
+  "cited": [
+   "frame_t66",
+   "t=66"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "At step 130, if you walked up 1 steps, what terrain would be underfoot?",
+  "on": true,
+  "cited": [
+   "frame_t130",
+   "t=130"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "At step 50, in which direction is the nearest coal relative to you?",
+  "on": true,
+  "cited": [
+   "frame_t50",
+   "t=50"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "At step 118, in which direction is the nearest iron relative to you?",
+  "on": true,
+  "cited": [
+   "frame_t118",
+   "t=118"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "At step 78, starting from your current position, how should you move to reach the nearest ",
+  "on": true,
+  "cited": [
+   "frame_t78",
+   "t=78"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "At step 16, starting from your current position, how should you move to reach the nearest ",
+  "on": true,
+  "cited": [
+   "frame_t16",
+   "t=16"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "At step 133, are the collected resources enough to build a iron_sword?",
+  "on": true,
+  "cited": [
+   "frame_t133",
+   "t=133"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "At step 53, are the collected resources enough to build a stone_sword?",
+  "on": true,
+  "cited": [
+   "frame_t53",
+   "t=53"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "At step 170, what was the content of your inventory? Answer as a comma-separated list of '",
+  "on": true,
+  "cited": [
+   "frame_t170",
+   "t=170"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "At step 120, what was the content of your inventory? Answer as a comma-separated list of '",
+  "on": true,
+  "cited": [
+   "frame_t120",
+   "t=120"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "At step 151, starting from your current position, how should you move to reach the nearest",
+  "on": true,
+  "cited": [
+   "frame_t151",
+   "t=151"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "At step 85, starting from your current position, how should you move to reach the nearest ",
+  "on": true,
+  "cited": [
+   "frame_t85",
+   "t=85"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "What is the action at step 50?",
+  "on": true,
+  "cited": [
+   "frame_t50",
+   "t=50"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "What is the action at step 6?",
+  "on": true,
+  "cited": [
+   "frame_t6",
+   "t=6"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "What was the reasoning at step 6?",
+  "on": true,
+  "cited": [
+   "frame_t6",
+   "t=6"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "What was the reasoning at step 2?",
+  "on": true,
+  "cited": [
+   "frame_t2",
+   "t=2"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "What was your rest value at step 8?",
+  "on": true,
+  "cited": [
+   "frame_t8",
+   "t=8"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "What was your health value at step 23?",
+  "on": true,
+  "cited": [
+   "frame_t23",
+   "t=23"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "What terrain was under you at step 7?",
+  "on": true,
+  "cited": [
+   "frame_t7",
+   "t=7"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "What terrain was under you at step 6?",
+  "on": true,
+  "cited": [
+   "frame_t6",
+   "t=6"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "How many sapling did you have at step 12?",
+  "on": true,
+  "cited": [
+   "frame_t12",
+   "t=12"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "How many wood did you have at step 7?",
+  "on": true,
+  "cited": [
+   "frame_t7",
+   "t=7"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, Which step is the last step whose action is 'DO'?",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, Which step is the last step whose action is 'MOVE_LEFT'?",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, Which step is the first step whose action is 'NOOP'?",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, Which step is the last step whose action is 'MAKE_IRON_SWORD'?",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": [
+   "make_iron_sword"
+  ]
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, Which step is the first step whose action is 'PLACE_PLANT'?",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, Which step is the last step which you stood on grass terrain?",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, Which step is the second step whose reason mentions 'eat'?",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, Which step is the third step whose reason mentions 'sleep'?",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, Which step is the last step which you stood on diamond terrain?",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, Which step is the last step which you stood on furnace terrain?",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, What is the action 1 steps after the first step whose action is 'PLACE_",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, What is the action 4 steps before the first step whose action is 'SLEEP",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, What is the action 2 steps before the last step whose action is 'DO'?",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, What is the action 2 steps after the first step whose action is 'MAKE_I",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": [
+   "make_iron_sword"
+  ]
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, What is the action 4 steps before the last step whose terrain you stand",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, What is the action 2 steps before the first step whose reason mentions ",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, What is the action 3 steps after the second step whose reason mentions ",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, What is the action 3 steps before the last step whose terrain you stand",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, What is the action 4 steps before the third step whose terrain you stan",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, What was the most common movement direction?",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, What was the most common movement direction?",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, What was the longest consecutive run of MAKE_IRON_PICKAXE?",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": [
+   "make_iron_pickaxe"
+  ]
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, What was the longest consecutive run of SLEEP?",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, How many times did you collect sapling?",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, How many times did you collect wood?",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, What was the change in sapling quantity?",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, What was the change in wood quantity?",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, In how many steps could you see any sand in the frame?",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, In how many steps could you see any iron in the frame?",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, In how many steps were you adjacent to any iron?",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, In how many steps were you adjacent to any tree?",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, How many distinct trees did you see in total?",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, How many distinct trees did you see in total?",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, What was the total displacement of you? Answer in 'x step(s) left/right",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, What was the total displacement of you? Answer in 'x step(s) left/right",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, How many total movement steps did you successfully take?",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, How many total movement steps did you successfully take?",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "At step 10, if you walked down 3 steps, what terrain would be underfoot?",
+  "on": true,
+  "cited": [
+   "frame_t10",
+   "t=10"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "At step 33, if you walked up 1 steps, what terrain would be underfoot?",
+  "on": true,
+  "cited": [
+   "frame_t33",
+   "t=33"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "At step 5, in which direction is the nearest coal relative to you?",
+  "on": true,
+  "cited": [
+   "frame_t5",
+   "t=5"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "At step 30, in which direction is the nearest iron relative to you?",
+  "on": true,
+  "cited": [
+   "frame_t30",
+   "t=30"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "At step 4, starting from your current position, how should you move to reach the nearest s",
+  "on": true,
+  "cited": [
+   "frame_t4",
+   "t=4"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "At step 14, starting from your current position, how should you move to reach the nearest ",
+  "on": true,
+  "cited": [
+   "frame_t14",
+   "t=14"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, At which step were you closest to the nearest stone? If multiple steps ",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, At which step were you closest to the nearest tree? If multiple steps t",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, At which step were you furthest from the nearest stone? If multiple ste",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, At which step were you furthest from the nearest tree? If multiple step",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "At step 31, are the collected resources enough to place_furnace?",
+  "on": true,
+  "cited": [
+   "frame_t31",
+   "t=31"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "At step 28, are the collected resources enough to build a wood_pickaxe?",
+  "on": true,
+  "cited": [
+   "frame_t28",
+   "t=28"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, How many times were you attacked?",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, How many times were you attacked?",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "At step 170, what was the content of your inventory? Answer as a comma-separated list of '",
+  "on": true,
+  "cited": [
+   "frame_t170",
+   "t=170"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "At step 186, what was the content of your inventory? Answer as a comma-separated list of '",
+  "on": true,
+  "cited": [
+   "frame_t186",
+   "t=186"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, Which step is the first step whose reason mentions 'water'?",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, Which step is the first step whose reason mentions 'stone'?",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "t=1"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, At step 9, starting from your current position, how should you move to ",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "frame_t9",
+   "t=1",
+   "t=9"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "emembench",
+  "question": "From step 1 to 50, At step 38, starting from your current position, how should you move to",
+  "on": true,
+  "cited": [
+   "frame_t1",
+   "frame_t38",
+   "t=1",
+   "t=38"
+  ],
+  "rare": []
+ },
+ {
+  "bench": "memeye",
+  "question": "For the Starbucks Ethos Water 'heart-shaped pour' ad, which background description matches",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "ethos",
+   "water"
+  ]
+ },
+ {
+  "bench": "memeye",
+  "question": "The tall bird character appeared in multiple Episode 2 cave scenes, including a wide group",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "appeared"
+  ]
+ },
+ {
+  "bench": "memeye",
+  "question": "A brown flying bird appears in the icy terrain running scene from the opening. The same ty",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "appeared"
+  ]
+ },
+ {
+  "bench": "memeye",
+  "question": "Did all the dinosaur scenes happen before the palace takeover arc, or were they mixed in?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "before"
+  ]
+ },
+ {
+  "bench": "memeye",
+  "question": "What kind of hats are the Western Love cowboys wearing?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "hats",
+   "western"
+  ]
+ },
+ {
+  "bench": "memeye",
+  "question": "On the open shelf beneath the installed vanity, where is the woven basket relative to the ",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "beneath",
+   "installed",
+   "vanity"
+  ]
+ },
+ {
+  "bench": "memeye",
+  "question": "In that wider terracotta wall-test view, where is the tray positioned relative to the patc",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "terracotta",
+   "test",
+   "wall"
+  ]
+ },
+ {
+  "bench": "memeye",
+  "question": "In the office photo from the other corner, where is the bookshelf divider in the frame?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "corner",
+   "divider"
+  ]
+ },
+ {
+  "bench": "memeye",
+  "question": "What type of room did Hannah show as the very first image on move-in day (D1)?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "first",
+   "room",
+   "type"
+  ]
+ },
+ {
+  "bench": "memeye",
+  "question": "Which object is best described as remaining in the archive but becoming harder to see beca",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "fully",
+   "see"
+  ]
+ },
+ {
+  "bench": "memeye",
+  "question": "Between the first and next-morning living-room images, which exact seat or side of the din",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "exact",
+   "first",
+   "gray"
+  ]
+ },
+ {
+  "bench": "memeye",
+  "question": "Which room contains the strongest cluster of distractors that could fool a model relying o",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "blue",
+   "brass",
+   "strongest"
+  ]
+ },
+ {
+  "bench": "memeye",
+  "question": "In the closer crop of the front bench area, was the missing front-left red-capped tube pos",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "capped"
+  ]
+ },
+ {
+  "bench": "memeye",
+  "question": "Between the baseline overview and the updated-note dashboard, which one stacks an extra KP",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "baseline",
+   "four",
+   "overview",
+   "second",
+   "updated"
+  ]
+ },
+ {
+  "bench": "memeye",
+  "question": "Among the baseline trend screen, the workout-day end-of-day trend, the D5 compact recap, a",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "baseline",
+   "end",
+   "has",
+   "recap",
+   "within",
+   "workout"
+  ]
+ },
+ {
+  "bench": "memeye",
+  "question": "Between the reinterpretation dashboard, the bedtime subtle summary, the metric panel grid,",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "dinner",
+   "has",
+   "panel",
+   "time"
+  ]
+ },
+ {
+  "bench": "memeye",
+  "question": "Among the baseline overview, the updated-note dashboard, the provisional threshold-band tr",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "another",
+   "baseline",
+   "lower",
+   "overview",
+   "panel",
+   "time",
+   "updated"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "Is the dog in the picture the same breed as Amy's dog?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "breed",
+   "picture"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "What breed is the dog in the attached image?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "breed"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "Is the dog in the picture the same breed as CMU’s mascot?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "breed",
+   "cmu",
+   "mascot",
+   "picture"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "What is the name of Lucy's Scotch Terrier dog?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "lucy"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "What breed is the dog in the attached image?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "breed"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "Did Lena mention using any productivity apps or timers for studying?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "productivity",
+   "timers"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "Is the dog in the attached image the same breed as the one Lena met at the park?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "breed",
+   "met"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "According to the conversation, what category is the clothing in the picture?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "conversation",
+   "picture"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "How many Abstract Floral Babydoll Dress options did Lena show? Please answer using an Arab",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "abstract",
+   "babydoll",
+   "please"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "Did Lena and Lumi pass through Allentown on their way to Pittsburgh?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "allentown",
+   "pittsburgh"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "Did the user consider purchasing Li Ning's clothing brand?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "ning",
+   "purchasing"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "What nail shape was Chloe initially considering?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "chloe",
+   "considering",
+   "initially",
+   "nail"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "Why is a 3-item priority to-do list recommended over longer lists?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "item",
+   "list",
+   "longer",
+   "priority",
+   "why"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "Why are clear storage boxes recommended over regular boxes?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "boxes",
+   "clear",
+   "regular",
+   "storage",
+   "why"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "Which image shows the pothos plant that Chloe is considering?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "chloe",
+   "considering",
+   "plant",
+   "pothos"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "Which came first: Chloe seeking advice on styling casual outfits or Chloe choosing a birth",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "casual",
+   "chloe",
+   "choosing",
+   "first",
+   "jenny"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "What did the user finally decide on as the birthday gift?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "decide",
+   "finally"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "Which image shows the first burgundy faux fur jacket with black collar?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "black",
+   "faux",
+   "first",
+   "fur"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "Which image shows a snowy day from last year?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "day",
+   "last",
+   "snowy",
+   "year"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "What recommendations were given for choosing a new nonstick pan to prevent scratching?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "choosing"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "What workshop organization and tool maintenance activities did Marcus perform?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "did",
+   "maintenance",
+   "organization"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "What tools and products related to security door lock cylinders were mentioned in the conv",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "cylinders",
+   "lock",
+   "mentioned",
+   "related"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "List all the issues the user encountered during the bicycle repair process.",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "encountered"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "What floor treatment was suggested for long-term garage maintenance?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "long",
+   "maintenance",
+   "suggested",
+   "term"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "Did the user mention that a suction cup can be used as a limit device in the design?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "did"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "What is the recommended cleaning method for humidifiers to prevent mineral buildup?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "mineral"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "Based on the Marcus's statements, what actions did he take to troubleshoot and potentially",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "based",
+   "did",
+   "troubleshoot"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "What did Marcus say was the first thing he checked when the AC wasn't cooling properly?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "checked",
+   "did",
+   "first",
+   "say",
+   "thing",
+   "wasn"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "When did Ethan travel to Istanbul for sightseeing and observation?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "did",
+   "travel"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "Which two images in the dialogue show the same landmark as this one?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "images"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "What breed of dog did Mia bring on the hike?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "breed",
+   "bring",
+   "did"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "What breed of dog did Jordan bring on the hike?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "breed",
+   "bring",
+   "did"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "How many photos of Jordan's Collie did Ethan share in total? Please answer using an Arabic",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "collie",
+   "did",
+   "instead",
+   "many",
+   "share",
+   "using"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "How many photos of the Cautleya spicata flower did Ethan take from different angles in his",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "angles",
+   "cautleya",
+   "did",
+   "friends",
+   "instead",
+   "many",
+   "spicata",
+   "using",
+   "weekend"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "How many images showing Suzhou local food did Ethan and the assistant discuss? Please answ",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "did",
+   "images",
+   "instead",
+   "many",
+   "suzhou",
+   "using"
+  ]
+ },
+ {
+  "bench": "memgallery",
+  "question": "What quality of Suzhou's calm precision does Ethan hope to bring into his next projects?",
+  "on": true,
+  "cited": [],
+  "rare": [
+   "bring",
+   "precision",
+   "quality",
+   "suzhou"
+  ]
+ }
+]

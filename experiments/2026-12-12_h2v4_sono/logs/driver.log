@@ -1,0 +1,13 @@
+start emembench/sleep_rag 2026-12-12 20:13:29
+done emembench/sleep_rag rc=0 2026-12-12 20:25:03
+start memeye/sleep_rag 2026-12-12 20:25:03
+done memeye/sleep_rag rc=0 2026-12-12 20:40:41
+start memgallery/sleep_rag 2026-12-12 20:40:41
+done memgallery/sleep_rag rc=0 2026-12-12 20:54:04
+start emembench/sleep_full 2026-12-12 20:54:04
+done emembench/sleep_full rc=0 2026-12-12 21:12:29
+start memeye/sleep_full 2026-12-12 21:12:29
+done memeye/sleep_full rc=0 2026-12-12 21:25:05
+start memgallery/sleep_full 2026-12-12 21:25:05
+done memgallery/sleep_full rc=0 2026-12-12 21:32:44
+H2V4_DONE 2026-12-12 21:32:44
