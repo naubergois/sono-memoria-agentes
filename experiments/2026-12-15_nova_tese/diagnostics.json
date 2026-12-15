@@ -1,0 +1,61 @@
+{
+ "note": "diagnóstico; H3 v2 em cache; nada aqui ajusta parâmetros",
+ "benchmarks": {
+  "memeye": {
+   "tasks": 8,
+   "cache_miss_tasks": [],
+   "notes": 236,
+   "notes_gt256": 70,
+   "T_full": 108924,
+   "T_text": 53244,
+   "T_img": 55680,
+   "ledger_complete": 1,
+   "ledger_tasks": 8,
+   "q_clue": 371,
+   "hit_dense": 247,
+   "hit_m1": 282,
+   "hit_m1_nopass": 281,
+   "n_q": 371,
+   "units_with_img": 438,
+   "units": 848,
+   "frac_notes_gt256": 0.2966101694915254,
+   "frac_img_tokens": 0.5111821086261981,
+   "rho020_tokens": 13070,
+   "ledger_complete_frac": 0.125,
+   "ledger_kept_frac_mean": 0.5575056312876497,
+   "recall_top3_dense": 0.6657681940700808,
+   "recall_top3_m1": 0.7601078167115903,
+   "recall_top3_m1_nopass": 0.7574123989218329
+  },
+  "memgallery": {
+   "tasks": 4,
+   "cache_miss_tasks": [],
+   "notes": 88,
+   "notes_gt256": 72,
+   "T_full": 92050,
+   "T_text": 72034,
+   "T_img": 20016,
+   "ledger_complete": 0,
+   "ledger_tasks": 4,
+   "q_clue": 259,
+   "hit_dense": 190,
+   "hit_m1": 218,
+   "hit_m1_nopass": 217,
+   "n_q": 298,
+   "units_with_img": 189,
+   "units": 788,
+   "frac_notes_gt256": 0.8181818181818182,
+   "frac_img_tokens": 0.21744703965236284,
+   "rho020_tokens": 11046,
+   "ledger_complete_frac": 0.0,
+   "ledger_kept_frac_mean": 0.28744015555577784,
+   "recall_top3_dense": 0.7335907335907336,
+   "recall_top3_m1": 0.8416988416988417,
+   "recall_top3_m1_nopass": 0.8378378378378378
+  }
+ },
+ "emembench": {
+  "n_questions_found": 650,
+  "n_not_answerable": 146
+ }
+}

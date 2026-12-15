@@ -26,10 +26,13 @@ import types
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+# código em ROOT (worktree); dados/modelos/caches em DROOT (SONO_DATA_ROOT; padrão = ROOT). A nova tese usa o projeto principal como
+# DROOT para que os caminhos absolutos nas chaves de cache (legendas, notas da H3 v2) coincidam com os das rodadas anteriores.
+DROOT = Path(os.environ.get("SONO_DATA_ROOT", str(ROOT)))
 VG = ROOT / "third_party/EMemBench/visual_game"
 sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(VG))
-WORK = ROOT / "data/raw/emembench"
+WORK = DROOT / "data/raw/emembench"
 
 ACTION_WEIGHTS = {  # seeded random exploration policy (heuristic weights, documented)
     0: 0.5, 1: 4, 2: 4, 3: 4, 4: 4, 5: 6, 6: 0.7, 7: 0.5, 8: 0.6, 9: 0.2, 10: 0.4,
@@ -119,7 +122,7 @@ def cmd_answer(a):
         vlm = EchoVLM('[{"id":"x","answer":"not answerable","explanation":""}]')
     else:
         from sono.vlm import MLXVLM
-        vlm = MLXVLM(a.model, image_max_side=a.image_max_side, cache_dir=str(ROOT / "data/cache/img"), max_tokens=a.max_tokens)
+        vlm = MLXVLM(a.model, image_max_side=a.image_max_side, cache_dir=str(DROOT / "data/cache/img"), max_tokens=a.max_tokens)
     prelude_oai = A.build_instruction_prelude("crafter", str(VG / "instructions/crafter_instructions.json"),
                                               str(VG / "instructions/crafter_icons.png"))
     # convert OpenAI-style prelude to our message format (icon legend saved as a file)
@@ -156,11 +159,11 @@ def cmd_answer(a):
             fp["tokens"] += sum(vlm.image_tokens(p) for p in mosaic_paths)
         elif a.baseline == "caption_only":
             from sono.memory import CaptionOnlyMemory
-            cm = CaptionOnlyMemory(vlm, cache_dir=str(ROOT / "data/cache/captions"))
+            cm = CaptionOnlyMemory(vlm, cache_dir=str(DROOT / "data/cache/captions"))
             cm.CAPTION_PROMPT = CRAFTER_CAPTION_PROMPT
             cm.caption_tokens = 64
             for p, t in fr:
-                captions[t] = cm._caption(upscale(str(p), str(ROOT / "data/cache/crafter_up"), a.frame_side))
+                captions[t] = cm._caption(upscale(str(p), str(DROOT / "data/cache/crafter_up"), a.frame_side))
             cap_txt = "\n".join(f"frame t={t}: {c}" for t, c in sorted(captions.items()))
             fp["bytes"] += len(cap_txt.encode()); fp["tokens"] += vlm.count_text_tokens(cap_txt)
             fp["caption_stats"] = cm.caption_stats
@@ -168,14 +171,14 @@ def cmd_answer(a):
             from sono.embed import SiglipEmbedder, TextEmbedder
             from sono.memory import _z
             import numpy as np
-            te = TextEmbedder(str(ROOT / "models/all-MiniLM-L6-v2"))
-            ie = SiglipEmbedder(str(ROOT / "models/siglip2-base-patch16-384"))
+            te = TextEmbedder(str(DROOT / "models/all-MiniLM-L6-v2"))
+            ie = SiglipEmbedder(str(DROOT / "models/siglip2-base-patch16-384"))
             T = te.encode(tl_lines)
             frame_of = {int(s["t"]): frames_dir / s["frame"] for s in steps if s.get("frame")}
-            ups = [upscale(str(frame_of[int(s["t"])]), str(ROOT / "data/cache/crafter_up"), a.frame_side) for s in steps]
+            ups = [upscale(str(frame_of[int(s["t"])]), str(DROOT / "data/cache/crafter_up"), a.frame_side) for s in steps]
             I = ie.encode_images(ups)
             fp["images"] = len(ups); fp["bytes"] += sum(os.path.getsize(p) for p, _ in fr) + T.nbytes + I.nbytes
-        elif a.baseline in ("summ_rag", "summ_full", "sleep_rag", "sleep_full"):  # H3 control / H2 sleep cycle
+        elif a.baseline in ("summ_rag", "summ_full", "sleep_rag", "sleep_full", "nt_rag", "nt_full"):  # H3 control / H2 sleep cycle / nova tese
             import tempfile
             from sono.data import Unit
             from sono.memory import CaptionOnlyMemory
@@ -185,22 +188,29 @@ def cmd_answer(a):
             for k, b_ in enumerate(mos[: a.mosaic_per_batch]):
                 mp = mdir / f"mosaic_{k}.png"; mp.write_bytes(b_); mos_tok += vlm.image_tokens(str(mp))
             frame_of = {int(s["t"]): frames_dir / s["frame"] for s in steps if s.get("frame")}
-            cache_cap = tempfile.mkdtemp() if a.fake_vlm else str(ROOT / "data/cache/captions")
+            cache_cap = tempfile.mkdtemp() if a.fake_vlm else str(DROOT / "data/cache/captions")
             cm = CaptionOnlyMemory(vlm, cache_dir=cache_cap)
             cm.CAPTION_PROMPT = CRAFTER_CAPTION_PROMPT; cm.caption_tokens = 64
             units, ftok = [], []
             for ln, s_ in zip(tl_lines, steps):
                 t = int(s_["t"]); ip = []
                 if t in frame_of and frame_of[t].exists():
-                    ip = [upscale(str(frame_of[t]), str(ROOT / "data/cache/crafter_up"), a.frame_side)]
+                    ip = [upscale(str(frame_of[t]), str(DROOT / "data/cache/crafter_up"), a.frame_side)]
                 units.append(Unit(uid=f"t={t}", session_id="trajectory", date="", text=ln, image_paths=ip,
                                   image_ids=[f"frame_t{t}"] * len(ip)))
                 ftok.append(vlm.count_text_tokens(ln + "\n") + mos_tok / max(1, len(steps)))  # full-context share (v2)
             te = None
-            if a.baseline in ("summ_rag", "sleep_rag", "sleep_full"):
+            if a.baseline in ("summ_rag", "sleep_rag", "sleep_full", "nt_rag"):
                 from sono.embed import TextEmbedder
-                te = TextEmbedder(str(ROOT / "models/all-MiniLM-L6-v2"))
-            if a.baseline.startswith("sleep"):
+                te = TextEmbedder(str(DROOT / "models/all-MiniLM-L6-v2"))
+            if a.baseline.startswith("nt_"):
+                from sono.indexed import IndexedMemory, make_config
+                sm = IndexedMemory(vlm, SummaryBudget(store_ratio=a.store_ratio, chunk_input_tokens=a.chunk_input_tokens),
+                                   make_config(a.nt_mechs, a.nt_notes, a.nt_flags), token_budget=a.summ_token_budget,
+                                   retrieval=(a.baseline == "nt_rag"), text_emb=te, top_k=a.summ_top_k, captioner=cm,
+                                   summary_cache=(tempfile.mkdtemp() if a.fake_vlm else str(DROOT / "data/cache/nt_notes")),
+                                   ref_cache=(tempfile.mkdtemp() if a.fake_vlm else str(DROOT / "data/cache/summaries_v2")))
+            elif a.baseline.startswith("sleep"):
                 from sono.sleep import SleepConfig, SleepMemory
                 sm = SleepMemory(vlm, SummaryBudget(store_ratio=a.store_ratio, chunk_input_tokens=a.chunk_input_tokens),
                                  cfg=_abl(SleepConfig(prioritize=not a.sleep_no_prio, graph=not a.sleep_no_graph,
@@ -209,12 +219,12 @@ def cmd_answer(a):
                                  token_budget=a.summ_token_budget, retrieval=(a.baseline == "sleep_rag"), text_emb=te,
                                  top_k=a.summ_top_k, captioner=cm,
                                  summary_cache=(tempfile.mkdtemp() if a.fake_vlm else
-                                                str(ROOT / ({"h2v1": "data/cache/sleep_h2", "h2v2": "data/cache/sleep_h2v2"}.get(a.sleep_version, f"data/cache/sleep_{a.sleep_version}")))))
+                                                str(DROOT / ({"h2v1": "data/cache/sleep_h2", "h2v2": "data/cache/sleep_h2v2"}.get(a.sleep_version, f"data/cache/sleep_{a.sleep_version}")))))
             else:
               sm = SummaryMemory(vlm, SummaryBudget(store_ratio=a.store_ratio, chunk_input_tokens=a.chunk_input_tokens),
                                token_budget=a.summ_token_budget, retrieval=(a.baseline == "summ_rag"), text_emb=te,
                                top_k=a.summ_top_k, captioner=cm,
-                               summary_cache=(tempfile.mkdtemp() if a.fake_vlm else str(ROOT / "data/cache/summaries_v2")))
+                               summary_cache=(tempfile.mkdtemp() if a.fake_vlm else str(DROOT / "data/cache/summaries_v2")))
             # v2: T_full must equal the Phase 1 full-context footprint (timeline tokens + mosaic tokens);
             # distribute any rounding remainder so that sum(ftok) == full_context_tokens exactly.
             fc_tokens = vlm.count_text_tokens(timeline) + mos_tok
@@ -229,7 +239,7 @@ def cmd_answer(a):
             fp["full_context_tokens"] = vlm.count_text_tokens(timeline) + mos_tok
         store.__exit__()
         # ---------------- answering
-        bs = 1 if a.baseline in ("dense_rag", "summ_rag", "sleep_rag") else a.batch_size
+        bs = 1 if a.baseline in ("dense_rag", "summ_rag", "sleep_rag", "nt_rag") else a.batch_size
         rows = []
         for b in range(0, len(items), bs):
             batch = items[b:b + bs]
@@ -243,10 +253,10 @@ def cmd_answer(a):
                 cap_tl = [f"{ln}; frame_caption: {captions.get(int(s['t']), '')}" for ln, s in zip(tl_lines, steps)]
                 lines.append("\nContext timeline:\n" + "\n".join(cap_tl))
                 content += [{"type": "text", "text": "\n".join(lines)}]
-            elif a.baseline in ("summ_rag", "summ_full", "sleep_rag", "sleep_full"):
+            elif a.baseline in ("summ_rag", "summ_full", "sleep_rag", "sleep_full", "nt_rag", "nt_full"):
                 parts, info = sm.context_parts(batch[0]["qtext"] if bs == 1 else "")
                 lines.append("\nContext memory (consolidated notes of the timeline; raw steps and frames were discarded):\n" + parts[0]["text"])
-                content += [{"type": "text", "text": "\n".join(lines)}]
+                content += [{"type": "text", "text": "\n".join(lines)}] + list(parts[1:])   # nt: imagens relidas (M3)
             else:
                 q = batch[0]["qtext"]
                 st = T @ te.encode([q])[0]
@@ -313,7 +323,7 @@ def cmd_answer(a):
              mean_prompt_tokens_per_call=(sum(c["call_prompt_tokens"] for c in calls.values()) / len(calls)) if calls else None,
              memory_footprint_total=results[next(iter(results))]["footprint"] if results else None,
              wall_clock_s=time.perf_counter() - t_wall, peak_rss_gb=peak_rss_gb(), peak_mlx_gb=mlx_peak_gb(),
-             cost_usd=0.0, trajectory=str(run.relative_to(ROOT)), config=vars(a), env=env_info())
+             cost_usd=0.0, trajectory=str(run.relative_to(DROOT)), config=vars(a), env=env_info())
     dump(m, str(out_root / "metrics.json"))
     print(json.dumps({k: m[k] for k in ["baseline", "n_questions", "primary", "f1_na_aware", "latency_per_question_s", "wall_clock_s", "peak_rss_gb"]}))
 
@@ -332,7 +342,8 @@ def main():
     g = sub.add_parser("gen"); g.add_argument("--seed", type=int, default=1); g.add_argument("--difficulties", nargs="+", type=int, default=[-1, 50])
     s = sub.add_parser("answer")
     s.add_argument("--seed", type=int, default=1); s.add_argument("--difficulties", nargs="+", type=int, default=[-1, 50])
-    s.add_argument("--baseline", choices=["full_context", "dense_rag", "caption_only", "summ_rag", "summ_full", "sleep_rag", "sleep_full"], required=True)
+    s.add_argument("--baseline", choices=["full_context", "dense_rag", "caption_only", "summ_rag", "summ_full", "sleep_rag", "sleep_full", "nt_rag", "nt_full"], required=True)
+    s.add_argument("--nt-mechs", default=""); s.add_argument("--nt-notes", default="leve", choices=["h3", "leve", "idx"]); s.add_argument("--nt-flags", default="")
     s.add_argument("--sleep-ablation", default=""); s.add_argument("--sleep-seed", type=int, default=None)
     s.add_argument("--sleep-no-prio", action="store_true"); s.add_argument("--sleep-no-graph", action="store_true")
     s.add_argument("--sleep-prune", default="priority", choices=["priority", "oldest"]); s.add_argument("--tag", default="")
@@ -340,7 +351,7 @@ def main():
     s.add_argument("--sleep-separation", default="session", choices=["session", "label"])
     s.add_argument("--store-ratio", type=float, default=0.6); s.add_argument("--chunk-input-tokens", type=int, default=1500)
     s.add_argument("--summ-top-k", type=int, default=3); s.add_argument("--summ-token-budget", type=int, default=16000)
-    s.add_argument("--model", default=str(ROOT / "models/Qwen3-VL-4B-Instruct-4bit"))
+    s.add_argument("--model", default=str(DROOT / "models/Qwen3-VL-4B-Instruct-4bit"))
     s.add_argument("--image-max-side", type=int, default=1536)
     s.add_argument("--frame-side", type=int, default=192)
     s.add_argument("--mosaic-cols", type=int, default=10); s.add_argument("--mosaic-cell", type=int, default=160)

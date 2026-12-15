@@ -100,6 +100,7 @@ _UIDTOK = re.compile(r"[a-z0-9]+(?:[:=_][a-z0-9]+)*")
 
 class IndexedMemory(SummaryMemory):
     name = "indexed"
+    _PREV_LEDGER: Optional[Dict[str, Any]] = None      # só para o placebo do M2 (registro da tarefa anterior no processo)
 
     def __init__(self, vlm, budget: Optional[SummaryBudget] = None, cfg: Optional[NTConfig] = None, token_budget: int = 16000,
                  retrieval: bool = True, text_emb=None, top_k: int = 3, caption_cache: str = "data/cache/captions",
@@ -113,6 +114,7 @@ class IndexedMemory(SummaryMemory):
         self.hyb: Optional[HybridIndex] = None
         self.ledger: Dict[str, Any] = dict(text="", kept=[], complete=False, n_lost=0, tokens=0, note_stems=[])
         self.note_stems: Set[str] = set()
+        self.placebo_ledger: Optional[Dict[str, Any]] = None
         self.archive: Dict[int, Dict[str, Any]] = {}       # índice da unidade -> original retido
         self.units_all: List[Unit] = []
         self.offline.update(version=self.cfg.version, nt_notes=self.cfg.notes, nt_mechs=list(self.cfg.mechs), nt_cfg=asdict(self.cfg),
@@ -268,6 +270,10 @@ class IndexedMemory(SummaryMemory):
             else:
                 self.ledger = build_ledger(raw, [sm["text"] for sm in notes], head, L, self._ntok)
             fp.tokens += self.ledger["tokens"]; fp.bytes += len(self.ledger["text"].encode())
+            if cfg.m2_mode == "placebo":
+                self.placebo_ledger = IndexedMemory._PREV_LEDGER
+                o["placebo_src"] = "previous_task" if self.placebo_ledger is not None else "own_ledger_fallback"
+            IndexedMemory._PREV_LEDGER = self.ledger
             o["ledger_tokens"] = self.ledger["tokens"]; o["ledger_complete"] = bool(self.ledger["complete"]); o["ledger_lost_terms"] = self.ledger["n_lost"]
         # --- M3: arquivo de originais retidos
         if cfg.has("m3"):
@@ -367,10 +373,10 @@ class IndexedMemory(SummaryMemory):
             if cfg.m2_mode == "static_v5":
                 lines.append(self.ledger["text"])
             elif cfg.m2_mode == "placebo":
-                qs = [s for s in dict.fromkeys(stems(query))]
-                import zlib
-                if qs and zlib.crc32(query.encode()) % 2 == 0:
-                    lines.append("[coverage] no record of: " + qs[0])
+                # placebo (desenho §6 T4): registro de OUTRA tarefa (a anterior no mesmo processo, ordem fixa), mesmo formato/tamanho
+                pr = probe(query, self.note_stems, self.placebo_ledger or self.ledger)
+                tr["probe"] = {k: pr[k] for k in ("present", "lost", "none", "unknown")}
+                lines += pr["lines"]
             else:
                 pr = probe(query, self.note_stems, self.ledger)
                 tr["probe"] = {k: pr[k] for k in ("present", "lost", "none", "unknown")}

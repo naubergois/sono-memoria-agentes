@@ -17,6 +17,9 @@ from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+# código em ROOT (worktree); dados/modelos/caches em DROOT (SONO_DATA_ROOT; padrão = ROOT). A nova tese usa o projeto principal como
+# DROOT para que os caminhos absolutos nas chaves de cache (legendas, notas da H3 v2) coincidam com os das rodadas anteriores.
+DROOT = Path(os.environ.get("SONO_DATA_ROOT", str(ROOT)))
 sys.path.insert(0, str(ROOT / "src"))
 
 from sono.data import list_tasks, load_task  # noqa: E402
@@ -25,8 +28,8 @@ from sono.runtime import Timer, dump, env_info, mlx_peak_gb, peak_rss_gb  # noqa
 from sono import scoring  # noqa: E402
 
 BENCH = {
-    "memgallery": dict(dialog=ROOT / "data/raw/mem-gallery/data/dialog", image=ROOT / "data/raw/mem-gallery/data/image"),
-    "memeye": dict(dialog=ROOT / "data/raw/memeye/data/dialog", image=ROOT / "data/raw/memeye/data/image"),
+    "memgallery": dict(dialog=DROOT / "data/raw/mem-gallery/data/dialog", image=DROOT / "data/raw/mem-gallery/data/image"),
+    "memeye": dict(dialog=DROOT / "data/raw/memeye/data/dialog", image=DROOT / "data/raw/memeye/data/image"),
 }
 # Mem-Gallery run_bench.py templates (verbatim)
 MSG_START = "\nThe retrieved memory contents are as follows:\n"
@@ -69,37 +72,48 @@ def build_memory(name, vlm, args):
     if name == "full_context":
         return FullContextMemory(vlm, token_budget=args.token_budget)
     if name == "caption_only":
-        return CaptionOnlyMemory(vlm, token_budget=args.token_budget, cache_dir=str(ROOT / "data/cache/captions"))
+        return CaptionOnlyMemory(vlm, token_budget=args.token_budget, cache_dir=str(DROOT / "data/cache/captions"))
     if name == "dense_rag":
         from sono.embed import SiglipEmbedder, TextEmbedder
-        return DenseRAGMemory(vlm, TextEmbedder(str(ROOT / "models/all-MiniLM-L6-v2")),
-                              SiglipEmbedder(str(ROOT / "models/siglip2-base-patch16-384")),
+        return DenseRAGMemory(vlm, TextEmbedder(str(DROOT / "models/all-MiniLM-L6-v2")),
+                              SiglipEmbedder(str(DROOT / "models/siglip2-base-patch16-384")),
                               top_k=args.top_k, token_budget=args.token_budget)
     if name in ("summ_rag", "summ_full"):  # H3 equal-cost summarization control
         from sono.summary import SummaryBudget, SummaryMemory
         te = None
         if name == "summ_rag":
             from sono.embed import TextEmbedder
-            te = TextEmbedder(str(ROOT / "models/all-MiniLM-L6-v2"))
+            te = TextEmbedder(str(DROOT / "models/all-MiniLM-L6-v2"))
         return SummaryMemory(vlm, SummaryBudget(store_ratio=args.store_ratio, chunk_input_tokens=args.chunk_input_tokens),
                              token_budget=args.summ_token_budget, retrieval=(name == "summ_rag"), text_emb=te,
                              top_k=args.summ_top_k,
-                             caption_cache=(tempfile.mkdtemp() if args.fake_vlm else str(ROOT / "data/cache/captions")),
-                             summary_cache=(tempfile.mkdtemp() if args.fake_vlm else str(ROOT / "data/cache/summaries_v2")))
+                             caption_cache=(tempfile.mkdtemp() if args.fake_vlm else str(DROOT / "data/cache/captions")),
+                             summary_cache=(tempfile.mkdtemp() if args.fake_vlm else str(DROOT / "data/cache/summaries_v2")))
     if name in ("sleep_rag", "sleep_full"):  # H2 sleep cycle, same budget as H3 v2
         from sono.embed import TextEmbedder
         from sono.sleep import SleepConfig, SleepMemory
         from sono.summary import SummaryBudget
-        te = TextEmbedder(str(ROOT / "models/all-MiniLM-L6-v2"))
+        te = TextEmbedder(str(DROOT / "models/all-MiniLM-L6-v2"))
         cfg = SleepConfig(prioritize=not args.sleep_no_prio, graph=not args.sleep_no_graph, prune=args.sleep_prune,
                           seed=args.seed, version=args.sleep_version, separation=args.sleep_separation)
         cfg = _abl(cfg, args)
         return SleepMemory(vlm, SummaryBudget(store_ratio=args.store_ratio, chunk_input_tokens=args.chunk_input_tokens),
                            cfg=cfg, token_budget=args.summ_token_budget, retrieval=(name == "sleep_rag"), text_emb=te,
                            top_k=args.summ_top_k,
-                           caption_cache=(tempfile.mkdtemp() if args.fake_vlm else str(ROOT / "data/cache/captions")),
+                           caption_cache=(tempfile.mkdtemp() if args.fake_vlm else str(DROOT / "data/cache/captions")),
                            summary_cache=(tempfile.mkdtemp() if args.fake_vlm else
-                                          str(ROOT / ({"h2v1": "data/cache/sleep_h2", "h2v2": "data/cache/sleep_h2v2"}.get(args.sleep_version, f"data/cache/sleep_{args.sleep_version}")))))
+                                          str(DROOT / ({"h2v1": "data/cache/sleep_h2", "h2v2": "data/cache/sleep_h2v2"}.get(args.sleep_version, f"data/cache/sleep_{args.sleep_version}")))))
+    if name in ("nt_rag", "nt_full"):  # nova tese (DESENHO-NOVA-TESE.md): M1-M4 no orçamento da H3 v2
+        from sono.embed import TextEmbedder
+        from sono.indexed import IndexedMemory, make_config
+        from sono.summary import SummaryBudget
+        te = TextEmbedder(str(DROOT / "models/all-MiniLM-L6-v2")) if name == "nt_rag" else None
+        return IndexedMemory(vlm, SummaryBudget(store_ratio=args.store_ratio, chunk_input_tokens=args.chunk_input_tokens),
+                             make_config(args.nt_mechs, args.nt_notes, args.nt_flags), token_budget=args.summ_token_budget,
+                             retrieval=(name == "nt_rag"), text_emb=te, top_k=args.summ_top_k,
+                             caption_cache=(tempfile.mkdtemp() if args.fake_vlm else str(DROOT / "data/cache/captions")),
+                             summary_cache=(tempfile.mkdtemp() if args.fake_vlm else str(DROOT / "data/cache/nt_notes")),
+                             ref_cache=(tempfile.mkdtemp() if args.fake_vlm else str(DROOT / "data/cache/summaries_v2")))
     raise ValueError(name)
 
 
@@ -112,7 +126,9 @@ def _abl(cfg, a):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--benchmark", choices=list(BENCH), required=True)
-    ap.add_argument("--baseline", choices=["full_context", "dense_rag", "caption_only", "summ_rag", "summ_full", "sleep_rag", "sleep_full"], required=True)
+    ap.add_argument("--baseline", choices=["full_context", "dense_rag", "caption_only", "summ_rag", "summ_full", "sleep_rag", "sleep_full", "nt_rag", "nt_full"], required=True)
+    ap.add_argument("--nt-mechs", default="", help="nova tese: m1,m2,m3,m4 (vazio = controle)")
+    ap.add_argument("--nt-notes", default="leve", choices=["h3", "leve", "idx"]); ap.add_argument("--nt-flags", default="")
     ap.add_argument("--sleep-ablation", default=""); ap.add_argument("--sleep-seed", type=int, default=None)
     ap.add_argument("--sleep-no-prio", action="store_true"); ap.add_argument("--sleep-no-graph", action="store_true")
     ap.add_argument("--sleep-prune", default="priority", choices=["priority", "oldest"])
@@ -124,7 +140,7 @@ def main():
     ap.add_argument("--tasks", nargs="*", default=None, help="task stems; default all")
     ap.add_argument("--n-per-task", type=int, default=0, help="0 = all questions")
     ap.add_argument("--seed", type=int, default=0)
-    ap.add_argument("--model", default=str(ROOT / "models/Qwen3-VL-4B-Instruct-4bit"))
+    ap.add_argument("--model", default=str(DROOT / "models/Qwen3-VL-4B-Instruct-4bit"))
     ap.add_argument("--image-max-side", type=int, default=384)
     ap.add_argument("--token-budget", type=int, default=24000)
     ap.add_argument("--top-k", type=int, default=10)
@@ -147,7 +163,7 @@ def main():
         vlm = EchoVLM("A")
     else:
         from sono.vlm import MLXVLM
-        vlm = MLXVLM(args.model, image_max_side=args.image_max_side, cache_dir=str(ROOT / "data/cache/img"),
+        vlm = MLXVLM(args.model, image_max_side=args.image_max_side, cache_dir=str(DROOT / "data/cache/img"),
                      max_tokens=args.max_tokens)
     ev = scoring.memeye_evaluator()
     mg_sys = scoring.memgallery_prompt("sys_prompt.txt")
@@ -220,6 +236,10 @@ def main():
             preds_f.write(json.dumps(row, ensure_ascii=False) + "\n"); preds_f.flush()
             rows.append(row); tq.append(row)
             print(f"[{args.baseline}] {task.name} q{i} em={row['em']:.2f} lat={row['latency_s']:.1f}s ctx~{info['est_context_tokens']}", flush=True)
+        if hasattr(mem, "archive") and hasattr(mem, "ledger"):
+            (out / "notes").mkdir(exist_ok=True)
+            json.dump(dict(ledger=mem.ledger, archive={str(k): dict(uid=v["uid"], n_images=len(v["images"]), gap=v["gap"]) for k, v in mem.archive.items()}),
+                      open(out / "notes" / f"{task.name}.nt.json", "w"), ensure_ascii=False)
         if hasattr(mem, "summaries") and getattr(mem, "cfg", None) is not None:
             (out / "notes").mkdir(exist_ok=True)
             json.dump(dict(task=task.name, notes=mem.summaries,
@@ -263,7 +283,8 @@ def main():
                               "consolidation_prompt_tokens", "consolidation_gen_tokens", "consolidation_gen_tokens_cap",
                               "consolidation_s", "n_summary_cached", "full_tokens", "store_token_ceiling", "stored_tokens"]
                              + [k for k in ["header_tokens", "n_notes_trimmed", "n_prototype_calls", "n_replay_calls",
-                                            "h3_calls_budget", "h3_gen_tokens_budget", "n_lines_pruned", "n_graph_edges"]
+                                            "h3_calls_budget", "h3_gen_tokens_budget", "n_lines_pruned", "n_graph_edges",
+                                            "ledger_tokens", "tags_tokens", "tags_dropped", "archive_tokens", "archive_units", "n_ref_cache_miss"]
                                 if all(k in t["offline"] for t in per_task.values())]}
                             if per_task and all(t.get("offline") for t in per_task.values()) else None),
         config=vars(args), env=env_info(),

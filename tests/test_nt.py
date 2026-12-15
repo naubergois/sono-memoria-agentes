@@ -259,3 +259,12 @@ def test_memory_independent_of_future_questions_and_deterministic(tmp_path):
 def test_existing_baselines_untouched():
     import sono.sleep, sono.summary  # noqa: F401
     assert SummaryBudget().version == "v2" and SummaryBudget().store_ratio == 0.6
+
+
+def test_m2_placebo_uses_other_task_ledger(tmp_path):
+    us = _units(tmp_path)
+    a = _mk(tmp_path, NTConfig(mechs=("m2",), notes="leve", m2_mode="probe")); a.store(us)
+    b = _mk(tmp_path, NTConfig(mechs=("m2",), notes="leve", m2_mode="placebo")); b.store(us[:15])
+    assert b.placebo_ledger is a.ledger and b.offline["placebo_src"] == "previous_task"
+    _, info = b.context_parts("what about the quokka?")
+    assert "probe" in info["nt"]
