@@ -1,0 +1,176 @@
+{
+  "benchmark": "memgallery",
+  "baseline": "full_context",
+  "n_questions": 60,
+  "n_vlm_calls": 60,
+  "primary_metric": "F1 (Mem-Gallery formula)",
+  "primary": 0.5753651549147519,
+  "em": 0.4,
+  "extra": {
+    "bleu1": 0.5339819933730355,
+    "contains": 0.55
+  },
+  "by_point": {
+    "AR": {
+      "n": 7,
+      "score": 0.8571428571428571
+    },
+    "CD": {
+      "n": 2,
+      "score": 0.0
+    },
+    "FR": {
+      "n": 6,
+      "score": 0.5444014440621735
+    },
+    "KR": {
+      "n": 2,
+      "score": 0.09761904761904762
+    },
+    "MR": {
+      "n": 11,
+      "score": 0.555945915500311
+    },
+    "TR": {
+      "n": 2,
+      "score": 0.16040100250626566
+    },
+    "TTL": {
+      "n": 13,
+      "score": 0.6263748203122389
+    },
+    "VR": {
+      "n": 6,
+      "score": 0.17741935483870966
+    },
+    "VS": {
+      "n": 11,
+      "score": 0.8560606060606062
+    }
+  },
+  "latency_per_question_s": 25.121254795800102,
+  "latency_per_call_s": 25.121254795800102,
+  "mean_prompt_tokens_per_call": 23932.683333333334,
+  "memory_footprint_total": {
+    "items": 788,
+    "images": 189,
+    "bytes": 88906981,
+    "tokens": 92050
+  },
+  "store_time_s": 0.1653065010004866,
+  "wall_clock_s": 1515.5065946659997,
+  "peak_rss_gb": 4.027374267578125,
+  "peak_mlx_gb": 7.762448366731405,
+  "cost_usd": 0.0,
+  "per_task": {
+    "Academic_Animal_Pet_Research_Life": {
+      "n_questions": 15,
+      "n_total_questions": 77,
+      "store_s": 0.02428904199950921,
+      "footprint": {
+        "items": 177,
+        "images": 45,
+        "bytes": 25367814,
+        "tokens": 20521
+      },
+      "caption_stats": null,
+      "offline": null,
+      "n_units": 177,
+      "n_images": 45
+    },
+    "Fashion_Personal_Care_Lifestyle_Shopping": {
+      "n_questions": 15,
+      "n_total_questions": 61,
+      "store_s": 0.032214834000114934,
+      "footprint": {
+        "items": 168,
+        "images": 37,
+        "bytes": 18683098,
+        "tokens": 19967
+      },
+      "caption_stats": null,
+      "offline": null,
+      "n_units": 168,
+      "n_images": 37
+    },
+    "Home_Repair_Maintenance_Cleaning": {
+      "n_questions": 15,
+      "n_total_questions": 68,
+      "store_s": 0.0455071250007677,
+      "footprint": {
+        "items": 270,
+        "images": 43,
+        "bytes": 3023845,
+        "tokens": 28791
+      },
+      "caption_stats": null,
+      "offline": null,
+      "n_units": 270,
+      "n_images": 43
+    },
+    "Landscape_Travel_Architecture_Nature": {
+      "n_questions": 15,
+      "n_total_questions": 92,
+      "store_s": 0.06329550000009476,
+      "footprint": {
+        "items": 173,
+        "images": 64,
+        "bytes": 41832224,
+        "tokens": 22771
+      },
+      "caption_stats": null,
+      "offline": null,
+      "n_units": 173,
+      "n_images": 64
+    }
+  },
+  "budget_ok_all_tasks": null,
+  "offline_cost_total": null,
+  "config": {
+    "benchmark": "memgallery",
+    "baseline": "full_context",
+    "sleep_no_prio": false,
+    "sleep_no_graph": false,
+    "sleep_prune": "priority",
+    "tag": "",
+    "sleep_version": "h2v1",
+    "sleep_separation": "session",
+    "answer_style": "default",
+    "tasks": [
+      "Academic_Animal_Pet_Research_Life",
+      "Fashion_Personal_Care_Lifestyle_Shopping",
+      "Home_Repair_Maintenance_Cleaning",
+      "Landscape_Travel_Architecture_Nature"
+    ],
+    "n_per_task": 15,
+    "seed": 0,
+    "model": "/Users/naubergois/Projetos/sono-memoria-agentes/models/Qwen3-VL-4B-Instruct-4bit",
+    "image_max_side": 384,
+    "token_budget": 32000,
+    "top_k": 10,
+    "max_tokens": 96,
+    "rotations": 4,
+    "store_ratio": 0.6,
+    "chunk_input_tokens": 1500,
+    "summ_top_k": 3,
+    "summ_token_budget": 16000,
+    "out": "experiments/2026-12-13_amostra_maior/memgallery",
+    "fake_vlm": false
+  },
+  "env": {
+    "python": "3.11.18",
+    "platform": "macOS-27.0-arm64-arm-64bit",
+    "machine": "arm64",
+    "torch": "2.15.0",
+    "mlx": "0.32.5",
+    "mlx_vlm": "0.8.4",
+    "transformers": "5.27.0",
+    "sentence_transformers": "6.3.0",
+    "numpy": "2.4.6",
+    "crafter": null,
+    "mps_available": true,
+    "cpu": "Apple M6",
+    "ram_gb": 16.0,
+    "git_commit": "ebb8e6727bb5ee845035476cffce33af03d7040e"
+  }
+}

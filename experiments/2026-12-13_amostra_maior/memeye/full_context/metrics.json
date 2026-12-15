@@ -1,0 +1,243 @@
+{
+  "benchmark": "memeye",
+  "baseline": "full_context",
+  "n_questions": 96,
+  "n_vlm_calls": 384,
+  "primary_metric": "debiased MCQ EM over rotations",
+  "primary": 0.5182291666666666,
+  "em": 0.5182291666666666,
+  "extra": {
+    "strict_all_rotations": 0.3125,
+    "valid_choice": 1.0
+  },
+  "by_point": {
+    "X1Y1": {
+      "n": 4,
+      "score": 0.8125
+    },
+    "X1Y2": {
+      "n": 10,
+      "score": 0.45
+    },
+    "X1Y3": {
+      "n": 2,
+      "score": 1.0
+    },
+    "X2Y1": {
+      "n": 5,
+      "score": 0.6
+    },
+    "X2Y2": {
+      "n": 13,
+      "score": 0.4423076923076923
+    },
+    "X2Y3": {
+      "n": 1,
+      "score": 1.0
+    },
+    "X3Y1": {
+      "n": 16,
+      "score": 0.59375
+    },
+    "X3Y2": {
+      "n": 15,
+      "score": 0.4666666666666667
+    },
+    "X3Y3": {
+      "n": 2,
+      "score": 0.75
+    },
+    "X4Y1": {
+      "n": 5,
+      "score": 0.95
+    },
+    "X4Y2": {
+      "n": 19,
+      "score": 0.39473684210526316
+    },
+    "X4Y3": {
+      "n": 4,
+      "score": 0.0
+    }
+  },
+  "latency_per_question_s": 55.6533115659064,
+  "latency_per_call_s": 13.9133278914766,
+  "mean_prompt_tokens_per_call": 14198.03125,
+  "memory_footprint_total": {
+    "items": 848,
+    "images": 438,
+    "bytes": 251840178,
+    "tokens": 108924
+  },
+  "store_time_s": 0.21729012500031786,
+  "wall_clock_s": 5356.538536708,
+  "peak_rss_gb": 1.5406036376953125,
+  "peak_mlx_gb": 8.478879787027836,
+  "cost_usd": 0.0,
+  "per_task": {
+    "Brand_Memory_Test": {
+      "n_questions": 12,
+      "n_total_questions": 29,
+      "store_s": 0.01382024999998066,
+      "footprint": {
+        "items": 72,
+        "images": 30,
+        "bytes": 49316678,
+        "tokens": 8286
+      },
+      "caption_stats": null,
+      "offline": null,
+      "n_units": 72,
+      "n_images": 30
+    },
+    "Card_Playlog_Test": {
+      "n_questions": 12,
+      "n_total_questions": 48,
+      "store_s": 0.010237334000066767,
+      "footprint": {
+        "items": 30,
+        "images": 30,
+        "bytes": 7521867,
+        "tokens": 7899
+      },
+      "caption_stats": null,
+      "offline": null,
+      "n_units": 30,
+      "n_images": 30
+    },
+    "Cartoon_Entertainment_Companion": {
+      "n_questions": 12,
+      "n_total_questions": 76,
+      "store_s": 0.03322375000016109,
+      "footprint": {
+        "items": 299,
+        "images": 87,
+        "bytes": 9766179,
+        "tokens": 32791
+      },
+      "caption_stats": null,
+      "offline": null,
+      "n_units": 299,
+      "n_images": 87
+    },
+    "Home_Renovation_Interior_Design": {
+      "n_questions": 12,
+      "n_total_questions": 52,
+      "store_s": 0.07882666699970287,
+      "footprint": {
+        "items": 120,
+        "images": 89,
+        "bytes": 13682558,
+        "tokens": 18855
+      },
+      "caption_stats": null,
+      "offline": null,
+      "n_units": 120,
+      "n_images": 89
+    },
+    "Multi-Scene_Visual_Case_Archive_Assistant": {
+      "n_questions": 12,
+      "n_total_questions": 50,
+      "store_s": 0.04077008300009766,
+      "footprint": {
+        "items": 117,
+        "images": 57,
+        "bytes": 131714559,
+        "tokens": 13965
+      },
+      "caption_stats": null,
+      "offline": null,
+      "n_units": 117,
+      "n_images": 57
+    },
+    "Outdoor_Navigation_Route_Memory_Assistant": {
+      "n_questions": 12,
+      "n_total_questions": 28,
+      "store_s": 0.011441415999797755,
+      "footprint": {
+        "items": 60,
+        "images": 40,
+        "bytes": 22264195,
+        "tokens": 6896
+      },
+      "caption_stats": null,
+      "offline": null,
+      "n_units": 60,
+      "n_images": 40
+    },
+    "Personal_Health_Dashboard_Assistant": {
+      "n_questions": 12,
+      "n_total_questions": 51,
+      "store_s": 0.01652883299993846,
+      "footprint": {
+        "items": 97,
+        "images": 62,
+        "bytes": 11737870,
+        "tokens": 13867
+      },
+      "caption_stats": null,
+      "offline": null,
+      "n_units": 97,
+      "n_images": 62
+    },
+    "Social_Chat_Memory_Test": {
+      "n_questions": 12,
+      "n_total_questions": 37,
+      "store_s": 0.012441792000572605,
+      "footprint": {
+        "items": 53,
+        "images": 43,
+        "bytes": 5836272,
+        "tokens": 6365
+      },
+      "caption_stats": null,
+      "offline": null,
+      "n_units": 53,
+      "n_images": 43
+    }
+  },
+  "budget_ok_all_tasks": null,
+  "offline_cost_total": null,
+  "config": {
+    "benchmark": "memeye",
+    "baseline": "full_context",
+    "sleep_no_prio": false,
+    "sleep_no_graph": false,
+    "sleep_prune": "priority",
+    "tag": "",
+    "sleep_version": "h2v1",
+    "sleep_separation": "session",
+    "answer_style": "default",
+    "tasks": null,
+    "n_per_task": 12,
+    "seed": 0,
+    "model": "/Users/naubergois/Projetos/sono-memoria-agentes/models/Qwen3-VL-4B-Instruct-4bit",
+    "image_max_side": 384,
+    "token_budget": 32000,
+    "top_k": 10,
+    "max_tokens": 96,
+    "rotations": 4,
+    "store_ratio": 0.6,
+    "chunk_input_tokens": 1500,
+    "summ_top_k": 3,
+    "summ_token_budget": 16000,
+    "out": "experiments/2026-12-13_amostra_maior/memeye",
+    "fake_vlm": false
+  },
+  "env": {
+    "python": "3.11.18",
+    "platform": "macOS-27.0-arm64-arm-64bit",
+    "machine": "arm64",
+    "torch": "2.15.0",
+    "mlx": "0.32.5",
+    "mlx_vlm": "0.8.4",
+    "transformers": "5.27.0",
+    "sentence_transformers": "6.3.0",
+    "numpy": "2.4.6",
+    "crafter": null,
+    "mps_available": true,
+    "cpu": "Apple M6",
+    "ram_gb": 16.0,
+    "git_commit": "ebb8e6727bb5ee845035476cffce33af03d7040e"
+  }
+}

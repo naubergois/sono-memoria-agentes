@@ -1,0 +1,178 @@
+{
+  "benchmark": "memgallery",
+  "baseline": "dense_rag",
+  "n_questions": 321,
+  "n_vlm_calls": 321,
+  "primary_metric": "F1 (Mem-Gallery formula)",
+  "primary": 0.6450555048029687,
+  "em": 0.4454828660436137,
+  "extra": {
+    "bleu1": 0.5970811440713909,
+    "contains": 0.5794392523364486
+  },
+  "by_point": {
+    "AR": {
+      "n": 31,
+      "score": 0.967741935483871
+    },
+    "CD": {
+      "n": 20,
+      "score": 0.35
+    },
+    "FR": {
+      "n": 46,
+      "score": 0.6631883525195107
+    },
+    "KR": {
+      "n": 16,
+      "score": 0.37661812228811514
+    },
+    "MR": {
+      "n": 38,
+      "score": 0.43790019789110357
+    },
+    "TR": {
+      "n": 29,
+      "score": 0.48992454036962585
+    },
+    "TTL": {
+      "n": 53,
+      "score": 0.7933843088758681
+    },
+    "VR": {
+      "n": 37,
+      "score": 0.4792669002227971
+    },
+    "VS": {
+      "n": 51,
+      "score": 0.8411764705882353
+    }
+  },
+  "latency_per_question_s": 1.5260082740903536,
+  "latency_per_call_s": 1.5260082740903536,
+  "mean_prompt_tokens_per_call": 1843.96261682243,
+  "memory_footprint_total": {
+    "items": 729,
+    "images": 183,
+    "bytes": 102430981,
+    "tokens": 78657
+  },
+  "store_time_s": 9.807009415999346,
+  "wall_clock_s": 528.5208002500003,
+  "peak_rss_gb": 2.6272430419921875,
+  "peak_mlx_gb": 3.799509558826685,
+  "cost_usd": 0.0,
+  "per_task": {
+    "Dog_Behavior_Research_Academic_Life": {
+      "n_questions": 63,
+      "n_total_questions": 63,
+      "store_s": 2.0673002080002334,
+      "footprint": {
+        "items": 180,
+        "images": 38,
+        "bytes": 34708019,
+        "tokens": 18426
+      },
+      "caption_stats": null,
+      "offline": null,
+      "n_units": 180,
+      "n_images": 38
+    },
+    "Education_Career_Research_Lifestyle": {
+      "n_questions": 106,
+      "n_total_questions": 106,
+      "store_s": 2.2007164170008764,
+      "footprint": {
+        "items": 227,
+        "images": 56,
+        "bytes": 5124313,
+        "tokens": 23381
+      },
+      "caption_stats": null,
+      "offline": null,
+      "n_units": 227,
+      "n_images": 56
+    },
+    "Global_Travel_Sustainable_Fashion_Design": {
+      "n_questions": 78,
+      "n_total_questions": 78,
+      "store_s": 2.7871340829988185,
+      "footprint": {
+        "items": 159,
+        "images": 53,
+        "bytes": 38499022,
+        "tokens": 17254
+      },
+      "caption_stats": null,
+      "offline": null,
+      "n_units": 159,
+      "n_images": 53
+    },
+    "Home_Health_Lifestyle_Product": {
+      "n_questions": 74,
+      "n_total_questions": 74,
+      "store_s": 2.7518587079994177,
+      "footprint": {
+        "items": 163,
+        "images": 36,
+        "bytes": 24099627,
+        "tokens": 19596
+      },
+      "caption_stats": null,
+      "offline": null,
+      "n_units": 163,
+      "n_images": 36
+    }
+  },
+  "budget_ok_all_tasks": null,
+  "offline_cost_total": null,
+  "config": {
+    "benchmark": "memgallery",
+    "baseline": "dense_rag",
+    "sleep_ablation": "",
+    "sleep_seed": null,
+    "sleep_no_prio": false,
+    "sleep_no_graph": false,
+    "sleep_prune": "priority",
+    "tag": "",
+    "sleep_version": "h2v1",
+    "sleep_separation": "session",
+    "answer_style": "default",
+    "tasks": [
+      "Home_Health_Lifestyle_Product",
+      "Education_Career_Research_Lifestyle",
+      "Dog_Behavior_Research_Academic_Life",
+      "Global_Travel_Sustainable_Fashion_Design"
+    ],
+    "n_per_task": 0,
+    "seed": 0,
+    "model": "/Users/naubergois/Projetos/sono-memoria-agentes/models/Qwen3-VL-4B-Instruct-4bit",
+    "image_max_side": 384,
+    "token_budget": 32000,
+    "top_k": 10,
+    "max_tokens": 96,
+    "rotations": 4,
+    "store_ratio": 0.6,
+    "chunk_input_tokens": 1500,
+    "summ_top_k": 3,
+    "summ_token_budget": 16000,
+    "out": "experiments/2026-12-13_amostra_maior/memgallery_x",
+    "fake_vlm": false
+  },
+  "env": {
+    "python": "3.11.18",
+    "platform": "macOS-27.0-arm64-arm-64bit",
+    "machine": "arm64",
+    "torch": "2.15.0",
+    "mlx": "0.32.5",
+    "mlx_vlm": "0.8.4",
+    "transformers": "5.27.0",
+    "sentence_transformers": "6.3.0",
+    "numpy": "2.4.6",
+    "crafter": null,
+    "mps_available": true,
+    "cpu": "Apple M6",
+    "ram_gb": 16.0,
+    "git_commit": "96dc59b143f060751248f81d93043228412a38ec"
+  }
+}

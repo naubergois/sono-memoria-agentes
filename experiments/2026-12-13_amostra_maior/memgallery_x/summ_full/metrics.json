@@ -1,0 +1,302 @@
+{
+  "benchmark": "memgallery",
+  "baseline": "summ_full",
+  "n_questions": 321,
+  "n_vlm_calls": 321,
+  "primary_metric": "F1 (Mem-Gallery formula)",
+  "primary": 0.5648377881411575,
+  "em": 0.37383177570093457,
+  "extra": {
+    "bleu1": 0.5160063953455947,
+    "contains": 0.4766355140186916
+  },
+  "by_point": {
+    "AR": {
+      "n": 31,
+      "score": 0.9364326375711576
+    },
+    "CD": {
+      "n": 20,
+      "score": 0.3
+    },
+    "FR": {
+      "n": 46,
+      "score": 0.6383140354541957
+    },
+    "KR": {
+      "n": 16,
+      "score": 0.37890137546080743
+    },
+    "MR": {
+      "n": 38,
+      "score": 0.3874176946821867
+    },
+    "TR": {
+      "n": 29,
+      "score": 0.38855641354855625
+    },
+    "TTL": {
+      "n": 53,
+      "score": 0.5570377140545085
+    },
+    "VR": {
+      "n": 37,
+      "score": 0.4186510215963231
+    },
+    "VS": {
+      "n": 51,
+      "score": 0.7814814814814814
+    }
+  },
+  "latency_per_question_s": 8.459616810585578,
+  "latency_per_call_s": 8.459616810585578,
+  "mean_prompt_tokens_per_call": 11119.971962616823,
+  "memory_footprint_total": {
+    "items": 78,
+    "images": 0,
+    "bytes": 162916,
+    "tokens": 41805
+  },
+  "store_time_s": 0.357193333995383,
+  "wall_clock_s": 2723.8314842500004,
+  "peak_rss_gb": 3.1151580810546875,
+  "peak_mlx_gb": 5.254237251356244,
+  "cost_usd": 0.0,
+  "per_task": {
+    "Dog_Behavior_Research_Academic_Life": {
+      "n_questions": 63,
+      "n_total_questions": 63,
+      "store_s": 0.0656457919976674,
+      "footprint": {
+        "items": 20,
+        "images": 0,
+        "bytes": 37919,
+        "tokens": 9614
+      },
+      "caption_stats": {
+        "n_captioned": 0,
+        "n_cached": 38,
+        "caption_time_s": 0.0
+      },
+      "offline": {
+        "n_caption_calls": 38,
+        "caption_gen_tokens_cap": 3648,
+        "caption_s": 72.93565054000646,
+        "n_caption_cached": 38,
+        "n_consolidation_calls": 20,
+        "consolidation_prompt_tokens": 21428,
+        "consolidation_gen_tokens": 9084,
+        "consolidation_gen_tokens_cap": 10511,
+        "consolidation_s": 191.0299365009978,
+        "n_summary_cached": 20,
+        "full_tokens": 18426,
+        "store_token_ceiling": 11055,
+        "header_tokens": 537,
+        "n_notes_trimmed": 0,
+        "budget_version": "v2",
+        "budget": {
+          "store_ratio": 0.6,
+          "chunk_input_tokens": 1500,
+          "min_new_tokens": 32,
+          "version": "v2"
+        },
+        "stored_tokens": 9614
+      },
+      "n_units": 180,
+      "n_images": 38
+    },
+    "Education_Career_Research_Lifestyle": {
+      "n_questions": 106,
+      "n_total_questions": 106,
+      "store_s": 0.10366837499896064,
+      "footprint": {
+        "items": 21,
+        "images": 0,
+        "bytes": 49396,
+        "tokens": 12569
+      },
+      "caption_stats": {
+        "n_captioned": 0,
+        "n_cached": 56,
+        "caption_time_s": 0.0
+      },
+      "offline": {
+        "n_caption_calls": 56,
+        "caption_gen_tokens_cap": 5376,
+        "caption_s": 104.13731366399406,
+        "n_caption_cached": 56,
+        "n_consolidation_calls": 21,
+        "consolidation_prompt_tokens": 27449,
+        "consolidation_gen_tokens": 12016,
+        "consolidation_gen_tokens_cap": 13456,
+        "consolidation_s": 287.56719737500316,
+        "n_summary_cached": 21,
+        "full_tokens": 23381,
+        "store_token_ceiling": 14028,
+        "header_tokens": 564,
+        "n_notes_trimmed": 1,
+        "budget_version": "v2",
+        "budget": {
+          "store_ratio": 0.6,
+          "chunk_input_tokens": 1500,
+          "min_new_tokens": 32,
+          "version": "v2"
+        },
+        "stored_tokens": 12569
+      },
+      "n_units": 227,
+      "n_images": 56
+    },
+    "Global_Travel_Sustainable_Fashion_Design": {
+      "n_questions": 78,
+      "n_total_questions": 78,
+      "store_s": 0.11280933399757487,
+      "footprint": {
+        "items": 17,
+        "images": 0,
+        "bytes": 36891,
+        "tokens": 9217
+      },
+      "caption_stats": {
+        "n_captioned": 0,
+        "n_cached": 53,
+        "caption_time_s": 0.0
+      },
+      "offline": {
+        "n_caption_calls": 53,
+        "caption_gen_tokens_cap": 5088,
+        "caption_s": 99.45239225100886,
+        "n_caption_cached": 53,
+        "n_consolidation_calls": 17,
+        "consolidation_prompt_tokens": 20627,
+        "consolidation_gen_tokens": 8782,
+        "consolidation_gen_tokens_cap": 9902,
+        "consolidation_s": 193.16365921000033,
+        "n_summary_cached": 17,
+        "full_tokens": 17254,
+        "store_token_ceiling": 10352,
+        "header_tokens": 446,
+        "n_notes_trimmed": 0,
+        "budget_version": "v2",
+        "budget": {
+          "store_ratio": 0.6,
+          "chunk_input_tokens": 1500,
+          "min_new_tokens": 32,
+          "version": "v2"
+        },
+        "stored_tokens": 9217
+      },
+      "n_units": 159,
+      "n_images": 53
+    },
+    "Home_Health_Lifestyle_Product": {
+      "n_questions": 74,
+      "n_total_questions": 74,
+      "store_s": 0.07506983300118009,
+      "footprint": {
+        "items": 20,
+        "images": 0,
+        "bytes": 38710,
+        "tokens": 10405
+      },
+      "caption_stats": {
+        "n_captioned": 0,
+        "n_cached": 36,
+        "caption_time_s": 0.0
+      },
+      "offline": {
+        "n_caption_calls": 36,
+        "caption_gen_tokens_cap": 3456,
+        "caption_s": 67.12091629099814,
+        "n_caption_cached": 36,
+        "n_consolidation_calls": 20,
+        "consolidation_prompt_tokens": 22269,
+        "consolidation_gen_tokens": 9887,
+        "consolidation_gen_tokens_cap": 11218,
+        "consolidation_s": 219.69301816700136,
+        "n_summary_cached": 20,
+        "full_tokens": 19596,
+        "store_token_ceiling": 11757,
+        "header_tokens": 531,
+        "n_notes_trimmed": 0,
+        "budget_version": "v2",
+        "budget": {
+          "store_ratio": 0.6,
+          "chunk_input_tokens": 1500,
+          "min_new_tokens": 32,
+          "version": "v2"
+        },
+        "stored_tokens": 10405
+      },
+      "n_units": 163,
+      "n_images": 36
+    }
+  },
+  "budget_ok_all_tasks": true,
+  "offline_cost_total": {
+    "n_caption_calls": 183,
+    "n_caption_cached": 183,
+    "caption_gen_tokens_cap": 17568,
+    "caption_s": 343.6462727460075,
+    "n_consolidation_calls": 78,
+    "consolidation_prompt_tokens": 91773,
+    "consolidation_gen_tokens": 39769,
+    "consolidation_gen_tokens_cap": 45087,
+    "consolidation_s": 891.4538112530026,
+    "n_summary_cached": 78,
+    "full_tokens": 78657,
+    "store_token_ceiling": 47192,
+    "stored_tokens": 41805,
+    "header_tokens": 2078,
+    "n_notes_trimmed": 1
+  },
+  "config": {
+    "benchmark": "memgallery",
+    "baseline": "summ_full",
+    "sleep_ablation": "",
+    "sleep_seed": null,
+    "sleep_no_prio": false,
+    "sleep_no_graph": false,
+    "sleep_prune": "priority",
+    "tag": "",
+    "sleep_version": "h2v1",
+    "sleep_separation": "session",
+    "answer_style": "default",
+    "tasks": [
+      "Home_Health_Lifestyle_Product",
+      "Education_Career_Research_Lifestyle",
+      "Dog_Behavior_Research_Academic_Life",
+      "Global_Travel_Sustainable_Fashion_Design"
+    ],
+    "n_per_task": 0,
+    "seed": 0,
+    "model": "/Users/naubergois/Projetos/sono-memoria-agentes/models/Qwen3-VL-4B-Instruct-4bit",
+    "image_max_side": 384,
+    "token_budget": 24000,
+    "top_k": 10,
+    "max_tokens": 96,
+    "rotations": 4,
+    "store_ratio": 0.6,
+    "chunk_input_tokens": 1500,
+    "summ_top_k": 3,
+    "summ_token_budget": 16000,
+    "out": "experiments/2026-12-13_amostra_maior/memgallery_x",
+    "fake_vlm": false
+  },
+  "env": {
+    "python": "3.11.18",
+    "platform": "macOS-27.0-arm64-arm-64bit",
+    "machine": "arm64",
+    "torch": "2.15.0",
+    "mlx": "0.32.5",
+    "mlx_vlm": "0.8.4",
+    "transformers": "5.27.0",
+    "sentence_transformers": "6.3.0",
+    "numpy": "2.4.6",
+    "crafter": null,
+    "mps_available": true,
+    "cpu": "Apple M6",
+    "ram_gb": 16.0,
+    "git_commit": "96dc59b143f060751248f81d93043228412a38ec"
+  }
+}

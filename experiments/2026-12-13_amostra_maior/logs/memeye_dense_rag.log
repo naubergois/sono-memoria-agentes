@@ -1,0 +1,409 @@
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 3711.45it/s]
+/Users/naubergois/Projetos/sono-memoria-agentes/src/sono/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  self.dim = self.m.get_sentence_embedding_dimension()
+Loading weights:   0%|          | 0/408 [00:00<?, ?it/s]Loading weights:  13%|█▎        | 52/408 [00:00<00:00, 517.40it/s]Loading weights: 100%|██████████| 408/408 [00:00<00:00, 2335.29it/s]
+[dense_rag] Brand_Memory_Test q0 em=1.00 lat=5.6s ctx~1621
+[dense_rag] Brand_Memory_Test q1 em=1.00 lat=5.1s ctx~1628
+[dense_rag] Brand_Memory_Test q2 em=0.00 lat=5.0s ctx~1573
+[dense_rag] Brand_Memory_Test q3 em=0.00 lat=4.9s ctx~1451
+[dense_rag] Brand_Memory_Test q4 em=0.50 lat=4.8s ctx~1532
+[dense_rag] Brand_Memory_Test q5 em=0.00 lat=6.0s ctx~1701
+[dense_rag] Brand_Memory_Test q6 em=0.00 lat=4.8s ctx~1441
+[dense_rag] Brand_Memory_Test q7 em=1.00 lat=5.2s ctx~1586
+[dense_rag] Brand_Memory_Test q8 em=0.50 lat=5.2s ctx~1484
+[dense_rag] Brand_Memory_Test q9 em=0.75 lat=5.6s ctx~1621
+[dense_rag] Brand_Memory_Test q10 em=0.25 lat=7.0s ctx~2037
+[dense_rag] Brand_Memory_Test q11 em=1.00 lat=4.8s ctx~1441
+[dense_rag] Brand_Memory_Test q12 em=0.00 lat=5.8s ctx~1639
+[dense_rag] Brand_Memory_Test q13 em=0.25 lat=5.6s ctx~1603
+[dense_rag] Brand_Memory_Test q14 em=0.50 lat=4.8s ctx~1453
+[dense_rag] Brand_Memory_Test q15 em=1.00 lat=4.4s ctx~1372
+[dense_rag] Brand_Memory_Test q16 em=1.00 lat=4.1s ctx~1322
+[dense_rag] Brand_Memory_Test q17 em=0.00 lat=4.9s ctx~1537
+[dense_rag] Brand_Memory_Test q18 em=0.50 lat=6.1s ctx~1744
+[dense_rag] Brand_Memory_Test q19 em=1.00 lat=3.6s ctx~1116
+[dense_rag] Brand_Memory_Test q20 em=0.00 lat=5.9s ctx~1700
+[dense_rag] Brand_Memory_Test q21 em=1.00 lat=5.3s ctx~1567
+[dense_rag] Brand_Memory_Test q22 em=0.00 lat=6.0s ctx~1842
+[dense_rag] Brand_Memory_Test q23 em=1.00 lat=5.5s ctx~1708
+[dense_rag] Brand_Memory_Test q24 em=0.00 lat=4.9s ctx~1580
+[dense_rag] Brand_Memory_Test q25 em=0.00 lat=5.6s ctx~1657
+[dense_rag] Brand_Memory_Test q26 em=0.00 lat=5.3s ctx~1611
+[dense_rag] Brand_Memory_Test q27 em=1.00 lat=4.6s ctx~1420
+[dense_rag] Brand_Memory_Test q28 em=1.00 lat=5.2s ctx~1572
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 14605.41it/s]
+/Users/naubergois/Projetos/sono-memoria-agentes/src/sono/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  self.dim = self.m.get_sentence_embedding_dimension()
+Loading weights:   0%|          | 0/408 [00:00<?, ?it/s]Loading weights: 100%|██████████| 408/408 [00:00<00:00, 12177.99it/s]
+[dense_rag] Card_Playlog_Test q0 em=0.25 lat=18.6s ctx~2971
+[dense_rag] Card_Playlog_Test q1 em=0.00 lat=9.2s ctx~2753
+[dense_rag] Card_Playlog_Test q2 em=0.75 lat=8.9s ctx~2979
+[dense_rag] Card_Playlog_Test q3 em=0.50 lat=9.1s ctx~2949
+[dense_rag] Card_Playlog_Test q4 em=0.75 lat=8.5s ctx~2750
+[dense_rag] Card_Playlog_Test q5 em=0.75 lat=9.2s ctx~2955
+[dense_rag] Card_Playlog_Test q6 em=1.00 lat=9.0s ctx~2905
+[dense_rag] Card_Playlog_Test q7 em=0.00 lat=8.8s ctx~2827
+[dense_rag] Card_Playlog_Test q8 em=0.75 lat=8.8s ctx~2920
+[dense_rag] Card_Playlog_Test q9 em=0.00 lat=8.8s ctx~2893
+[dense_rag] Card_Playlog_Test q10 em=0.75 lat=9.3s ctx~2983
+[dense_rag] Card_Playlog_Test q11 em=0.50 lat=8.7s ctx~2753
+[dense_rag] Card_Playlog_Test q12 em=0.50 lat=8.2s ctx~2553
+[dense_rag] Card_Playlog_Test q13 em=0.00 lat=8.7s ctx~2856
+[dense_rag] Card_Playlog_Test q14 em=0.50 lat=8.0s ctx~2482
+[dense_rag] Card_Playlog_Test q15 em=0.50 lat=8.5s ctx~2786
+[dense_rag] Card_Playlog_Test q16 em=0.75 lat=9.1s ctx~2955
+[dense_rag] Card_Playlog_Test q17 em=1.00 lat=8.8s ctx~2905
+[dense_rag] Card_Playlog_Test q18 em=0.00 lat=8.4s ctx~2701
+[dense_rag] Card_Playlog_Test q19 em=0.00 lat=8.8s ctx~2916
+[dense_rag] Card_Playlog_Test q20 em=0.25 lat=8.5s ctx~2883
+[dense_rag] Card_Playlog_Test q21 em=0.25 lat=8.4s ctx~2822
+[dense_rag] Card_Playlog_Test q22 em=0.25 lat=8.6s ctx~2898
+[dense_rag] Card_Playlog_Test q23 em=0.00 lat=8.7s ctx~2898
+[dense_rag] Card_Playlog_Test q24 em=0.00 lat=7.8s ctx~2578
+[dense_rag] Card_Playlog_Test q25 em=0.25 lat=8.2s ctx~2750
+[dense_rag] Card_Playlog_Test q26 em=0.00 lat=7.6s ctx~2482
+[dense_rag] Card_Playlog_Test q27 em=0.00 lat=8.2s ctx~2719
+[dense_rag] Card_Playlog_Test q28 em=0.00 lat=8.4s ctx~2799
+[dense_rag] Card_Playlog_Test q29 em=0.25 lat=8.8s ctx~2949
+[dense_rag] Card_Playlog_Test q30 em=0.50 lat=8.5s ctx~2817
+[dense_rag] Card_Playlog_Test q31 em=0.00 lat=8.6s ctx~2905
+[dense_rag] Card_Playlog_Test q32 em=0.50 lat=8.5s ctx~2905
+[dense_rag] Card_Playlog_Test q33 em=0.25 lat=8.9s ctx~3010
+[dense_rag] Card_Playlog_Test q34 em=0.00 lat=8.4s ctx~2840
+[dense_rag] Card_Playlog_Test q35 em=0.25 lat=8.5s ctx~2949
+[dense_rag] Card_Playlog_Test q36 em=0.25 lat=7.7s ctx~2515
+[dense_rag] Card_Playlog_Test q37 em=0.00 lat=9.0s ctx~3009
+[dense_rag] Card_Playlog_Test q38 em=0.00 lat=8.5s ctx~2949
+[dense_rag] Card_Playlog_Test q39 em=0.00 lat=8.7s ctx~3007
+[dense_rag] Card_Playlog_Test q40 em=1.00 lat=8.9s ctx~2906
+[dense_rag] Card_Playlog_Test q41 em=0.00 lat=8.7s ctx~2799
+[dense_rag] Card_Playlog_Test q42 em=0.50 lat=9.4s ctx~2962
+[dense_rag] Card_Playlog_Test q43 em=1.00 lat=9.1s ctx~2965
+[dense_rag] Card_Playlog_Test q44 em=0.75 lat=8.6s ctx~2784
+[dense_rag] Card_Playlog_Test q45 em=0.75 lat=8.5s ctx~2898
+[dense_rag] Card_Playlog_Test q46 em=0.25 lat=9.1s ctx~2962
+[dense_rag] Card_Playlog_Test q47 em=0.00 lat=8.7s ctx~2709
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 11761.87it/s]
+/Users/naubergois/Projetos/sono-memoria-agentes/src/sono/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  self.dim = self.m.get_sentence_embedding_dimension()
+Loading weights:   0%|          | 0/408 [00:00<?, ?it/s]Loading weights: 100%|██████████| 408/408 [00:00<00:00, 9414.82it/s]
+[dense_rag] Cartoon_Entertainment_Companion q0 em=1.00 lat=18.3s ctx~1349
+[dense_rag] Cartoon_Entertainment_Companion q1 em=0.00 lat=5.8s ctx~1580
+[dense_rag] Cartoon_Entertainment_Companion q2 em=1.00 lat=5.4s ctx~1654
+[dense_rag] Cartoon_Entertainment_Companion q3 em=1.00 lat=3.8s ctx~1134
+[dense_rag] Cartoon_Entertainment_Companion q4 em=0.25 lat=5.9s ctx~1655
+[dense_rag] Cartoon_Entertainment_Companion q5 em=1.00 lat=4.9s ctx~1393
+[dense_rag] Cartoon_Entertainment_Companion q6 em=1.00 lat=4.0s ctx~1203
+[dense_rag] Cartoon_Entertainment_Companion q7 em=0.75 lat=3.6s ctx~996
+[dense_rag] Cartoon_Entertainment_Companion q8 em=0.25 lat=4.7s ctx~1345
+[dense_rag] Cartoon_Entertainment_Companion q9 em=0.75 lat=5.8s ctx~1577
+[dense_rag] Cartoon_Entertainment_Companion q10 em=0.75 lat=2.3s ctx~663
+[dense_rag] Cartoon_Entertainment_Companion q11 em=1.00 lat=5.9s ctx~1673
+[dense_rag] Cartoon_Entertainment_Companion q12 em=1.00 lat=4.1s ctx~1219
+[dense_rag] Cartoon_Entertainment_Companion q13 em=0.00 lat=4.7s ctx~1321
+[dense_rag] Cartoon_Entertainment_Companion q14 em=0.75 lat=5.9s ctx~1578
+[dense_rag] Cartoon_Entertainment_Companion q15 em=1.00 lat=5.8s ctx~1537
+[dense_rag] Cartoon_Entertainment_Companion q16 em=0.00 lat=3.4s ctx~1021
+[dense_rag] Cartoon_Entertainment_Companion q17 em=1.00 lat=4.7s ctx~1343
+[dense_rag] Cartoon_Entertainment_Companion q18 em=0.50 lat=4.9s ctx~1357
+[dense_rag] Cartoon_Entertainment_Companion q19 em=0.00 lat=4.3s ctx~1240
+[dense_rag] Cartoon_Entertainment_Companion q20 em=0.00 lat=5.7s ctx~1570
+[dense_rag] Cartoon_Entertainment_Companion q21 em=0.00 lat=7.5s ctx~1876
+[dense_rag] Cartoon_Entertainment_Companion q22 em=1.00 lat=4.0s ctx~1105
+[dense_rag] Cartoon_Entertainment_Companion q23 em=0.75 lat=5.0s ctx~1325
+[dense_rag] Cartoon_Entertainment_Companion q24 em=0.25 lat=4.5s ctx~1342
+[dense_rag] Cartoon_Entertainment_Companion q25 em=1.00 lat=7.1s ctx~1645
+[dense_rag] Cartoon_Entertainment_Companion q26 em=0.00 lat=5.6s ctx~1439
+[dense_rag] Cartoon_Entertainment_Companion q27 em=0.50 lat=6.9s ctx~1727
+[dense_rag] Cartoon_Entertainment_Companion q28 em=0.25 lat=5.1s ctx~1283
+[dense_rag] Cartoon_Entertainment_Companion q29 em=0.25 lat=5.4s ctx~1406
+[dense_rag] Cartoon_Entertainment_Companion q30 em=1.00 lat=7.6s ctx~1537
+[dense_rag] Cartoon_Entertainment_Companion q31 em=0.25 lat=5.7s ctx~1454
+[dense_rag] Cartoon_Entertainment_Companion q32 em=0.00 lat=4.3s ctx~1242
+[dense_rag] Cartoon_Entertainment_Companion q33 em=1.00 lat=5.2s ctx~1367
+[dense_rag] Cartoon_Entertainment_Companion q34 em=1.00 lat=5.5s ctx~1513
+[dense_rag] Cartoon_Entertainment_Companion q35 em=0.00 lat=4.0s ctx~1170
+[dense_rag] Cartoon_Entertainment_Companion q36 em=1.00 lat=4.6s ctx~1295
+[dense_rag] Cartoon_Entertainment_Companion q37 em=1.00 lat=4.7s ctx~1343
+[dense_rag] Cartoon_Entertainment_Companion q38 em=1.00 lat=5.9s ctx~1521
+[dense_rag] Cartoon_Entertainment_Companion q39 em=0.00 lat=6.1s ctx~1661
+[dense_rag] Cartoon_Entertainment_Companion q40 em=1.00 lat=3.8s ctx~1086
+[dense_rag] Cartoon_Entertainment_Companion q41 em=1.00 lat=3.8s ctx~1114
+[dense_rag] Cartoon_Entertainment_Companion q42 em=1.00 lat=6.0s ctx~1623
+[dense_rag] Cartoon_Entertainment_Companion q43 em=0.50 lat=2.2s ctx~713
+[dense_rag] Cartoon_Entertainment_Companion q44 em=1.00 lat=4.6s ctx~1276
+[dense_rag] Cartoon_Entertainment_Companion q45 em=0.00 lat=2.7s ctx~827
+[dense_rag] Cartoon_Entertainment_Companion q46 em=0.00 lat=2.1s ctx~670
+[dense_rag] Cartoon_Entertainment_Companion q47 em=1.00 lat=5.5s ctx~1460
+[dense_rag] Cartoon_Entertainment_Companion q48 em=0.50 lat=4.9s ctx~1456
+[dense_rag] Cartoon_Entertainment_Companion q49 em=0.25 lat=3.1s ctx~973
+[dense_rag] Cartoon_Entertainment_Companion q50 em=0.50 lat=5.7s ctx~1584
+[dense_rag] Cartoon_Entertainment_Companion q51 em=0.25 lat=3.3s ctx~1038
+[dense_rag] Cartoon_Entertainment_Companion q52 em=1.00 lat=3.3s ctx~983
+[dense_rag] Cartoon_Entertainment_Companion q53 em=0.25 lat=7.7s ctx~1969
+[dense_rag] Cartoon_Entertainment_Companion q54 em=1.00 lat=4.4s ctx~1294
+[dense_rag] Cartoon_Entertainment_Companion q55 em=0.00 lat=7.1s ctx~2066
+[dense_rag] Cartoon_Entertainment_Companion q56 em=1.00 lat=7.4s ctx~2001
+[dense_rag] Cartoon_Entertainment_Companion q57 em=1.00 lat=3.8s ctx~1123
+[dense_rag] Cartoon_Entertainment_Companion q58 em=1.00 lat=6.8s ctx~1804
+[dense_rag] Cartoon_Entertainment_Companion q59 em=0.50 lat=7.5s ctx~1873
+[dense_rag] Cartoon_Entertainment_Companion q60 em=0.50 lat=8.3s ctx~2228
+[dense_rag] Cartoon_Entertainment_Companion q61 em=1.00 lat=7.9s ctx~2226
+[dense_rag] Cartoon_Entertainment_Companion q62 em=1.00 lat=4.0s ctx~1132
+[dense_rag] Cartoon_Entertainment_Companion q63 em=0.50 lat=6.8s ctx~1770
+[dense_rag] Cartoon_Entertainment_Companion q64 em=1.00 lat=7.3s ctx~1876
+[dense_rag] Cartoon_Entertainment_Companion q65 em=1.00 lat=7.5s ctx~1861
+[dense_rag] Cartoon_Entertainment_Companion q66 em=1.00 lat=5.6s ctx~1575
+[dense_rag] Cartoon_Entertainment_Companion q67 em=0.00 lat=7.3s ctx~1936
+[dense_rag] Cartoon_Entertainment_Companion q68 em=1.00 lat=7.4s ctx~2070
+[dense_rag] Cartoon_Entertainment_Companion q69 em=0.75 lat=5.8s ctx~1603
+[dense_rag] Cartoon_Entertainment_Companion q70 em=0.25 lat=3.4s ctx~1041
+[dense_rag] Cartoon_Entertainment_Companion q71 em=0.50 lat=7.3s ctx~2034
+[dense_rag] Cartoon_Entertainment_Companion q72 em=1.00 lat=6.1s ctx~1629
+[dense_rag] Cartoon_Entertainment_Companion q73 em=0.00 lat=3.4s ctx~1060
+[dense_rag] Cartoon_Entertainment_Companion q74 em=1.00 lat=8.1s ctx~2226
+[dense_rag] Cartoon_Entertainment_Companion q75 em=1.00 lat=7.9s ctx~2228
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 11196.99it/s]
+/Users/naubergois/Projetos/sono-memoria-agentes/src/sono/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  self.dim = self.m.get_sentence_embedding_dimension()
+Loading weights:   0%|          | 0/408 [00:00<?, ?it/s]Loading weights: 100%|██████████| 408/408 [00:00<00:00, 18532.54it/s]
+[dense_rag] Home_Renovation_Interior_Design q0 em=0.75 lat=17.7s ctx~1972
+[dense_rag] Home_Renovation_Interior_Design q1 em=0.50 lat=7.7s ctx~1979
+[dense_rag] Home_Renovation_Interior_Design q2 em=1.00 lat=6.7s ctx~1815
+[dense_rag] Home_Renovation_Interior_Design q3 em=1.00 lat=7.2s ctx~1977
+[dense_rag] Home_Renovation_Interior_Design q4 em=1.00 lat=7.3s ctx~1974
+[dense_rag] Home_Renovation_Interior_Design q5 em=1.00 lat=7.4s ctx~1966
+[dense_rag] Home_Renovation_Interior_Design q6 em=1.00 lat=7.4s ctx~1986
+[dense_rag] Home_Renovation_Interior_Design q7 em=1.00 lat=7.1s ctx~1831
+[dense_rag] Home_Renovation_Interior_Design q8 em=1.00 lat=7.6s ctx~1970
+[dense_rag] Home_Renovation_Interior_Design q9 em=0.25 lat=8.5s ctx~1965
+[dense_rag] Home_Renovation_Interior_Design q10 em=1.00 lat=9.7s ctx~1976
+[dense_rag] Home_Renovation_Interior_Design q11 em=0.75 lat=7.0s ctx~1682
+[dense_rag] Home_Renovation_Interior_Design q12 em=0.00 lat=7.7s ctx~1981
+[dense_rag] Home_Renovation_Interior_Design q13 em=1.00 lat=7.6s ctx~1969
+[dense_rag] Home_Renovation_Interior_Design q14 em=0.75 lat=7.1s ctx~1822
+[dense_rag] Home_Renovation_Interior_Design q15 em=1.00 lat=7.1s ctx~1831
+[dense_rag] Home_Renovation_Interior_Design q16 em=0.50 lat=7.4s ctx~1986
+[dense_rag] Home_Renovation_Interior_Design q17 em=0.25 lat=7.9s ctx~1991
+[dense_rag] Home_Renovation_Interior_Design q18 em=0.00 lat=9.3s ctx~1997
+[dense_rag] Home_Renovation_Interior_Design q19 em=0.75 lat=9.7s ctx~1976
+[dense_rag] Home_Renovation_Interior_Design q20 em=0.50 lat=8.2s ctx~1977
+[dense_rag] Home_Renovation_Interior_Design q21 em=0.50 lat=7.8s ctx~1980
+[dense_rag] Home_Renovation_Interior_Design q22 em=1.00 lat=7.8s ctx~1980
+[dense_rag] Home_Renovation_Interior_Design q23 em=0.00 lat=7.0s ctx~1814
+[dense_rag] Home_Renovation_Interior_Design q24 em=1.00 lat=7.8s ctx~1964
+[dense_rag] Home_Renovation_Interior_Design q25 em=1.00 lat=7.9s ctx~1984
+[dense_rag] Home_Renovation_Interior_Design q26 em=0.25 lat=7.8s ctx~1982
+[dense_rag] Home_Renovation_Interior_Design q27 em=0.50 lat=8.8s ctx~1965
+[dense_rag] Home_Renovation_Interior_Design q28 em=1.00 lat=7.4s ctx~1826
+[dense_rag] Home_Renovation_Interior_Design q29 em=1.00 lat=9.5s ctx~1995
+[dense_rag] Home_Renovation_Interior_Design q30 em=0.50 lat=22.9s ctx~1811
+[dense_rag] Home_Renovation_Interior_Design q31 em=1.00 lat=37.6s ctx~1977
+[dense_rag] Home_Renovation_Interior_Design q32 em=1.00 lat=32.7s ctx~1982
+[dense_rag] Home_Renovation_Interior_Design q33 em=0.00 lat=9.5s ctx~1970
+[dense_rag] Home_Renovation_Interior_Design q34 em=1.00 lat=7.5s ctx~1970
+[dense_rag] Home_Renovation_Interior_Design q35 em=1.00 lat=8.2s ctx~1967
+[dense_rag] Home_Renovation_Interior_Design q36 em=1.00 lat=9.2s ctx~1975
+[dense_rag] Home_Renovation_Interior_Design q37 em=1.00 lat=8.1s ctx~1996
+[dense_rag] Home_Renovation_Interior_Design q38 em=1.00 lat=8.0s ctx~1965
+[dense_rag] Home_Renovation_Interior_Design q39 em=0.25 lat=7.9s ctx~1969
+[dense_rag] Home_Renovation_Interior_Design q40 em=1.00 lat=8.2s ctx~1974
+[dense_rag] Home_Renovation_Interior_Design q41 em=1.00 lat=7.5s ctx~1984
+[dense_rag] Home_Renovation_Interior_Design q42 em=0.50 lat=7.1s ctx~1979
+[dense_rag] Home_Renovation_Interior_Design q43 em=1.00 lat=6.9s ctx~1827
+[dense_rag] Home_Renovation_Interior_Design q44 em=1.00 lat=8.2s ctx~1969
+[dense_rag] Home_Renovation_Interior_Design q45 em=0.00 lat=27.5s ctx~1820
+[dense_rag] Home_Renovation_Interior_Design q46 em=0.75 lat=9.3s ctx~2002
+[dense_rag] Home_Renovation_Interior_Design q47 em=1.00 lat=9.5s ctx~1993
+[dense_rag] Home_Renovation_Interior_Design q48 em=1.00 lat=8.2s ctx~1981
+[dense_rag] Home_Renovation_Interior_Design q49 em=1.00 lat=7.9s ctx~1978
+[dense_rag] Home_Renovation_Interior_Design q50 em=0.00 lat=15.7s ctx~1979
+[dense_rag] Home_Renovation_Interior_Design q51 em=1.00 lat=37.9s ctx~1992
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 2312.12it/s]
+/Users/naubergois/Projetos/sono-memoria-agentes/src/sono/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  self.dim = self.m.get_sentence_embedding_dimension()
+Loading weights:   0%|          | 0/408 [00:00<?, ?it/s]Loading weights: 100%|██████████| 408/408 [00:00<00:00, 13300.76it/s]
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q0 em=1.00 lat=29.4s ctx~1282
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q1 em=0.25 lat=3.3s ctx~884
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q2 em=0.50 lat=3.3s ctx~1014
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q3 em=0.00 lat=3.9s ctx~1191
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q4 em=1.00 lat=5.6s ctx~1492
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q5 em=0.25 lat=6.3s ctx~1537
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q6 em=1.00 lat=5.0s ctx~1309
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q7 em=0.00 lat=6.1s ctx~1571
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q8 em=0.50 lat=6.1s ctx~1570
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q9 em=0.50 lat=6.6s ctx~1637
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q10 em=1.00 lat=6.1s ctx~1609
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q11 em=1.00 lat=6.4s ctx~1662
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q12 em=0.00 lat=6.1s ctx~1604
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q13 em=1.00 lat=6.6s ctx~1654
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q14 em=0.75 lat=5.4s ctx~1458
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q15 em=0.75 lat=6.0s ctx~1542
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q16 em=0.00 lat=5.8s ctx~1526
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q17 em=0.75 lat=5.5s ctx~1478
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q18 em=0.00 lat=5.5s ctx~1566
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q19 em=0.50 lat=6.0s ctx~1670
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q20 em=1.00 lat=4.5s ctx~1311
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q21 em=0.75 lat=5.2s ctx~1458
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q22 em=1.00 lat=6.1s ctx~1650
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q23 em=0.50 lat=5.1s ctx~1433
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q24 em=1.00 lat=4.3s ctx~1309
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q25 em=1.00 lat=5.0s ctx~1481
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q26 em=0.00 lat=6.2s ctx~1680
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q27 em=0.50 lat=6.7s ctx~1779
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q28 em=0.00 lat=6.3s ctx~1740
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q29 em=0.00 lat=5.0s ctx~1523
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q30 em=0.75 lat=6.2s ctx~1779
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q31 em=0.75 lat=5.7s ctx~1578
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q32 em=0.00 lat=6.1s ctx~1662
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q33 em=0.00 lat=6.2s ctx~1652
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q34 em=0.75 lat=5.4s ctx~1497
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q35 em=0.75 lat=5.9s ctx~1587
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q36 em=1.00 lat=5.9s ctx~1513
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q37 em=0.25 lat=7.0s ctx~1757
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q38 em=1.00 lat=5.1s ctx~1412
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q39 em=0.00 lat=5.7s ctx~1561
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q40 em=0.25 lat=6.4s ctx~1593
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q41 em=0.25 lat=8.9s ctx~1654
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q42 em=1.00 lat=8.0s ctx~1603
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q43 em=0.00 lat=7.8s ctx~1653
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q44 em=1.00 lat=6.0s ctx~1538
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q45 em=1.00 lat=7.0s ctx~1828
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q46 em=0.00 lat=5.6s ctx~1532
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q47 em=0.00 lat=5.5s ctx~1580
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q48 em=0.00 lat=5.7s ctx~1633
+[dense_rag] Multi-Scene_Visual_Case_Archive_Assistant q49 em=0.00 lat=5.2s ctx~1490
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 9929.74it/s]
+/Users/naubergois/Projetos/sono-memoria-agentes/src/sono/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  self.dim = self.m.get_sentence_embedding_dimension()
+Loading weights:   0%|          | 0/408 [00:00<?, ?it/s]Loading weights: 100%|██████████| 408/408 [00:00<00:00, 11653.46it/s]
+[dense_rag] Outdoor_Navigation_Route_Memory_Assistant q0 em=0.00 lat=6.3s ctx~1521
+[dense_rag] Outdoor_Navigation_Route_Memory_Assistant q1 em=0.25 lat=5.6s ctx~1522
+[dense_rag] Outdoor_Navigation_Route_Memory_Assistant q2 em=1.00 lat=5.6s ctx~1520
+[dense_rag] Outdoor_Navigation_Route_Memory_Assistant q3 em=1.00 lat=5.8s ctx~1520
+[dense_rag] Outdoor_Navigation_Route_Memory_Assistant q4 em=1.00 lat=5.5s ctx~1520
+[dense_rag] Outdoor_Navigation_Route_Memory_Assistant q5 em=0.75 lat=5.5s ctx~1521
+[dense_rag] Outdoor_Navigation_Route_Memory_Assistant q6 em=1.00 lat=5.5s ctx~1520
+[dense_rag] Outdoor_Navigation_Route_Memory_Assistant q7 em=1.00 lat=5.6s ctx~1521
+[dense_rag] Outdoor_Navigation_Route_Memory_Assistant q8 em=0.75 lat=5.4s ctx~1520
+[dense_rag] Outdoor_Navigation_Route_Memory_Assistant q9 em=1.00 lat=5.4s ctx~1520
+[dense_rag] Outdoor_Navigation_Route_Memory_Assistant q10 em=1.00 lat=5.4s ctx~1524
+[dense_rag] Outdoor_Navigation_Route_Memory_Assistant q11 em=0.50 lat=5.5s ctx~1520
+[dense_rag] Outdoor_Navigation_Route_Memory_Assistant q12 em=1.00 lat=5.7s ctx~1524
+[dense_rag] Outdoor_Navigation_Route_Memory_Assistant q13 em=1.00 lat=5.6s ctx~1523
+[dense_rag] Outdoor_Navigation_Route_Memory_Assistant q14 em=0.00 lat=5.5s ctx~1520
+[dense_rag] Outdoor_Navigation_Route_Memory_Assistant q15 em=1.00 lat=6.2s ctx~1520
+[dense_rag] Outdoor_Navigation_Route_Memory_Assistant q16 em=1.00 lat=5.8s ctx~1524
+[dense_rag] Outdoor_Navigation_Route_Memory_Assistant q17 em=1.00 lat=5.7s ctx~1521
+[dense_rag] Outdoor_Navigation_Route_Memory_Assistant q18 em=1.00 lat=5.5s ctx~1520
+[dense_rag] Outdoor_Navigation_Route_Memory_Assistant q19 em=0.00 lat=5.5s ctx~1523
+[dense_rag] Outdoor_Navigation_Route_Memory_Assistant q20 em=1.00 lat=5.6s ctx~1520
+[dense_rag] Outdoor_Navigation_Route_Memory_Assistant q21 em=1.00 lat=5.8s ctx~1524
+[dense_rag] Outdoor_Navigation_Route_Memory_Assistant q22 em=1.00 lat=5.4s ctx~1520
+[dense_rag] Outdoor_Navigation_Route_Memory_Assistant q23 em=1.00 lat=5.5s ctx~1520
+[dense_rag] Outdoor_Navigation_Route_Memory_Assistant q24 em=0.25 lat=5.6s ctx~1520
+[dense_rag] Outdoor_Navigation_Route_Memory_Assistant q25 em=0.75 lat=5.6s ctx~1522
+[dense_rag] Outdoor_Navigation_Route_Memory_Assistant q26 em=1.00 lat=5.5s ctx~1520
+[dense_rag] Outdoor_Navigation_Route_Memory_Assistant q27 em=1.00 lat=5.3s ctx~1520
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 25722.73it/s]
+/Users/naubergois/Projetos/sono-memoria-agentes/src/sono/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  self.dim = self.m.get_sentence_embedding_dimension()
+Loading weights:   0%|          | 0/408 [00:00<?, ?it/s]Loading weights: 100%|██████████| 408/408 [00:00<00:00, 27715.67it/s]
+[dense_rag] Personal_Health_Dashboard_Assistant q0 em=1.00 lat=7.8s ctx~1680
+[dense_rag] Personal_Health_Dashboard_Assistant q1 em=0.50 lat=5.8s ctx~1664
+[dense_rag] Personal_Health_Dashboard_Assistant q2 em=0.00 lat=6.8s ctx~1815
+[dense_rag] Personal_Health_Dashboard_Assistant q3 em=0.00 lat=5.7s ctx~1504
+[dense_rag] Personal_Health_Dashboard_Assistant q4 em=0.25 lat=6.4s ctx~1821
+[dense_rag] Personal_Health_Dashboard_Assistant q5 em=0.00 lat=6.5s ctx~1816
+[dense_rag] Personal_Health_Dashboard_Assistant q6 em=0.00 lat=5.4s ctx~1513
+[dense_rag] Personal_Health_Dashboard_Assistant q7 em=0.50 lat=6.6s ctx~1812
+[dense_rag] Personal_Health_Dashboard_Assistant q8 em=0.00 lat=5.4s ctx~1529
+[dense_rag] Personal_Health_Dashboard_Assistant q9 em=1.00 lat=6.8s ctx~1824
+[dense_rag] Personal_Health_Dashboard_Assistant q10 em=0.00 lat=6.2s ctx~1676
+[dense_rag] Personal_Health_Dashboard_Assistant q11 em=0.25 lat=5.0s ctx~1370
+[dense_rag] Personal_Health_Dashboard_Assistant q12 em=0.50 lat=4.8s ctx~1370
+[dense_rag] Personal_Health_Dashboard_Assistant q13 em=0.00 lat=5.5s ctx~1521
+[dense_rag] Personal_Health_Dashboard_Assistant q14 em=0.00 lat=6.7s ctx~1815
+[dense_rag] Personal_Health_Dashboard_Assistant q15 em=1.00 lat=7.1s ctx~1828
+[dense_rag] Personal_Health_Dashboard_Assistant q16 em=0.50 lat=5.3s ctx~1522
+[dense_rag] Personal_Health_Dashboard_Assistant q17 em=0.00 lat=6.3s ctx~1821
+[dense_rag] Personal_Health_Dashboard_Assistant q18 em=0.75 lat=4.7s ctx~1365
+[dense_rag] Personal_Health_Dashboard_Assistant q19 em=1.00 lat=6.7s ctx~1815
+[dense_rag] Personal_Health_Dashboard_Assistant q20 em=0.00 lat=6.6s ctx~1817
+[dense_rag] Personal_Health_Dashboard_Assistant q21 em=0.50 lat=4.9s ctx~1363
+[dense_rag] Personal_Health_Dashboard_Assistant q22 em=0.00 lat=6.0s ctx~1668
+[dense_rag] Personal_Health_Dashboard_Assistant q23 em=0.00 lat=5.6s ctx~1518
+[dense_rag] Personal_Health_Dashboard_Assistant q24 em=1.00 lat=6.0s ctx~1666
+[dense_rag] Personal_Health_Dashboard_Assistant q25 em=0.00 lat=5.8s ctx~1662
+[dense_rag] Personal_Health_Dashboard_Assistant q26 em=0.00 lat=5.3s ctx~1521
+[dense_rag] Personal_Health_Dashboard_Assistant q27 em=0.50 lat=5.3s ctx~1518
+[dense_rag] Personal_Health_Dashboard_Assistant q28 em=0.00 lat=6.6s ctx~1670
+[dense_rag] Personal_Health_Dashboard_Assistant q29 em=0.00 lat=6.4s ctx~1824
+[dense_rag] Personal_Health_Dashboard_Assistant q30 em=0.00 lat=6.3s ctx~1818
+[dense_rag] Personal_Health_Dashboard_Assistant q31 em=0.50 lat=6.6s ctx~1823
+[dense_rag] Personal_Health_Dashboard_Assistant q32 em=0.25 lat=6.5s ctx~1816
+[dense_rag] Personal_Health_Dashboard_Assistant q33 em=0.00 lat=6.6s ctx~1826
+[dense_rag] Personal_Health_Dashboard_Assistant q34 em=0.00 lat=5.5s ctx~1513
+[dense_rag] Personal_Health_Dashboard_Assistant q35 em=1.00 lat=5.1s ctx~1373
+[dense_rag] Personal_Health_Dashboard_Assistant q36 em=0.00 lat=6.5s ctx~1826
+[dense_rag] Personal_Health_Dashboard_Assistant q37 em=0.00 lat=6.1s ctx~1670
+[dense_rag] Personal_Health_Dashboard_Assistant q38 em=0.25 lat=6.4s ctx~1824
+[dense_rag] Personal_Health_Dashboard_Assistant q39 em=0.00 lat=5.4s ctx~1500
+[dense_rag] Personal_Health_Dashboard_Assistant q40 em=0.00 lat=6.7s ctx~1816
+[dense_rag] Personal_Health_Dashboard_Assistant q41 em=0.00 lat=5.8s ctx~1661
+[dense_rag] Personal_Health_Dashboard_Assistant q42 em=1.00 lat=6.7s ctx~1959
+[dense_rag] Personal_Health_Dashboard_Assistant q43 em=0.00 lat=6.6s ctx~1819
+[dense_rag] Personal_Health_Dashboard_Assistant q44 em=0.00 lat=5.1s ctx~1367
+[dense_rag] Personal_Health_Dashboard_Assistant q45 em=0.00 lat=5.4s ctx~1532
+[dense_rag] Personal_Health_Dashboard_Assistant q46 em=0.75 lat=4.7s ctx~1358
+[dense_rag] Personal_Health_Dashboard_Assistant q47 em=0.00 lat=7.3s ctx~1963
+[dense_rag] Personal_Health_Dashboard_Assistant q48 em=0.25 lat=5.9s ctx~1672
+[dense_rag] Personal_Health_Dashboard_Assistant q49 em=0.00 lat=4.9s ctx~1378
+[dense_rag] Personal_Health_Dashboard_Assistant q50 em=1.00 lat=4.5s ctx~1373
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 10664.89it/s]
+/Users/naubergois/Projetos/sono-memoria-agentes/src/sono/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  self.dim = self.m.get_sentence_embedding_dimension()
+Loading weights:   0%|          | 0/408 [00:00<?, ?it/s]Loading weights: 100%|██████████| 408/408 [00:00<00:00, 12331.12it/s]
+[dense_rag] Social_Chat_Memory_Test q0 em=0.25 lat=5.3s ctx~1392
+[dense_rag] Social_Chat_Memory_Test q1 em=0.25 lat=4.9s ctx~1392
+[dense_rag] Social_Chat_Memory_Test q2 em=1.00 lat=5.2s ctx~1392
+[dense_rag] Social_Chat_Memory_Test q3 em=1.00 lat=5.3s ctx~1392
+[dense_rag] Social_Chat_Memory_Test q4 em=0.00 lat=2.1s ctx~644
+[dense_rag] Social_Chat_Memory_Test q5 em=0.00 lat=4.0s ctx~1211
+[dense_rag] Social_Chat_Memory_Test q6 em=0.00 lat=2.1s ctx~645
+[dense_rag] Social_Chat_Memory_Test q7 em=0.00 lat=4.8s ctx~1402
+[dense_rag] Social_Chat_Memory_Test q8 em=1.00 lat=3.8s ctx~1112
+[dense_rag] Social_Chat_Memory_Test q9 em=0.50 lat=4.0s ctx~1210
+[dense_rag] Social_Chat_Memory_Test q10 em=0.50 lat=2.1s ctx~649
+[dense_rag] Social_Chat_Memory_Test q11 em=0.00 lat=3.9s ctx~1217
+[dense_rag] Social_Chat_Memory_Test q12 em=0.00 lat=2.7s ctx~834
+[dense_rag] Social_Chat_Memory_Test q13 em=0.25 lat=4.7s ctx~1396
+[dense_rag] Social_Chat_Memory_Test q14 em=1.00 lat=4.6s ctx~1397
+[dense_rag] Social_Chat_Memory_Test q15 em=1.00 lat=4.6s ctx~1356
+[dense_rag] Social_Chat_Memory_Test q16 em=0.00 lat=2.3s ctx~643
+[dense_rag] Social_Chat_Memory_Test q17 em=1.00 lat=2.5s ctx~729
+[dense_rag] Social_Chat_Memory_Test q18 em=0.50 lat=5.0s ctx~1408
+[dense_rag] Social_Chat_Memory_Test q19 em=0.50 lat=5.2s ctx~1401
+[dense_rag] Social_Chat_Memory_Test q20 em=0.25 lat=3.9s ctx~1123
+[dense_rag] Social_Chat_Memory_Test q21 em=0.25 lat=1.7s ctx~459
+[dense_rag] Social_Chat_Memory_Test q22 em=0.25 lat=1.5s ctx~459
+[dense_rag] Social_Chat_Memory_Test q23 em=1.00 lat=2.5s ctx~738
+[dense_rag] Social_Chat_Memory_Test q24 em=1.00 lat=3.1s ctx~932
+[dense_rag] Social_Chat_Memory_Test q25 em=0.25 lat=2.3s ctx~649
+[dense_rag] Social_Chat_Memory_Test q26 em=0.75 lat=1.9s ctx~555
+[dense_rag] Social_Chat_Memory_Test q27 em=1.00 lat=1.5s ctx~459
+[dense_rag] Social_Chat_Memory_Test q28 em=0.00 lat=4.9s ctx~1401
+[dense_rag] Social_Chat_Memory_Test q29 em=1.00 lat=5.1s ctx~1403
+[dense_rag] Social_Chat_Memory_Test q30 em=0.00 lat=5.2s ctx~1402
+[dense_rag] Social_Chat_Memory_Test q31 em=1.00 lat=1.8s ctx~549
+[dense_rag] Social_Chat_Memory_Test q32 em=0.75 lat=4.5s ctx~1402
+[dense_rag] Social_Chat_Memory_Test q33 em=0.75 lat=4.6s ctx~1407
+[dense_rag] Social_Chat_Memory_Test q34 em=0.50 lat=4.8s ctx~1402
+[dense_rag] Social_Chat_Memory_Test q35 em=0.00 lat=2.3s ctx~639
+[dense_rag] Social_Chat_Memory_Test q36 em=0.00 lat=1.9s ctx~549
+python(38110) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(38111) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(38113) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(38114) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(38115) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+{"benchmark": "memeye", "baseline": "dense_rag", "n_questions": 371, "primary": 0.5276280323450134, "latency_per_question_s": 6.617451378039676, "wall_clock_s": 3164.084144332999, "peak_rss_gb": 2.2853546142578125, "peak_mlx_gb": 4.0178063781932}
