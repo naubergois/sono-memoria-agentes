@@ -1,0 +1,179 @@
+LAUNCHER pid 50579 2026-12-13 16:23:03
+WAITING amostra_maior T3 (start emembench_s3/sleep_rag_h2v2 2026-12-13 16:21:41) 2026-12-13 16:23:03
+WAITING amostra_maior T3 (start emembench_s3/sleep_rag_h2v2 2026-12-13 16:21:41) 2026-12-13 16:33:04
+WAITING amostra_maior T3 (start emembench_s4/sleep_rag_h2v2 2026-12-13 16:33:04) 2026-12-13 16:43:04
+WAITING amostra_maior T3 (start memgallery_x/sleep_rag 2026-12-13 16:44:11) 2026-12-13 16:53:04
+WAITING amostra_maior T3 (start memgallery_x/sleep_rag 2026-12-13 16:44:11) 2026-12-13 17:03:04
+WAITING amostra_maior T3 (start memgallery_x/summ_rag 2026-12-13 17:09:35) 2026-12-13 17:13:04
+WAITING amostra_maior T3 (start memgallery_x/summ_rag 2026-12-13 17:09:35) 2026-12-13 17:23:04
+WAITING amostra_maior T3 (start memgallery_x/summ_rag 2026-12-13 17:09:35) 2026-12-13 17:33:04
+WAITING amostra_maior T3 (start memgallery_x/sleep_full 2026-12-13 17:42:49) 2026-12-13 17:43:04
+WAITING amostra_maior T3 (start memgallery_x/sleep_full 2026-12-13 17:42:49) 2026-12-13 17:53:04
+WAITING amostra_maior T3 (start memgallery_x/sleep_full 2026-12-13 17:42:49) 2026-12-13 18:03:04
+WAITING amostra_maior T3 (start memgallery_x/sleep_full 2026-12-13 17:42:49) 2026-12-13 18:13:04
+WAITING amostra_maior T3 (start memgallery_x/sleep_full 2026-12-13 17:42:49) 2026-12-13 18:23:04
+WAITING amostra_maior T3 (start memgallery_x/sleep_full 2026-12-13 17:42:49) 2026-12-13 18:33:04
+WAITING amostra_maior T3 (start memgallery_x/summ_full 2026-12-13 18:34:19) 2026-12-13 18:43:04
+WAITING amostra_maior T3 (start memgallery_x/summ_full 2026-12-13 18:34:19) 2026-12-13 18:53:04
+WAITING amostra_maior T3 (start memgallery_x/summ_full 2026-12-13 18:34:19) 2026-12-13 19:03:04
+WAITING amostra_maior T3 (start memgallery_x/summ_full 2026-12-13 18:34:19) 2026-12-13 19:13:04
+START ablações 2026-12-13 19:23:04
+start memeye/sleep_rag_replay_prio 2026-12-13 19:23:04
+done memeye/sleep_rag_replay_prio rc=0 2026-12-13 20:01:55
+start memgallery/sleep_rag_replay_prio 2026-12-13 20:01:55
+done memgallery/sleep_rag_replay_prio rc=0 2026-12-13 20:24:47
+start emembench_s1/sleep_rag_replay_prio 2026-12-13 20:24:47
+done emembench_s1/sleep_rag_replay_prio rc=0 2026-12-13 20:35:49
+start emembench_s2/sleep_rag_replay_prio 2026-12-13 20:35:49
+done emembench_s2/sleep_rag_replay_prio rc=0 2026-12-13 20:46:52
+start emembench_s3/sleep_rag_replay_prio 2026-12-13 20:46:52
+done emembench_s3/sleep_rag_replay_prio rc=0 2026-12-13 20:58:22
+start emembench_s4/sleep_rag_replay_prio 2026-12-13 20:58:22
+done emembench_s4/sleep_rag_replay_prio rc=0 2026-12-13 21:09:37
+start memeye/sleep_rag_replay_rand_s0 2026-12-13 21:09:37
+done memeye/sleep_rag_replay_rand_s0 rc=0 2026-12-13 21:43:49
+start memgallery/sleep_rag_replay_rand_s0 2026-12-13 21:43:49
+done memgallery/sleep_rag_replay_rand_s0 rc=0 2026-12-13 22:06:02
+start emembench_s1/sleep_rag_replay_rand_s0 2026-12-13 22:06:02
+done emembench_s1/sleep_rag_replay_rand_s0 rc=0 2026-12-13 22:17:07
+start emembench_s2/sleep_rag_replay_rand_s0 2026-12-13 22:17:07
+RESUME after shutdown 2026-12-13 22:25 / reboot 2026-12-14 07:27 2026-12-14 09:19:22
+skip memeye/sleep_rag_replay_prio
+skip memgallery/sleep_rag_replay_prio
+skip emembench_s1/sleep_rag_replay_prio
+skip emembench_s2/sleep_rag_replay_prio
+skip emembench_s3/sleep_rag_replay_prio
+skip emembench_s4/sleep_rag_replay_prio
+skip memeye/sleep_rag_replay_rand_s0
+skip memgallery/sleep_rag_replay_rand_s0
+skip emembench_s1/sleep_rag_replay_rand_s0
+start emembench_s2/sleep_rag_replay_rand_s0 2026-12-14 09:19:22
+done emembench_s2/sleep_rag_replay_rand_s0 rc=0 2026-12-14 09:30:20
+start emembench_s3/sleep_rag_replay_rand_s0 2026-12-14 09:30:20
+done emembench_s3/sleep_rag_replay_rand_s0 rc=0 2026-12-14 09:42:27
+start emembench_s4/sleep_rag_replay_rand_s0 2026-12-14 09:42:27
+done emembench_s4/sleep_rag_replay_rand_s0 rc=0 2026-12-14 09:54:08
+start memeye/sleep_rag_replay_rand_s1 2026-12-14 09:54:08
+done memeye/sleep_rag_replay_rand_s1 rc=0 2026-12-14 10:26:11
+start memgallery/sleep_rag_replay_rand_s1 2026-12-14 10:26:11
+done memgallery/sleep_rag_replay_rand_s1 rc=0 2026-12-14 10:49:44
+start emembench_s1/sleep_rag_replay_rand_s1 2026-12-14 10:49:44
+done emembench_s1/sleep_rag_replay_rand_s1 rc=0 2026-12-14 11:00:58
+start emembench_s2/sleep_rag_replay_rand_s1 2026-12-14 11:00:58
+done emembench_s2/sleep_rag_replay_rand_s1 rc=0 2026-12-14 11:11:45
+start emembench_s3/sleep_rag_replay_rand_s1 2026-12-14 11:11:45
+done emembench_s3/sleep_rag_replay_rand_s1 rc=0 2026-12-14 11:23:30
+start emembench_s4/sleep_rag_replay_rand_s1 2026-12-14 11:23:30
+done emembench_s4/sleep_rag_replay_rand_s1 rc=0 2026-12-14 11:34:51
+start memeye/sleep_rag_replay_rand_s2 2026-12-14 11:34:51
+done memeye/sleep_rag_replay_rand_s2 rc=0 2026-12-14 12:07:01
+start memgallery/sleep_rag_replay_rand_s2 2026-12-14 12:07:01
+done memgallery/sleep_rag_replay_rand_s2 rc=0 2026-12-14 12:30:20
+start emembench_s1/sleep_rag_replay_rand_s2 2026-12-14 12:30:20
+done emembench_s1/sleep_rag_replay_rand_s2 rc=0 2026-12-14 12:42:01
+start emembench_s2/sleep_rag_replay_rand_s2 2026-12-14 12:42:01
+done emembench_s2/sleep_rag_replay_rand_s2 rc=0 2026-12-14 12:53:20
+start emembench_s3/sleep_rag_replay_rand_s2 2026-12-14 12:53:20
+done emembench_s3/sleep_rag_replay_rand_s2 rc=0 2026-12-14 13:04:55
+start emembench_s4/sleep_rag_replay_rand_s2 2026-12-14 13:04:55
+done emembench_s4/sleep_rag_replay_rand_s2 rc=0 2026-12-14 13:15:50
+F1_DONE 2026-12-14 13:15:50
+start memeye/sleep_rag_sep_off 2026-12-14 13:15:50
+done memeye/sleep_rag_sep_off rc=0 2026-12-14 13:53:01
+start memgallery/sleep_rag_sep_off 2026-12-14 13:53:01
+done memgallery/sleep_rag_sep_off rc=0 2026-12-14 14:15:22
+start emembench_s1/sleep_rag_sep_off 2026-12-14 14:15:22
+done emembench_s1/sleep_rag_sep_off rc=0 2026-12-14 14:26:23
+start emembench_s2/sleep_rag_sep_off 2026-12-14 14:26:23
+done emembench_s2/sleep_rag_sep_off rc=0 2026-12-14 14:37:38
+start emembench_s3/sleep_rag_sep_off 2026-12-14 14:37:38
+done emembench_s3/sleep_rag_sep_off rc=0 2026-12-14 14:48:00
+start emembench_s4/sleep_rag_sep_off 2026-12-14 14:48:00
+done emembench_s4/sleep_rag_sep_off rc=0 2026-12-14 14:58:38
+F2_DONE 2026-12-14 14:58:38
+start memeye/sleep_rag_no_graph 2026-12-14 14:58:38
+done memeye/sleep_rag_no_graph rc=0 2026-12-14 15:21:16
+start memgallery/sleep_rag_no_graph 2026-12-14 15:21:16
+done memgallery/sleep_rag_no_graph rc=0 2026-12-14 15:30:25
+start emembench_s1/sleep_rag_no_graph 2026-12-14 15:30:25
+done emembench_s1/sleep_rag_no_graph rc=0 2026-12-14 15:40:56
+start emembench_s2/sleep_rag_no_graph 2026-12-14 15:40:56
+done emembench_s2/sleep_rag_no_graph rc=0 2026-12-14 15:50:49
+start emembench_s3/sleep_rag_no_graph 2026-12-14 15:50:49
+done emembench_s3/sleep_rag_no_graph rc=0 2026-12-14 16:01:20
+start emembench_s4/sleep_rag_no_graph 2026-12-14 16:01:20
+done emembench_s4/sleep_rag_no_graph rc=0 2026-12-14 16:11:33
+start memeye/sleep_rag_no_bm25 2026-12-14 16:11:33
+done memeye/sleep_rag_no_bm25 rc=0 2026-12-14 16:32:13
+start memgallery/sleep_rag_no_bm25 2026-12-14 16:32:13
+done memgallery/sleep_rag_no_bm25 rc=0 2026-12-14 16:40:20
+start emembench_s1/sleep_rag_no_bm25 2026-12-14 16:40:20
+done emembench_s1/sleep_rag_no_bm25 rc=0 2026-12-14 16:51:52
+start emembench_s2/sleep_rag_no_bm25 2026-12-14 16:51:52
+done emembench_s2/sleep_rag_no_bm25 rc=0 2026-12-14 17:02:34
+start emembench_s3/sleep_rag_no_bm25 2026-12-14 17:02:34
+done emembench_s3/sleep_rag_no_bm25 rc=0 2026-12-14 17:13:04
+start emembench_s4/sleep_rag_no_bm25 2026-12-14 17:13:04
+done emembench_s4/sleep_rag_no_bm25 rc=0 2026-12-14 17:23:33
+start memeye/sleep_rag_no_prune 2026-12-14 17:23:33
+done memeye/sleep_rag_no_prune rc=0 2026-12-14 17:45:50
+start memgallery/sleep_rag_no_prune 2026-12-14 17:45:50
+done memgallery/sleep_rag_no_prune rc=0 2026-12-14 17:55:08
+start emembench_s1/sleep_rag_no_prune 2026-12-14 17:55:08
+done emembench_s1/sleep_rag_no_prune rc=0 2026-12-14 18:06:26
+start emembench_s2/sleep_rag_no_prune 2026-12-14 18:06:26
+done emembench_s2/sleep_rag_no_prune rc=0 2026-12-14 18:16:19
+start emembench_s3/sleep_rag_no_prune 2026-12-14 18:16:19
+done emembench_s3/sleep_rag_no_prune rc=0 2026-12-14 18:26:46
+start emembench_s4/sleep_rag_no_prune 2026-12-14 18:26:46
+done emembench_s4/sleep_rag_no_prune rc=0 2026-12-14 18:37:11
+start memeye/sleep_rag_no_prio 2026-12-14 18:37:11
+done memeye/sleep_rag_no_prio rc=0 2026-12-14 19:12:54
+start memgallery/sleep_rag_no_prio 2026-12-14 19:12:54
+done memgallery/sleep_rag_no_prio rc=0 2026-12-14 19:32:56
+start emembench_s1/sleep_rag_no_prio 2026-12-14 19:32:56
+done emembench_s1/sleep_rag_no_prio rc=0 2026-12-14 19:45:26
+start emembench_s2/sleep_rag_no_prio 2026-12-14 19:45:26
+done emembench_s2/sleep_rag_no_prio rc=0 2026-12-14 19:57:07
+start emembench_s3/sleep_rag_no_prio 2026-12-14 19:57:07
+done emembench_s3/sleep_rag_no_prio rc=0 2026-12-14 20:08:53
+start emembench_s4/sleep_rag_no_prio 2026-12-14 20:08:53
+done emembench_s4/sleep_rag_no_prio rc=0 2026-12-14 20:20:11
+start memeye/sleep_rag_no_proto 2026-12-14 20:20:11
+done memeye/sleep_rag_no_proto rc=0 2026-12-14 20:43:29
+start memgallery/sleep_rag_no_proto 2026-12-14 20:43:29
+done memgallery/sleep_rag_no_proto rc=0 2026-12-14 20:53:46
+start emembench_s1/sleep_rag_no_proto 2026-12-14 20:53:46
+done emembench_s1/sleep_rag_no_proto rc=0 2026-12-14 21:04:37
+start emembench_s2/sleep_rag_no_proto 2026-12-14 21:04:37
+done emembench_s2/sleep_rag_no_proto rc=0 2026-12-14 21:14:54
+start emembench_s3/sleep_rag_no_proto 2026-12-14 21:14:54
+done emembench_s3/sleep_rag_no_proto rc=0 2026-12-14 21:25:07
+start emembench_s4/sleep_rag_no_proto 2026-12-14 21:25:07
+done emembench_s4/sleep_rag_no_proto rc=0 2026-12-14 21:35:25
+start memeye/sleep_rag_no_keylines 2026-12-14 21:35:25
+done memeye/sleep_rag_no_keylines rc=0 2026-12-14 22:11:00
+start memgallery/sleep_rag_no_keylines 2026-12-14 22:11:00
+done memgallery/sleep_rag_no_keylines rc=0 2026-12-14 22:32:18
+start emembench_s1/sleep_rag_no_keylines 2026-12-14 22:32:18
+done emembench_s1/sleep_rag_no_keylines rc=0 2026-12-14 22:44:27
+start emembench_s2/sleep_rag_no_keylines 2026-12-14 22:44:27
+done emembench_s2/sleep_rag_no_keylines rc=0 2026-12-14 22:56:10
+start emembench_s3/sleep_rag_no_keylines 2026-12-14 22:56:10
+done emembench_s3/sleep_rag_no_keylines rc=0 2026-12-14 23:08:14
+start emembench_s4/sleep_rag_no_keylines 2026-12-14 23:08:14
+done emembench_s4/sleep_rag_no_keylines rc=0 2026-12-14 23:19:51
+start memeye/sleep_rag_no_capv4 2026-12-14 23:19:51
+done memeye/sleep_rag_no_capv4 rc=0 2026-12-14 23:49:33
+start memgallery/sleep_rag_no_capv4 2026-12-14 23:49:33
+done memgallery/sleep_rag_no_capv4 rc=0 2026-12-14 23:59:39
+start emembench_s1/sleep_rag_no_capv4 2026-12-14 23:59:39
+done emembench_s1/sleep_rag_no_capv4 rc=0 2026-12-15 00:11:36
+start emembench_s2/sleep_rag_no_capv4 2026-12-15 00:11:36
+done emembench_s2/sleep_rag_no_capv4 rc=0 2026-12-15 00:22:47
+start emembench_s3/sleep_rag_no_capv4 2026-12-15 00:22:47
+done emembench_s3/sleep_rag_no_capv4 rc=0 2026-12-15 00:34:22
+start emembench_s4/sleep_rag_no_capv4 2026-12-15 00:34:22
+done emembench_s4/sleep_rag_no_capv4 rc=0 2026-12-15 00:45:35
+F3_DONE 2026-12-15 00:45:35
+ABLACOES_DONE 2026-12-15 00:45:35
