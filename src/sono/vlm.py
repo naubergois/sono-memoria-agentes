@@ -59,6 +59,17 @@ class MLXVLM:
         self.model_path = model_path
         self.model, self.processor = load(model_path)
         self.tokenizer = getattr(self.processor, "tokenizer", self.processor)
+        # Fallback minimo (replicacao 2o VLM, Gemma 3): so atua se o processor nao tiver chat_template.
+        # Se o processor ja tem chat_template (ex.: Qwen3-VL-4B), nada muda.
+        if not getattr(self.processor, "chat_template", None):
+            _tpl = getattr(getattr(self.processor, "tokenizer", None), "chat_template", None)
+            if not _tpl:
+                import json
+                _ct = Path(model_path) / "chat_template.json"
+                if _ct.exists():
+                    _tpl = json.loads(_ct.read_text(encoding="utf-8")).get("chat_template")
+            if _tpl:
+                self.processor.chat_template = _tpl
         self.image_max_side = image_max_side
         self.cache_dir = cache_dir
         self.max_tokens = max_tokens
