@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Análise pré-registrada das etapas seguintes da nova tese (DESENHO-NOVA-TESE.md §6–§7): T2 (isolados), T3 (leave-one-out),
-T4 (dentro do mecanismo, exploratório), secundário de abstenção (§7), imposto de reserva e FULLB incompleta.
+T4 (dentro do mecanismo, exploratório), secundário de abstenção (§7), imposto de reserva e FULLB completa (modo full de MemEye e Mem-Gallery, FULL e C1).
 Só lê predições e métricas já gravadas; sem inferência, sem modelo.
 Reaproveita, sem mudar, as funções estatísticas da amostra maior (analise_significancia.py, antes de "out = {}") e o
 carregador de sistemas NT da análise da T1 (analise_nt_t1.py: nt_dir, load, arrays, mean_of), generalizado para qualquer sistema NT."""
@@ -33,7 +33,7 @@ def dirs_of(system, bench, mode):
 
 
 def complete(system, bench, mode):
-    """execução completa = metrics.json e predictions.jsonl em todas as pastas (a pasta parcial memeye/nt_full_FULL não tem metrics.json)"""
+    """execução completa = metrics.json e predictions.jsonl em todas as pastas (execução completa exige as duas)"""
     return all((d / "metrics.json").exists() and (d / "predictions.jsonl").exists() for _, d in dirs_of(system, bench, mode))
 
 
@@ -99,7 +99,7 @@ def adj(rows, key="p_holm"):
     return rows
 
 
-out = {"nota": "análise só de arquivos gravados; FULLB incompleta: modo full de MemEye e Mem-Gallery fora de qualquer conclusão"}
+out = {"nota": "análise só de arquivos gravados; FULLB completa (retomada em 17/12/2026 21:37, terminada em 18/12/2026 02:35, UTC-3): modo full de MemEye e Mem-Gallery é secundário/descritivo e não reabre o critério do §7"}
 
 # ---------------- 0) inventário, completude, rc, orçamento
 inv = []
@@ -112,6 +112,9 @@ chain = (E / "logs" / "chain.log").read_text() if (E / "logs" / "chain.log").exi
 rc = {}
 for m in re.finditer(r"^done (\S+) rc=(\d+) (\S+ \S+)", chain, re.M):
     rc[m.group(1)] = (int(m.group(2)), m.group(3))
+fullb_log = (E / "logs" / "fullb.log").read_text() if (E / "logs" / "fullb.log").exists() else ""
+for m in re.finditer(r"^done (\S+) rc=(\d+) (\S+ \S+)", fullb_log, re.M):
+    rc[m.group(1)] = (int(m.group(2)), m.group(3))   # retomada da FULLB (17/12 21:37)
 out["chain_etapas"] = [dict(kind=m.group(1), stage=m.group(2), rc=(int(m.group(3)) if m.group(3) else None), time=m.group(4))
                        for m in re.finditer(r"^CHAIN (start|done|abort) (\S+)(?: rc=(\d+))? (\S+ \S+)", chain, re.M)]
 
@@ -323,21 +326,73 @@ for s in ("C0", "C1"):
                 r = cmp(s, "H3 v2", b, mode); r["classe"] = classify(r, r["p"]); tax.append(r)
 out["imposto_reserva"] = tax
 
-# ---------------- 6) FULLB incompleta: memgallery/nt_full_FULL só descritivo
-fb = dict(completa=False, motivo="memeye/nt_full_FULL parcial (sem metrics.json); memgallery/nt_full_C1 e memeye/nt_full_C1 ausentes")
-if complete("FULL", "memgallery", "full"):
-    fb["memgallery_full_FULL_n"] = len(load("FULL", "memgallery", "full"))
-    fb["memgallery_full_FULL_media"] = mean_of("FULL", "memgallery", "full")[1]
-    fb["comparacoes_descritivas"] = []
-    for ref in ("H3 v2", "H2 v4", "H2 v5"):
-        if len(load(ref, "memgallery", "full")):
-            r = cmp("FULL", ref, "memgallery", "full"); r["classe_sem_holm"] = classify(r, r["p"]); fb["comparacoes_descritivas"].append(r)
-    fb["referencias_n"] = {ref: len(load(ref, "memgallery", "full")) for ref in ("H3 v2", "H2 v4", "H2 v5")}
-    fb["memgallery_rag_FULL_media"] = mean_of("FULL", "memgallery", "rag")[1]
-    fb["memgallery_rag_H3_media"] = mean_of("H3 v2", "memgallery", "rag")[1]
-part = E / "memeye" / "nt_full_FULL" / "predictions.jsonl"
-fb["memeye_full_FULL_parcial_n_predicoes"] = sum(1 for _ in open(part)) if part.exists() else 0
-fb["memeye_full_FULL_parcial_pontuada"] = False
+# ---------------- 6) FULLB completa: modo full de MemEye e Mem-Gallery, FULL e C1
+# O desenho (§7) define o primário só em rag e o secundário de segurança só no EMemBench full; o modo full de MemEye e
+# Mem-Gallery aparece só no plano de execução (§8.5, "se o primário for promissor") e não tem família de testes declarada.
+# Por isso: FULL − H3 v2 e FULL − C1 por benchmark, p sem Holm (fora de família), classe com o p sem ajuste; Holm sobre os
+# 2 benchmarks de cada contraste só como sensibilidade. Não entra no critério de sucesso.
+fb_runs = ["memgallery/nt_full_FULL", "memeye/nt_full_FULL", "memgallery/nt_full_C1", "memeye/nt_full_C1"]
+fb = dict(completa=all(complete(s_, b_, "full") for s_ in ("FULL", "C1") for b_ in ("memeye", "memgallery")),
+          historico="FULLB iniciada 2026-12-16 22:46:05 (chain.log); memgallery/nt_full_FULL terminou 23:26:13; memeye/nt_full_FULL "
+                    "interrompida pelo desligamento do Mac mini; retomada 2026-12-17 21:37:29 (fullb.log, skip memgallery/nt_full_FULL); "
+                    "terminada 2026-12-18 02:35:21 (FULLB_DONE)",
+          fullb_log=[l for l in fullb_log.splitlines() if l.strip()],
+          papel="secundário/descritivo; o critério de sucesso do §7 usa só o primário em rag e o EMemBench full")
+fb["execucoes"] = []
+for rel in fb_runs:
+    row = [r for r in inv if r["dir"] == rel]
+    if row:
+        r = row[0]
+        fb["execucoes"].append({k: r.get(k) for k in ("dir", "n_pred", "metrics", "rc", "done_at", "budget_ok_all", "budget_ok_flag", "stored", "full",
+                                                     "reduction", "ref_cache_miss", "ctx_mean", "q_with_reread", "n_reread_images", "q_with_evidence",
+                                                     "wall_clock_s", "cost_usd", "notes", "mechs")})
+# contexto no modo full: o código não calcula B_q (ctx_le_Bq = null); confere pergunta a pergunta contra o contexto da H3 v2 full (como na T1)
+def _rows(f):
+    d = {}
+    for l in open(f):
+        x = json.loads(l); d[(x["task"], x["qa_index"])] = x
+    return d
+fb["contexto_vs_h3_full"] = []
+for b_ in ("memeye", "memgallery"):
+    h = _rows(AM / b_ / "summ_full" / "predictions.jsonl")
+    for s_ in ("FULL", "C1"):
+        x = _rows(E / b_ / f"nt_full_{s_}" / "predictions.jsonl")
+        ks = sorted(set(x) & set(h))
+        cx = lambda r: (r.get("context") or {}).get("est_context_tokens", 0)
+        fb["contexto_vs_h3_full"].append(dict(bench=b_, system=s_, n=len(x), n_pareado=len(ks),
+                                             ctx_maior_que_H3=sum(cx(x[k]) > cx(h[k]) for k in ks),
+                                             ctx_mean=float(np.mean([cx(x[k]) for k in x])), h3_ctx_mean=float(np.mean([cx(h[k]) for k in h])),
+                                             ctx_max=max(cx(x[k]) for k in x),
+                                             q_dropped_units=sum(((x[k].get("context") or {}).get("dropped_units", 0) or 0) > 0 for k in x),
+                                             h3_q_dropped_units=sum(((h[k].get("context") or {}).get("dropped_units", 0) or 0) > 0 for k in h)))
+comp = []
+for ref in ("H3 v2", "C1"):
+    rs = []
+    for b_ in ("memeye", "memgallery"):
+        if complete("FULL", b_, "full") and (ref == "H3 v2" or complete("C1", b_, "full")) and len(load(ref, b_, "full")):
+            r = cmp("FULL", ref, b_, "full"); r["familia"] = f"FULLB_FULL_vs_{ref}"; rs.append(r)
+    for r, q in zip(rs, holm([r["p"] for r in rs])):
+        r["p_holm2_sensibilidade"] = q
+    for r in rs:
+        r["classe"] = classify(r, r["p"]); r["classe_holm2_sensibilidade"] = classify(r, r["p_holm2_sensibilidade"])
+        r["nota"] = "sem família declarada no desenho; classe pelo p sem ajuste"
+    comp += rs
+desc = []
+for ref in ("H2 v4", "H2 v5"):
+    for b_ in ("memeye", "memgallery"):
+        if complete("FULL", b_, "full") and len(load(ref, b_, "full")):
+            r = cmp("FULL", ref, b_, "full"); r["classe"] = classify(r, r["p"]); r["nota"] = "descritivo, p sem Holm"; desc.append(r)
+for b_ in ("memeye", "memgallery"):
+    if complete("C1", b_, "full") and len(load("H3 v2", b_, "full")):
+        r = cmp("C1", "H3 v2", b_, "full"); r["classe"] = classify(r, r["p"]); r["nota"] = "imposto de reserva no modo full, descritivo"; desc.append(r)
+fb["comparacoes"] = comp
+fb["comparacoes_descritivas"] = desc
+fb["niveis"] = [dict(system=s_, bench=b_, n=mean_of(s_, b_, "full")[0], mean=mean_of(s_, b_, "full")[1])
+                for b_ in ("memeye", "memgallery") for s_ in ("FULL", "C1", "H3 v2", "H2 v4", "H2 v5") if len(load(s_, b_, "full"))]
+fb["niveis_rag_referencia"] = [dict(system=s_, bench=b_, n=mean_of(s_, b_, "rag")[0], mean=mean_of(s_, b_, "rag")[1])
+                              for b_ in ("memeye", "memgallery") for s_ in ("FULL", "C1", "H3 v2") if len(load(s_, b_, "rag"))]
+# EMemBench full (secundário de segurança já decidido na T1), só para juntar o quadro do modo full
+fb["emembench_full_referencia_T1"] = {k: json.load(open(E / "analise_nt_t1.json"))["seguranca_emembench_full"].get(k) for k in ("n", "mean_a", "mean_b", "diff", "lo", "hi", "p", "classe", "c_lo", "c_hi")}
 out["fullb"] = fb
 
 

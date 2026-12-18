@@ -1,6 +1,6 @@
 # Relatório das etapas seguintes — nova tese (análise pré-registrada, DESENHO-NOVA-TESE.md §6–§7)
 
-Análise feita em 17/12/2026 à noite (UTC-3), **só lendo predições e métricas já gravadas** (sem inferência, sem modelo, sem retomar a sequência). Script: `analise_nt_seguintes.py` → `analise_nt_seguintes.json`. Estatística: a mesma da T1 e da amostra maior (bootstrap pareado com 10 000 repetições, semente 20261212; permutação por inversão de sinais; TOST ±0,05; IC 95 % em dois níveis por episódio/seed/tarefa como sensibilidade; Holm dentro de cada família; classes melhor/pior se p Holm < 0,05, equivalente se IC 95 % ⊂ ±0,05, senão inconclusivo). Critérios do desenho (commit bf1d19a); nada foi mudado depois de ver os números.
+Análise feita em 17/12/2026 à noite (UTC-3) e **atualizada em 18/12/2026 (UTC-3) com a FULLB completa**, **só lendo predições e métricas já gravadas** (sem inferência, sem modelo, sem retomar a sequência). Script: `analise_nt_seguintes.py` → `analise_nt_seguintes.json`. Estatística: a mesma da T1 e da amostra maior (bootstrap pareado com 10 000 repetições, semente 20261212; permutação por inversão de sinais; TOST ±0,05; IC 95 % em dois níveis por episódio/seed/tarefa como sensibilidade; Holm dentro de cada família; classes melhor/pior se p Holm < 0,05, equivalente se IC 95 % ⊂ ±0,05, senão inconclusivo). Critérios do desenho (commit bf1d19a); nada foi mudado depois de ver os números.
 
 ## 0. Estado das execuções
 | Etapa | Início | Fim | rc |
@@ -9,9 +9,9 @@ Análise feita em 17/12/2026 à noite (UTC-3), **só lendo predições e métric
 | T2 | 2026-12-15 23:25:40 | 2026-12-16 06:16:37 | 0 |
 | T3 | 2026-12-16 06:16:37 | 2026-12-16 09:42:04 | 0 |
 | T4 | 2026-12-16 09:42:04 | 2026-12-16 22:46:05 | 0 |
-| FULLB | 2026-12-16 22:46:05 | não terminou (interrompida) | — |
+| FULLB | 2026-12-16 22:46:05 (retomada 2026-12-17 21:37:29) | 2026-12-18 02:35:21 | 0 |
 
-Horários do `logs/chain.log`, em UTC-3. A FULLB começou em 16/12 às 22:46:05; `memgallery/nt_full_FULL` terminou com rc = 0 às 23:26:13 e `memeye/nt_full_FULL` começou às 23:26:13 e foi interrompida quando o Mac mini foi desligado.
+Horários do `logs/chain.log` e do `logs/fullb.log`, em UTC-3. A FULLB começou em 16/12 às 22:46:05; `memgallery/nt_full_FULL` terminou com rc = 0 às 23:26:13 e `memeye/nt_full_FULL` começou às 23:26:13 e foi interrompida quando o Mac mini foi desligado. A FULLB foi **retomada em 17/12 às 21:37** (`fullb.log`: `skip memgallery/nt_full_FULL`, `start memeye/nt_full_FULL 2026-12-17 21:37:29`) e **terminou em 18/12 às 02:35** (`FULLB_DONE 2026-12-18 02:35:21`), com rc = 0 nas três execuções retomadas.
 
 Execuções previstas pelo `run_nt.sh`:
 
@@ -21,9 +21,9 @@ Execuções previstas pelo `run_nt.sh`:
 | T2 | 11 | 11 | — | — |
 | T3 | 8 | 8 | — | — |
 | T4 | 28 | 28 | — | — |
-| FULLB | 4 | 1 | memeye/nt_full_FULL | memgallery/nt_full_C1, memeye/nt_full_C1 |
+| FULLB | 4 | 4 | — | — |
 
-Inventário de todas as pastas NT: 149 execuções completas (com `metrics.json`) e 1 parcial (memeye/nt_full_FULL: 37 predições, sem metrics.json). rc ≠ 0 no `chain.log`: 0. `budget_ok` falso: 0. Redução de memória < 40 %: 0. Execuções com alguma pergunta com contexto > B_q (rag): 0. Falhas de cache da referência H3 (B_q): 0. Custo: US$ 0.
+Inventário de todas as pastas NT: 152 execuções completas (com `metrics.json`) e nenhuma parcial. rc ≠ 0 no `chain.log`: 0. `budget_ok` falso: 0. Redução de memória < 40 %: 0. Execuções com alguma pergunta com contexto > B_q (rag): 0. Falhas de cache da referência H3 (B_q): 0. Custo: US$ 0.
 
 As pastas da T1 (C0, C1, FULL) não aparecem no `chain.log` porque foram rodadas antes, registradas no `driver.log`; isso não é falha. A redução de `M3_unlim` é calculada sem o arquivo, que fica fora de S por desenho (teto do índice).
 
@@ -262,18 +262,54 @@ Contra a H3 v2 (descritivo):
 
 Encolher as notas para as reservas não custou acurácia de forma detectável. C1 no Mem-Gallery rag fica acima da H3 v2 sem significância, o que continua sendo uma ressalva para atribuir o ganho do FULL no Mem-Gallery aos mecanismos (na T1, FULL − C1 no Mem-Gallery rag foi +0,0254, p = 0,18).
 
-## 7. FULLB incompleta (modo full de MemEye e Mem-Gallery)
-**A FULLB não está completa.** Terminou só `memgallery/nt_full_FULL` (n = 298, rc = 0). `memeye/nt_full_FULL` ficou parcial: 37 predições, sem `metrics.json`; **essas predições parciais não foram pontuadas nem usadas**. `memgallery/nt_full_C1` e `memeye/nt_full_C1` não começaram. **O modo full de MemEye e Mem-Gallery não entra em nenhuma conclusão deste relatório.** Retomar a FULLB é decisão do Nauber; nada foi relançado.
+## 7. FULLB completa (modo full de MemEye e Mem-Gallery, FULL e C1)
+**A FULLB está completa.** Foi retomada em 17/12 às 21:37 e terminou em 18/12 às 02:35 (UTC-3), com rc = 0. As quatro execuções têm `metrics.json`: `memgallery/nt_full_FULL` (n = 298), `memeye/nt_full_FULL` (n = 371), `memgallery/nt_full_C1` (n = 298) e `memeye/nt_full_C1` (n = 371). A execução parcial de `memeye/nt_full_FULL` foi refeita pela retomada; as 37 predições parciais antigas não foram usadas.
 
-Descritivo de `memgallery/nt_full_FULL` (F1), sem controle C1 full para a comparação de atribuição:
+**Papel no desenho.** O critério de sucesso do §7 usa só o primário em rag (`FULL − H3 v2`, família de 3) e o secundário de segurança no EMemBench full (família de 1): "(i) `FULL` é melhor que a H3 v2 em ≥ 1 benchmark do primário com p Holm < 0,05; (ii) nenhum benchmark do primário é significativamente pior (Holm); (iii) EMemBench full não é significativamente pior que a H3 v2 (Holm); (iv) `budget_ok` e `contexto ≤ B_q`…". O modo full de MemEye e Mem-Gallery só aparece no plano de execução (§8.5: "full de MemEye e Mem-Gallery (FULL e C1) se o primário for promissor") e não tem família de testes nem papel no critério. Portanto **o modo full de MemEye e Mem-Gallery não reabre o critério do §7**; entra aqui como análise secundária/descritiva. Estatística igual à das demais seções. Como não há família declarada, a classe usa o p sem ajuste; Holm sobre os 2 benchmarks de cada contraste é só sensibilidade.
 
-| Comparação | n | FULL full | Referência | Diferença | IC 95 % | IC dois níveis | p (sem Holm) |
+Níveis no modo full:
+
+| Benchmark | n | FULL | C1 | H3 v2 | H2 v4 | H2 v5 | FULL rag | C1 rag | H3 v2 rag |
+|---|---|---|---|---|---|---|---|---|---|
+| MemEye (EM sem viés) | 371 | 0,4164 | 0,4191 | 0,4400 | 0,4218 | 0,4205 | 0,4117 | 0,3956 | 0,4070 |
+| Mem-Gallery (F1) | 298 | 0,5963 | 0,5985 | 0,5761 | 0,5405 | 0,4984 | 0,5723 | 0,5469 | 0,5178 |
+
+Comparações pedidas (FULL contra H3 v2 e contra C1):
+
+| Contraste | Benchmark | n | A | B | Diferença | IC 95 % | IC dois níveis | p (perm.) | Holm 2 (sensib.) | p TOST ±0,05 | Classe |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| FULL − H3 v2 | MemEye full | 371 | 0,4164 | 0,4400 | −0,0236 | [−0,0505; +0,0034] | [−0,0633; +0,0165] | 0,1014 | 0,2028 | 0,0286 | inconclusivo |
+| FULL − H3 v2 | Mem-Gallery full | 298 | 0,5963 | 0,5761 | +0,0202 | [−0,0083; +0,0487] | [−0,0094; +0,0490] | 0,1682 | 0,2028 | 0,0198 | equivalente |
+| FULL − C1 | MemEye full | 371 | 0,4164 | 0,4191 | −0,0027 | [−0,0162; +0,0101] | [−0,0265; +0,0190] | 0,7625 | 1,0000 | 0,0000 | equivalente |
+| FULL − C1 | Mem-Gallery full | 298 | 0,5963 | 0,5985 | −0,0021 | [−0,0201; +0,0159] | [−0,0211; +0,0152] | 0,8184 | 1,0000 | 0,0000 | equivalente |
+
+Descritivo (p sem Holm):
+
+| Contraste | Benchmark | n | Diferença | IC 95 % | IC dois níveis | p | Classe (p sem Holm) |
 |---|---|---|---|---|---|---|---|
-| FULL − H3 v2 | 298 | 0,5963 | 0,5761 | +0,0202 | [−0,0083; +0,0487] | [−0,0094; +0,0490] | 0,1682 |
-| FULL − H2 v4 | 298 | 0,5963 | 0,5405 | +0,0558 | [+0,0242; +0,0883] | [−0,0006; +0,1068] | 0,0007 |
-| FULL − H2 v5 | 298 | 0,5963 | 0,4984 | +0,0979 | [+0,0575; +0,1378] | [+0,0437; +0,1464] | 0,0001 |
+| FULL − H2 v4 | MemEye full | 371 | −0,0054 | [−0,0337; +0,0236] | [−0,0498; +0,0350] | 0,7452 | equivalente |
+| FULL − H2 v5 | MemEye full | 371 | −0,0040 | [−0,0364; +0,0283] | [−0,0459; +0,0412] | 0,8446 | equivalente |
+| FULL − H2 v4 | Mem-Gallery full | 298 | +0,0558 | [+0,0242; +0,0883] | [−0,0006; +0,1068] | 0,0007 | melhor |
+| FULL − H2 v5 | Mem-Gallery full | 298 | +0,0979 | [+0,0575; +0,1378] | [+0,0437; +0,1464] | 0,0001 | melhor |
+| C1 − H3 v2 (imposto de reserva) | MemEye full | 371 | −0,0209 | [−0,0465; +0,0047] | [−0,0527; +0,0105] | 0,1172 | equivalente |
+| C1 − H3 v2 (imposto de reserva) | Mem-Gallery full | 298 | +0,0224 | [−0,0053; +0,0496] | [−0,0067; +0,0514] | 0,1155 | equivalente |
 
-Para referência, no rag do Mem-Gallery: FULL 0,5723, H3 v2 0,5178. No modo full não há releitura do M3; o FULL full usa notas N_idx com M1, M2 e M4.
+Para referência, o secundário de segurança da T1 (EMemBench full): FULL − H3 v2 = +0,0016 [−0,0200; +0,0232], p = 0,8900, equivalente.
+
+Orçamento, redução e contexto das execuções da FULLB:
+
+| Execução | n | budget_ok | Tokens guardados / T_full | Redução | Contexto médio | Contexto > H3 v2 full | Notas descartadas | Releituras M3 | Perguntas com evidência M2/M4 | rc |
+|---|---|---|---|---|---|---|---|---|---|---|
+| memeye/nt_full_FULL | 371 | sim | 64 219 / 108 924 | 41,0 % | 7 223 | 0/371 | 0 | 0 | 25 | 0 |
+| memeye/nt_full_C1 | 371 | sim | 47 760 / 108 924 | 56,2 % | 6 980 | 0/371 | 0 | 0 | 0 | 0 |
+| memgallery/nt_full_FULL | 298 | sim | 52 323 / 92 050 | 43,2 % | 9 943 | 0/298 | 0 | 0 | 45 | 0 |
+| memgallery/nt_full_C1 | 298 | sim | 38 142 / 92 050 | 58,6 % | 9 553 | 0/298 | 0 | 0 | 0 | 0 |
+
+No modo full o código não calcula B_q (`ctx_le_Bq = null`); como na T1, o contexto foi conferido pergunta a pergunta contra o contexto da H3 v2 full: nenhuma pergunta com contexto maior que o da H3 (H3 v2 full: média 8 426 no MemEye e 12 238 no Mem-Gallery; a H3 descarta unidades em 76/371 perguntas do MemEye full). A memória é a mesma do rag (cache): redução e `budget_ok` coincidem com os da T1. Falhas de cache da referência H3: 0. Custo: US$ 0. No modo full não há releitura do M3 (0 perguntas); o FULL full usa notas N_idx com M1, M2 e M4.
+
+**O modo full muda alguma conclusão?**
+- **Veredito da T1: mantido.** A tese continua **apoiada** pelo critério do §7. Esse critério não inclui o modo full de MemEye e Mem-Gallery, e nenhuma regra pré-registrada faz esse modo alterar o veredito. Mesmo lido como checagem de segurança, o modo full não mostra piora significativa: FULL − H3 v2 é −0,0236 no MemEye full (p = 0,1014, inconclusivo, IC 95 % cruza −0,05) e +0,0202 no Mem-Gallery full (p = 0,1682, equivalente). O sinal negativo no MemEye full fica registrado como ressalva descritiva.
+- **Atribuição: não muda a leitura por mecanismo do §6**, que é definida sobre T2/T3 em rag. O modo full acrescenta que, em MemEye e Mem-Gallery full, FULL e C1 (mesma família de notas N_idx, sem mecanismos) são equivalentes (−0,0027 e −0,0021, IC ⊂ ±0,05). Ou seja, nesse modo os mecanismos do FULL não acrescentam nada detectável sobre o controle; no Mem-Gallery full o FULL fica acima da H3 v2 sem significância, e o C1 também (+0,0224, p = 0,1155). Isso é coerente com a ressalva já feita no rag do Mem-Gallery (FULL − C1 = +0,0254, p = 0,18) e não atribui o ganho a um mecanismo.
 
 ## 8. Ressalvas
 - **M3 não releu nada na EMemBench** (0 de 650 perguntas em M3, FULL e FULL−M1), pela causa já descrita na T1 (ponteiros × unidades arquivadas).
@@ -286,8 +322,8 @@ Para referência, no rag do Mem-Gallery: FULL 0,5723, H3 v2 0,5178. No modo full
 - Os IC em dois níveis dos ganhos da T1 incluem 0 (ver §1).
 
 ## 9. O que ficou de fora
-- Modo full de MemEye (FULL parcial, não pontuado) e o controle C1 full de MemEye e Mem-Gallery (não rodaram): sem eles não há comparação FULL − C1 em full nesses benchmarks.
+- Nada da FULLB: o modo full de MemEye e Mem-Gallery está completo para FULL e C1 (ver §7).
 - M2 e M4 (isolados, leave-one-out e variantes) em MemEye e Mem-Gallery: não previstos pelo §6.
 
 ## Arquivos
-`analise_nt_seguintes.py`, `analise_nt_seguintes.json`, `RELATORIO_ETAPAS_SEGUINTES.md`, `run_rest.sh`. Os resultados das execuções continuam não rastreados, como no commit da análise da T1 (97ac550), que incluiu só script, json e relatório; a pasta parcial `memeye/nt_full_FULL` não foi incluída.
+`analise_nt_seguintes.py`, `analise_nt_seguintes.json`, `RELATORIO_ETAPAS_SEGUINTES.md`, `run_rest.sh`. Os resultados das execuções continuam não rastreados, como no commit da análise da T1 (97ac550), que incluiu só script, json e relatório. A atualização da FULLB também inclui só script, json e relatório.
