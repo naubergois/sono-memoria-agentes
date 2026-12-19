@@ -1,9 +1,34 @@
 # paper/ — manuscrito da nova tese
 
-Manuscrito em inglês, classe `article` (compatível com o formato de revista; para submeter a TPAMI, trocar por `IEEEtran` e ajustar o cabeçalho de autor). **Não foi compilado**: o Mac mini não tem LaTeX instalado; compilar depois: `pdflatex main && bibtex main && pdflatex main && pdflatex main`.
+Manuscrito em inglês, formatado para a **Information Fusion** (Elsevier): classe `\documentclass[preprint,12pt]{elsarticle}`, `\journal{Information Fusion}`, `frontmatter` com autores e afiliações, resumo, palavras-chave e `highlights`, e bibliografia `elsarticle-num` (referências numeradas, como pede o guia da revista). **Não foi compilado**: nem o Mac mini nem a box têm LaTeX instalado; compilar depois, com o pacote `elsarticle` instalado: `pdflatex main && bibtex main && pdflatex main && pdflatex main`.
+
+## Revista escolhida: Information Fusion (Elsevier)
+
+Entre os alvos registrados da pesquisa (TPAMI, Information Fusion e Neural Networks), a **Information Fusion** é a melhor opção para este manuscrito:
+- O objeto central é a fusão de evidências na memória episódica comprimida: recuperação híbrida em dois estágios (M1, que combina busca densa e léxica) com registro de cobertura (M2), índice com releitura de originais (M3) e marcas de fonte (M4). Isso cai diretamente no escopo de fusão de informação.
+- A revista usa revisão simples-cega e publica estudos empíricos de sistemas com avaliação rigorosa; o desenho pré-registrado, a confirmação em seeds inéditas e a replicação com um segundo VLM se encaixam nesse perfil.
+- **TPAMI** é a mais seletiva e voltada a avanços de visão computacional e reconhecimento de padrões; com a tese não replicada no Gemma 3 4B e ganho dependente de modelo e benchmark, a chance de aceite é menor.
+- **Neural Networks** privilegia contribuições sobre modelos e arquiteturas neurais; aqui os VLMs são ferramentas fixas (Qwen3-VL-4B e Gemma 3 4B) e a contribuição é sobre memória, recuperação e avaliação.
+
+Normas conferidas no *Guide for authors* da Information Fusion (cópia arquivada de 26/02/2024 no Wayback Machine; a página atual da ScienceDirect não pôde ser lida daqui): classe `elsarticle` recomendada com BibTeX; referências numeradas entre colchetes, na ordem de aparição; *highlights* obrigatórios, 3 a 5 itens de até 85 caracteres, enviados em arquivo separado; no máximo 6 palavras-chave; contribuições dos autores pela taxonomia CRediT quando solicitadas; um autor correspondente com e-mail e endereço postal.
+
+## Autores
+
+Lista tirada do artigo de incêndios do Nauber, na mesma ordem. Fontes: `/Volumes/My Passport/NAUBER-arquivo/Downloads/GOES_16_Thermal_Anomaly_Detection_for_Potential_Wildfire_and_Burn_Scar_Analysis_Using_Unsupervised_Machine_Learning.pdf` (e o `.tex` na pasta de mesmo nome "(2)"), `GOES-16_Thermal_Anomaly_Detection_for_Potential_Wildfire_and_Burn_Scar_Analysis_.docx`, e o PDF do artigo irmão `Enhanced_GOES_16_Fire_and_Burn_Scar_Detection_Using_Game_Theory_Driven_Centroid_Calculation_and_Reinforcement_Learning_Based_Robust_Cluster_Validation.pdf`, que traz as afiliações e os e-mails. A notícia da Pós-Unifor (`Pós-Unifor_ pesquisa desenvolve métodos para detecção precoce de incêndios florestais - Pós-Graduação.pdf`) confirma a equipe.
+
+| Ordem | Autor | Afiliação usada | E-mail |
+|---|---|---|---|
+| 1 | Francisco Nauber Bernardo Gois (autor correspondente) | CGE Ceará; UNIFOR, PPGIA | francisco.gois@cge.ce.gov.br; naubergois@gmail.com |
+| 2 | Lucas Alberto Fumagalli Coelho | FUNCEME | lucasfumagalli@gmail.com |
+| 3 | Daniel Valente de Macedo | Saxion University of Applied Sciences | Danielvalentemacedo@gmail.com |
+| 4 | Vládia Célia Monteiro Pinheiro | UNIFOR, PPGIA | vladiacelia@gmail.com |
+| 5 | Adriano Bessa Albuquerque | UNIFOR, PPGIA | adrianoba@unifor.br |
+
+Observação: dos cinco, a UNIFOR/PPGIA aparece como afiliação de Nauber, Vládia e Adriano. Lucas é da FUNCEME e Daniel da Saxion; eles foram incluídos porque são coautores do artigo de incêndios, conforme o pedido de tirar os autores desse artigo. Alexandre Lobo, coautor do artigo de gêmeo digital de queimadas, não está no artigo de incêndios e não foi incluído.
 
 ## Arquivos
-- `main.tex`: manuscrito completo.
+- `main.tex`: manuscrito completo, no template da Information Fusion.
+- `highlights.txt`: os 5 destaques (highlights) exigidos pela Information Fusion, para enviar como arquivo separado chamado "Highlights".
 - `references.bib`: 29 entradas, todas conferidas em 18/12/2026 em fontes primárias (API do arXiv, Crossref, OpenAlex, DOIs da ACL Anthology e cartão do modelo no Hugging Face). Não resta nenhum `% TODO: verify DOI/venue`.
 - `README.md`: este guia.
 - `make_figures.py`: gera as três figuras do Qwen3-VL-4B (matplotlib; rodar `python3 make_figures.py` dentro de `paper/`). Os valores estão no próprio script, copiados dos JSONs de análise, e são conferidos contra os números arredondados das tabelas.
@@ -39,5 +64,7 @@ Manuscrito em inglês, classe `article` (compatível com o formato de revista; p
 Seções 1–4, 5.1–5.4, 6 e 7, com números copiados dos relatórios acima; Related Work expandido; três figuras do Qwen3-VL-4B integradas ao `main.tex` (`\usepackage{graphicx}`, `\graphicspath{{figures/}}`) com referências `\ref{fig:sleep-abstention}`, `\ref{fig:main}` e `\ref{fig:ablations}`. Seção 5.5 e Tabela `tab:vlm2` preenchidas com a análise pré-registrada do Gemma 3 4B (famílias G1–G5 e factuais), figura `fig:vlm2` acrescentada, e resumo, contribuições, discussão e conclusão atualizados. Não resta nenhuma marca PENDING.
 
 ## O que falta
-- Incluir coautores, se houver (placeholder em comentário no bloco de autor).
-- Compilar o PDF (nem o Mac mini nem a box usada têm LaTeX; a sintaxe, as chaves `\cite`/`\ref`/`\label` e os ambientes foram conferidos por script Python) e, se a revista exigir, migrar para o template dela.
+- Confirmar com o Nauber a lista de autores, a ordem e as afiliações antes de submeter.
+- Definir os papéis CRediT de cada autor, se a revista pedir (não foram atribuídos).
+- Conferir se as tabelas cabem na largura da página do `elsarticle` em modo preprint (não compilado).
+- Compilar o PDF (nem o Mac mini nem a box usada têm LaTeX; a sintaxe, as chaves `\cite`/`\ref`/`\label` e os ambientes foram conferidos por script Python). O template da Information Fusion já foi aplicado.

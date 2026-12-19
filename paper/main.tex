@@ -1,7 +1,9 @@
-% Manuscript -- branch nova-tese. Compile later (not compiled on the Mac mini): pdflatex main && bibtex main && pdflatex main && pdflatex main
+% Manuscript -- branch nova-tese -- formatted for Information Fusion (Elsevier, elsarticle).
+% Compile later (no LaTeX on the Mac mini): pdflatex main && bibtex main && pdflatex main && pdflatex main
 % Every number comes from the project reports listed in README.md. Do not add numbers by hand.
-\documentclass[10pt]{article}
-\usepackage[margin=1in]{geometry}
+% Authors: the five authors of the fire article "GOES-16 Thermal Anomaly Detection ..." (same order).
+\documentclass[preprint,12pt]{elsarticle}
+
 \usepackage{booktabs}
 \usepackage{graphicx}
 \graphicspath{{figures/}}
@@ -10,21 +12,60 @@
 
 \newcommand{\NA}{not answerable}
 
-\title{Fidelity of Compressed Visual Episodic Memory in VLM Agents under a Strict Storage Budget:\\
-From Computational Sleep to Hybrid Retrieval}
-\author{Francisco Nauber Bernardo Gois\\
-Controladoria e Ouvidoria Geral do Estado do Cear\'a (CGE Cear\'a), Fortaleza, Brazil\\
-\texttt{francisco.gois@cge.ce.gov.br}
-% TODO: add coauthors here if any
-}
-\date{}
+\journal{Information Fusion}
 
 \begin{document}
-\maketitle
+\begin{frontmatter}
+
+\title{Fidelity of Compressed Visual Episodic Memory in VLM Agents under a Strict Storage Budget:\\
+From Computational Sleep to Hybrid Retrieval}
+
+\author[cge,unifor]{Francisco Nauber Bernardo Gois\corref{cor1}}
+\ead{francisco.gois@cge.ce.gov.br}
+\ead{naubergois@gmail.com}
+\author[funceme]{Lucas Alberto Fumagalli Coelho}
+\ead{lucasfumagalli@gmail.com}
+\author[saxion]{Daniel Valente de Macedo}
+\ead{Danielvalentemacedo@gmail.com}
+\author[unifor]{Vl\'adia C\'elia Monteiro Pinheiro}
+\ead{vladiacelia@gmail.com}
+\author[unifor]{Adriano Bessa Albuquerque}
+\ead{adrianoba@unifor.br}
+
+\cortext[cor1]{Corresponding author.}
+\affiliation[cge]{organization={Controladoria e Ouvidoria Geral do Estado do Cear\'a (CGE Cear\'a)},
+            city={Fortaleza},
+            country={Brazil}}
+\affiliation[unifor]{organization={Universidade de Fortaleza (UNIFOR), Programa de P\'os-Gradua\c{c}\~ao em Inform\'atica Aplicada (PPGIA)},
+            city={Fortaleza},
+            country={Brazil}}
+\affiliation[funceme]{organization={Funda\c{c}\~ao Cearense de Meteorologia e Recursos H\'idricos (FUNCEME)},
+            city={Fortaleza},
+            country={Brazil}}
+\affiliation[saxion]{organization={Saxion University of Applied Sciences},
+            city={Deventer},
+            country={The Netherlands}}
 
 \begin{abstract}
 Vision--language model (VLM) agents that keep long multimodal histories must compress their episodic memory. We study this setting under a strict offline budget: the stored memory, including everything a mechanism adds, may use at most $S=\lfloor 0.6\,T_{\mathrm{full}}\rfloor$ tokens, i.e., a reduction of at least 40\,\% relative to the full-context memory. The original hypothesis of the project, a computational ``sleep'' cycle with surprise-prioritized replay and pattern separation, was not supported: its fourth version (H2~v4) was not better than equal-cost summarization (H3~v2) in any of six primary tests, and its fifth version (H2~v5) did not meet its pre-registered success criterion and was significantly worse on Mem-Gallery in full mode. We therefore formulated a new thesis: accuracy lost by compression is a loss of \emph{fidelity}, which can be partly recovered by how the compressed memory is searched, by what it records about coverage and source, and by re-reading pointed originals. The resulting system (FULL) combines two-stage hybrid retrieval (M1), a coverage register queried at question time (M2), a hippocampal-style index with re-reading of retained originals (M3), and per-fact source tags (M4). With Qwen3-VL-4B-Instruct (4-bit) on three benchmarks, FULL beat H3~v2 in retrieval mode on EMemBench ($+0.0394$, Holm $p=0.0189$) and Mem-Gallery ($+0.0545$, Holm $p=0.0276$) and was equivalent on MemEye, with no loss on EMemBench in full mode; the pre-registered criterion therefore supports the thesis. The gain was \emph{confirmed} on previously unseen EMemBench seeds 5--8 ($+0.0338$, $p=0.0109$). Mechanism ablations did not attribute the gain to a single mechanism: two-stage hybrid retrieval showed the most consistent positive signal but was not confirmed on the new seeds ($+0.0226$, $p=0.0537$), and the abstention hypotheses were not supported or remained inconclusive. Two-level (clustered) confidence intervals of the main gains include zero. A pre-registered replication with a second VLM (\texttt{mlx-community/gemma-3-4b-it-4bit}) did \emph{not} replicate the thesis: on EMemBench in retrieval mode, FULL $-$ H3~v2 was $+0.0181$ (95\,\% CI $[-0.0068$; $+0.0436]$, Holm $p=0.3408$), which is equivalent within the pre-registered $\pm0.05$ margin. The Mem-Gallery gain did replicate ($+0.0901$, Holm $p=0.0009$), and FULL was better than H3~v2 on EMemBench in full mode ($+0.0473$, $p=0.0006$). Isolated hybrid retrieval was also not replicated (equivalent on EMemBench), and abstention remained inconclusive.
 \end{abstract}
+
+\begin{keyword}
+Visual episodic memory \sep Memory compression \sep Hybrid retrieval \sep Vision--language models \sep Pre-registration \sep Computational sleep
+\end{keyword}
+
+\end{frontmatter}
+
+% Highlights (Information Fusion: 3 to 5 bullets, max 85 characters each). The guide asks for a
+% separate editable file named "Highlights"; the same bullets are in paper/highlights.txt.
+\begin{highlights}
+\item Computational sleep did not beat equal-cost summarization under a 40\% memory budget
+\item Hybrid retrieval with coverage and source evidence improved compressed visual memory
+\item The EMemBench retrieval gain with Qwen3-VL-4B was confirmed on unseen seeds
+\item A pre-registered Gemma 3 4B replication did not reproduce the EMemBench gain
+\item The Mem-Gallery gain replicated across both vision-language models
+\end{highlights}
+
 
 \section{Introduction}
 \label{sec:intro}
@@ -389,7 +430,7 @@ Several implementation facts limit interpretation.
 
 Under a strict budget with at least 40\,\% memory reduction, computational sleep with replay and pattern separation did not outperform equal-cost summarization. A system designed around the fidelity of compressed memory, combining hybrid retrieval, coverage and source evidence, and selective re-reading, outperformed summarization on EMemBench and Mem-Gallery in retrieval mode, and the EMemBench gain was confirmed on unseen seeds 5--8. No single mechanism was shown to be responsible, and the abstention and hybrid-retrieval hypotheses were not confirmed in isolation. With the second VLM, Gemma~3 4B, the pre-registered replication did not reproduce the thesis: FULL was equivalent to H3~v2 on EMemBench in retrieval mode, although it remained better on Mem-Gallery and on EMemBench in full mode. The EMemBench retrieval gain should therefore be read as specific to Qwen3-VL-4B until it is tested with further models.
 
-\bibliographystyle{plain}
+\bibliographystyle{elsarticle-num}
 \bibliography{references}
 
 \end{document}

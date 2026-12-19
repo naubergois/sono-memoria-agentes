@@ -1,0 +1,7 @@
+Highlights
+
+- Computational sleep did not beat equal-cost summarization under a 40% memory budget
+- Hybrid retrieval with coverage and source evidence improved compressed visual memory
+- The EMemBench retrieval gain with Qwen3-VL-4B was confirmed on unseen seeds
+- A pre-registered Gemma 3 4B replication did not reproduce the EMemBench gain
+- The Mem-Gallery gain replicated across both vision-language models
