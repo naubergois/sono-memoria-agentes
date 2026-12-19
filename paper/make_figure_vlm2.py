@@ -42,4 +42,7 @@ for a,b in zip(h,l): seen.setdefault(b,a)
 ax.legend(seen.values(), seen.keys(), fontsize=8, loc="upper center", bbox_to_anchor=(0.5,-0.09), ncol=3, frameon=False)
 ax.text(0.0,-0.19,"Qwen values are descriptive and do not enter the replication tests. NA = not answerable.", transform=ax.transAxes, fontsize=7)
 fig.tight_layout()
-fig.savefig("figures/fig4_vlm2_replication.pdf"); fig.savefig("figures/fig4_vlm2_replication.png", dpi=300)
+# bbox_inches="tight": the 3-column legend below the axes is wider than the canvas and was clipped
+# at the right edge (closing parenthesis of "Qwen3-VL-4B (seeds 5-8)") when saved without it.
+fig.savefig("figures/fig4_vlm2_replication.pdf", bbox_inches="tight", pad_inches=0.1)
+fig.savefig("figures/fig4_vlm2_replication.png", dpi=300, bbox_inches="tight", pad_inches=0.1)
