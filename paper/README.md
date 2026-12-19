@@ -6,6 +6,11 @@ Manuscrito em inglês, classe `article` (compatível com o formato de revista; p
 - `main.tex`: manuscrito completo.
 - `references.bib`: 29 entradas, todas conferidas em 18/12/2026 em fontes primárias (API do arXiv, Crossref, OpenAlex, DOIs da ACL Anthology e cartão do modelo no Hugging Face). Não resta nenhum `% TODO: verify DOI/venue`.
 - `README.md`: este guia.
+- `make_figures.py`: gera as três figuras (matplotlib; rodar `python3 make_figures.py` dentro de `paper/`). Os valores estão no próprio script, copiados dos JSONs de análise, e são conferidos contra os números arredondados das tabelas.
+- `figures/fig1_main_results.{pdf,png}`: forest plot de FULL − H3 v2 e FULL − C1 na T1 (seeds 1–4, incluindo a segurança em EMemBench full) e na confirmação (EMemBench seeds 5–8), com IC 95 %, p de Holm e redução de memória do FULL.
+- `figures/fig2_ablations.{pdf,png}`: forest plot das ablações T2 (mecanismos isolados, incluindo `M1_leve` − C0 e `M1_h3` − H3 v2), T3 (leave-one-out), F3 (seeds 5–8), teto `M3_unlim` (fora do orçamento) e FULLB.
+- `figures/fig3_abstention_sleep.{pdf,png}`: (a) sono computacional H2 v4 e H2 v5 vs H3 v2; (b) abstenção e não inferioridade factual nas seeds 5–8.
+- Os PDF são vetoriais e os PNG têm 300 dpi. As figuras foram geradas e inspecionadas na box.
 
 ## Estrutura do `main.tex`
 1. Introduction — memória episódica visual comprimida sob orçamento ≥ 40 %, falsificação do sono computacional e virada para fidelidade e busca híbrida.
@@ -29,9 +34,9 @@ Manuscrito em inglês, classe `article` (compatível com o formato de revista; p
 - Todas as chaves `\cite{}` do `main.tex` existem no `.bib`, não há chaves duplicadas e todas as entradas são citadas.
 
 ## O que já está preenchido
-Seções 1–4, 5.1–5.4, 6 e 7, com números copiados dos relatórios acima; Related Work expandido.
+Seções 1–4, 5.1–5.4, 6 e 7, com números copiados dos relatórios acima; Related Work expandido; três figuras integradas ao `main.tex` (`\usepackage{graphicx}`, `\graphicspath{{figures/}}`) com referências `\ref{fig:sleep-abstention}`, `\ref{fig:main}` e `\ref{fig:ablations}`.
 
 ## O que falta
 - **Seção 5.5 e Tabela `tab:vlm2`**: preencher com a análise pré-registrada da replicação Gemma 3 4B (famílias G1–G5) e atualizar o resumo, a discussão e a conclusão, onde aparece `\textbf{[PENDING: Gemma-3-4B-it-4bit replication in progress]}`.
 - Incluir coautores, se houver (placeholder em comentário no bloco de autor).
-- Compilar o PDF e, se a revista exigir, migrar para o template dela.
+- Compilar o PDF (nem o Mac mini nem a box usada têm LaTeX; a sintaxe, as chaves `\cite`/`\ref`/`\label` e os ambientes foram conferidos por script Python) e, se a revista exigir, migrar para o template dela.

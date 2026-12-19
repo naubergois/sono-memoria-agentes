@@ -4,6 +4,8 @@
 \documentclass[10pt]{article}
 \usepackage[margin=1in]{geometry}
 \usepackage{booktabs}
+\usepackage{graphicx}
+\graphicspath{{figures/}}
 \usepackage{amsmath,amssymb}
 \usepackage[hidelinks]{hyperref}
 
@@ -124,7 +126,7 @@ H3~v2 (equal-cost summarization, primary reference), C0 and C1 (reserve controls
 \subsection{Falsification of computational sleep (H2 v4 and v5)}
 \label{sec:sleep}
 
-Table~\ref{tab:sleep} compares the sleep systems with H3~v2. H2~v4 was not better in any of the six primary tests (all Holm $p\ge 0.249$); in the pre-registered aggregate over the three benchmarks in full mode it was worse (standardized mean $-0.082$ [$-0.136$; $-0.029$], Holm $p=0.005$). H2~v5 recovered the abstention that v4 lost (v5 $-$ v4 on \NA{} questions: $+0.178$ in rag and $+0.199$ in full), but did not meet its success criterion: no primary test favoured it with Holm $<0.05$ (closest: EMemBench rag, $+0.039$, Holm $p=0.0505$), and it was worse on Mem-Gallery full ($-0.078$, Holm $p=0.001$). In the v4 ablations, surprise-prioritized replay was equivalent to random replay on EMemBench and MemEye and worse on Mem-Gallery ($-0.052$, Holm $p=0.007$), and forcing replay hurt on Mem-Gallery (v4 $-$ forced replay $+0.123$, Holm $p=0.002$). Pattern separation (H1) was not supported on the high-interference subsets. Both sleep versions and H3~v2 reduce memory by at least 40\,\%, so compression alone does not distinguish sleep from summarization.
+Table~\ref{tab:sleep} compares the sleep systems with H3~v2. H2~v4 was not better in any of the six primary tests (all Holm $p\ge 0.249$); in the pre-registered aggregate over the three benchmarks in full mode it was worse (standardized mean $-0.082$ [$-0.136$; $-0.029$], Holm $p=0.005$). H2~v5 recovered the abstention that v4 lost (v5 $-$ v4 on \NA{} questions: $+0.178$ in rag and $+0.199$ in full), but did not meet its success criterion: no primary test favoured it with Holm $<0.05$ (closest: EMemBench rag, $+0.039$, Holm $p=0.0505$), and it was worse on Mem-Gallery full ($-0.078$, Holm $p=0.001$). In the v4 ablations, surprise-prioritized replay was equivalent to random replay on EMemBench and MemEye and worse on Mem-Gallery ($-0.052$, Holm $p=0.007$), and forcing replay hurt on Mem-Gallery (v4 $-$ forced replay $+0.123$, Holm $p=0.002$). Pattern separation (H1) was not supported on the high-interference subsets. Both sleep versions and H3~v2 reduce memory by at least 40\,\%, so compression alone does not distinguish sleep from summarization. Figure~\ref{fig:sleep-abstention}a shows these contrasts.
 
 \begin{table}[t]
 \centering
@@ -154,10 +156,17 @@ Mem-Gallery & full & 0.498 & 0.576 & $-0.078$ [$-0.119$; $-0.036$] & 0.001 \\
 \end{tabular}
 \end{table}
 
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig3_abstention_sleep.pdf}
+\caption{Computational sleep and abstention. (a) Paired differences of the sleep systems H2~v4 and H2~v5 against equal-cost summarization H3~v2 with 95\,\% CIs and Holm-adjusted $p$-values (six tests per system, seeds 1--4 splits); no sleep contrast is better after Holm, and H2~v5 is worse on Mem-Gallery in full mode. (b) EMemBench seeds 5--8: differences on the \NA{} questions ($n=138$) and on the factual questions ($n=505$), with 95\,\% CIs. FULL $-$ H3~v2 on \NA{} questions in rag is $+0.1087$ (Holm $p=0.0440$), but the pre-registered abstention contrast FULL $-$ C1 on \NA{} questions in rag is inconclusive (Holm $p=0.0855$); all four factual contrasts are non-inferior (the dashed line marks the $-0.05$ margin).}
+\label{fig:sleep-abstention}
+\end{figure}
+
 \subsection{Primary evaluation of the new thesis (T1)}
 \label{sec:t1}
 
-Table~\ref{tab:t1} reports the primary family. FULL was better than H3~v2 on EMemBench ($+0.0394$, Holm $p=0.0189$) and Mem-Gallery ($+0.0545$, Holm $p=0.0276$) and equivalent on MemEye; on EMemBench full it was equivalent ($+0.0016$, $p=0.89$). FULL reduced memory by 41.1\,\%, 41.0\,\% and 43.2\,\%, \texttt{budget\_ok} held, and no rag question exceeded $B_q$. The pre-registered criterion therefore declares the thesis \emph{supported}. As a sensitivity analysis, the two-level CIs of the two winning contrasts include zero ([$-0.0019$; $+0.0799$] and [$-0.0057$; $+0.1223$]). The secondary aggregate over the three benchmarks was positive (standardized permutation $z=+0.090$ [$+0.036$; $+0.145$], $p=0.0007$; DerSimonian--Laird $+0.0325$ [$+0.0060$; $+0.0590$], $p=0.016$). FULL closed 87\,\%, 4\,\% and 54\,\% of the gap between H3~v2 and dense RAG on EMemBench, MemEye and Mem-Gallery (descriptive).
+Table~\ref{tab:t1} reports the primary family. FULL was better than H3~v2 on EMemBench ($+0.0394$, Holm $p=0.0189$) and Mem-Gallery ($+0.0545$, Holm $p=0.0276$) and equivalent on MemEye; on EMemBench full it was equivalent ($+0.0016$, $p=0.89$). FULL reduced memory by 41.1\,\%, 41.0\,\% and 43.2\,\%, \texttt{budget\_ok} held, and no rag question exceeded $B_q$. The pre-registered criterion therefore declares the thesis \emph{supported}. As a sensitivity analysis, the two-level CIs of the two winning contrasts include zero ([$-0.0019$; $+0.0799$] and [$-0.0057$; $+0.1223$]). The secondary aggregate over the three benchmarks was positive (standardized permutation $z=+0.090$ [$+0.036$; $+0.145$], $p=0.0007$; DerSimonian--Laird $+0.0325$ [$+0.0060$; $+0.0590$], $p=0.016$). Figure~\ref{fig:main} summarizes the primary contrasts together with the confirmatory round. FULL closed 87\,\%, 4\,\% and 54\,\% of the gap between H3~v2 and dense RAG on EMemBench, MemEye and Mem-Gallery (descriptive).
 
 Against the controls with the same note family, FULL $-$ C1 was $+0.0373$ ($p=0.0085$) on EMemBench, $+0.0162$ ($p=0.36$) on MemEye and $+0.0254$ ($p=0.18$) on Mem-Gallery; on Mem-Gallery, part of the gain over H3~v2 may come from the N\_idx family rather than from the mechanisms.
 
@@ -177,6 +186,13 @@ EMemBench & full & 650 & 0.2142 & 0.2125 & -- & 0.2226 & $+0.0016$ [$-0.0200$; $
 \bottomrule
 \end{tabular}
 \end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig1_main_results.pdf}
+\caption{Main results of the new thesis. Paired differences with 95\,\% CIs for FULL $-$ H3~v2 (circles) and FULL $-$ C1 (squares) in the T1 evaluation (seeds 1--4), the EMemBench full-mode safety check, and the confirmatory evaluation on unseen EMemBench seeds 5--8. Holm-adjusted $p$-values are shown for the pre-registered families; the FULL $-$ C1 contrasts on seeds 1--4 are unadjusted. FULL reduces stored memory by 41.1\,\% (EMemBench), 41.0\,\% (MemEye) and 43.2\,\% (Mem-Gallery) on seeds 1--4, and by 41.0--45.9\,\% across seeds 5--8.}
+\label{fig:main}
+\end{figure}
 
 \subsection{Mechanism attribution and ablations}
 \label{sec:attr}
@@ -242,7 +258,7 @@ On the 146 \NA{} questions, FULL $-$ C0 was $+0.1233$ in rag, but FULL $-$ C1 wa
 Shrinking the notes did not detectably cost accuracy: all C0 $-$ H3~v2 and C1 $-$ H3~v2 contrasts were equivalent except C1 $-$ H3~v2 on Mem-Gallery rag ($+0.0292$, $p=0.0750$, inconclusive).
 
 \paragraph{Full mode on MemEye and Mem-Gallery (FULLB).}
-Table~\ref{tab:fullb}: FULL was equivalent to C1 in full mode on both benchmarks, and FULL $-$ H3~v2 was inconclusive on MemEye ($-0.0236$, $p=0.1014$) and equivalent on Mem-Gallery ($+0.0202$, $p=0.1682$). This mode is not part of the success criterion and does not change the T1 verdict; the negative sign on MemEye full is recorded as a descriptive caveat.
+Table~\ref{tab:fullb}: FULL was equivalent to C1 in full mode on both benchmarks, and FULL $-$ H3~v2 was inconclusive on MemEye ($-0.0236$, $p=0.1014$) and equivalent on Mem-Gallery ($+0.0202$, $p=0.1682$). This mode is not part of the success criterion and does not change the T1 verdict; the negative sign on MemEye full is recorded as a descriptive caveat. Figure~\ref{fig:ablations} collects the attribution contrasts.
 
 \begin{table}[t]
 \centering
@@ -261,10 +277,17 @@ FULL $-$ C1 & Mem-Gallery full & 298 & 0.5963 & 0.5985 & $-0.0021$ [$-0.0201$; $
 \end{tabular}
 \end{table}
 
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig2_ablations.pdf}
+\caption{Mechanism attribution. Paired differences with 95\,\% CIs for the isolated mechanisms (T2), leave-one-out contrasts (T3), hybrid retrieval alone on seeds 5--8 (F3), the unlimited-archive ceiling \texttt{M3\_unlim} $-$ M3 (T4, archive outside the budget $S$), and FULL in full mode on MemEye and Mem-Gallery (FULLB). Contrasts involving hybrid retrieval (M1) are the only ones with consistently positive point estimates, although several are inconclusive after Holm and M1 alone was not confirmed on seeds 5--8; the M2, M3 and M4 contrasts lie close to zero. Holm-adjusted $p$-values are shown except for FULLB (unadjusted $p$).}
+\label{fig:ablations}
+\end{figure}
+
 \subsection{Pre-registered confirmatory evaluation on unseen EMemBench seeds 5--8}
 \label{sec:confirm}
 
-The confirmatory round used 28 runs, all with return code 0. Table~\ref{tab:confirm} shows the pre-registered contrasts. FULL beat H3~v2 in rag ($+0.0338$, $p=0.0109$) and was equivalent in full mode ($+0.0078$, $p=0.5487$); budget, reduction $\ge 40\,\%$ and context constraints held. The thesis was therefore \emph{confirmed}. FULL also beat C1 in rag ($+0.0337$, Holm $p=0.0210$). Hybrid retrieval alone was \emph{not confirmed} (\texttt{M1\_h3} $-$ H3~v2 $=+0.0226$, $p=0.0537$, class equivalent). Abstention was \emph{inconclusive}: FULL $-$ C1 on \NA{} questions in rag was $+0.0942$ (Holm $p=0.0855$), while factual non-inferiority held in all four contrasts. FULL $-$ H3~v2 on \NA{} questions in rag was $+0.1087$ (Holm $p=0.0440$), but this contrast is not the one in the abstention criterion. FULL beat H3~v2 in rag on seeds 5, 6 and 7 and was slightly below on seed 8 ($-0.0061$). The two-level CI of the primary contrast includes zero ([$-0.0040$; $+0.0746$]).
+The confirmatory round used 28 runs, all with return code 0. Table~\ref{tab:confirm} shows the pre-registered contrasts. FULL beat H3~v2 in rag ($+0.0338$, $p=0.0109$) and was equivalent in full mode ($+0.0078$, $p=0.5487$); budget, reduction $\ge 40\,\%$ and context constraints held. The thesis was therefore \emph{confirmed}. FULL also beat C1 in rag ($+0.0337$, Holm $p=0.0210$). Hybrid retrieval alone was \emph{not confirmed} (\texttt{M1\_h3} $-$ H3~v2 $=+0.0226$, $p=0.0537$, class equivalent). Abstention was \emph{inconclusive}: FULL $-$ C1 on \NA{} questions in rag was $+0.0942$ (Holm $p=0.0855$), while factual non-inferiority held in all four contrasts. FULL $-$ H3~v2 on \NA{} questions in rag was $+0.1087$ (Holm $p=0.0440$), but this contrast is not the one in the abstention criterion. FULL beat H3~v2 in rag on seeds 5, 6 and 7 and was slightly below on seed 8 ($-0.0061$). The two-level CI of the primary contrast includes zero ([$-0.0040$; $+0.0746$]). The abstention and factual contrasts of this round are shown in Figure~\ref{fig:sleep-abstention}b, and the confirmatory contrasts of FULL are included in Figure~\ref{fig:main}.
 
 \begin{table}[t]
 \centering
