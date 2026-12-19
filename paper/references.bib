@@ -1,95 +1,306 @@
 % References cited in main.tex.
-% Only works named in the project documents are included. Fields not recorded in the repository
-% are either omitted or marked with "% TODO: verify DOI/venue".
+% Verified on 18/12/2026 against primary records: arXiv API, Crossref, OpenAlex, ACL Anthology DOIs,
+% and the Hugging Face model card. Each entry notes its verification source.
 
-% Source: data/README.md (project) -- "Li et al., EMemBench: Interactive Benchmarking of Episodic
-% Memory for VLM Agents, Findings of EMNLP 2026 (arXiv:2601.16690)".
+% ---------------- Benchmarks ----------------
+% Verified: arXiv:2601.16690 (comment "EMNLP Findings 2026"); Crossref 10.18653/2026.findings-emnlp.905.
 @inproceedings{li2026emembench,
-  author    = {Li and others}, % TODO: verify DOI/venue (full author list not in repository)
+  author    = {Li, Xinze and Zhu, Ziyue and Liu, Siyuan and Ma, Yubo and Zang, Yuhang and Cao, Yixin and Sun, Aixin},
   title     = {{EMemBench}: Interactive Benchmarking of Episodic Memory for {VLM} Agents},
   booktitle = {Findings of the Association for Computational Linguistics: EMNLP 2026},
+  pages     = {19163--19192},
   year      = {2026},
+  doi       = {10.18653/2026.findings-emnlp.905},
   note      = {arXiv:2601.16690}
 }
 
-% Source: data/README.md (project) -- "Guo et al., MemEye: A Visual-Centric Evaluation Framework for
-% Multimodal Agent Memory, 2026 (arXiv:2605.15128)".
+% Verified: arXiv:2605.15128 and OpenAlex (only arXiv record found; no venue or DOI located).
 @misc{guo2026memeye,
-  author       = {Guo and others}, % TODO: verify DOI/venue (full author list and venue not in repository)
+  author       = {Guo, Minghao and Jiao, Qingyue and Shi, Zeru and Quan, Yihao and Zhang, Boxuan and Li, Danrui and Che, Liwei and Xu, Wujiang and Liu, Shilong and Liu, Zirui and Kapadia, Mubbasir and Pavlovic, Vladimir and Liu, Jiang and Wang, Mengdi and Shi, Yiyu and Metaxas, Dimitris N. and Tang, Ruixiang},
   title        = {{MemEye}: A Visual-Centric Evaluation Framework for Multimodal Agent Memory},
   year         = {2026},
-  howpublished = {arXiv:2605.15128}
+  howpublished = {arXiv:2605.15128},
+  doi          = {10.48550/arXiv.2605.15128}
 }
 
-% Source: data/README.md (project) -- "Bei et al., Mem-Gallery: Benchmarking Multimodal Long-Term
-% Conversational Memory for MLLM Agents, ACL 2026 (arXiv:2601.03515)".
+% Verified: arXiv:2601.03515; Crossref 10.18653/v1/2026.acl-long.1892.
 @inproceedings{bei2026memgallery,
-  author    = {Bei and others}, % TODO: verify DOI/venue (full author list not in repository)
+  author    = {Bei, Yuanchen and Wei, Tianxin and Ning, Xuying and Zhao, Yanjun and Liu, Zhining and Lin, Xiao and Zhu, Yada and Hamann, Hendrik and He, Jingrui and Tong, Hanghang},
   title     = {{Mem-Gallery}: Benchmarking Multimodal Long-Term Conversational Memory for {MLLM} Agents},
-  booktitle = {Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (ACL 2026)}, % TODO: verify DOI/venue
+  booktitle = {Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},
+  pages     = {40750--40784},
   year      = {2026},
+  doi       = {10.18653/v1/2026.acl-long.1892},
   note      = {arXiv:2601.03515}
 }
 
-% Source: data/README.md (project) -- model mlx-community/Qwen3-VL-4B-Instruct-4bit.
+% ---------------- Models ----------------
+% Verified: arXiv:2511.21631, "Qwen3-VL Technical Report" (64 authors listed on arXiv).
 @misc{qwen3vl,
-  author       = {{Qwen Team}}, % TODO: verify DOI/venue (authors and report not recorded in repository)
-  title        = {{Qwen3-VL-4B-Instruct}},
-  howpublished = {Hugging Face model \texttt{mlx-community/Qwen3-VL-4B-Instruct-4bit}},
-  year         = {2025} % TODO: verify DOI/venue
+  author       = {Bai, Shuai and Cai, Yuxuan and Chen, Ruizhe and Chen, Keqin and Chen, Xionghui and Cheng, Zesen and Deng, Lianghao and Ding, Wei and Gao, Chang and Ge, Chunjiang and Ge, Wenbin and Guo, Zhifang and Huang, Qidong and Huang, Jie and Huang, Fei and Hui, Binyuan and Jiang, Shutong and Li, Zhaohai and Li, Mingsheng and Li, Mei and Li, Kaixin and Lin, Zicheng and Lin, Junyang and Liu, Xuejing and Liu, Jiawei and Liu, Chenglong and Liu, Yang and Liu, Dayiheng and Liu, Shixuan and Lu, Dunjie and Luo, Ruilin and Lv, Chenxu and Men, Rui and Meng, Lingchen and Ren, Xuancheng and Ren, Xingzhang and Song, Sibo and Sun, Yuchong and Tang, Jun and Tu, Jianhong and Wan, Jianqiang and Wang, Peng and Wang, Pengfei and Wang, Qiuyue and Wang, Yuxuan and Xie, Tianbao and Xu, Yiheng and Xu, Haiyang and Xu, Jin and Yang, Zhibo and Yang, Mingkun and Yang, Jianxin and Yang, An and Yu, Bowen and Zhang, Fei and Zhang, Hang and Zhang, Xi and Zheng, Bo and Zhong, Humen and Zhou, Jingren and Zhou, Fan and Zhou, Jing and Zhu, Yuanzhi and Zhu, Ke},
+  title        = {{Qwen3-VL} Technical Report},
+  year         = {2025},
+  howpublished = {arXiv:2511.21631},
+  doi          = {10.48550/arXiv.2511.21631}
 }
 
-% Source: data/README.md (project) -- model sentence-transformers/all-MiniLM-L6-v2.
-@misc{minilm,
-  author       = {{Sentence-Transformers}}, % TODO: verify DOI/venue (authors not recorded in repository)
-  title        = {{all-MiniLM-L6-v2}},
-  howpublished = {Hugging Face model \texttt{sentence-transformers/all-MiniLM-L6-v2}}
+% Verified: arXiv:2002.10957; OpenAlex lists NeurIPS 2020, Advances in Neural Information Processing Systems 33, pp. 5776--5788.
+% Model used: sentence-transformers/all-MiniLM-L6-v2 (Hugging Face model card; base model nreimers/MiniLM-L6-H384-uncased).
+@inproceedings{wang2020minilm,
+  author    = {Wang, Wenhui and Wei, Furu and Dong, Li and Bao, Hangbo and Yang, Nan and Zhou, Ming},
+  title     = {{MiniLM}: Deep Self-Attention Distillation for Task-Agnostic Compression of Pre-Trained Transformers},
+  booktitle = {Advances in Neural Information Processing Systems 33},
+  pages     = {5776--5788},
+  year      = {2020},
+  note      = {arXiv:2002.10957}
 }
 
-% Source: experiments/2026-12-18_replicacao_vlm2/PREREGISTRO_VLM2.md -- mlx-community/gemma-3-4b-it-4bit.
+% Verified: arXiv:2503.19786, "Gemma 3 Technical Report", first author listed as "Gemma Team".
 @misc{gemma3,
-  author       = {{Google DeepMind}}, % TODO: verify DOI/venue (authors and report not recorded in repository)
-  title        = {{Gemma 3 4B IT}},
-  howpublished = {Hugging Face model \texttt{mlx-community/gemma-3-4b-it-4bit}},
-  year         = {2025} % TODO: verify DOI/venue
+  author       = {{Gemma Team} and Kamath, Aishwarya and Ferret, Johan and Pathak, Shreya and Vieillard, Nino and Merhej, Ramona and Perrin, Sarah and Matejovicova, Tatiana and Ram{\'e}, Alexandre and Rivi{\`e}re, Morgane and others},
+  title        = {Gemma 3 Technical Report},
+  year         = {2025},
+  howpublished = {arXiv:2503.19786},
+  doi          = {10.48550/arXiv.2503.19786}
 }
 
-% Source: DESENHO-NOVA-TESE.md -- "Robertson & Zaragoza" (BM25).
-@book{robertson2009bm25,
-  author    = {Robertson, Stephen and Zaragoza, Hugo}, % TODO: verify DOI/venue (full names not in repository)
-  title     = {The Probabilistic Relevance Framework: {BM25} and Beyond}, % TODO: verify DOI/venue
-  publisher = {Now Publishers}, % TODO: verify DOI/venue
-  year      = {2009} % TODO: verify DOI/venue
+% ---------------- Retrieval ----------------
+% Verified: Crossref 10.1561/1500000019.
+@article{robertson2009bm25,
+  author  = {Robertson, Stephen and Zaragoza, Hugo},
+  title   = {The Probabilistic Relevance Framework: {BM25} and Beyond},
+  journal = {Foundations and Trends in Information Retrieval},
+  volume  = {4},
+  number  = {1--2},
+  pages   = {1--174},
+  year    = {2009},
+  doi     = {10.1561/1500000019}
 }
 
-% Source: DESENHO-NOVA-TESE.md -- "Cormack et al. 2009" (RRF, k = 60).
+% Verified: Crossref 10.1145/1571941.1572114.
 @inproceedings{cormack2009rrf,
-  author    = {Cormack, Gordon V. and Clarke, Charles L. A. and Buettcher, Stefan}, % TODO: verify DOI/venue
-  title     = {Reciprocal Rank Fusion Outperforms {Condorcet} and Individual Rank Learning Methods}, % TODO: verify DOI/venue
-  booktitle = {Proceedings of the 32nd International ACM SIGIR Conference}, % TODO: verify DOI/venue
-  year      = {2009}
+  author    = {Cormack, Gordon V. and Clarke, Charles L. A. and B{\"u}ttcher, Stefan},
+  title     = {Reciprocal Rank Fusion Outperforms {Condorcet} and Individual Rank Learning Methods},
+  booktitle = {Proceedings of the 32nd International ACM SIGIR Conference on Research and Development in Information Retrieval},
+  pages     = {758--759},
+  year      = {2009},
+  doi       = {10.1145/1571941.1572114}
 }
 
-% Source: DESENHO-NOVA-TESE.md section 7 -- Holm correction.
+% Verified: Crossref 10.18653/v1/d19-1410.
+@inproceedings{reimers2019sbert,
+  author    = {Reimers, Nils and Gurevych, Iryna},
+  title     = {Sentence-{BERT}: Sentence Embeddings using Siamese {BERT}-Networks},
+  booktitle = {Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP)},
+  pages     = {3980--3990},
+  year      = {2019},
+  doi       = {10.18653/v1/d19-1410}
+}
+
+% Verified: arXiv:2005.11401 (comment "Accepted at NeurIPS 2020"); OpenAlex: NeurIPS 2020, vol. 33, pp. 9459--9474.
+@inproceedings{lewis2020rag,
+  author    = {Lewis, Patrick and Perez, Ethan and Piktus, Aleksandra and Petroni, Fabio and Karpukhin, Vladimir and Goyal, Naman and K{\"u}ttler, Heinrich and Lewis, Mike and Yih, Wen-tau and Rockt{\"a}schel, Tim and Riedel, Sebastian and Kiela, Douwe},
+  title     = {Retrieval-Augmented Generation for Knowledge-Intensive {NLP} Tasks},
+  booktitle = {Advances in Neural Information Processing Systems 33},
+  pages     = {9459--9474},
+  year      = {2020},
+  note      = {arXiv:2005.11401}
+}
+
+% Verified: Crossref/OpenAlex 10.18653/v1/2020.emnlp-main.550.
+@inproceedings{karpukhin2020dpr,
+  author    = {Karpukhin, Vladimir and O{\u{g}}uz, Barlas and Min, Sewon and Lewis, Patrick and Wu, Ledell and Edunov, Sergey and Chen, Danqi and Yih, Wen-tau},
+  title     = {Dense Passage Retrieval for Open-Domain Question Answering},
+  booktitle = {Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP)},
+  pages     = {6769--6781},
+  year      = {2020},
+  doi       = {10.18653/v1/2020.emnlp-main.550}
+}
+
+% Verified: Crossref 10.1162/tacl_a_00638.
+@article{liu2024lostmiddle,
+  author  = {Liu, Nelson F. and Lin, Kevin and Hewitt, John and Paranjape, Ashwin and Bevilacqua, Michele and Petroni, Fabio and Liang, Percy},
+  title   = {Lost in the Middle: How Language Models Use Long Contexts},
+  journal = {Transactions of the Association for Computational Linguistics},
+  volume  = {12},
+  pages   = {157--173},
+  year    = {2024},
+  doi     = {10.1162/tacl_a_00638}
+}
+
+% ---------------- Agent memory ----------------
+% Verified: arXiv:2304.03442; Crossref 10.1145/3586183.3606763.
+@inproceedings{park2023generative,
+  author    = {Park, Joon Sung and O'Brien, Joseph and Cai, Carrie Jun and Morris, Meredith Ringel and Liang, Percy and Bernstein, Michael S.},
+  title     = {Generative Agents: Interactive Simulacra of Human Behavior},
+  booktitle = {Proceedings of the 36th Annual ACM Symposium on User Interface Software and Technology},
+  pages     = {1--22},
+  year      = {2023},
+  doi       = {10.1145/3586183.3606763}
+}
+
+% Verified: arXiv:2310.08560 and OpenAlex (only arXiv record found).
+@misc{packer2023memgpt,
+  author       = {Packer, Charles and Wooders, Sarah and Lin, Kevin and Fang, Vivian and Patil, Shishir G. and Stoica, Ion and Gonzalez, Joseph E.},
+  title        = {{MemGPT}: Towards {LLMs} as Operating Systems},
+  year         = {2023},
+  howpublished = {arXiv:2310.08560},
+  doi          = {10.48550/arXiv.2310.08560}
+}
+
+% Verified: arXiv:2405.14831 (comment "NeurIPS 2024"); Crossref 10.52202/079017-1902.
+@inproceedings{gutierrez2024hipporag,
+  author    = {Guti{\'e}rrez, Bernal Jim{\'e}nez and Shu, Yiheng and Gu, Yu and Yasunaga, Michihiro and Su, Yu},
+  title     = {{HippoRAG}: Neurobiologically Inspired Long-Term Memory for Large Language Models},
+  booktitle = {Advances in Neural Information Processing Systems 37},
+  pages     = {59532--59569},
+  year      = {2024},
+  doi       = {10.52202/079017-1902}
+}
+
+% Verified: arXiv:2502.12110 (comment "NeurIPS 2025"); Crossref 10.52202/085713-0593.
+@inproceedings{xu2025amem,
+  author    = {Xu, Wujiang and Liang, Zujie and Mei, Kai and Gao, Hang and Tan, Juntao and Zhang, Yongfeng},
+  title     = {{A-MEM}: Agentic Memory for {LLM} Agents},
+  booktitle = {Advances in Neural Information Processing Systems 38},
+  pages     = {20004--20031},
+  year      = {2025},
+  doi       = {10.52202/085713-0593}
+}
+
+% Verified: arXiv:2504.19413; Crossref 10.3233/faia251160 (container titles "Frontiers in Artificial Intelligence and Applications" and "ECAI 2025").
+@inproceedings{chhikara2025mem0,
+  author    = {Chhikara, Prateek and Khant, Dev and Aryan, Saket and Singh, Taranjeet and Yadav, Deshraj},
+  title     = {{Mem0}: Building Production-Ready {AI} Agents with Scalable Long-Term Memory},
+  booktitle = {{ECAI} 2025 -- 28th European Conference on Artificial Intelligence (Frontiers in Artificial Intelligence and Applications)},
+  year      = {2025},
+  doi       = {10.3233/faia251160},
+  note      = {arXiv:2504.19413}
+}
+
+% Verified: arXiv:2504.15965.
+@misc{wu2025memorysurvey,
+  author       = {Wu, Yaxiong and Liang, Sheng and Zhang, Chen and Wang, Yichao and Zhang, Yongyue and Guo, Huifeng and Tang, Ruiming and Liu, Yong},
+  title        = {From Human Memory to {AI} Memory: A Survey on Memory Mechanisms in the Era of {LLMs}},
+  year         = {2025},
+  howpublished = {arXiv:2504.15965},
+  doi          = {10.48550/arXiv.2504.15965}
+}
+
+% Verified: arXiv:2512.13564.
+@misc{hu2025memorysurvey,
+  author       = {Hu, Yuyang and Liu, Shichun and Yue, Yanwei and Zhang, Guibin and Liu, Boyang and Zhu, Fangyi and Lin, Jiahang and Guo, Honglin and Dou, Shihan and Xi, Zhiheng and Jin, Senjie and Tan, Jiejun and Yin, Yanbin and Liu, Jiongnan and Zhang, Zeyu and Sun, Zhongxiang and Zhu, Yutao and Sun, Hao and Peng, Boci and Cheng, Zhenrong and Fan, Xuanbo and Guo, Jiaxin and Yu, Xinlei and Zhou, Zhenhong and Hu, Zewen and Huo, Jiahao and Wang, Junhao and Niu, Yuwei and Wang, Yu and Yin, Zhenfei and Hu, Xiaobin and Liao, Yue and Li, Qiankun and Wang, Kun and Zhou, Wangchunshu and Liu, Yixin and Cheng, Dawei and Zhang, Qi and Gui, Tao and Pan, Shirui and Zhang, Yan and Torr, Philip and Dou, Zhicheng and Wen, Ji-Rong and Huang, Xuanjing and Jiang, Yu-Gang and Yan, Shuicheng},
+  title        = {Memory in the Age of {AI} Agents},
+  year         = {2025},
+  howpublished = {arXiv:2512.13564},
+  doi          = {10.48550/arXiv.2512.13564}
+}
+
+% ---------------- Consolidation, replay, pattern separation ----------------
+% Verified: Crossref 10.1037/0033-295X.102.3.419.
+@article{mcclelland1995cls,
+  author  = {McClelland, James L. and McNaughton, Bruce L. and O'Reilly, Randall C.},
+  title   = {Why There Are Complementary Learning Systems in the Hippocampus and Neocortex: Insights from the Successes and Failures of Connectionist Models of Learning and Memory},
+  journal = {Psychological Review},
+  volume  = {102},
+  number  = {3},
+  pages   = {419--457},
+  year    = {1995},
+  doi     = {10.1037/0033-295X.102.3.419}
+}
+
+% Verified: Crossref 10.1016/j.tics.2016.05.004.
+@article{kumaran2016cls,
+  author  = {Kumaran, Dharshan and Hassabis, Demis and McClelland, James L.},
+  title   = {What Learning Systems do Intelligent Agents Need? Complementary Learning Systems Theory Updated},
+  journal = {Trends in Cognitive Sciences},
+  volume  = {20},
+  number  = {7},
+  pages   = {512--534},
+  year    = {2016},
+  doi     = {10.1016/j.tics.2016.05.004}
+}
+
+% Verified: arXiv:1811.11682 (comment "NeurIPS 2019"); OpenAlex: NeurIPS 2019, vol. 32, pp. 348--358.
+@inproceedings{rolnick2019replay,
+  author    = {Rolnick, David and Ahuja, Arun and Schwarz, Jonathan and Lillicrap, Timothy P. and Wayne, Greg},
+  title     = {Experience Replay for Continual Learning},
+  booktitle = {Advances in Neural Information Processing Systems 32},
+  pages     = {348--358},
+  year      = {2019},
+  note      = {arXiv:1811.11682}
+}
+
+% Verified: arXiv:1705.08690; OpenAlex: NeurIPS 2017, vol. 30.
+@inproceedings{shin2017generative,
+  author    = {Shin, Hanul and Lee, Jung Kwon and Kim, Jaehong and Kim, Jiwon},
+  title     = {Continual Learning with Deep Generative Replay},
+  booktitle = {Advances in Neural Information Processing Systems 30},
+  year      = {2017},
+  note      = {arXiv:1705.08690}
+}
+
+% ---------------- Abstention ----------------
+% Verified: arXiv:1806.03822 (comment "ACL 2018"); Crossref 10.18653/v1/P18-2124.
+@inproceedings{rajpurkar2018squad2,
+  author    = {Rajpurkar, Pranav and Jia, Robin and Liang, Percy},
+  title     = {Know What You Don't Know: Unanswerable Questions for {SQuAD}},
+  booktitle = {Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers)},
+  pages     = {784--789},
+  year      = {2018},
+  doi       = {10.18653/v1/P18-2124}
+}
+
+% Verified: arXiv:2310.11511; OpenAlex: ICLR 2024, pp. 9112--9141.
+@inproceedings{asai2024selfrag,
+  author    = {Asai, Akari and Wu, Zeqiu and Wang, Yizhong and Sil, Avirup and Hajishirzi, Hannaneh},
+  title     = {Self-{RAG}: Learning to Retrieve, Generate, and Critique through Self-Reflection},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2024},
+  note      = {arXiv:2310.11511}
+}
+
+% Verified: arXiv:2411.06037; OpenAlex: ICLR 2025, pp. 20310--20334.
+@inproceedings{joren2025sufficient,
+  author    = {Joren, Hailey and Zhang, Jianyi and Ferng, Chun-Sung and Juan, Da-Cheng and Taly, Ankur and Rashtchian, Cyrus},
+  title     = {Sufficient Context: A New Lens on Retrieval Augmented Generation Systems},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2025},
+  note      = {arXiv:2411.06037}
+}
+
+% ---------------- Statistics ----------------
+% Verified: OpenAlex (Scandinavian Journal of Statistics, 1979, vol. 6, pp. 65--70, Sture Holm).
+% No DOI is registered for this article in Crossref or OpenAlex.
 @article{holm1979,
-  author  = {Holm, Sture}, % TODO: verify DOI/venue
-  title   = {A Simple Sequentially Rejective Multiple Test Procedure}, % TODO: verify DOI/venue
-  journal = {Scandinavian Journal of Statistics}, % TODO: verify DOI/venue
-  year    = {1979} % TODO: verify DOI/venue
+  author  = {Holm, Sture},
+  title   = {A Simple Sequentially Rejective Multiple Test Procedure},
+  journal = {Scandinavian Journal of Statistics},
+  volume  = {6},
+  pages   = {65--70},
+  year    = {1979}
 }
 
-% Source: DESENHO-NOVA-TESE.md section 7 -- TOST +/-0.05.
+% Verified: Crossref 10.1007/BF01068419.
 @article{tost,
-  author  = {Schuirmann, Donald J.}, % TODO: verify DOI/venue (author not named in repository)
-  title   = {A Comparison of the Two One-Sided Tests Procedure and the Power Approach for Assessing the Equivalence of Average Bioavailability}, % TODO: verify DOI/venue
-  journal = {Journal of Pharmacokinetics and Biopharmaceutics}, % TODO: verify DOI/venue
-  year    = {1987} % TODO: verify DOI/venue
+  author  = {Schuirmann, Donald J.},
+  title   = {A Comparison of the Two One-Sided Tests Procedure and the Power Approach for Assessing the Equivalence of Average Bioavailability},
+  journal = {Journal of Pharmacokinetics and Biopharmaceutics},
+  volume  = {15},
+  number  = {6},
+  pages   = {657--680},
+  year    = {1987},
+  doi     = {10.1007/BF01068419}
 }
 
-% Source: DESENHO-NOVA-TESE.md section 7 -- DerSimonian--Laird.
+% Verified: Crossref 10.1016/0197-2456(86)90046-2.
 @article{dersimonian1986,
-  author  = {DerSimonian, Rebecca and Laird, Nan}, % TODO: verify DOI/venue
-  title   = {Meta-analysis in Clinical Trials}, % TODO: verify DOI/venue
-  journal = {Controlled Clinical Trials}, % TODO: verify DOI/venue
-  year    = {1986} % TODO: verify DOI/venue
+  author  = {DerSimonian, Rebecca and Laird, Nan},
+  title   = {Meta-analysis in Clinical Trials},
+  journal = {Controlled Clinical Trials},
+  volume  = {7},
+  number  = {3},
+  pages   = {177--188},
+  year    = {1986},
+  doi     = {10.1016/0197-2456(86)90046-2}
 }
