@@ -19,11 +19,10 @@ In this work, we formulate compressed visual episodic memory fidelity as a **mul
 - This manuscript is original, has not been published previously, and is not under consideration for publication elsewhere.
 - All numeric values, tables, figures, and citations in the LaTeX manuscript are verified by an automated audit script (audit_manuscript.py) directly against primary experimental outputs.
 - Pre-registration protocols, analysis code, and reproducibility documentation will be released in a public repository with a persistent DOI (respecting upstream benchmark licenses, including EMemBench's CC BY-NC 4.0).
-- **[Pre-submission note for authors]:** Please confirm final author list, order, affiliations, ORCIDs, CRediT roles, competing interest statement, and generative AI declaration before uploading to Editorial Manager.
 
 Sincerely,
 
 **Francisco Nauber Bernardo Gois** (Corresponding Author)
-Controladoria e Ouvidoria Geral do Estado do Ceara (CGE Ceara) & Universidade de Fortaleza (UNIFOR, PPGIA), Fortaleza, Brazil
+Controladoria e Ouvidoria Geral do Estado do Ceará (CGE Ceará) & Universidade de Fortaleza (UNIFOR, PPGIA), Fortaleza, Brazil
 E-mail: francisco.gois@cge.ce.gov.br; naubergois@gmail.com
-On behalf of all co-authors: Lucas Alberto Fumagalli Coelho, Daniel Valente de Macedo, Vladia Celia Monteiro Pinheiro, and Adriano Bessa Albuquerque.
+On behalf of all co-authors: Lucas Alberto Fumagalli Coelho, Daniel Valente de Macedo, Vládia Célia Monteiro Pinheiro, and Adriano Bessa Albuquerque.

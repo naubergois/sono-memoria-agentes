@@ -1,7 +1,8 @@
 % Manuscript -- branch nova-tese -- formatted for Information Fusion (Elsevier, elsarticle).
-% Compile later (no LaTeX on the Mac mini): pdflatex main && bibtex main && pdflatex main && pdflatex main
+% Compile: pdflatex main && bibtex main && pdflatex main && pdflatex main (compiled with TeX Live; no LaTeX on the Mac mini itself)
 % Every number comes from the project reports listed in README.md. Do not add numbers by hand.
-% Authors: the five authors of the fire article "GOES-16 Thermal Anomaly Detection ..." (same order).
+% Authors: the five authors of the fire article "GOES-16 Thermal Anomaly Detection ..." (same order),
+% confirmed by Nauber on 19/12/2026 and again on 20/12/2026 ("Coloque os autores do artigo da funece" = FUNCEME).
 \documentclass[preprint,12pt]{elsarticle}
 
 \usepackage{booktabs}
@@ -46,7 +47,7 @@
             country={The Netherlands}}
 
 \begin{abstract}
-Vision--language model (VLM) agents operating over long multimodal histories must compress episodic memory under tight storage constraints, yet compression degrades accuracy by discarding lexical identifiers, modality provenance, and unrecorded details. We formulate compressed episodic memory fidelity as a \emph{multi-source evidence fusion} problem under a strict offline storage budget: the entire stored memory, including all auxiliary metadata and retained originals, may use at most $S=\lfloor 0.6\,T_{\mathrm{full}}\rfloor$ tokens ($\ge 40$\,\% reduction relative to full context), and query-time context cannot exceed equal-cost summarization (H3~v2). We first report a pre-registered falsification of computational ``sleep'' consolidation (surprise-prioritized replay, prototypes, episodic graph, and pattern separation): neither H2~v4 nor H2~v5 outperformed H3~v2 across primary tests, and H2~v5 was significantly worse on Mem-Gallery in full mode, with lexical--dense retrieval fusion emerging as the sole positive signal. Guided by this finding, we design a budget-preserving evidence-fusion system (FULL) that combines four complementary channels within the same storage and context budgets: two-stage lexical--dense rank fusion (M1), a deterministic coverage register probed at query time (M2), a hippocampal-style index with selective re-reading of retained originals (M3), and per-fact modality-provenance tags (M4). With Qwen3-VL-4B-Instruct (4-bit) across three benchmarks, FULL outperformed H3~v2 in retrieval mode on EMemBench ($+0.0394$, Holm $p=0.0189$) and Mem-Gallery ($+0.0545$, Holm $p=0.0276$), was equivalent on MemEye, and incurred no loss on EMemBench in full mode; the EMemBench gain was \emph{confirmed} on unseen seeds 5--8 ($+0.0338$, $p=0.0109$). Mechanism ablations did not isolate a single dominant component (M1 showed the most consistent positive signal but was not confirmed on seeds 5--8: $+0.0226$, $p=0.0537$), and two-level clustered confidence intervals on Qwen3-VL-4B include zero. Pre-registered cross-family replications on two independent 4-bit VLMs revealed genuine model--task heterogeneity: \texttt{mlx-community/gemma-3-4b-it-4bit} did \emph{not} replicate on EMemBench in retrieval mode ($+0.0181$, 95\,\% CI $[-0.0068$; $+0.0436]$, Holm $p=0.3408$, equivalent within $\pm 0.05$), though it replicated Mem-Gallery ($+0.0901$, Holm $p=0.0009$) and improved EMemBench in full mode ($+0.0473$, $p=0.0006$); \texttt{mlx-community/Ministral-3-3B-Instruct-2512-4bit} replicated both the thesis on EMemBench in retrieval mode ($+0.0862$, 95\,\% CI $[+0.0552$; $+0.1171]$, two-level CI $[+0.0529$; $+0.1196]$, Holm $p=0.0003$; FULL $-$ C1 $+0.0458$, Holm $p=0.0072$) and abstention on \NA{} questions ($+0.0959$ vs.\ C1, Holm $p=0.0356$, with factual accuracy also improving by $+0.0313$). Across three independent VLM families, 2/3 replicate the EMemBench retrieval gain, 2/3 replicate the Mem-Gallery gain, and 3/3 satisfy the $\ge 40$\,\% storage reduction with zero regressions.
+Vision--language model (VLM) agents with long multimodal histories must compress episodic memory, but compression discards lexical identifiers, modality provenance, and unrecorded details. We formulate compressed-memory fidelity as a \emph{multi-source evidence fusion} problem under a strict storage budget: the stored memory, including all auxiliary metadata and retained originals, may use at most $S=\lfloor 0.6\,T_{\mathrm{full}}\rfloor$ tokens ($\ge 40$\,\% reduction), and query-time context cannot exceed equal-cost summarization (H3~v2). First, a pre-registered falsification with Qwen3-VL-4B found that computational ``sleep'' consolidation (replay, prototypes, pattern separation) did not outperform H3~v2: neither H2~v4 nor H2~v5 won a primary test; lexical--dense retrieval fusion was the sole positive signal. We therefore design FULL, a budget-preserving evidence-fusion system combining two-stage lexical--dense rank fusion (M1), a coverage register (M2), a hippocampal-style index with selective re-reading of retained originals (M3), and per-fact provenance tags (M4). With Qwen3-VL-4B, FULL beat H3~v2 in retrieval mode on EMemBench ($+0.0394$, Holm $p=0.0189$) and Mem-Gallery ($+0.0545$, Holm $p=0.0276$) and was equivalent on MemEye; the EMemBench gain was \emph{confirmed} on unseen seeds 5--8 ($+0.0338$, $p=0.0109$). Ablations isolated no single dominant mechanism, and two-level clustered confidence intervals on Qwen3-VL-4B include zero. In pre-registered replications, Gemma~3 4B did not replicate the EMemBench retrieval gain ($+0.0181$, Holm $p=0.3408$) but replicated Mem-Gallery ($+0.0901$, Holm $p=0.0009$), whereas Ministral-3-3B replicated EMemBench retrieval ($+0.0862$, Holm $p=0.0003$) and abstention. Across three VLM families, 2/3 replicate the EMemBench retrieval gain, 2/3 the Mem-Gallery gain, and 3/3 meet the $\ge 40$\,\% storage reduction with zero regressions.
 \end{abstract}
 
 \begin{keyword}
@@ -59,7 +60,7 @@ Evidence fusion \sep Visual episodic memory \sep Memory compression \sep Hybrid 
 % separate editable file named "Highlights"; the same bullets are in paper/highlights.txt.
 \begin{highlights}
 \item Multi-source evidence fusion recovers fidelity in 40\%-compressed VLM episodic memory
-\item Computational sleep failed to beat equal-cost summarization in pre-registered tests
+\item With Qwen3-VL-4B, computational sleep failed to beat equal-cost summarization
 \item Fusing lexical, dense, coverage, provenance, and original cues beat summarization
 \item Across 3 VLM families, 2/3 replicated EMemBench and 2/3 Mem-Gallery (0 regressions)
 \item Unseen EMemBench seeds confirmed the Qwen3-VL-4B gain; Ministral-3-3B also abstained
@@ -202,7 +203,7 @@ Table~\ref{tab:sleep} compares the sleep systems with H3~v2. H2~v4 was not bette
 
 \begin{table}[t]
 \centering
-\caption{Computational sleep versus equal-cost summarization, paired differences against H3~v2 (seeds 1--4 splits). Holm over the six tests of each system.}
+\caption{Computational sleep versus equal-cost summarization with Qwen3-VL-4B-Instruct (4-bit): paired differences against H3~v2 on the seeds 1--4 splits. Holm over the six tests of each system.}
 \label{tab:sleep}
 \small
 \resizebox{\textwidth}{!}{%
@@ -538,6 +539,7 @@ Several implementation facts limit interpretation.
   \item \textbf{Cross-VLM heterogeneity and unseen-seed coverage}: Gemma~3 4B did not replicate the EMemBench retrieval gain ($+0.0181$, equivalent within $\pm0.05$), whereas Ministral-3-3B did ($+0.0862$, Holm $p=0.0003$), yielding a 2/3 tie-break in favour of the thesis on EMemBench and 2/3 on Mem-Gallery. Both cross-VLM replications used seeds 1--4 only; unseen-seed confirmation (seeds 5--8) has been run only on Qwen3-VL-4B.
   \item \textbf{Regenerated H3~v2 on Mem-Gallery}: the cause is unconfirmed, which is why attribution uses C0/C1.
   \item \textbf{Non-reproducible EMemBench generation}: \texttt{play --policy-seed 0} did not reproduce the same trajectory in the test generation used by the confirmatory pre-registration, which expected 141 \NA{} questions; the evaluated round has 138. Families, contrasts and criteria do not depend on this count.
+  \item \textbf{Scope of the sleep falsification}: the computational-sleep results reported here (H2~v4 and H2~v5 versus H3~v2) were obtained with Qwen3-VL-4B. A pre-registered replication of the sleep falsification with a second VLM (Gemma~3 4B) is in progress; its results are not reported in this manuscript.
   \item EMemBench uses a seeded random policy without GPT-4o paraphrasing; questions within a group are dependent.
 \end{itemize}
 
@@ -548,13 +550,15 @@ Under a strict budget with at least 40\,\% memory reduction, computational sleep
 
 \section*{CRediT authorship contribution statement}
 \label{sec:credit}
-\textbf{[Pending confirmation by the FUNCEME/UNIFOR group.]} The individual contributions of the authors have not yet been assigned. The roles below follow the CRediT taxonomy and are left blank on purpose; they must be filled in and confirmed by the authors before submission.
+\noindent Francisco Nauber Bernardo Gois: [roles to be confirmed by the author]\\
+Lucas Alberto Fumagalli Coelho: [roles to be confirmed by the author]\\
+Daniel Valente de Macedo: [roles to be confirmed by the author]\\
+Vl\'adia C\'elia Monteiro Pinheiro: [roles to be confirmed by the author]\\
+Adriano Bessa Albuquerque: [roles to be confirmed by the author]
 
-\noindent Francisco Nauber Bernardo Gois: [roles to be confirmed]\\
-Lucas Alberto Fumagalli Coelho: [roles to be confirmed]\\
-Daniel Valente de Macedo: [roles to be confirmed]\\
-Vl\'adia C\'elia Monteiro Pinheiro: [roles to be confirmed]\\
-Adriano Bessa Albuquerque: [roles to be confirmed]
+\section*{Funding}
+\label{sec:funding}
+This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors. \textbf{[To be confirmed by the authors before submission.]}
 
 \section*{Declaration of competing interest}
 \label{sec:competing}
@@ -566,19 +570,7 @@ During the preparation of this work, the authors used AI-assisted coding and wri
 
 \section*{Data and code availability}
 \label{sec:data-code}
-All pre-registration documents, experimental configurations, statistical analysis scripts, and manuscript audit scripts (\texttt{audit\_manuscript.py}, 669 automated numeric and citation checks against primary JSON outputs) are maintained in the project repository and will be released publicly with a persistent DOI upon submission/publication (\textbf{[public repository URL and DOI to be inserted upon release]}). Benchmark datasets follow their upstream licenses: MemEye and Mem-Gallery derivatives are planned for release under CC-BY-4.0, whereas EMemBench is distributed under CC BY-NC 4.0 and its derived artifacts will respect the non-commercial license restriction.
-
-\section*{Note for group review (FUNCEME/UNIFOR)}
-\label{sec:review-note}
-\textbf{This manuscript is a review draft and is not ready for submission.} The group is asked to confirm:
-\begin{itemize}
-  \item \textbf{Authorship}: whether all five listed authors should be authors of this article. The list and its order were taken from the fire-detection article \emph{GOES-16 Thermal Anomaly Detection for Potential Wildfire and Burn Scar Analysis}; they were not decided for this study.
-  \item \textbf{Author order}: whether the current order should be kept.
-  \item \textbf{Affiliations}: the affiliations were also taken from the fire article and its sibling article. An older version of the fire article lists some authors at Universidade Federal do Cear\'a (UFC); please confirm the current affiliation of each author.
-  \item \textbf{E-mail addresses}: please confirm each address, in particular that of Vl\'adia C\'elia Monteiro Pinheiro (\texttt{vladiacelia@gmail.com} here; \texttt{vladiacelia@unifor.br} appears in another co-authored article).
-  \item \textbf{CRediT roles}: please assign the contribution of each author (see the previous section).
-\end{itemize}
-This note and the CRediT placeholder must be removed or completed before submission.
+All pre-registration documents, experimental configurations, statistical analysis scripts, and manuscript audit scripts (\texttt{audit\_manuscript.py}, 670 automated numeric and citation checks against primary JSON outputs) are maintained in the project repository and will be released publicly with a persistent DOI upon submission/publication (\textbf{[public repository URL and DOI to be inserted upon release]}). Benchmark datasets follow their upstream licenses: MemEye and Mem-Gallery derivatives are planned for release under CC-BY-4.0, whereas EMemBench is distributed under CC BY-NC 4.0 and its derived artifacts will respect the non-commercial license restriction.
 
 \begingroup\sloppy
 \bibliographystyle{elsarticle-num}
