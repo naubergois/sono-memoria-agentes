@@ -441,7 +441,7 @@ for fn, txt in (("main.tex", tex), ("references.bib", bib), ("highlights.txt", h
 
 # ---------- authors ----------
 for name in ("Francisco Nauber Bernardo Gois", "Lucas Alberto Fumagalli Coelho", "Daniel Valente de Macedo",
-             "Vl\\'adia C\\'elia Monteiro Pinheiro", "Adriano Bessa Albuquerque"):
+             "Vl\\'adia C\\'elia Monteiro Pinheiro", "Adriano Bessa Albuquerque", "Alexandre Lobo"):
     ok(name in tex, "author missing: " + name)
 ok("CRediT authorship contribution statement" in tex, "CRediT section missing")
 
