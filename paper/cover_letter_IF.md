@@ -25,4 +25,4 @@ Sincerely,
 **Francisco Nauber Bernardo Gois** (Corresponding Author)
 Controladoria e Ouvidoria Geral do Estado do Ceará (CGE Ceará) & Universidade de Fortaleza (UNIFOR, PPGIA), Fortaleza, Brazil
 E-mail: francisco.gois@cge.ce.gov.br; naubergois@gmail.com
-On behalf of all co-authors: Lucas Alberto Fumagalli Coelho, Daniel Valente de Macedo, Vládia Célia Monteiro Pinheiro, and Adriano Bessa Albuquerque.
+On behalf of all co-authors: Lucas Alberto Fumagalli Coelho, Daniel Valente de Macedo, Vládia Célia Monteiro Pinheiro, Adriano Bessa Albuquerque, and Alexandre Lobo.
