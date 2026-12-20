@@ -1,0 +1,256 @@
+{
+  "benchmark": "emembench_crafter",
+  "baseline": "summ_rag",
+  "n_questions": 161,
+  "primary_metric": "EMemBench acc (ANLS/numeric/list, official eval_score.py)",
+  "primary": 0.09576759239427907,
+  "f1_na_aware": 0.1142117212998439,
+  "by_difficulty": {
+    "DIF_-1": {
+      "n": 80,
+      "n_total": 80,
+      "acc": 0.12294061302681994,
+      "f1": 0.14463601532567052,
+      "by_type": {
+        "Single‑Hop": {
+          "count": 15,
+          "acc": 0.2,
+          "f1": 0.20000000000000004
+        },
+        "adversarial": {
+          "count": 18,
+          "acc": 0.0,
+          "f1": 0.0
+        },
+        "Multi‑Hop": {
+          "count": 5,
+          "acc": 0.6222222222222222,
+          "f1": 0.6222222222222222
+        },
+        "Inducing": {
+          "count": 14,
+          "acc": 0.0,
+          "f1": 0.0
+        },
+        "Spatial": {
+          "count": 11,
+          "acc": 0.1567398119122257,
+          "f1": 0.1567398119122257
+        },
+        "Time": {
+          "count": 9,
+          "acc": 0.2222222222222222,
+          "f1": 0.25
+        },
+        "Logical": {
+          "count": 8,
+          "acc": 0.0,
+          "f1": 0.0
+        }
+      },
+      "footprint": {
+        "items": 17,
+        "images": 0,
+        "bytes": 39536,
+        "tokens": 4384,
+        "offline": {
+          "n_caption_calls": 197,
+          "caption_gen_tokens_cap": 12608,
+          "caption_s": 357.76832011697115,
+          "n_caption_cached": 0,
+          "n_consolidation_calls": 17,
+          "consolidation_prompt_tokens": 26421,
+          "consolidation_gen_tokens": 4131,
+          "consolidation_gen_tokens_cap": 4174,
+          "consolidation_s": 91.5827060000156,
+          "n_summary_cached": 0,
+          "full_tokens": 7392,
+          "store_token_ceiling": 4435,
+          "header_tokens": 254,
+          "n_notes_trimmed": 0,
+          "budget_version": "v2",
+          "budget": {
+            "store_ratio": 0.6,
+            "chunk_input_tokens": 1500,
+            "min_new_tokens": 32,
+            "version": "v2"
+          },
+          "stored_tokens": 4384
+        },
+        "full_context_tokens": 7392
+      },
+      "store_s": 451.7826473749883,
+      "n_calls": 80
+    },
+    "DIF_50": {
+      "n": 81,
+      "n_total": 81,
+      "acc": 0.06893004115226337,
+      "f1": 0.08333333333333333,
+      "by_type": {
+        "Single‑Hop": {
+          "count": 14,
+          "acc": 0.14285714285714285,
+          "f1": 0.15384615384615383
+        },
+        "adversarial": {
+          "count": 20,
+          "acc": 0.0,
+          "f1": 0.0
+        },
+        "Multi‑Hop": {
+          "count": 3,
+          "acc": 0.3333333333333333,
+          "f1": 0.3333333333333333
+        },
+        "Inducing": {
+          "count": 16,
+          "acc": 0.0,
+          "f1": 0.0
+        },
+        "Spatial": {
+          "count": 12,
+          "acc": 0.048611111111111105,
+          "f1": 0.0486111111111111
+        },
+        "Time": {
+          "count": 7,
+          "acc": 0.2857142857142857,
+          "f1": 0.2857142857142857
+        },
+        "Logical": {
+          "count": 9,
+          "acc": 0.0,
+          "f1": 0.0
+        }
+      },
+      "footprint": {
+        "items": 17,
+        "images": 0,
+        "bytes": 39536,
+        "tokens": 4384,
+        "offline": {
+          "n_caption_calls": 197,
+          "caption_gen_tokens_cap": 12608,
+          "caption_s": 357.76832011697115,
+          "n_caption_cached": 197,
+          "n_consolidation_calls": 17,
+          "consolidation_prompt_tokens": 26421,
+          "consolidation_gen_tokens": 4131,
+          "consolidation_gen_tokens_cap": 4174,
+          "consolidation_s": 91.5827060000156,
+          "n_summary_cached": 17,
+          "full_tokens": 7392,
+          "store_token_ceiling": 4435,
+          "header_tokens": 254,
+          "n_notes_trimmed": 0,
+          "budget_version": "v2",
+          "budget": {
+            "store_ratio": 0.6,
+            "chunk_input_tokens": 1500,
+            "min_new_tokens": 32,
+            "version": "v2"
+          },
+          "stored_tokens": 4384
+        },
+        "full_context_tokens": 7392
+      },
+      "store_s": 0.3435107079858426,
+      "n_calls": 81
+    }
+  },
+  "n_vlm_calls": 161,
+  "latency_per_call_s": 2.9434282373299285,
+  "latency_per_question_s": 2.9434282373299285,
+  "mean_prompt_tokens_per_call": 2751.7080745341614,
+  "memory_footprint_total": {
+    "items": 17,
+    "images": 0,
+    "bytes": 39536,
+    "tokens": 4384,
+    "offline": {
+      "n_caption_calls": 197,
+      "caption_gen_tokens_cap": 12608,
+      "caption_s": 357.76832011697115,
+      "n_caption_cached": 0,
+      "n_consolidation_calls": 17,
+      "consolidation_prompt_tokens": 26421,
+      "consolidation_gen_tokens": 4131,
+      "consolidation_gen_tokens_cap": 4174,
+      "consolidation_s": 91.5827060000156,
+      "n_summary_cached": 0,
+      "full_tokens": 7392,
+      "store_token_ceiling": 4435,
+      "header_tokens": 254,
+      "n_notes_trimmed": 0,
+      "budget_version": "v2",
+      "budget": {
+        "store_ratio": 0.6,
+        "chunk_input_tokens": 1500,
+        "min_new_tokens": 32,
+        "version": "v2"
+      },
+      "stored_tokens": 4384
+    },
+    "full_context_tokens": 7392
+  },
+  "wall_clock_s": 935.4452272499911,
+  "peak_rss_gb": 2.56707763671875,
+  "peak_mlx_gb": 3.7602346315979958,
+  "cost_usd": 0.0,
+  "trajectory": "data/raw/emembench/log/seed1/randompolicy_200steps_10rounds_20261211-085428",
+  "config": {
+    "cmd": "answer",
+    "seed": 1,
+    "difficulties": [
+      -1,
+      50
+    ],
+    "baseline": "summ_rag",
+    "nt_mechs": "",
+    "nt_notes": "leve",
+    "nt_flags": "",
+    "sleep_ablation": "",
+    "sleep_seed": null,
+    "sleep_no_prio": false,
+    "sleep_no_graph": false,
+    "sleep_prune": "priority",
+    "tag": "",
+    "sleep_version": "h2v1",
+    "sleep_separation": "session",
+    "store_ratio": 0.6,
+    "chunk_input_tokens": 1500,
+    "summ_top_k": 3,
+    "summ_token_budget": 16000,
+    "model": "/Users/naubergois/Projetos/sono-memoria-agentes-vlm2/models/gemma-3-4b-it-4bit",
+    "image_max_side": 1536,
+    "frame_side": 192,
+    "mosaic_cols": 10,
+    "mosaic_cell": 160,
+    "mosaic_per_image": 200,
+    "mosaic_per_batch": 10,
+    "batch_size": 1,
+    "top_k": 10,
+    "max_tokens": 96,
+    "n_per_dif": 0,
+    "sample_seed": 0,
+    "out": "experiments/2026-12-18_replicacao_vlm2/emembench_s1",
+    "fake_vlm": false
+  },
+  "env": {
+    "python": "3.11.18",
+    "platform": "macOS-27.0-arm64-arm-64bit",
+    "machine": "arm64",
+    "torch": "2.15.0",
+    "mlx": "0.32.5",
+    "mlx_vlm": "0.8.4",
+    "transformers": "5.27.0",
+    "sentence_transformers": "6.3.0",
+    "numpy": "2.4.6",
+    "crafter": null,
+    "mps_available": true,
+    "cpu": "Apple M6",
+    "ram_gb": 16.0,
+    "git_commit": "b7250bd836e8ff041312472176941d4a6488cbf4"
+  }
+}

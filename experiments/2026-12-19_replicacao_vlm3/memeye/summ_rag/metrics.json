@@ -1,0 +1,480 @@
+{
+  "benchmark": "memeye",
+  "baseline": "summ_rag",
+  "n_questions": 371,
+  "n_vlm_calls": 1484,
+  "primary_metric": "debiased MCQ EM over rotations",
+  "primary": 0.36859838274932616,
+  "em": 0.36859838274932616,
+  "extra": {
+    "strict_all_rotations": 0.11590296495956873,
+    "valid_choice": 0.9973045822102425
+  },
+  "by_point": {
+    "X1Y1": {
+      "n": 10,
+      "score": 0.425
+    },
+    "X1Y2": {
+      "n": 30,
+      "score": 0.31666666666666665
+    },
+    "X1Y3": {
+      "n": 8,
+      "score": 0.625
+    },
+    "X2Y1": {
+      "n": 15,
+      "score": 0.5333333333333333
+    },
+    "X2Y2": {
+      "n": 28,
+      "score": 0.4642857142857143
+    },
+    "X2Y3": {
+      "n": 5,
+      "score": 0.2
+    },
+    "X3Y1": {
+      "n": 74,
+      "score": 0.3614864864864865
+    },
+    "X3Y2": {
+      "n": 59,
+      "score": 0.3771186440677966
+    },
+    "X3Y3": {
+      "n": 9,
+      "score": 0.3055555555555556
+    },
+    "X4Y1": {
+      "n": 20,
+      "score": 0.5
+    },
+    "X4Y2": {
+      "n": 87,
+      "score": 0.3132183908045977
+    },
+    "X4Y3": {
+      "n": 26,
+      "score": 0.2692307692307692
+    }
+  },
+  "latency_per_question_s": 3.5708266963320594,
+  "latency_per_call_s": 0.8927066740830149,
+  "mean_prompt_tokens_per_call": 1735.0134770889488,
+  "memory_footprint_total": {
+    "items": 236,
+    "images": 0,
+    "bytes": 560354,
+    "tokens": 65784
+  },
+  "store_time_s": 2278.741102459986,
+  "wall_clock_s": 3715.58050833398,
+  "peak_rss_gb": 0.56915283203125,
+  "peak_mlx_gb": 3.501621451228857,
+  "cost_usd": 0.0,
+  "per_task": {
+    "Brand_Memory_Test": {
+      "n_questions": 29,
+      "n_total_questions": 29,
+      "store_s": 159.1667602089874,
+      "footprint": {
+        "items": 42,
+        "images": 0,
+        "bytes": 77428,
+        "tokens": 5054
+      },
+      "caption_stats": {
+        "n_captioned": 30,
+        "n_cached": 0,
+        "caption_time_s": 67.25165375001961
+      },
+      "offline": {
+        "n_caption_calls": 30,
+        "caption_gen_tokens_cap": 2880,
+        "caption_s": 67.25165375001961,
+        "n_caption_cached": 0,
+        "n_consolidation_calls": 42,
+        "consolidation_prompt_tokens": 36391,
+        "consolidation_gen_tokens": 3690,
+        "consolidation_gen_tokens_cap": 3690,
+        "consolidation_s": 84.6638655399147,
+        "n_summary_cached": 0,
+        "full_tokens": 8459,
+        "store_token_ceiling": 5075,
+        "header_tokens": 1368,
+        "n_notes_trimmed": 0,
+        "budget_version": "v2",
+        "budget": {
+          "store_ratio": 0.6,
+          "chunk_input_tokens": 1500,
+          "min_new_tokens": 32,
+          "version": "v2"
+        },
+        "stored_tokens": 5054
+      },
+      "n_units": 72,
+      "n_images": 30
+    },
+    "Card_Playlog_Test": {
+      "n_questions": 48,
+      "n_total_questions": 48,
+      "store_s": 170.93318733401247,
+      "footprint": {
+        "items": 8,
+        "images": 0,
+        "bytes": 25911,
+        "tokens": 4837
+      },
+      "caption_stats": {
+        "n_captioned": 30,
+        "n_cached": 0,
+        "caption_time_s": 67.22064441497787
+      },
+      "offline": {
+        "n_caption_calls": 30,
+        "caption_gen_tokens_cap": 2880,
+        "caption_s": 67.22064441497787,
+        "n_caption_cached": 0,
+        "n_consolidation_calls": 8,
+        "consolidation_prompt_tokens": 13666,
+        "consolidation_gen_tokens": 4589,
+        "consolidation_gen_tokens_cap": 4589,
+        "consolidation_s": 96.74753529005102,
+        "n_summary_cached": 0,
+        "full_tokens": 8067,
+        "store_token_ceiling": 4840,
+        "header_tokens": 248,
+        "n_notes_trimmed": 0,
+        "budget_version": "v2",
+        "budget": {
+          "store_ratio": 0.6,
+          "chunk_input_tokens": 1500,
+          "min_new_tokens": 32,
+          "version": "v2"
+        },
+        "stored_tokens": 4837
+      },
+      "n_units": 30,
+      "n_images": 30
+    },
+    "Cartoon_Entertainment_Companion": {
+      "n_questions": 76,
+      "n_total_questions": 76,
+      "store_s": 565.415787542006,
+      "footprint": {
+        "items": 97,
+        "images": 0,
+        "bytes": 209668,
+        "tokens": 19771
+      },
+      "caption_stats": {
+        "n_captioned": 87,
+        "n_cached": 0,
+        "caption_time_s": 182.38890525192255
+      },
+      "offline": {
+        "n_caption_calls": 87,
+        "caption_gen_tokens_cap": 8352,
+        "caption_s": 182.38890525192255,
+        "n_caption_cached": 0,
+        "n_consolidation_calls": 97,
+        "consolidation_prompt_tokens": 96478,
+        "consolidation_gen_tokens": 16396,
+        "consolidation_gen_tokens_cap": 16544,
+        "consolidation_s": 362.9472805010446,
+        "n_summary_cached": 0,
+        "full_tokens": 33283,
+        "store_token_ceiling": 19969,
+        "header_tokens": 3392,
+        "n_notes_trimmed": 3,
+        "budget_version": "v2",
+        "budget": {
+          "store_ratio": 0.6,
+          "chunk_input_tokens": 1500,
+          "min_new_tokens": 32,
+          "version": "v2"
+        },
+        "stored_tokens": 19771
+      },
+      "n_units": 299,
+      "n_images": 87
+    },
+    "Home_Renovation_Interior_Design": {
+      "n_questions": 52,
+      "n_total_questions": 52,
+      "store_s": 445.4436093750119,
+      "footprint": {
+        "items": 13,
+        "images": 0,
+        "bytes": 57111,
+        "tokens": 11374
+      },
+      "caption_stats": {
+        "n_captioned": 89,
+        "n_cached": 0,
+        "caption_time_s": 211.87037587404484
+      },
+      "offline": {
+        "n_caption_calls": 89,
+        "caption_gen_tokens_cap": 8544,
+        "caption_s": 211.87037587404484,
+        "n_caption_cached": 0,
+        "n_consolidation_calls": 13,
+        "consolidation_prompt_tokens": 24052,
+        "consolidation_gen_tokens": 10970,
+        "consolidation_gen_tokens_cap": 10970,
+        "consolidation_s": 207.83488533311174,
+        "n_summary_cached": 0,
+        "full_tokens": 18983,
+        "store_token_ceiling": 11389,
+        "header_tokens": 414,
+        "n_notes_trimmed": 0,
+        "budget_version": "v2",
+        "budget": {
+          "store_ratio": 0.6,
+          "chunk_input_tokens": 1500,
+          "min_new_tokens": 32,
+          "version": "v2"
+        },
+        "stored_tokens": 11374
+      },
+      "n_units": 120,
+      "n_images": 89
+    },
+    "Multi-Scene_Visual_Case_Archive_Assistant": {
+      "n_questions": 50,
+      "n_total_questions": 50,
+      "store_s": 277.0412727499788,
+      "footprint": {
+        "items": 15,
+        "images": 0,
+        "bytes": 49603,
+        "tokens": 8504
+      },
+      "caption_stats": {
+        "n_captioned": 57,
+        "n_cached": 0,
+        "caption_time_s": 105.74379079087521
+      },
+      "offline": {
+        "n_caption_calls": 57,
+        "caption_gen_tokens_cap": 5472,
+        "caption_s": 105.74379079087521,
+        "n_caption_cached": 0,
+        "n_consolidation_calls": 15,
+        "consolidation_prompt_tokens": 24644,
+        "consolidation_gen_tokens": 7999,
+        "consolidation_gen_tokens_cap": 8010,
+        "consolidation_s": 150.6773894590442,
+        "n_summary_cached": 0,
+        "full_tokens": 14205,
+        "store_token_ceiling": 8523,
+        "header_tokens": 507,
+        "n_notes_trimmed": 1,
+        "budget_version": "v2",
+        "budget": {
+          "store_ratio": 0.6,
+          "chunk_input_tokens": 1500,
+          "min_new_tokens": 32,
+          "version": "v2"
+        },
+        "stored_tokens": 8504
+      },
+      "n_units": 117,
+      "n_images": 57
+    },
+    "Outdoor_Navigation_Route_Memory_Assistant": {
+      "n_questions": 28,
+      "n_total_questions": 28,
+      "store_s": 159.80844024999533,
+      "footprint": {
+        "items": 10,
+        "images": 0,
+        "bytes": 28492,
+        "tokens": 4172
+      },
+      "caption_stats": {
+        "n_captioned": 40,
+        "n_cached": 0,
+        "caption_time_s": 78.18743524892488
+      },
+      "offline": {
+        "n_caption_calls": 40,
+        "caption_gen_tokens_cap": 3840,
+        "caption_s": 78.18743524892488,
+        "n_caption_cached": 0,
+        "n_consolidation_calls": 10,
+        "consolidation_prompt_tokens": 14007,
+        "consolidation_gen_tokens": 3841,
+        "consolidation_gen_tokens_cap": 3841,
+        "consolidation_s": 73.19002650000039,
+        "n_summary_cached": 0,
+        "full_tokens": 6956,
+        "store_token_ceiling": 4173,
+        "header_tokens": 332,
+        "n_notes_trimmed": 0,
+        "budget_version": "v2",
+        "budget": {
+          "store_ratio": 0.6,
+          "chunk_input_tokens": 1500,
+          "min_new_tokens": 32,
+          "version": "v2"
+        },
+        "stored_tokens": 4172
+      },
+      "n_units": 60,
+      "n_images": 40
+    },
+    "Personal_Health_Dashboard_Assistant": {
+      "n_questions": 51,
+      "n_total_questions": 51,
+      "store_s": 327.69126562500605,
+      "footprint": {
+        "items": 12,
+        "images": 0,
+        "bytes": 43587,
+        "tokens": 8220
+      },
+      "caption_stats": {
+        "n_captioned": 62,
+        "n_cached": 0,
+        "caption_time_s": 130.56846008912544
+      },
+      "offline": {
+        "n_caption_calls": 62,
+        "caption_gen_tokens_cap": 5952,
+        "caption_s": 130.56846008912544,
+        "n_caption_cached": 0,
+        "n_consolidation_calls": 12,
+        "consolidation_prompt_tokens": 19701,
+        "consolidation_gen_tokens": 7822,
+        "consolidation_gen_tokens_cap": 8036,
+        "consolidation_s": 174.7353469580121,
+        "n_summary_cached": 0,
+        "full_tokens": 14074,
+        "store_token_ceiling": 8444,
+        "header_tokens": 403,
+        "n_notes_trimmed": 0,
+        "budget_version": "v2",
+        "budget": {
+          "store_ratio": 0.6,
+          "chunk_input_tokens": 1500,
+          "min_new_tokens": 32,
+          "version": "v2"
+        },
+        "stored_tokens": 8220
+      },
+      "n_units": 97,
+      "n_images": 62
+    },
+    "Social_Chat_Memory_Test": {
+      "n_questions": 37,
+      "n_total_questions": 37,
+      "store_s": 173.24077937498805,
+      "footprint": {
+        "items": 39,
+        "images": 0,
+        "bytes": 68554,
+        "tokens": 3852
+      },
+      "caption_stats": {
+        "n_captioned": 43,
+        "n_cached": 0,
+        "caption_time_s": 96.08239704091102
+      },
+      "offline": {
+        "n_caption_calls": 43,
+        "caption_gen_tokens_cap": 4128,
+        "caption_s": 96.08239704091102,
+        "n_caption_cached": 0,
+        "n_consolidation_calls": 39,
+        "consolidation_prompt_tokens": 32930,
+        "consolidation_gen_tokens": 2647,
+        "consolidation_gen_tokens_cap": 2647,
+        "consolidation_s": 65.33925146010006,
+        "n_summary_cached": 0,
+        "full_tokens": 6471,
+        "store_token_ceiling": 3882,
+        "header_tokens": 1212,
+        "n_notes_trimmed": 1,
+        "budget_version": "v2",
+        "budget": {
+          "store_ratio": 0.6,
+          "chunk_input_tokens": 1500,
+          "min_new_tokens": 32,
+          "version": "v2"
+        },
+        "stored_tokens": 3852
+      },
+      "n_units": 53,
+      "n_images": 43
+    }
+  },
+  "budget_ok_all_tasks": true,
+  "offline_cost_total": {
+    "n_caption_calls": 438,
+    "n_caption_cached": 0,
+    "caption_gen_tokens_cap": 42048,
+    "caption_s": 939.3136624608014,
+    "n_consolidation_calls": 236,
+    "consolidation_prompt_tokens": 261869,
+    "consolidation_gen_tokens": 57954,
+    "consolidation_gen_tokens_cap": 58327,
+    "consolidation_s": 1216.1355810412788,
+    "n_summary_cached": 0,
+    "full_tokens": 110498,
+    "store_token_ceiling": 66295,
+    "stored_tokens": 65784,
+    "header_tokens": 7876,
+    "n_notes_trimmed": 5
+  },
+  "config": {
+    "benchmark": "memeye",
+    "baseline": "summ_rag",
+    "nt_mechs": "",
+    "nt_notes": "leve",
+    "nt_flags": "",
+    "sleep_ablation": "",
+    "sleep_seed": null,
+    "sleep_no_prio": false,
+    "sleep_no_graph": false,
+    "sleep_prune": "priority",
+    "tag": "",
+    "sleep_version": "h2v1",
+    "sleep_separation": "session",
+    "answer_style": "default",
+    "tasks": null,
+    "n_per_task": 0,
+    "seed": 0,
+    "model": "/Users/naubergois/Projetos/sono-memoria-agentes-vlm3/models/Ministral-3-3B-Instruct-2512-4bit",
+    "image_max_side": 384,
+    "token_budget": 24000,
+    "top_k": 10,
+    "max_tokens": 96,
+    "rotations": 4,
+    "store_ratio": 0.6,
+    "chunk_input_tokens": 1500,
+    "summ_top_k": 3,
+    "summ_token_budget": 16000,
+    "out": "/Users/naubergois/Projetos/sono-memoria-agentes-nt/experiments/2026-12-19_replicacao_vlm3/memeye",
+    "fake_vlm": false
+  },
+  "env": {
+    "python": "3.11.18",
+    "platform": "macOS-27.0-arm64-arm-64bit",
+    "machine": "arm64",
+    "torch": "2.15.0",
+    "mlx": "0.32.5",
+    "mlx_vlm": "0.8.4",
+    "transformers": "5.27.0",
+    "sentence_transformers": "6.3.0",
+    "numpy": "2.4.6",
+    "crafter": null,
+    "mps_available": true,
+    "cpu": "Apple M6",
+    "ram_gb": 16.0,
+    "git_commit": "8fe1b718b96e246afa6704e9c25c9e91e0e118da"
+  }
+}

@@ -18,7 +18,7 @@ In this work, we formulate compressed visual episodic memory fidelity as a **mul
 
 - This manuscript is original, has not been published previously, and is not under consideration for publication elsewhere.
 - All numeric values, tables, figures, and citations in the LaTeX manuscript are verified by an automated audit script (audit_manuscript.py) directly against primary experimental outputs.
-- Pre-registration protocols, analysis code, and reproducibility documentation will be released in a public repository with a persistent DOI (respecting upstream benchmark licenses, including EMemBench's CC BY-NC 4.0).
+- Pre-registration protocols, experimental outputs, analysis code, and reproducibility documentation are publicly available at https://github.com/naubergois/sono-memoria-agentes and will be archived with a persistent DOI (respecting upstream benchmark licenses, including EMemBench's CC BY-NC 4.0).
 
 Sincerely,
 

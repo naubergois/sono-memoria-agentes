@@ -1,0 +1,7 @@
+[dedupe] difficulty = -1, removed duplicates: 188 -> 167
+Wrote 81 QA items to /Users/naubergois/Projetos/sono-memoria-agentes/data/raw/emembench/generated_qa/seed7/randompolicy_200steps_10rounds_20261218-070109/DIF_-1/qa.jsonl
+Wrote context for 200 steps to /Users/naubergois/Projetos/sono-memoria-agentes/data/raw/emembench/generated_qa/seed7/randompolicy_200steps_10rounds_20261218-070109/DIF_-1/qa_context.json
+Wrote dynamic maps for 8 steps to /Users/naubergois/Projetos/sono-memoria-agentes/data/raw/emembench/generated_qa/seed7/randompolicy_200steps_10rounds_20261218-070109/DIF_-1/dynamic_maps.txt
+Wrote 83 QA items to /Users/naubergois/Projetos/sono-memoria-agentes/data/raw/emembench/generated_qa/seed7/randompolicy_200steps_10rounds_20261218-070109/DIF_50/qa.jsonl
+Wrote context for 200 steps to /Users/naubergois/Projetos/sono-memoria-agentes/data/raw/emembench/generated_qa/seed7/randompolicy_200steps_10rounds_20261218-070109/DIF_50/qa_context.json
+Wrote dynamic maps for 8 steps to /Users/naubergois/Projetos/sono-memoria-agentes/data/raw/emembench/generated_qa/seed7/randompolicy_200steps_10rounds_20261218-070109/DIF_50/dynamic_maps.txt

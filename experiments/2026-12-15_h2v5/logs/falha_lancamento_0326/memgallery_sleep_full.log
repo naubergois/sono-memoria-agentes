@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/Users/naubergois/Projetos/sono-memoria-agentes-v5/eval/run_dialog_bench.py", line 278, in <module>
+    main()
+  File "/Users/naubergois/Projetos/sono-memoria-agentes-v5/eval/run_dialog_bench.py", line 152, in main
+    vlm = MLXVLM(args.model, image_max_side=args.image_max_side, cache_dir=str(ROOT / "data/cache/img"),
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/naubergois/Projetos/sono-memoria-agentes-v5/src/sono/vlm.py", line 60, in __init__
+    self.model, self.processor = load(model_path)
+                                 ^^^^^^^^^^^^^^^^
+  File "/Users/naubergois/Projetos/sono-memoria-agentes/.venv/lib/python3.11/site-packages/mlx_vlm/utils.py", line 967, in load
+    model_path = get_model_path(
+                 ^^^^^^^^^^^^^^^
+  File "/Users/naubergois/Projetos/sono-memoria-agentes/.venv/lib/python3.11/site-packages/mlx_vlm/utils.py", line 397, in get_model_path
+    snapshot_download(
+  File "/Users/naubergois/Projetos/sono-memoria-agentes/.venv/lib/python3.11/site-packages/huggingface_hub/utils/_validators.py", line 85, in _inner_fn
+    validate_repo_id(arg_value)
+  File "/Users/naubergois/Projetos/sono-memoria-agentes/.venv/lib/python3.11/site-packages/huggingface_hub/utils/_validators.py", line 133, in validate_repo_id
+    raise HFValidationError(
+huggingface_hub.errors.HFValidationError: Repo id must be in the form 'repo_name' or 'namespace/repo_name': '/Users/naubergois/Projetos/sono-memoria-agentes-v5/models/Qwen3-VL-4B-Instruct-4bit'. Use `repo_type` argument if needed.

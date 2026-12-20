@@ -1,0 +1,26 @@
+start memeye/sleep_rag 2026-12-15 03:26:40
+done memeye/sleep_rag rc=1 2026-12-15 03:26:43
+start memgallery/sleep_rag 2026-12-15 03:26:43
+done memgallery/sleep_rag rc=1 2026-12-15 03:26:44
+start emembench_s1/sleep_rag 2026-12-15 03:26:44
+done emembench_s1/sleep_rag rc=1 2026-12-15 03:26:44
+start emembench_s2/sleep_rag 2026-12-15 03:26:44
+done emembench_s2/sleep_rag rc=1 2026-12-15 03:26:44
+start emembench_s3/sleep_rag 2026-12-15 03:26:44
+done emembench_s3/sleep_rag rc=1 2026-12-15 03:26:44
+start emembench_s4/sleep_rag 2026-12-15 03:26:44
+done emembench_s4/sleep_rag rc=1 2026-12-15 03:26:44
+RAG_DONE 2026-12-15 03:26:44
+start emembench_s1/sleep_full 2026-12-15 03:26:44
+done emembench_s1/sleep_full rc=1 2026-12-15 03:26:44
+start emembench_s2/sleep_full 2026-12-15 03:26:44
+done emembench_s2/sleep_full rc=1 2026-12-15 03:26:44
+start emembench_s3/sleep_full 2026-12-15 03:26:44
+done emembench_s3/sleep_full rc=1 2026-12-15 03:26:44
+start emembench_s4/sleep_full 2026-12-15 03:26:44
+done emembench_s4/sleep_full rc=1 2026-12-15 03:26:44
+start memgallery/sleep_full 2026-12-15 03:26:44
+done memgallery/sleep_full rc=1 2026-12-15 03:26:46
+start memeye/sleep_full 2026-12-15 03:26:46
+done memeye/sleep_full rc=1 2026-12-15 03:26:47
+H2V5_DONE 2026-12-15 03:26:47

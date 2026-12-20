@@ -1,0 +1,311 @@
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights:  50%|████▉     | 51/103 [00:00<00:00, 386.90it/s]Loading weights:  87%|████████▋ | 90/103 [00:00<00:00, 233.70it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 286.53it/s]
+/Users/naubergois/Projetos/sono-memoria-agentes-nt/src/sono/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  self.dim = self.m.get_sentence_embedding_dimension()
+[nt_rag] Academic_Animal_Pet_Research_Life q0 em=0.00 lat=1.8s ctx~861
+[nt_rag] Academic_Animal_Pet_Research_Life q1 em=0.00 lat=3.1s ctx~1418
+[nt_rag] Academic_Animal_Pet_Research_Life q2 em=1.00 lat=1.2s ctx~1334
+[nt_rag] Academic_Animal_Pet_Research_Life q3 em=0.00 lat=3.5s ctx~1986
+[nt_rag] Academic_Animal_Pet_Research_Life q4 em=0.00 lat=3.4s ctx~1418
+[nt_rag] Academic_Animal_Pet_Research_Life q5 em=0.00 lat=2.5s ctx~655
+[nt_rag] Academic_Animal_Pet_Research_Life q6 em=0.00 lat=3.2s ctx~1334
+[nt_rag] Academic_Animal_Pet_Research_Life q7 em=0.00 lat=1.1s ctx~1157
+[nt_rag] Academic_Animal_Pet_Research_Life q8 em=1.00 lat=1.0s ctx~1334
+[nt_rag] Academic_Animal_Pet_Research_Life q9 em=0.00 lat=2.2s ctx~655
+[nt_rag] Academic_Animal_Pet_Research_Life q10 em=0.00 lat=0.8s ctx~1157
+[nt_rag] Academic_Animal_Pet_Research_Life q11 em=0.00 lat=0.8s ctx~1145
+[nt_rag] Academic_Animal_Pet_Research_Life q12 em=1.00 lat=0.8s ctx~1201
+[nt_rag] Academic_Animal_Pet_Research_Life q13 em=1.00 lat=1.3s ctx~2003
+[nt_rag] Academic_Animal_Pet_Research_Life q14 em=0.00 lat=3.4s ctx~2126
+[nt_rag] Academic_Animal_Pet_Research_Life q15 em=0.00 lat=3.3s ctx~1984
+[nt_rag] Academic_Animal_Pet_Research_Life q16 em=0.00 lat=3.2s ctx~1984
+[nt_rag] Academic_Animal_Pet_Research_Life q17 em=0.00 lat=3.7s ctx~2391
+[nt_rag] Academic_Animal_Pet_Research_Life q18 em=1.00 lat=1.6s ctx~1984
+[nt_rag] Academic_Animal_Pet_Research_Life q19 em=0.00 lat=1.6s ctx~1760
+[nt_rag] Academic_Animal_Pet_Research_Life q20 em=0.00 lat=2.3s ctx~1678
+[nt_rag] Academic_Animal_Pet_Research_Life q21 em=0.00 lat=2.3s ctx~1105
+[nt_rag] Academic_Animal_Pet_Research_Life q22 em=1.00 lat=1.0s ctx~1470
+[nt_rag] Academic_Animal_Pet_Research_Life q23 em=0.00 lat=1.9s ctx~1441
+[nt_rag] Academic_Animal_Pet_Research_Life q24 em=1.00 lat=1.0s ctx~1418
+[nt_rag] Academic_Animal_Pet_Research_Life q25 em=1.00 lat=1.5s ctx~2523
+[nt_rag] Academic_Animal_Pet_Research_Life q26 em=0.00 lat=1.2s ctx~1839
+[nt_rag] Academic_Animal_Pet_Research_Life q27 em=0.00 lat=1.6s ctx~1902
+[nt_rag] Academic_Animal_Pet_Research_Life q28 em=0.00 lat=1.8s ctx~1839
+[nt_rag] Academic_Animal_Pet_Research_Life q29 em=1.00 lat=1.6s ctx~2525
+[nt_rag] Academic_Animal_Pet_Research_Life q30 em=0.00 lat=2.9s ctx~1418
+[nt_rag] Academic_Animal_Pet_Research_Life q31 em=0.00 lat=1.3s ctx~1058
+[nt_rag] Academic_Animal_Pet_Research_Life q32 em=0.00 lat=1.6s ctx~655
+[nt_rag] Academic_Animal_Pet_Research_Life q33 em=0.00 lat=2.4s ctx~655
+[nt_rag] Academic_Animal_Pet_Research_Life q34 em=0.00 lat=2.5s ctx~655
+[nt_rag] Academic_Animal_Pet_Research_Life q35 em=0.00 lat=2.3s ctx~861
+[nt_rag] Academic_Animal_Pet_Research_Life q36 em=1.00 lat=1.5s ctx~1888
+[nt_rag] Academic_Animal_Pet_Research_Life q37 em=0.00 lat=2.2s ctx~861
+[nt_rag] Academic_Animal_Pet_Research_Life q38 em=1.00 lat=0.7s ctx~861
+[nt_rag] Academic_Animal_Pet_Research_Life q39 em=0.00 lat=1.8s ctx~1218
+[nt_rag] Academic_Animal_Pet_Research_Life q40 em=1.00 lat=1.2s ctx~1418
+[nt_rag] Academic_Animal_Pet_Research_Life q41 em=1.00 lat=1.6s ctx~1650
+[nt_rag] Academic_Animal_Pet_Research_Life q42 em=0.00 lat=1.4s ctx~1005
+[nt_rag] Academic_Animal_Pet_Research_Life q43 em=0.00 lat=2.2s ctx~1914
+[nt_rag] Academic_Animal_Pet_Research_Life q44 em=0.00 lat=1.4s ctx~1502
+[nt_rag] Academic_Animal_Pet_Research_Life q45 em=1.00 lat=0.9s ctx~1293
+[nt_rag] Academic_Animal_Pet_Research_Life q46 em=1.00 lat=0.8s ctx~1160
+[nt_rag] Academic_Animal_Pet_Research_Life q47 em=0.00 lat=2.2s ctx~1401
+[nt_rag] Academic_Animal_Pet_Research_Life q48 em=1.00 lat=1.7s ctx~2056
+[nt_rag] Academic_Animal_Pet_Research_Life q49 em=1.00 lat=1.8s ctx~1985
+[nt_rag] Academic_Animal_Pet_Research_Life q50 em=1.00 lat=1.2s ctx~1502
+[nt_rag] Academic_Animal_Pet_Research_Life q51 em=1.00 lat=1.2s ctx~1789
+[nt_rag] Academic_Animal_Pet_Research_Life q52 em=0.00 lat=0.8s ctx~655
+[nt_rag] Academic_Animal_Pet_Research_Life q53 em=0.00 lat=2.3s ctx~1334
+[nt_rag] Academic_Animal_Pet_Research_Life q54 em=0.00 lat=2.4s ctx~1418
+[nt_rag] Academic_Animal_Pet_Research_Life q55 em=0.00 lat=0.8s ctx~1145
+[nt_rag] Academic_Animal_Pet_Research_Life q56 em=1.00 lat=1.2s ctx~1273
+[nt_rag] Academic_Animal_Pet_Research_Life q57 em=1.00 lat=0.9s ctx~1202
+[nt_rag] Academic_Animal_Pet_Research_Life q58 em=0.00 lat=2.7s ctx~1357
+[nt_rag] Academic_Animal_Pet_Research_Life q59 em=0.00 lat=2.7s ctx~1357
+[nt_rag] Academic_Animal_Pet_Research_Life q60 em=0.00 lat=2.5s ctx~1357
+[nt_rag] Academic_Animal_Pet_Research_Life q61 em=0.00 lat=2.5s ctx~1357
+[nt_rag] Academic_Animal_Pet_Research_Life q62 em=0.00 lat=2.1s ctx~1357
+[nt_rag] Academic_Animal_Pet_Research_Life q63 em=0.00 lat=1.9s ctx~1357
+[nt_rag] Academic_Animal_Pet_Research_Life q64 em=0.00 lat=2.0s ctx~1357
+[nt_rag] Academic_Animal_Pet_Research_Life q65 em=0.00 lat=2.4s ctx~1357
+[nt_rag] Academic_Animal_Pet_Research_Life q66 em=0.00 lat=0.9s ctx~1273
+[nt_rag] Academic_Animal_Pet_Research_Life q67 em=0.00 lat=1.9s ctx~1357
+[nt_rag] Academic_Animal_Pet_Research_Life q68 em=0.00 lat=1.8s ctx~1357
+[nt_rag] Academic_Animal_Pet_Research_Life q69 em=0.00 lat=3.0s ctx~1357
+[nt_rag] Academic_Animal_Pet_Research_Life q70 em=0.00 lat=2.4s ctx~1357
+[nt_rag] Academic_Animal_Pet_Research_Life q71 em=0.00 lat=1.6s ctx~1357
+[nt_rag] Academic_Animal_Pet_Research_Life q72 em=0.00 lat=2.7s ctx~1273
+[nt_rag] Academic_Animal_Pet_Research_Life q73 em=1.00 lat=1.1s ctx~1273
+[nt_rag] Academic_Animal_Pet_Research_Life q74 em=1.00 lat=1.3s ctx~1986
+[nt_rag] Academic_Animal_Pet_Research_Life q75 em=0.00 lat=2.4s ctx~1779
+[nt_rag] Academic_Animal_Pet_Research_Life q76 em=1.00 lat=1.4s ctx~1779
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights:   8%|▊         | 8/103 [00:00<00:01, 67.10it/s]Loading weights:  15%|█▍        | 15/103 [00:00<00:01, 67.24it/s]Loading weights:  33%|███▎      | 34/103 [00:00<00:00, 102.33it/s]Loading weights:  62%|██████▏   | 64/103 [00:00<00:00, 147.77it/s]Loading weights:  77%|███████▋  | 79/103 [00:00<00:00, 139.39it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 142.24it/s]
+/Users/naubergois/Projetos/sono-memoria-agentes-nt/src/sono/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  self.dim = self.m.get_sentence_embedding_dimension()
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q0 em=1.00 lat=1.9s ctx~1879
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q1 em=1.00 lat=1.8s ctx~2234
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q2 em=0.00 lat=1.7s ctx~2468
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q3 em=0.00 lat=3.0s ctx~2280
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q4 em=0.00 lat=2.8s ctx~1814
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q5 em=0.00 lat=1.4s ctx~1880
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q6 em=1.00 lat=1.5s ctx~1880
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q7 em=0.00 lat=1.4s ctx~1943
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q8 em=1.00 lat=1.2s ctx~1698
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q9 em=0.00 lat=3.1s ctx~2044
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q10 em=0.00 lat=2.9s ctx~1651
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q11 em=1.00 lat=1.1s ctx~1343
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q12 em=0.00 lat=1.6s ctx~1528
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q13 em=0.00 lat=2.5s ctx~1503
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q14 em=1.00 lat=1.4s ctx~1837
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q15 em=1.00 lat=1.2s ctx~1528
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q16 em=1.00 lat=1.3s ctx~1666
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q17 em=0.00 lat=2.7s ctx~1666
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q18 em=0.00 lat=1.7s ctx~1563
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q19 em=0.00 lat=2.3s ctx~1666
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q20 em=0.00 lat=3.5s ctx~1666
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q21 em=0.00 lat=3.5s ctx~1666
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q22 em=0.00 lat=3.7s ctx~1664
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q23 em=1.00 lat=1.4s ctx~1318
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q24 em=0.00 lat=2.6s ctx~1691
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q25 em=1.00 lat=1.5s ctx~1697
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q26 em=0.00 lat=2.2s ctx~1823
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q27 em=1.00 lat=1.7s ctx~1628
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q28 em=0.00 lat=3.3s ctx~1639
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q29 em=0.00 lat=2.0s ctx~1569
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q30 em=1.00 lat=1.3s ctx~1569
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q31 em=1.00 lat=1.1s ctx~1503
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q32 em=0.00 lat=3.1s ctx~2358
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q33 em=1.00 lat=1.3s ctx~1960
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q34 em=0.00 lat=3.2s ctx~1880
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q35 em=0.00 lat=3.3s ctx~1620
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q36 em=1.00 lat=1.4s ctx~2068
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q37 em=0.00 lat=3.3s ctx~1960
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q38 em=1.00 lat=1.5s ctx~1767
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q39 em=0.00 lat=2.2s ctx~1715
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q40 em=0.00 lat=2.0s ctx~2063
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q41 em=0.00 lat=2.5s ctx~1960
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q42 em=0.00 lat=2.4s ctx~1990
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q43 em=1.00 lat=1.4s ctx~1823
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q44 em=1.00 lat=1.5s ctx~2032
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q45 em=0.00 lat=3.3s ctx~2227
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q46 em=0.00 lat=3.1s ctx~2227
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q47 em=0.00 lat=3.2s ctx~2227
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q48 em=0.00 lat=3.9s ctx~2227
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q49 em=0.00 lat=2.9s ctx~2227
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q50 em=0.00 lat=1.2s ctx~1889
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q51 em=0.00 lat=3.3s ctx~2227
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q52 em=0.00 lat=3.9s ctx~2227
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q53 em=0.00 lat=3.9s ctx~2227
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q54 em=0.00 lat=4.0s ctx~2227
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q55 em=0.00 lat=3.9s ctx~2227
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q56 em=0.00 lat=3.0s ctx~2227
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q57 em=0.00 lat=3.3s ctx~1551
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q58 em=0.00 lat=3.2s ctx~1626
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q59 em=1.00 lat=1.3s ctx~1357
+[nt_rag] Fashion_Personal_Care_Lifestyle_Shopping q60 em=1.00 lat=1.5s ctx~1943
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights:   5%|▍         | 5/103 [00:00<00:02, 38.07it/s]Loading weights:  17%|█▋        | 18/103 [00:00<00:01, 60.93it/s]Loading weights:  46%|████▌     | 47/103 [00:00<00:00, 139.15it/s]Loading weights:  62%|██████▏   | 64/103 [00:00<00:00, 90.24it/s] Loading weights: 100%|██████████| 103/103 [00:00<00:00, 144.68it/s]
+/Users/naubergois/Projetos/sono-memoria-agentes-nt/src/sono/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  self.dim = self.m.get_sentence_embedding_dimension()
+[nt_rag] Home_Repair_Maintenance_Cleaning q0 em=0.00 lat=3.6s ctx~1428
+[nt_rag] Home_Repair_Maintenance_Cleaning q1 em=1.00 lat=1.4s ctx~1481
+[nt_rag] Home_Repair_Maintenance_Cleaning q2 em=1.00 lat=1.5s ctx~1955
+[nt_rag] Home_Repair_Maintenance_Cleaning q3 em=0.00 lat=2.5s ctx~2297
+[nt_rag] Home_Repair_Maintenance_Cleaning q4 em=0.00 lat=3.2s ctx~1991
+[nt_rag] Home_Repair_Maintenance_Cleaning q5 em=0.00 lat=3.0s ctx~1991
+[nt_rag] Home_Repair_Maintenance_Cleaning q6 em=0.00 lat=1.5s ctx~1794
+[nt_rag] Home_Repair_Maintenance_Cleaning q7 em=1.00 lat=1.1s ctx~1414
+[nt_rag] Home_Repair_Maintenance_Cleaning q8 em=0.00 lat=3.1s ctx~1428
+[nt_rag] Home_Repair_Maintenance_Cleaning q9 em=0.00 lat=3.4s ctx~2063
+[nt_rag] Home_Repair_Maintenance_Cleaning q10 em=1.00 lat=1.3s ctx~1428
+[nt_rag] Home_Repair_Maintenance_Cleaning q11 em=0.00 lat=3.3s ctx~1808
+[nt_rag] Home_Repair_Maintenance_Cleaning q12 em=1.00 lat=1.3s ctx~1808
+[nt_rag] Home_Repair_Maintenance_Cleaning q13 em=0.00 lat=3.1s ctx~2036
+[nt_rag] Home_Repair_Maintenance_Cleaning q14 em=1.00 lat=1.4s ctx~2036
+[nt_rag] Home_Repair_Maintenance_Cleaning q15 em=0.00 lat=1.1s ctx~1682
+[nt_rag] Home_Repair_Maintenance_Cleaning q16 em=0.00 lat=2.0s ctx~1331
+[nt_rag] Home_Repair_Maintenance_Cleaning q17 em=1.00 lat=1.0s ctx~1331
+[nt_rag] Home_Repair_Maintenance_Cleaning q18 em=0.00 lat=2.2s ctx~677
+[nt_rag] Home_Repair_Maintenance_Cleaning q19 em=0.00 lat=1.3s ctx~1302
+[nt_rag] Home_Repair_Maintenance_Cleaning q20 em=0.00 lat=2.3s ctx~1971
+[nt_rag] Home_Repair_Maintenance_Cleaning q21 em=1.00 lat=1.7s ctx~2253
+[nt_rag] Home_Repair_Maintenance_Cleaning q22 em=0.00 lat=1.9s ctx~1955
+[nt_rag] Home_Repair_Maintenance_Cleaning q23 em=1.00 lat=1.0s ctx~1325
+[nt_rag] Home_Repair_Maintenance_Cleaning q24 em=0.00 lat=2.4s ctx~1128
+[nt_rag] Home_Repair_Maintenance_Cleaning q25 em=0.00 lat=3.0s ctx~1775
+[nt_rag] Home_Repair_Maintenance_Cleaning q26 em=1.00 lat=1.5s ctx~1811
+[nt_rag] Home_Repair_Maintenance_Cleaning q27 em=0.00 lat=2.0s ctx~1168
+[nt_rag] Home_Repair_Maintenance_Cleaning q28 em=0.00 lat=3.3s ctx~2332
+[nt_rag] Home_Repair_Maintenance_Cleaning q29 em=0.00 lat=2.2s ctx~1894
+[nt_rag] Home_Repair_Maintenance_Cleaning q30 em=0.00 lat=2.0s ctx~1853
+[nt_rag] Home_Repair_Maintenance_Cleaning q31 em=1.00 lat=1.3s ctx~1429
+[nt_rag] Home_Repair_Maintenance_Cleaning q32 em=1.00 lat=1.7s ctx~2375
+[nt_rag] Home_Repair_Maintenance_Cleaning q33 em=1.00 lat=1.4s ctx~1794
+[nt_rag] Home_Repair_Maintenance_Cleaning q34 em=0.00 lat=1.6s ctx~1803
+[nt_rag] Home_Repair_Maintenance_Cleaning q35 em=1.00 lat=1.0s ctx~1462
+[nt_rag] Home_Repair_Maintenance_Cleaning q36 em=0.00 lat=2.9s ctx~1750
+[nt_rag] Home_Repair_Maintenance_Cleaning q37 em=0.00 lat=3.3s ctx~2465
+[nt_rag] Home_Repair_Maintenance_Cleaning q38 em=0.00 lat=1.5s ctx~2130
+[nt_rag] Home_Repair_Maintenance_Cleaning q39 em=0.00 lat=2.6s ctx~1124
+[nt_rag] Home_Repair_Maintenance_Cleaning q40 em=0.00 lat=3.2s ctx~1876
+[nt_rag] Home_Repair_Maintenance_Cleaning q41 em=1.00 lat=1.0s ctx~1124
+[nt_rag] Home_Repair_Maintenance_Cleaning q42 em=1.00 lat=1.3s ctx~1870
+[nt_rag] Home_Repair_Maintenance_Cleaning q43 em=0.00 lat=3.3s ctx~1646
+[nt_rag] Home_Repair_Maintenance_Cleaning q44 em=0.00 lat=3.4s ctx~1646
+[nt_rag] Home_Repair_Maintenance_Cleaning q45 em=0.00 lat=3.4s ctx~1800
+[nt_rag] Home_Repair_Maintenance_Cleaning q46 em=0.00 lat=1.8s ctx~1646
+[nt_rag] Home_Repair_Maintenance_Cleaning q47 em=0.00 lat=3.1s ctx~2301
+[nt_rag] Home_Repair_Maintenance_Cleaning q48 em=0.00 lat=1.7s ctx~1686
+[nt_rag] Home_Repair_Maintenance_Cleaning q49 em=0.00 lat=2.9s ctx~1293
+[nt_rag] Home_Repair_Maintenance_Cleaning q50 em=0.00 lat=3.0s ctx~2276
+[nt_rag] Home_Repair_Maintenance_Cleaning q51 em=1.00 lat=1.2s ctx~1509
+[nt_rag] Home_Repair_Maintenance_Cleaning q52 em=0.00 lat=3.6s ctx~2202
+[nt_rag] Home_Repair_Maintenance_Cleaning q53 em=0.00 lat=3.4s ctx~1750
+[nt_rag] Home_Repair_Maintenance_Cleaning q54 em=1.00 lat=1.3s ctx~1384
+[nt_rag] Home_Repair_Maintenance_Cleaning q55 em=1.00 lat=0.9s ctx~1112
+[nt_rag] Home_Repair_Maintenance_Cleaning q56 em=0.00 lat=3.5s ctx~1888
+[nt_rag] Home_Repair_Maintenance_Cleaning q57 em=0.00 lat=2.9s ctx~1799
+[nt_rag] Home_Repair_Maintenance_Cleaning q58 em=1.00 lat=1.5s ctx~1674
+[nt_rag] Home_Repair_Maintenance_Cleaning q59 em=0.00 lat=1.8s ctx~1366
+[nt_rag] Home_Repair_Maintenance_Cleaning q60 em=0.00 lat=1.0s ctx~945
+[nt_rag] Home_Repair_Maintenance_Cleaning q61 em=1.00 lat=1.1s ctx~1419
+[nt_rag] Home_Repair_Maintenance_Cleaning q62 em=0.00 lat=2.9s ctx~1297
+[nt_rag] Home_Repair_Maintenance_Cleaning q63 em=0.00 lat=3.0s ctx~1341
+[nt_rag] Home_Repair_Maintenance_Cleaning q64 em=0.00 lat=3.7s ctx~1857
+[nt_rag] Home_Repair_Maintenance_Cleaning q65 em=0.00 lat=1.6s ctx~1187
+[nt_rag] Home_Repair_Maintenance_Cleaning q66 em=0.00 lat=2.0s ctx~1914
+[nt_rag] Home_Repair_Maintenance_Cleaning q67 em=1.00 lat=1.3s ctx~1486
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights:   9%|▊         | 9/103 [00:00<00:01, 60.98it/s]Loading weights:  16%|█▌        | 16/103 [00:00<00:02, 29.34it/s]Loading weights:  35%|███▍      | 36/103 [00:00<00:00, 69.84it/s]Loading weights:  46%|████▌     | 47/103 [00:00<00:00, 65.42it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 130.36it/s]
+/Users/naubergois/Projetos/sono-memoria-agentes-nt/src/sono/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  self.dim = self.m.get_sentence_embedding_dimension()
+[nt_rag] Landscape_Travel_Architecture_Nature q0 em=0.00 lat=2.4s ctx~2259
+[nt_rag] Landscape_Travel_Architecture_Nature q1 em=0.00 lat=3.5s ctx~2208
+[nt_rag] Landscape_Travel_Architecture_Nature q2 em=0.00 lat=4.3s ctx~2259
+[nt_rag] Landscape_Travel_Architecture_Nature q3 em=0.00 lat=4.0s ctx~2208
+[nt_rag] Landscape_Travel_Architecture_Nature q4 em=0.00 lat=3.9s ctx~2227
+[nt_rag] Landscape_Travel_Architecture_Nature q5 em=0.00 lat=1.9s ctx~1897
+[nt_rag] Landscape_Travel_Architecture_Nature q6 em=0.00 lat=3.8s ctx~2208
+[nt_rag] Landscape_Travel_Architecture_Nature q7 em=0.00 lat=4.0s ctx~2227
+[nt_rag] Landscape_Travel_Architecture_Nature q8 em=0.00 lat=2.0s ctx~2074
+[nt_rag] Landscape_Travel_Architecture_Nature q9 em=0.00 lat=1.5s ctx~1648
+[nt_rag] Landscape_Travel_Architecture_Nature q10 em=0.00 lat=1.7s ctx~2058
+[nt_rag] Landscape_Travel_Architecture_Nature q11 em=1.00 lat=1.5s ctx~2017
+[nt_rag] Landscape_Travel_Architecture_Nature q12 em=0.00 lat=3.7s ctx~2001
+[nt_rag] Landscape_Travel_Architecture_Nature q13 em=0.00 lat=1.8s ctx~2090
+[nt_rag] Landscape_Travel_Architecture_Nature q14 em=0.00 lat=3.3s ctx~1538
+[nt_rag] Landscape_Travel_Architecture_Nature q15 em=0.00 lat=2.3s ctx~2208
+[nt_rag] Landscape_Travel_Architecture_Nature q16 em=0.00 lat=3.7s ctx~2001
+[nt_rag] Landscape_Travel_Architecture_Nature q17 em=0.00 lat=3.4s ctx~1538
+[nt_rag] Landscape_Travel_Architecture_Nature q18 em=0.00 lat=3.0s ctx~2208
+[nt_rag] Landscape_Travel_Architecture_Nature q19 em=1.00 lat=1.5s ctx~2156
+[nt_rag] Landscape_Travel_Architecture_Nature q20 em=0.00 lat=2.2s ctx~2042
+[nt_rag] Landscape_Travel_Architecture_Nature q21 em=0.00 lat=3.5s ctx~2017
+[nt_rag] Landscape_Travel_Architecture_Nature q22 em=0.00 lat=1.9s ctx~2307
+[nt_rag] Landscape_Travel_Architecture_Nature q23 em=0.00 lat=1.3s ctx~1548
+[nt_rag] Landscape_Travel_Architecture_Nature q24 em=1.00 lat=1.1s ctx~1475
+[nt_rag] Landscape_Travel_Architecture_Nature q25 em=0.00 lat=3.5s ctx~1548
+[nt_rag] Landscape_Travel_Architecture_Nature q26 em=0.00 lat=3.0s ctx~2208
+[nt_rag] Landscape_Travel_Architecture_Nature q27 em=0.00 lat=3.2s ctx~1563
+[nt_rag] Landscape_Travel_Architecture_Nature q28 em=0.00 lat=1.9s ctx~1793
+[nt_rag] Landscape_Travel_Architecture_Nature q29 em=0.00 lat=2.5s ctx~1897
+[nt_rag] Landscape_Travel_Architecture_Nature q30 em=1.00 lat=1.0s ctx~1337
+[nt_rag] Landscape_Travel_Architecture_Nature q31 em=0.00 lat=1.3s ctx~1897
+[nt_rag] Landscape_Travel_Architecture_Nature q32 em=1.00 lat=1.0s ctx~1518
+[nt_rag] Landscape_Travel_Architecture_Nature q33 em=0.00 lat=1.3s ctx~1759
+[nt_rag] Landscape_Travel_Architecture_Nature q34 em=0.00 lat=3.5s ctx~2034
+[nt_rag] Landscape_Travel_Architecture_Nature q35 em=1.00 lat=1.4s ctx~2202
+[nt_rag] Landscape_Travel_Architecture_Nature q36 em=1.00 lat=1.4s ctx~1792
+[nt_rag] Landscape_Travel_Architecture_Nature q37 em=0.00 lat=3.3s ctx~2219
+[nt_rag] Landscape_Travel_Architecture_Nature q38 em=1.00 lat=1.3s ctx~1801
+[nt_rag] Landscape_Travel_Architecture_Nature q39 em=0.00 lat=2.8s ctx~2565
+[nt_rag] Landscape_Travel_Architecture_Nature q40 em=0.00 lat=2.4s ctx~2565
+[nt_rag] Landscape_Travel_Architecture_Nature q41 em=0.00 lat=1.1s ctx~1547
+[nt_rag] Landscape_Travel_Architecture_Nature q42 em=0.00 lat=1.4s ctx~2227
+[nt_rag] Landscape_Travel_Architecture_Nature q43 em=1.00 lat=1.9s ctx~2101
+[nt_rag] Landscape_Travel_Architecture_Nature q44 em=0.00 lat=3.3s ctx~2344
+[nt_rag] Landscape_Travel_Architecture_Nature q45 em=0.00 lat=2.7s ctx~2344
+[nt_rag] Landscape_Travel_Architecture_Nature q46 em=0.00 lat=2.5s ctx~2344
+[nt_rag] Landscape_Travel_Architecture_Nature q47 em=1.00 lat=2.1s ctx~2452
+[nt_rag] Landscape_Travel_Architecture_Nature q48 em=0.00 lat=2.8s ctx~2344
+[nt_rag] Landscape_Travel_Architecture_Nature q49 em=0.00 lat=3.0s ctx~2344
+[nt_rag] Landscape_Travel_Architecture_Nature q50 em=0.00 lat=2.5s ctx~2344
+[nt_rag] Landscape_Travel_Architecture_Nature q51 em=0.00 lat=1.8s ctx~2341
+[nt_rag] Landscape_Travel_Architecture_Nature q52 em=0.00 lat=3.7s ctx~2325
+[nt_rag] Landscape_Travel_Architecture_Nature q53 em=0.00 lat=2.3s ctx~2213
+[nt_rag] Landscape_Travel_Architecture_Nature q54 em=0.00 lat=1.6s ctx~2412
+[nt_rag] Landscape_Travel_Architecture_Nature q55 em=1.00 lat=1.5s ctx~1899
+[nt_rag] Landscape_Travel_Architecture_Nature q56 em=0.00 lat=2.6s ctx~1538
+[nt_rag] Landscape_Travel_Architecture_Nature q57 em=0.00 lat=1.4s ctx~1799
+[nt_rag] Landscape_Travel_Architecture_Nature q58 em=0.00 lat=1.6s ctx~2001
+[nt_rag] Landscape_Travel_Architecture_Nature q59 em=0.00 lat=3.4s ctx~2208
+[nt_rag] Landscape_Travel_Architecture_Nature q60 em=0.00 lat=2.1s ctx~1643
+[nt_rag] Landscape_Travel_Architecture_Nature q61 em=0.00 lat=2.3s ctx~2123
+[nt_rag] Landscape_Travel_Architecture_Nature q62 em=0.00 lat=1.1s ctx~1538
+[nt_rag] Landscape_Travel_Architecture_Nature q63 em=0.00 lat=1.1s ctx~1518
+[nt_rag] Landscape_Travel_Architecture_Nature q64 em=1.00 lat=1.4s ctx~1856
+[nt_rag] Landscape_Travel_Architecture_Nature q65 em=0.00 lat=2.5s ctx~2037
+[nt_rag] Landscape_Travel_Architecture_Nature q66 em=1.00 lat=1.4s ctx~2017
+[nt_rag] Landscape_Travel_Architecture_Nature q67 em=0.00 lat=2.3s ctx~2335
+[nt_rag] Landscape_Travel_Architecture_Nature q68 em=1.00 lat=1.5s ctx~2093
+[nt_rag] Landscape_Travel_Architecture_Nature q69 em=1.00 lat=1.6s ctx~2473
+[nt_rag] Landscape_Travel_Architecture_Nature q70 em=0.00 lat=2.2s ctx~2473
+[nt_rag] Landscape_Travel_Architecture_Nature q71 em=0.00 lat=1.5s ctx~2282
+[nt_rag] Landscape_Travel_Architecture_Nature q72 em=0.00 lat=2.9s ctx~1856
+[nt_rag] Landscape_Travel_Architecture_Nature q73 em=0.00 lat=2.7s ctx~2467
+[nt_rag] Landscape_Travel_Architecture_Nature q74 em=0.00 lat=1.5s ctx~2467
+[nt_rag] Landscape_Travel_Architecture_Nature q75 em=1.00 lat=1.8s ctx~2325
+[nt_rag] Landscape_Travel_Architecture_Nature q76 em=0.00 lat=1.4s ctx~2325
+[nt_rag] Landscape_Travel_Architecture_Nature q77 em=0.00 lat=2.7s ctx~2430
+[nt_rag] Landscape_Travel_Architecture_Nature q78 em=0.00 lat=2.9s ctx~2430
+[nt_rag] Landscape_Travel_Architecture_Nature q79 em=0.00 lat=2.8s ctx~2433
+[nt_rag] Landscape_Travel_Architecture_Nature q80 em=1.00 lat=1.4s ctx~2227
+[nt_rag] Landscape_Travel_Architecture_Nature q81 em=0.00 lat=1.8s ctx~2344
+[nt_rag] Landscape_Travel_Architecture_Nature q82 em=0.00 lat=3.1s ctx~2344
+[nt_rag] Landscape_Travel_Architecture_Nature q83 em=0.00 lat=2.0s ctx~2344
+[nt_rag] Landscape_Travel_Architecture_Nature q84 em=0.00 lat=2.2s ctx~2430
+[nt_rag] Landscape_Travel_Architecture_Nature q85 em=0.00 lat=1.3s ctx~1781
+[nt_rag] Landscape_Travel_Architecture_Nature q86 em=0.00 lat=2.0s ctx~2344
+[nt_rag] Landscape_Travel_Architecture_Nature q87 em=0.00 lat=2.1s ctx~2344
+[nt_rag] Landscape_Travel_Architecture_Nature q88 em=0.00 lat=3.2s ctx~2344
+[nt_rag] Landscape_Travel_Architecture_Nature q89 em=0.00 lat=1.8s ctx~2344
+[nt_rag] Landscape_Travel_Architecture_Nature q90 em=1.00 lat=2.2s ctx~2289
+[nt_rag] Landscape_Travel_Architecture_Nature q91 em=0.00 lat=2.1s ctx~1775
+{"benchmark": "memgallery", "baseline": "nt_rag", "n_questions": 298, "primary": 0.41287824297701253, "latency_per_question_s": 2.168518395539906, "wall_clock_s": 738.6644049170136, "peak_rss_gb": 1.1822052001953125, "peak_mlx_gb": 3.4131121542304754}

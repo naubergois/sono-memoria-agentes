@@ -15,3 +15,8 @@ __pycache__/
 *.pth
 experiments/**/mosaics_*/
 .DS_Store
+
+# links simbolicos (worktrees) para dados brutos e caches: nunca vao para o git
+data/raw
+data/cache
+third_party

@@ -1,0 +1,260 @@
+CHAIN start M1H3 2026-12-15 22:11:46
+start memeye/nt_rag_M1_h3 2026-12-15 22:11:46
+done memeye/nt_rag_M1_h3 rc=0 2026-12-15 22:35:52
+start memgallery/nt_rag_M1_h3 2026-12-15 22:35:52
+done memgallery/nt_rag_M1_h3 rc=0 2026-12-15 22:44:14
+start emembench_s1/nt_rag_M1_h3 2026-12-15 22:44:14
+done emembench_s1/nt_rag_M1_h3 rc=0 2026-12-15 22:54:47
+start emembench_s2/nt_rag_M1_h3 2026-12-15 22:54:47
+done emembench_s2/nt_rag_M1_h3 rc=0 2026-12-15 23:05:10
+start emembench_s3/nt_rag_M1_h3 2026-12-15 23:05:10
+done emembench_s3/nt_rag_M1_h3 rc=0 2026-12-15 23:15:32
+start emembench_s4/nt_rag_M1_h3 2026-12-15 23:15:32
+done emembench_s4/nt_rag_M1_h3 rc=0 2026-12-15 23:25:40
+M1H3_DONE 2026-12-15 23:25:40
+CHAIN done M1H3 rc=0 2026-12-15 23:25:40
+CHAIN start T2 2026-12-15 23:25:40
+start memeye/nt_rag_M1_leve 2026-12-15 23:25:40
+done memeye/nt_rag_M1_leve rc=0 2026-12-15 23:48:34
+start memgallery/nt_rag_M1_leve 2026-12-15 23:48:34
+done memgallery/nt_rag_M1_leve rc=0 2026-12-15 23:56:45
+start emembench_s1/nt_rag_M1_leve 2026-12-15 23:56:45
+done emembench_s1/nt_rag_M1_leve rc=0 2026-12-16 00:06:49
+start emembench_s2/nt_rag_M1_leve 2026-12-16 00:06:49
+done emembench_s2/nt_rag_M1_leve rc=0 2026-12-16 00:17:03
+start emembench_s3/nt_rag_M1_leve 2026-12-16 00:17:03
+done emembench_s3/nt_rag_M1_leve rc=0 2026-12-16 00:27:30
+start emembench_s4/nt_rag_M1_leve 2026-12-16 00:27:30
+done emembench_s4/nt_rag_M1_leve rc=0 2026-12-16 00:37:35
+start memeye/nt_rag_M3 2026-12-16 00:37:35
+done memeye/nt_rag_M3 rc=0 2026-12-16 00:53:56
+start memgallery/nt_rag_M3 2026-12-16 00:53:56
+done memgallery/nt_rag_M3 rc=0 2026-12-16 01:00:04
+start emembench_s1/nt_rag_M3 2026-12-16 01:00:04
+done emembench_s1/nt_rag_M3 rc=0 2026-12-16 01:09:25
+start emembench_s2/nt_rag_M3 2026-12-16 01:09:25
+done emembench_s2/nt_rag_M3 rc=0 2026-12-16 01:18:43
+start emembench_s3/nt_rag_M3 2026-12-16 01:18:43
+done emembench_s3/nt_rag_M3 rc=0 2026-12-16 01:28:17
+start emembench_s4/nt_rag_M3 2026-12-16 01:28:17
+done emembench_s4/nt_rag_M3 rc=0 2026-12-16 01:37:41
+start emembench_s1/nt_rag_M2 2026-12-16 01:37:41
+done emembench_s1/nt_rag_M2 rc=0 2026-12-16 01:47:56
+start emembench_s2/nt_rag_M2 2026-12-16 01:47:56
+done emembench_s2/nt_rag_M2 rc=0 2026-12-16 01:58:04
+start emembench_s3/nt_rag_M2 2026-12-16 01:58:04
+done emembench_s3/nt_rag_M2 rc=0 2026-12-16 02:08:12
+start emembench_s4/nt_rag_M2 2026-12-16 02:08:12
+done emembench_s4/nt_rag_M2 rc=0 2026-12-16 02:18:15
+start emembench_s1/nt_full_M2 2026-12-16 02:18:15
+done emembench_s1/nt_full_M2 rc=0 2026-12-16 02:34:41
+start emembench_s2/nt_full_M2 2026-12-16 02:34:41
+done emembench_s2/nt_full_M2 rc=0 2026-12-16 02:50:37
+start emembench_s3/nt_full_M2 2026-12-16 02:50:37
+done emembench_s3/nt_full_M2 rc=0 2026-12-16 03:07:44
+start emembench_s4/nt_full_M2 2026-12-16 03:07:44
+done emembench_s4/nt_full_M2 rc=0 2026-12-16 03:22:40
+start emembench_s1/nt_rag_M4 2026-12-16 03:22:40
+done emembench_s1/nt_rag_M4 rc=0 2026-12-16 03:32:58
+start emembench_s2/nt_rag_M4 2026-12-16 03:32:58
+done emembench_s2/nt_rag_M4 rc=0 2026-12-16 03:43:31
+start emembench_s3/nt_rag_M4 2026-12-16 03:43:31
+done emembench_s3/nt_rag_M4 rc=0 2026-12-16 03:54:17
+start emembench_s4/nt_rag_M4 2026-12-16 03:54:17
+done emembench_s4/nt_rag_M4 rc=0 2026-12-16 04:05:02
+start emembench_s1/nt_full_M4 2026-12-16 04:05:02
+done emembench_s1/nt_full_M4 rc=0 2026-12-16 04:22:50
+start emembench_s2/nt_full_M4 2026-12-16 04:22:50
+done emembench_s2/nt_full_M4 rc=0 2026-12-16 04:39:30
+start emembench_s3/nt_full_M4 2026-12-16 04:39:30
+done emembench_s3/nt_full_M4 rc=0 2026-12-16 04:58:15
+start emembench_s4/nt_full_M4 2026-12-16 04:58:15
+done emembench_s4/nt_full_M4 rc=0 2026-12-16 05:12:52
+start emembench_s1/nt_full_C0 2026-12-16 05:12:52
+done emembench_s1/nt_full_C0 rc=0 2026-12-16 05:28:59
+start emembench_s2/nt_full_C0 2026-12-16 05:28:59
+done emembench_s2/nt_full_C0 rc=0 2026-12-16 05:44:31
+start emembench_s3/nt_full_C0 2026-12-16 05:44:31
+done emembench_s3/nt_full_C0 rc=0 2026-12-16 06:01:54
+start emembench_s4/nt_full_C0 2026-12-16 06:01:54
+done emembench_s4/nt_full_C0 rc=0 2026-12-16 06:16:37
+T2_DONE 2026-12-16 06:16:37
+CHAIN done T2 rc=0 2026-12-16 06:16:37
+CHAIN start T3 2026-12-16 06:16:37
+start memeye/nt_rag_FULL-M1 2026-12-16 06:16:37
+done memeye/nt_rag_FULL-M1 rc=0 2026-12-16 06:33:05
+start memgallery/nt_rag_FULL-M1 2026-12-16 06:33:05
+done memgallery/nt_rag_FULL-M1 rc=0 2026-12-16 06:39:12
+start emembench_s1/nt_rag_FULL-M1 2026-12-16 06:39:12
+done emembench_s1/nt_rag_FULL-M1 rc=0 2026-12-16 06:48:34
+start emembench_s2/nt_rag_FULL-M1 2026-12-16 06:48:34
+done emembench_s2/nt_rag_FULL-M1 rc=0 2026-12-16 06:57:49
+start emembench_s3/nt_rag_FULL-M1 2026-12-16 06:57:49
+done emembench_s3/nt_rag_FULL-M1 rc=0 2026-12-16 07:07:20
+start emembench_s4/nt_rag_FULL-M1 2026-12-16 07:07:20
+done emembench_s4/nt_rag_FULL-M1 rc=0 2026-12-16 07:16:37
+start memeye/nt_rag_FULL-M3 2026-12-16 07:16:37
+done memeye/nt_rag_FULL-M3 rc=0 2026-12-16 07:37:38
+start memgallery/nt_rag_FULL-M3 2026-12-16 07:37:38
+done memgallery/nt_rag_FULL-M3 rc=0 2026-12-16 07:45:10
+start emembench_s1/nt_rag_FULL-M3 2026-12-16 07:45:10
+done emembench_s1/nt_rag_FULL-M3 rc=0 2026-12-16 07:54:52
+start emembench_s2/nt_rag_FULL-M3 2026-12-16 07:54:52
+done emembench_s2/nt_rag_FULL-M3 rc=0 2026-12-16 08:04:30
+start emembench_s3/nt_rag_FULL-M3 2026-12-16 08:04:30
+done emembench_s3/nt_rag_FULL-M3 rc=0 2026-12-16 08:14:18
+start emembench_s4/nt_rag_FULL-M3 2026-12-16 08:14:18
+done emembench_s4/nt_rag_FULL-M3 rc=0 2026-12-16 08:24:08
+start emembench_s1/nt_rag_FULL-M2 2026-12-16 08:24:08
+done emembench_s1/nt_rag_FULL-M2 rc=0 2026-12-16 08:33:16
+start emembench_s2/nt_rag_FULL-M2 2026-12-16 08:33:16
+done emembench_s2/nt_rag_FULL-M2 rc=0 2026-12-16 08:42:30
+start emembench_s3/nt_rag_FULL-M2 2026-12-16 08:42:30
+done emembench_s3/nt_rag_FULL-M2 rc=0 2026-12-16 08:52:03
+start emembench_s4/nt_rag_FULL-M2 2026-12-16 08:52:03
+done emembench_s4/nt_rag_FULL-M2 rc=0 2026-12-16 09:01:40
+start emembench_s1/nt_rag_FULL-M4 2026-12-16 09:01:40
+done emembench_s1/nt_rag_FULL-M4 rc=0 2026-12-16 09:11:28
+start emembench_s2/nt_rag_FULL-M4 2026-12-16 09:11:28
+done emembench_s2/nt_rag_FULL-M4 rc=0 2026-12-16 09:21:35
+start emembench_s3/nt_rag_FULL-M4 2026-12-16 09:21:35
+done emembench_s3/nt_rag_FULL-M4 rc=0 2026-12-16 09:31:45
+start emembench_s4/nt_rag_FULL-M4 2026-12-16 09:31:45
+done emembench_s4/nt_rag_FULL-M4 rc=0 2026-12-16 09:42:04
+T3_DONE 2026-12-16 09:42:04
+CHAIN done T3 rc=0 2026-12-16 09:42:04
+CHAIN start T4 2026-12-16 09:42:04
+start memeye/nt_rag_M1_norerank 2026-12-16 09:42:04
+done memeye/nt_rag_M1_norerank rc=0 2026-12-16 10:08:17
+start memgallery/nt_rag_M1_norerank 2026-12-16 10:08:17
+done memgallery/nt_rag_M1_norerank rc=0 2026-12-16 10:17:02
+start emembench_s1/nt_rag_M1_norerank 2026-12-16 10:17:02
+done emembench_s1/nt_rag_M1_norerank rc=0 2026-12-16 10:27:46
+start emembench_s2/nt_rag_M1_norerank 2026-12-16 10:27:46
+done emembench_s2/nt_rag_M1_norerank rc=0 2026-12-16 10:38:53
+start emembench_s3/nt_rag_M1_norerank 2026-12-16 10:38:53
+done emembench_s3/nt_rag_M1_norerank rc=0 2026-12-16 10:49:57
+start emembench_s4/nt_rag_M1_norerank 2026-12-16 10:49:57
+done emembench_s4/nt_rag_M1_norerank rc=0 2026-12-16 11:00:48
+start memeye/nt_rag_M1_nopass 2026-12-16 11:00:48
+done memeye/nt_rag_M1_nopass rc=0 2026-12-16 11:25:59
+start memgallery/nt_rag_M1_nopass 2026-12-16 11:25:59
+done memgallery/nt_rag_M1_nopass rc=0 2026-12-16 11:34:58
+start emembench_s1/nt_rag_M1_nopass 2026-12-16 11:34:58
+done emembench_s1/nt_rag_M1_nopass rc=0 2026-12-16 11:45:41
+start emembench_s2/nt_rag_M1_nopass 2026-12-16 11:45:41
+done emembench_s2/nt_rag_M1_nopass rc=0 2026-12-16 11:56:28
+start emembench_s3/nt_rag_M1_nopass 2026-12-16 11:56:28
+done emembench_s3/nt_rag_M1_nopass rc=0 2026-12-16 12:07:40
+start emembench_s4/nt_rag_M1_nopass 2026-12-16 12:07:40
+done emembench_s4/nt_rag_M1_nopass rc=0 2026-12-16 12:19:06
+start memeye/nt_rag_M1_gate 2026-12-16 12:19:06
+done memeye/nt_rag_M1_gate rc=0 2026-12-16 12:44:52
+start memgallery/nt_rag_M1_gate 2026-12-16 12:44:52
+done memgallery/nt_rag_M1_gate rc=0 2026-12-16 12:53:30
+start emembench_s1/nt_rag_M1_gate 2026-12-16 12:53:30
+done emembench_s1/nt_rag_M1_gate rc=0 2026-12-16 13:04:25
+start emembench_s2/nt_rag_M1_gate 2026-12-16 13:04:25
+done emembench_s2/nt_rag_M1_gate rc=0 2026-12-16 13:14:46
+start emembench_s3/nt_rag_M1_gate 2026-12-16 13:14:46
+done emembench_s3/nt_rag_M1_gate rc=0 2026-12-16 13:25:15
+start emembench_s4/nt_rag_M1_gate 2026-12-16 13:25:15
+done emembench_s4/nt_rag_M1_gate rc=0 2026-12-16 13:35:13
+start memeye/nt_rag_M1_noid 2026-12-16 13:35:13
+done memeye/nt_rag_M1_noid rc=0 2026-12-16 13:57:53
+start memgallery/nt_rag_M1_noid 2026-12-16 13:57:53
+done memgallery/nt_rag_M1_noid rc=0 2026-12-16 14:05:59
+start emembench_s1/nt_rag_M1_noid 2026-12-16 14:05:59
+done emembench_s1/nt_rag_M1_noid rc=0 2026-12-16 14:16:24
+start emembench_s2/nt_rag_M1_noid 2026-12-16 14:16:24
+done emembench_s2/nt_rag_M1_noid rc=0 2026-12-16 14:27:46
+start emembench_s3/nt_rag_M1_noid 2026-12-16 14:27:46
+done emembench_s3/nt_rag_M1_noid rc=0 2026-12-16 14:38:13
+start emembench_s4/nt_rag_M1_noid 2026-12-16 14:38:13
+done emembench_s4/nt_rag_M1_noid rc=0 2026-12-16 14:49:01
+start memeye/nt_rag_M1_relorder 2026-12-16 14:49:01
+done memeye/nt_rag_M1_relorder rc=0 2026-12-16 15:14:31
+start memgallery/nt_rag_M1_relorder 2026-12-16 15:14:31
+done memgallery/nt_rag_M1_relorder rc=0 2026-12-16 15:23:34
+start emembench_s1/nt_rag_M1_relorder 2026-12-16 15:23:34
+done emembench_s1/nt_rag_M1_relorder rc=0 2026-12-16 15:34:37
+start emembench_s2/nt_rag_M1_relorder 2026-12-16 15:34:37
+done emembench_s2/nt_rag_M1_relorder rc=0 2026-12-16 15:45:40
+start emembench_s3/nt_rag_M1_relorder 2026-12-16 15:45:40
+done emembench_s3/nt_rag_M1_relorder rc=0 2026-12-16 15:56:49
+start emembench_s4/nt_rag_M1_relorder 2026-12-16 15:56:49
+done emembench_s4/nt_rag_M1_relorder rc=0 2026-12-16 16:08:25
+start emembench_s1/nt_rag_M2_static 2026-12-16 16:08:25
+done emembench_s1/nt_rag_M2_static rc=0 2026-12-16 16:20:05
+start emembench_s2/nt_rag_M2_static 2026-12-16 16:20:05
+done emembench_s2/nt_rag_M2_static rc=0 2026-12-16 16:31:15
+start emembench_s3/nt_rag_M2_static 2026-12-16 16:31:15
+done emembench_s3/nt_rag_M2_static rc=0 2026-12-16 16:43:29
+start emembench_s4/nt_rag_M2_static 2026-12-16 16:43:29
+done emembench_s4/nt_rag_M2_static rc=0 2026-12-16 16:54:50
+start emembench_s1/nt_rag_M2_placebo 2026-12-16 16:54:50
+done emembench_s1/nt_rag_M2_placebo rc=0 2026-12-16 17:06:18
+start emembench_s2/nt_rag_M2_placebo 2026-12-16 17:06:18
+done emembench_s2/nt_rag_M2_placebo rc=0 2026-12-16 17:17:54
+start emembench_s3/nt_rag_M2_placebo 2026-12-16 17:17:54
+done emembench_s3/nt_rag_M2_placebo rc=0 2026-12-16 17:29:59
+start emembench_s4/nt_rag_M2_placebo 2026-12-16 17:29:59
+done emembench_s4/nt_rag_M2_placebo rc=0 2026-12-16 17:41:50
+start emembench_s1/nt_rag_M4_hidden 2026-12-16 17:41:50
+done emembench_s1/nt_rag_M4_hidden rc=0 2026-12-16 17:53:43
+start emembench_s2/nt_rag_M4_hidden 2026-12-16 17:53:43
+done emembench_s2/nt_rag_M4_hidden rc=0 2026-12-16 18:05:24
+start emembench_s3/nt_rag_M4_hidden 2026-12-16 18:05:24
+done emembench_s3/nt_rag_M4_hidden rc=0 2026-12-16 18:16:16
+start emembench_s4/nt_rag_M4_hidden 2026-12-16 18:16:16
+done emembench_s4/nt_rag_M4_hidden rc=0 2026-12-16 18:27:19
+start emembench_s1/nt_rag_M4_shuffle 2026-12-16 18:27:19
+done emembench_s1/nt_rag_M4_shuffle rc=0 2026-12-16 18:38:11
+start emembench_s2/nt_rag_M4_shuffle 2026-12-16 18:38:11
+done emembench_s2/nt_rag_M4_shuffle rc=0 2026-12-16 18:49:16
+start emembench_s3/nt_rag_M4_shuffle 2026-12-16 18:49:16
+done emembench_s3/nt_rag_M4_shuffle rc=0 2026-12-16 19:00:14
+start emembench_s4/nt_rag_M4_shuffle 2026-12-16 19:00:14
+done emembench_s4/nt_rag_M4_shuffle rc=0 2026-12-16 19:11:26
+start memeye/nt_rag_M3_text 2026-12-16 19:11:26
+done memeye/nt_rag_M3_text rc=0 2026-12-16 19:28:50
+start memgallery/nt_rag_M3_text 2026-12-16 19:28:50
+done memgallery/nt_rag_M3_text rc=0 2026-12-16 19:35:30
+start emembench_s1/nt_rag_M3_text 2026-12-16 19:35:30
+done emembench_s1/nt_rag_M3_text rc=0 2026-12-16 19:45:32
+start emembench_s2/nt_rag_M3_text 2026-12-16 19:45:32
+done emembench_s2/nt_rag_M3_text rc=0 2026-12-16 19:55:22
+start emembench_s3/nt_rag_M3_text 2026-12-16 19:55:22
+done emembench_s3/nt_rag_M3_text rc=0 2026-12-16 20:05:33
+start emembench_s4/nt_rag_M3_text 2026-12-16 20:05:33
+done emembench_s4/nt_rag_M3_text rc=0 2026-12-16 20:15:57
+start memeye/nt_rag_M3_img 2026-12-16 20:15:57
+done memeye/nt_rag_M3_img rc=0 2026-12-16 20:34:30
+start memgallery/nt_rag_M3_img 2026-12-16 20:34:30
+done memgallery/nt_rag_M3_img rc=0 2026-12-16 20:42:09
+start emembench_s1/nt_rag_M3_img 2026-12-16 20:42:09
+done emembench_s1/nt_rag_M3_img rc=0 2026-12-16 20:52:36
+start emembench_s2/nt_rag_M3_img 2026-12-16 20:52:36
+done emembench_s2/nt_rag_M3_img rc=0 2026-12-16 21:02:23
+start emembench_s3/nt_rag_M3_img 2026-12-16 21:02:23
+done emembench_s3/nt_rag_M3_img rc=0 2026-12-16 21:12:26
+start emembench_s4/nt_rag_M3_img 2026-12-16 21:12:26
+done emembench_s4/nt_rag_M3_img rc=0 2026-12-16 21:22:57
+start memeye/nt_rag_M3_unlim 2026-12-16 21:22:57
+done memeye/nt_rag_M3_unlim rc=0 2026-12-16 21:51:10
+start memgallery/nt_rag_M3_unlim 2026-12-16 21:51:10
+done memgallery/nt_rag_M3_unlim rc=0 2026-12-16 22:00:27
+start emembench_s1/nt_rag_M3_unlim 2026-12-16 22:00:27
+done emembench_s1/nt_rag_M3_unlim rc=0 2026-12-16 22:11:45
+start emembench_s2/nt_rag_M3_unlim 2026-12-16 22:11:45
+done emembench_s2/nt_rag_M3_unlim rc=0 2026-12-16 22:23:06
+start emembench_s3/nt_rag_M3_unlim 2026-12-16 22:23:06
+done emembench_s3/nt_rag_M3_unlim rc=0 2026-12-16 22:34:25
+start emembench_s4/nt_rag_M3_unlim 2026-12-16 22:34:25
+done emembench_s4/nt_rag_M3_unlim rc=0 2026-12-16 22:46:05
+T4_DONE 2026-12-16 22:46:05
+CHAIN done T4 rc=0 2026-12-16 22:46:05
+CHAIN start FULLB 2026-12-16 22:46:05
+start memgallery/nt_full_FULL 2026-12-16 22:46:05
+done memgallery/nt_full_FULL rc=0 2026-12-16 23:26:13
+start memeye/nt_full_FULL 2026-12-16 23:26:13

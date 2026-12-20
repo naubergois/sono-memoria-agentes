@@ -1,0 +1,430 @@
+{
+  "benchmark": "emembench_crafter",
+  "baseline": "nt_full",
+  "n_questions": 157,
+  "primary_metric": "EMemBench acc (ANLS/numeric/list, official eval_score.py)",
+  "primary": 0.2169851380042463,
+  "f1_na_aware": 0.1656957928802589,
+  "by_difficulty": {
+    "DIF_-1": {
+      "n": 76,
+      "n_total": 76,
+      "acc": 0.23684210526315788,
+      "f1": 0.16494845360824742,
+      "by_type": {
+        "Single‑Hop": {
+          "count": 16,
+          "acc": 0.3125,
+          "f1": 0.3703703703703703
+        },
+        "adversarial": {
+          "count": 15,
+          "acc": 0.6666666666666666,
+          "f1": 0.0
+        },
+        "Multi‑Hop": {
+          "count": 5,
+          "acc": 0.0,
+          "f1": 0.0
+        },
+        "Inducing": {
+          "count": 14,
+          "acc": 0.0,
+          "f1": 0.0
+        },
+        "Spatial": {
+          "count": 10,
+          "acc": 0.0,
+          "f1": 0.0
+        },
+        "Time": {
+          "count": 8,
+          "acc": 0.25,
+          "f1": 0.3333333333333333
+        },
+        "Logical": {
+          "count": 8,
+          "acc": 0.125,
+          "f1": 0.16666666666666666
+        }
+      },
+      "footprint": {
+        "items": 3,
+        "images": 1,
+        "bytes": 4026,
+        "tokens": 676,
+        "offline": {
+          "n_caption_calls": 34,
+          "caption_gen_tokens_cap": 2176,
+          "caption_s": 43.853951997996774,
+          "n_caption_cached": 34,
+          "n_consolidation_calls": 3,
+          "consolidation_prompt_tokens": 4270,
+          "consolidation_gen_tokens": 516,
+          "consolidation_gen_tokens_cap": 516,
+          "consolidation_s": 13.291475501013338,
+          "n_summary_cached": 3,
+          "full_tokens": 1250,
+          "store_token_ceiling": 750,
+          "header_tokens": 38,
+          "n_notes_trimmed": 0,
+          "budget_version": "v2",
+          "version": "nt1",
+          "nt_notes": "idx",
+          "nt_mechs": [
+            "m1",
+            "m2",
+            "m3",
+            "m4"
+          ],
+          "nt_cfg": {
+            "mechs": [
+              "m1",
+              "m2",
+              "m3",
+              "m4"
+            ],
+            "notes": "idx",
+            "ledger_frac": 0.03,
+            "tags_frac": 0.03,
+            "archive_frac": 0.2,
+            "evidence_tokens": 40,
+            "ground_min": 0.5,
+            "version": "nt1",
+            "m1_rerank": true,
+            "m1_passages": true,
+            "m1_gate": false,
+            "m1_idboost": true,
+            "m1_bm25": true,
+            "m1_order": "chrono",
+            "m2_mode": "probe",
+            "m3_text": true,
+            "m3_images": true,
+            "m3_unlimited": false,
+            "m4_visible": true,
+            "m4_shuffle": false
+          },
+          "n_replay_calls": 0,
+          "budget_ok": true,
+          "h3_calls_budget": 3,
+          "h3_gen_tokens_budget": 711,
+          "ledger_tokens": 22,
+          "tags_tokens": 16,
+          "tags_dropped": 7,
+          "archive_tokens": 84,
+          "archive_units": 1,
+          "archive_images": 1,
+          "archive_counted": true,
+          "ledger_complete": false,
+          "ledger_lost_terms": 80,
+          "n_ref_cache_miss": 0,
+          "n_pointer_fallback": 0,
+          "n_lines": 13,
+          "tag_counts": {
+            "V": 9,
+            "T": 2,
+            "VT": 2
+          },
+          "stored_tokens": 676,
+          "notes_tokens": 570,
+          "budget": {
+            "store_ratio": 0.6,
+            "chunk_input_tokens": 1500,
+            "min_new_tokens": 32,
+            "version": "v2"
+          },
+          "n_notes": 3
+        },
+        "full_context_tokens": 1250
+      },
+      "store_s": 0.6831627079955069,
+      "n_calls": 76
+    },
+    "DIF_50": {
+      "n": 81,
+      "n_total": 81,
+      "acc": 0.19835390946502052,
+      "f1": 0.16636085626911315,
+      "by_type": {
+        "Single‑Hop": {
+          "count": 16,
+          "acc": 0.3125,
+          "f1": 0.3703703703703703
+        },
+        "adversarial": {
+          "count": 15,
+          "acc": 0.4666666666666667,
+          "f1": 0.0
+        },
+        "Multi‑Hop": {
+          "count": 5,
+          "acc": 0.11111111111111112,
+          "f1": 0.11111111111111112
+        },
+        "Inducing": {
+          "count": 16,
+          "acc": 0.06944444444444445,
+          "f1": 0.10101010101010102
+        },
+        "Spatial": {
+          "count": 12,
+          "acc": 0.11666666666666665,
+          "f1": 0.15555555555555553
+        },
+        "Time": {
+          "count": 8,
+          "acc": 0.125,
+          "f1": 0.2
+        },
+        "Logical": {
+          "count": 9,
+          "acc": 0.0,
+          "f1": 0.0
+        }
+      },
+      "footprint": {
+        "items": 3,
+        "images": 1,
+        "bytes": 4026,
+        "tokens": 676,
+        "offline": {
+          "n_caption_calls": 34,
+          "caption_gen_tokens_cap": 2176,
+          "caption_s": 43.853951997996774,
+          "n_caption_cached": 34,
+          "n_consolidation_calls": 3,
+          "consolidation_prompt_tokens": 4270,
+          "consolidation_gen_tokens": 516,
+          "consolidation_gen_tokens_cap": 516,
+          "consolidation_s": 13.291475501013338,
+          "n_summary_cached": 3,
+          "full_tokens": 1250,
+          "store_token_ceiling": 750,
+          "header_tokens": 38,
+          "n_notes_trimmed": 0,
+          "budget_version": "v2",
+          "version": "nt1",
+          "nt_notes": "idx",
+          "nt_mechs": [
+            "m1",
+            "m2",
+            "m3",
+            "m4"
+          ],
+          "nt_cfg": {
+            "mechs": [
+              "m1",
+              "m2",
+              "m3",
+              "m4"
+            ],
+            "notes": "idx",
+            "ledger_frac": 0.03,
+            "tags_frac": 0.03,
+            "archive_frac": 0.2,
+            "evidence_tokens": 40,
+            "ground_min": 0.5,
+            "version": "nt1",
+            "m1_rerank": true,
+            "m1_passages": true,
+            "m1_gate": false,
+            "m1_idboost": true,
+            "m1_bm25": true,
+            "m1_order": "chrono",
+            "m2_mode": "probe",
+            "m3_text": true,
+            "m3_images": true,
+            "m3_unlimited": false,
+            "m4_visible": true,
+            "m4_shuffle": false
+          },
+          "n_replay_calls": 0,
+          "budget_ok": true,
+          "h3_calls_budget": 3,
+          "h3_gen_tokens_budget": 711,
+          "ledger_tokens": 22,
+          "tags_tokens": 16,
+          "tags_dropped": 7,
+          "archive_tokens": 84,
+          "archive_units": 1,
+          "archive_images": 1,
+          "archive_counted": true,
+          "ledger_complete": false,
+          "ledger_lost_terms": 80,
+          "n_ref_cache_miss": 0,
+          "n_pointer_fallback": 0,
+          "n_lines": 13,
+          "tag_counts": {
+            "V": 9,
+            "T": 2,
+            "VT": 2
+          },
+          "stored_tokens": 676,
+          "notes_tokens": 570,
+          "budget": {
+            "store_ratio": 0.6,
+            "chunk_input_tokens": 1500,
+            "min_new_tokens": 32,
+            "version": "v2"
+          },
+          "n_notes": 3
+        },
+        "full_context_tokens": 1250
+      },
+      "store_s": 0.05510645901085809,
+      "n_calls": 81
+    }
+  },
+  "n_vlm_calls": 157,
+  "latency_per_call_s": 3.6178861655731267,
+  "latency_per_question_s": 3.6178861655731267,
+  "mean_prompt_tokens_per_call": 3068.2802547770702,
+  "memory_footprint_total": {
+    "items": 3,
+    "images": 1,
+    "bytes": 4026,
+    "tokens": 676,
+    "offline": {
+      "n_caption_calls": 34,
+      "caption_gen_tokens_cap": 2176,
+      "caption_s": 43.853951997996774,
+      "n_caption_cached": 34,
+      "n_consolidation_calls": 3,
+      "consolidation_prompt_tokens": 4270,
+      "consolidation_gen_tokens": 516,
+      "consolidation_gen_tokens_cap": 516,
+      "consolidation_s": 13.291475501013338,
+      "n_summary_cached": 3,
+      "full_tokens": 1250,
+      "store_token_ceiling": 750,
+      "header_tokens": 38,
+      "n_notes_trimmed": 0,
+      "budget_version": "v2",
+      "version": "nt1",
+      "nt_notes": "idx",
+      "nt_mechs": [
+        "m1",
+        "m2",
+        "m3",
+        "m4"
+      ],
+      "nt_cfg": {
+        "mechs": [
+          "m1",
+          "m2",
+          "m3",
+          "m4"
+        ],
+        "notes": "idx",
+        "ledger_frac": 0.03,
+        "tags_frac": 0.03,
+        "archive_frac": 0.2,
+        "evidence_tokens": 40,
+        "ground_min": 0.5,
+        "version": "nt1",
+        "m1_rerank": true,
+        "m1_passages": true,
+        "m1_gate": false,
+        "m1_idboost": true,
+        "m1_bm25": true,
+        "m1_order": "chrono",
+        "m2_mode": "probe",
+        "m3_text": true,
+        "m3_images": true,
+        "m3_unlimited": false,
+        "m4_visible": true,
+        "m4_shuffle": false
+      },
+      "n_replay_calls": 0,
+      "budget_ok": true,
+      "h3_calls_budget": 3,
+      "h3_gen_tokens_budget": 711,
+      "ledger_tokens": 22,
+      "tags_tokens": 16,
+      "tags_dropped": 7,
+      "archive_tokens": 84,
+      "archive_units": 1,
+      "archive_images": 1,
+      "archive_counted": true,
+      "ledger_complete": false,
+      "ledger_lost_terms": 80,
+      "n_ref_cache_miss": 0,
+      "n_pointer_fallback": 0,
+      "n_lines": 13,
+      "tag_counts": {
+        "V": 9,
+        "T": 2,
+        "VT": 2
+      },
+      "stored_tokens": 676,
+      "notes_tokens": 570,
+      "budget": {
+        "store_ratio": 0.6,
+        "chunk_input_tokens": 1500,
+        "min_new_tokens": 32,
+        "version": "v2"
+      },
+      "n_notes": 3
+    },
+    "full_context_tokens": 1250
+  },
+  "wall_clock_s": 572.9853024160111,
+  "peak_rss_gb": 2.631927490234375,
+  "peak_mlx_gb": 4.013488315045834,
+  "cost_usd": 0.0,
+  "trajectory": "data/raw/emembench/log/seed6/randompolicy_200steps_10rounds_20261218-070108",
+  "config": {
+    "cmd": "answer",
+    "seed": 6,
+    "difficulties": [
+      -1,
+      50
+    ],
+    "baseline": "nt_full",
+    "nt_mechs": "m1,m2,m3,m4",
+    "nt_notes": "idx",
+    "nt_flags": "",
+    "sleep_ablation": "",
+    "sleep_seed": null,
+    "sleep_no_prio": false,
+    "sleep_no_graph": false,
+    "sleep_prune": "priority",
+    "tag": "_FULL",
+    "sleep_version": "h2v1",
+    "sleep_separation": "session",
+    "store_ratio": 0.6,
+    "chunk_input_tokens": 1500,
+    "summ_top_k": 3,
+    "summ_token_budget": 16000,
+    "model": "/Users/naubergois/Projetos/sono-memoria-agentes/models/Qwen3-VL-4B-Instruct-4bit",
+    "image_max_side": 1536,
+    "frame_side": 192,
+    "mosaic_cols": 10,
+    "mosaic_cell": 160,
+    "mosaic_per_image": 200,
+    "mosaic_per_batch": 10,
+    "batch_size": 1,
+    "top_k": 10,
+    "max_tokens": 96,
+    "n_per_dif": 0,
+    "sample_seed": 0,
+    "out": "experiments/2026-12-18_confirmacao_seeds/emembench_s6",
+    "fake_vlm": false
+  },
+  "env": {
+    "python": "3.11.18",
+    "platform": "macOS-27.0-arm64-arm-64bit",
+    "machine": "arm64",
+    "torch": "2.15.0",
+    "mlx": "0.32.5",
+    "mlx_vlm": "0.8.4",
+    "transformers": "5.27.0",
+    "sentence_transformers": "6.3.0",
+    "numpy": "2.4.6",
+    "crafter": null,
+    "mps_available": true,
+    "cpu": "Apple M6",
+    "ram_gb": 16.0,
+    "git_commit": "073669e9d8bc5e487daeb7e9a425945e4b98895b"
+  }
+}

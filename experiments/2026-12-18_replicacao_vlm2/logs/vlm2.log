@@ -1,0 +1,68 @@
+start memeye/summ_rag 2026-12-18 20:54:42
+done memeye/summ_rag rc=1 2026-12-18 21:57:09
+ABORT: memeye/summ_rag falhou (rc=1) 2026-12-18 21:57:09
+start memeye/summ_rag 2026-12-18 22:02:45
+done memeye/summ_rag rc=0 2026-12-18 22:27:38
+start memgallery/summ_rag 2026-12-18 22:27:38
+done memgallery/summ_rag rc=0 2026-12-18 22:56:12
+start emembench_s1/summ_rag 2026-12-18 22:56:12
+done emembench_s1/summ_rag rc=0 2026-12-18 23:11:49
+start emembench_s2/summ_rag 2026-12-18 23:11:49
+done emembench_s2/summ_rag rc=0 2026-12-18 23:26:48
+start emembench_s3/summ_rag 2026-12-18 23:26:48
+done emembench_s3/summ_rag rc=0 2026-12-18 23:42:21
+start emembench_s4/summ_rag 2026-12-18 23:42:21
+done emembench_s4/summ_rag rc=0 2026-12-18 23:56:03
+start emembench_s1/summ_full 2026-12-18 23:56:03
+done emembench_s1/summ_full rc=0 2026-12-19 00:09:49
+start emembench_s2/summ_full 2026-12-19 00:09:49
+done emembench_s2/summ_full rc=0 2026-12-19 00:24:06
+start emembench_s3/summ_full 2026-12-19 00:24:06
+done emembench_s3/summ_full rc=0 2026-12-19 00:38:58
+start emembench_s4/summ_full 2026-12-19 00:38:58
+done emembench_s4/summ_full rc=0 2026-12-19 00:51:27
+start memeye/nt_rag_M1_h3 2026-12-19 00:51:27
+done memeye/nt_rag_M1_h3 rc=0 2026-12-19 01:12:37
+start memgallery/nt_rag_M1_h3 2026-12-19 01:12:37
+done memgallery/nt_rag_M1_h3 rc=0 2026-12-19 01:19:43
+start emembench_s1/nt_rag_M1_h3 2026-12-19 01:19:43
+done emembench_s1/nt_rag_M1_h3 rc=0 2026-12-19 01:27:30
+start emembench_s2/nt_rag_M1_h3 2026-12-19 01:27:30
+done emembench_s2/nt_rag_M1_h3 rc=0 2026-12-19 01:35:22
+start emembench_s3/nt_rag_M1_h3 2026-12-19 01:35:22
+done emembench_s3/nt_rag_M1_h3 rc=0 2026-12-19 01:43:23
+start emembench_s4/nt_rag_M1_h3 2026-12-19 01:43:23
+done emembench_s4/nt_rag_M1_h3 rc=0 2026-12-19 01:51:21
+start memeye/nt_rag_C1 2026-12-19 01:51:21
+done memeye/nt_rag_C1 rc=0 2026-12-19 02:24:55
+start memgallery/nt_rag_C1 2026-12-19 02:24:55
+done memgallery/nt_rag_C1 rc=0 2026-12-19 02:42:11
+start emembench_s1/nt_rag_C1 2026-12-19 02:42:11
+done emembench_s1/nt_rag_C1 rc=0 2026-12-19 02:50:55
+start emembench_s2/nt_rag_C1 2026-12-19 02:50:55
+done emembench_s2/nt_rag_C1 rc=0 2026-12-19 02:59:43
+start emembench_s3/nt_rag_C1 2026-12-19 02:59:43
+done emembench_s3/nt_rag_C1 rc=0 2026-12-19 03:08:59
+start emembench_s4/nt_rag_C1 2026-12-19 03:08:59
+done emembench_s4/nt_rag_C1 rc=0 2026-12-19 03:17:53
+start memeye/nt_rag_FULL 2026-12-19 03:17:53
+done memeye/nt_rag_FULL rc=0 2026-12-19 03:39:15
+start memgallery/nt_rag_FULL 2026-12-19 03:39:15
+done memgallery/nt_rag_FULL rc=0 2026-12-19 03:45:24
+start emembench_s1/nt_rag_FULL 2026-12-19 03:45:24
+done emembench_s1/nt_rag_FULL rc=0 2026-12-19 03:54:47
+start emembench_s2/nt_rag_FULL 2026-12-19 03:54:47
+done emembench_s2/nt_rag_FULL rc=0 2026-12-19 04:02:14
+start emembench_s3/nt_rag_FULL 2026-12-19 04:02:14
+done emembench_s3/nt_rag_FULL rc=0 2026-12-19 04:09:47
+start emembench_s4/nt_rag_FULL 2026-12-19 04:09:47
+done emembench_s4/nt_rag_FULL rc=0 2026-12-19 04:18:02
+start emembench_s1/nt_full_FULL 2026-12-19 04:18:02
+done emembench_s1/nt_full_FULL rc=0 2026-12-19 04:30:18
+start emembench_s2/nt_full_FULL 2026-12-19 04:30:18
+done emembench_s2/nt_full_FULL rc=0 2026-12-19 04:42:48
+start emembench_s3/nt_full_FULL 2026-12-19 04:42:48
+done emembench_s3/nt_full_FULL rc=0 2026-12-19 04:55:37
+start emembench_s4/nt_full_FULL 2026-12-19 04:55:37
+done emembench_s4/nt_full_FULL rc=0 2026-12-19 05:06:40
+VLM2_ALL_DONE 2026-12-19 05:06:40

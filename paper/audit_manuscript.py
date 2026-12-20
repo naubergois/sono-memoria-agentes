@@ -18,7 +18,9 @@ seg = L("experiments/2026-12-15_nova_tese/analise_nt_seguintes.json")
 conf = L("experiments/2026-12-18_confirmacao_seeds/analise_confirm.json")
 vlm2 = L("experiments/2026-12-18_replicacao_vlm2/analise_vlm2.json")
 vlm3 = L("experiments/2026-12-19_replicacao_vlm3/analise_vlm3.json")
-v5 = L("../sono-memoria-agentes-v5/experiments/2026-12-15_h2v5/analise_v5.json")
+# H2 v5 results: in-repo copy (experiments/2026-12-15_h2v5) or the sibling worktree used during development
+_v5_local = "experiments/2026-12-15_h2v5/analise_v5.json"
+v5 = L(_v5_local if os.path.exists(P(_v5_local)) else "../sono-memoria-agentes-v5/experiments/2026-12-15_h2v5/analise_v5.json")
 diag = L("experiments/2026-12-15_nova_tese/diagnostics.json")
 
 tex = open(P("paper/main.tex"), encoding="utf-8").read()

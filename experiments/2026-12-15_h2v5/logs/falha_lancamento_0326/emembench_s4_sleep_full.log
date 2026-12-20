@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/Users/naubergois/Projetos/sono-memoria-agentes-v5/eval/run_emembench.py", line 359, in <module>
+    main()
+  File "/Users/naubergois/Projetos/sono-memoria-agentes-v5/eval/run_emembench.py", line 355, in main
+    {"play": cmd_play, "gen": cmd_gen, "answer": cmd_answer}[a.cmd](a)
+  File "/Users/naubergois/Projetos/sono-memoria-agentes-v5/eval/run_emembench.py", line 113, in cmd_answer
+    run = latest_run(a.seed)
+          ^^^^^^^^^^^^^^^^^^
+  File "/Users/naubergois/Projetos/sono-memoria-agentes-v5/eval/run_emembench.py", line 78, in latest_run
+    return max([p for p in d.iterdir() if p.is_dir()], key=lambda p: p.stat().st_mtime)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/naubergois/Projetos/sono-memoria-agentes-v5/eval/run_emembench.py", line 78, in <listcomp>
+    return max([p for p in d.iterdir() if p.is_dir()], key=lambda p: p.stat().st_mtime)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/naubergois/.local/share/uv/python/cpython-3.11.18-macos-aarch64-none/lib/python3.11/pathlib.py", line 931, in iterdir
+    for name in os.listdir(self):
+                ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/naubergois/Projetos/sono-memoria-agentes-v5/data/raw/emembench/log/seed4'

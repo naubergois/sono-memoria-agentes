@@ -1,0 +1,400 @@
+{
+  "benchmark": "emembench_crafter",
+  "baseline": "nt_rag",
+  "n_questions": 162,
+  "primary_metric": "EMemBench acc (ANLS/numeric/list, official eval_score.py)",
+  "primary": 0.10499030320230832,
+  "f1_na_aware": 0.10365282166353741,
+  "by_difficulty": {
+    "DIF_-1": {
+      "n": 80,
+      "n_total": 80,
+      "acc": 0.08427203065134099,
+      "f1": 0.07586819923371647,
+      "by_type": {
+        "Single‑Hop": {
+          "count": 16,
+          "acc": 0.125,
+          "f1": 0.13333333333333333
+        },
+        "adversarial": {
+          "count": 16,
+          "acc": 0.125,
+          "f1": 0.0
+        },
+        "Multi‑Hop": {
+          "count": 5,
+          "acc": 0.2311111111111111,
+          "f1": 0.2567901234567901
+        },
+        "Inducing": {
+          "count": 14,
+          "acc": 0.07142857142857142,
+          "f1": 0.08695652173913043
+        },
+        "Spatial": {
+          "count": 12,
+          "acc": 0.04885057471264368,
+          "f1": 0.05582922824302135
+        },
+        "Time": {
+          "count": 8,
+          "acc": 0.0,
+          "f1": 0.0
+        },
+        "Logical": {
+          "count": 9,
+          "acc": 0.0,
+          "f1": 0.0
+        }
+      },
+      "footprint": {
+        "items": 13,
+        "images": 0,
+        "bytes": 254520,
+        "tokens": 3414,
+        "offline": {
+          "n_caption_calls": 152,
+          "caption_gen_tokens_cap": 9728,
+          "caption_s": 270.3047757818422,
+          "n_caption_cached": 152,
+          "n_consolidation_calls": 13,
+          "consolidation_prompt_tokens": 20362,
+          "consolidation_gen_tokens": 3226,
+          "consolidation_gen_tokens_cap": 3238,
+          "consolidation_s": 69.62736375001259,
+          "n_summary_cached": 13,
+          "full_tokens": 5721,
+          "store_token_ceiling": 3432,
+          "header_tokens": 190,
+          "n_notes_trimmed": 0,
+          "budget_version": "v2",
+          "version": "nt1",
+          "nt_notes": "h3",
+          "nt_mechs": [
+            "m1"
+          ],
+          "nt_cfg": {
+            "mechs": [
+              "m1"
+            ],
+            "notes": "h3",
+            "ledger_frac": 0.03,
+            "tags_frac": 0.03,
+            "archive_frac": 0.2,
+            "evidence_tokens": 40,
+            "ground_min": 0.5,
+            "version": "nt1",
+            "m1_rerank": true,
+            "m1_passages": true,
+            "m1_gate": false,
+            "m1_idboost": true,
+            "m1_bm25": true,
+            "m1_order": "chrono",
+            "m2_mode": "probe",
+            "m3_text": true,
+            "m3_images": true,
+            "m3_unlimited": false,
+            "m4_visible": true,
+            "m4_shuffle": false
+          },
+          "n_replay_calls": 0,
+          "budget_ok": true,
+          "h3_calls_budget": 13,
+          "h3_gen_tokens_budget": 3238,
+          "ledger_tokens": 0,
+          "tags_tokens": 0,
+          "tags_dropped": 0,
+          "archive_tokens": 0,
+          "archive_units": 0,
+          "archive_images": 0,
+          "archive_counted": true,
+          "ledger_complete": null,
+          "ledger_lost_terms": 0,
+          "n_ref_cache_miss": 0,
+          "n_pointer_fallback": 0,
+          "n_lines": 0,
+          "tag_counts": {},
+          "stored_tokens": 3414,
+          "notes_tokens": 3414,
+          "budget": {
+            "store_ratio": 0.6,
+            "chunk_input_tokens": 1500,
+            "min_new_tokens": 32,
+            "version": "v2"
+          },
+          "n_notes": 13
+        },
+        "full_context_tokens": 5721
+      },
+      "store_s": 1.5142049999849405,
+      "n_calls": 80
+    },
+    "DIF_50": {
+      "n": 82,
+      "n_total": 82,
+      "acc": 0.1252032520325203,
+      "f1": 0.1312169312169312,
+      "by_type": {
+        "Single‑Hop": {
+          "count": 13,
+          "acc": 0.23076923076923078,
+          "f1": 0.24999999999999994
+        },
+        "adversarial": {
+          "count": 20,
+          "acc": 0.1,
+          "f1": 0.0
+        },
+        "Multi‑Hop": {
+          "count": 3,
+          "acc": 0.19999999999999998,
+          "f1": 0.19999999999999998
+        },
+        "Inducing": {
+          "count": 16,
+          "acc": 0.125,
+          "f1": 0.14285714285714288
+        },
+        "Spatial": {
+          "count": 12,
+          "acc": 0.05555555555555556,
+          "f1": 0.0634920634920635
+        },
+        "Time": {
+          "count": 9,
+          "acc": 0.2222222222222222,
+          "f1": 0.23529411764705882
+        },
+        "Logical": {
+          "count": 9,
+          "acc": 0.0,
+          "f1": 0.0
+        }
+      },
+      "footprint": {
+        "items": 13,
+        "images": 0,
+        "bytes": 254520,
+        "tokens": 3414,
+        "offline": {
+          "n_caption_calls": 152,
+          "caption_gen_tokens_cap": 9728,
+          "caption_s": 270.3047757818422,
+          "n_caption_cached": 152,
+          "n_consolidation_calls": 13,
+          "consolidation_prompt_tokens": 20362,
+          "consolidation_gen_tokens": 3226,
+          "consolidation_gen_tokens_cap": 3238,
+          "consolidation_s": 69.62736375001259,
+          "n_summary_cached": 13,
+          "full_tokens": 5721,
+          "store_token_ceiling": 3432,
+          "header_tokens": 190,
+          "n_notes_trimmed": 0,
+          "budget_version": "v2",
+          "version": "nt1",
+          "nt_notes": "h3",
+          "nt_mechs": [
+            "m1"
+          ],
+          "nt_cfg": {
+            "mechs": [
+              "m1"
+            ],
+            "notes": "h3",
+            "ledger_frac": 0.03,
+            "tags_frac": 0.03,
+            "archive_frac": 0.2,
+            "evidence_tokens": 40,
+            "ground_min": 0.5,
+            "version": "nt1",
+            "m1_rerank": true,
+            "m1_passages": true,
+            "m1_gate": false,
+            "m1_idboost": true,
+            "m1_bm25": true,
+            "m1_order": "chrono",
+            "m2_mode": "probe",
+            "m3_text": true,
+            "m3_images": true,
+            "m3_unlimited": false,
+            "m4_visible": true,
+            "m4_shuffle": false
+          },
+          "n_replay_calls": 0,
+          "budget_ok": true,
+          "h3_calls_budget": 13,
+          "h3_gen_tokens_budget": 3238,
+          "ledger_tokens": 0,
+          "tags_tokens": 0,
+          "tags_dropped": 0,
+          "archive_tokens": 0,
+          "archive_units": 0,
+          "archive_images": 0,
+          "archive_counted": true,
+          "ledger_complete": null,
+          "ledger_lost_terms": 0,
+          "n_ref_cache_miss": 0,
+          "n_pointer_fallback": 0,
+          "n_lines": 0,
+          "tag_counts": {},
+          "stored_tokens": 3414,
+          "notes_tokens": 3414,
+          "budget": {
+            "store_ratio": 0.6,
+            "chunk_input_tokens": 1500,
+            "min_new_tokens": 32,
+            "version": "v2"
+          },
+          "n_notes": 13
+        },
+        "full_context_tokens": 5721
+      },
+      "store_s": 0.3993740410078317,
+      "n_calls": 82
+    }
+  },
+  "n_vlm_calls": 162,
+  "latency_per_call_s": 2.8832401259804796,
+  "latency_per_question_s": 2.8832401259804796,
+  "mean_prompt_tokens_per_call": 2743.037037037037,
+  "memory_footprint_total": {
+    "items": 13,
+    "images": 0,
+    "bytes": 254520,
+    "tokens": 3414,
+    "offline": {
+      "n_caption_calls": 152,
+      "caption_gen_tokens_cap": 9728,
+      "caption_s": 270.3047757818422,
+      "n_caption_cached": 152,
+      "n_consolidation_calls": 13,
+      "consolidation_prompt_tokens": 20362,
+      "consolidation_gen_tokens": 3226,
+      "consolidation_gen_tokens_cap": 3238,
+      "consolidation_s": 69.62736375001259,
+      "n_summary_cached": 13,
+      "full_tokens": 5721,
+      "store_token_ceiling": 3432,
+      "header_tokens": 190,
+      "n_notes_trimmed": 0,
+      "budget_version": "v2",
+      "version": "nt1",
+      "nt_notes": "h3",
+      "nt_mechs": [
+        "m1"
+      ],
+      "nt_cfg": {
+        "mechs": [
+          "m1"
+        ],
+        "notes": "h3",
+        "ledger_frac": 0.03,
+        "tags_frac": 0.03,
+        "archive_frac": 0.2,
+        "evidence_tokens": 40,
+        "ground_min": 0.5,
+        "version": "nt1",
+        "m1_rerank": true,
+        "m1_passages": true,
+        "m1_gate": false,
+        "m1_idboost": true,
+        "m1_bm25": true,
+        "m1_order": "chrono",
+        "m2_mode": "probe",
+        "m3_text": true,
+        "m3_images": true,
+        "m3_unlimited": false,
+        "m4_visible": true,
+        "m4_shuffle": false
+      },
+      "n_replay_calls": 0,
+      "budget_ok": true,
+      "h3_calls_budget": 13,
+      "h3_gen_tokens_budget": 3238,
+      "ledger_tokens": 0,
+      "tags_tokens": 0,
+      "tags_dropped": 0,
+      "archive_tokens": 0,
+      "archive_units": 0,
+      "archive_images": 0,
+      "archive_counted": true,
+      "ledger_complete": null,
+      "ledger_lost_terms": 0,
+      "n_ref_cache_miss": 0,
+      "n_pointer_fallback": 0,
+      "n_lines": 0,
+      "tag_counts": {},
+      "stored_tokens": 3414,
+      "notes_tokens": 3414,
+      "budget": {
+        "store_ratio": 0.6,
+        "chunk_input_tokens": 1500,
+        "min_new_tokens": 32,
+        "version": "v2"
+      },
+      "n_notes": 13
+    },
+    "full_context_tokens": 5721
+  },
+  "wall_clock_s": 477.06161691699526,
+  "peak_rss_gb": 3.5225067138671875,
+  "peak_mlx_gb": 3.7601735964417458,
+  "cost_usd": 0.0,
+  "trajectory": "data/raw/emembench/log/seed4/randompolicy_200steps_10rounds_20261212-222654",
+  "config": {
+    "cmd": "answer",
+    "seed": 4,
+    "difficulties": [
+      -1,
+      50
+    ],
+    "baseline": "nt_rag",
+    "nt_mechs": "m1",
+    "nt_notes": "h3",
+    "nt_flags": "",
+    "sleep_ablation": "",
+    "sleep_seed": null,
+    "sleep_no_prio": false,
+    "sleep_no_graph": false,
+    "sleep_prune": "priority",
+    "tag": "_M1_h3",
+    "sleep_version": "h2v1",
+    "sleep_separation": "session",
+    "store_ratio": 0.6,
+    "chunk_input_tokens": 1500,
+    "summ_top_k": 3,
+    "summ_token_budget": 16000,
+    "model": "/Users/naubergois/Projetos/sono-memoria-agentes-vlm2/models/gemma-3-4b-it-4bit",
+    "image_max_side": 1536,
+    "frame_side": 192,
+    "mosaic_cols": 10,
+    "mosaic_cell": 160,
+    "mosaic_per_image": 200,
+    "mosaic_per_batch": 10,
+    "batch_size": 1,
+    "top_k": 10,
+    "max_tokens": 96,
+    "n_per_dif": 0,
+    "sample_seed": 0,
+    "out": "experiments/2026-12-18_replicacao_vlm2/emembench_s4",
+    "fake_vlm": false
+  },
+  "env": {
+    "python": "3.11.18",
+    "platform": "macOS-27.0-arm64-arm-64bit",
+    "machine": "arm64",
+    "torch": "2.15.0",
+    "mlx": "0.32.5",
+    "mlx_vlm": "0.8.4",
+    "transformers": "5.27.0",
+    "sentence_transformers": "6.3.0",
+    "numpy": "2.4.6",
+    "crafter": null,
+    "mps_available": true,
+    "cpu": "Apple M6",
+    "ram_gb": 16.0,
+    "git_commit": "b7250bd836e8ff041312472176941d4a6488cbf4"
+  }
+}

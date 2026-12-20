@@ -12,7 +12,7 @@ values printed in the tables of main.tex:
   * T2-T4, FULLB:  experiments/2026-12-15_nova_tese/analise_nt_seguintes.json
   * confirmation:  experiments/2026-12-18_confirmacao_seeds/analise_confirm.json
   * H2 v4:         experiments/2026-12-13_amostra_maior/analise_significancia.json
-  * H2 v5:         ../sono-memoria-agentes-v5/experiments/2026-12-15_h2v5/analise_v5.json
+  * H2 v5:         experiments/2026-12-15_h2v5/analise_v5.json (in-repo copy; development worktree: ../sono-memoria-agentes-v5/...)
 """
 import os
 import matplotlib
