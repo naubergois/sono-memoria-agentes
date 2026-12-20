@@ -17,6 +17,7 @@ t1 = L("experiments/2026-12-15_nova_tese/analise_nt_t1.json")
 seg = L("experiments/2026-12-15_nova_tese/analise_nt_seguintes.json")
 conf = L("experiments/2026-12-18_confirmacao_seeds/analise_confirm.json")
 vlm2 = L("experiments/2026-12-18_replicacao_vlm2/analise_vlm2.json")
+vlm3 = L("experiments/2026-12-19_replicacao_vlm3/analise_vlm3.json")
 v5 = L("../sono-memoria-agentes-v5/experiments/2026-12-15_h2v5/analise_v5.json")
 diag = L("experiments/2026-12-15_nova_tese/diagnostics.json")
 
@@ -214,6 +215,81 @@ for r in T["tab:vlm2"]:
         ok(r[6] == {"melhor": "better", "equivalente": "equivalent", "inconclusivo": "inconclusive", "pior": "worse"}[rec["classe"]],
            "tab:vlm2 class " + r[0] + " " + r[1] + " " + r[2])
 
+# ---------- Table vlm3 ----------
+vf3 = vlm3["familias"]
+ok("tab:vlm3" in T and len(T["tab:vlm3"]) == 16, "tab:vlm3 row count")
+for r in T.get("tab:vlm3", []):
+    A, _, Bc = r[1].partition(" - "); A = A.replace("texttt", "").strip(); Bc = Bc.strip()
+    b = B[r[2]]
+    mode, grp = mode_group(r[3]) if "/" in r[3] else (r[3].strip(), "all")
+    grp = {"all": "todas", "NA": "not answerable", "factual": "factual"}[grp]
+    fam = r[0].split()[0]
+    pool = vf3["factuais"] if fam == "Factual" else vf3[fam]
+    rec = find(pool, A=A, B=Bc, bench=b, mode=mode, grupo=grp)
+    ok(rec is not None, "tab:vlm3 row not found %s" % r)
+    if rec is None: continue
+    check_contrast(r[4], rec, "tab:vlm3 " + r[0] + " " + r[1] + " " + r[2] + " " + r[3])
+    if fam != "Factual":
+        eq(r[5], rec["p_holm"], "tab:vlm3 holm " + r[1])
+    if fam == "Factual":
+        ok(rec["lo90"] > -0.05 and r[6] == "non-inferior", "tab:vlm3 factual non-inferiority")
+    else:
+        ok(r[6] == {"melhor": "better", "equivalente": "equivalent", "inconclusivo": "inconclusive", "pior": "worse"}[rec["classe"]],
+           "tab:vlm3 class " + r[0] + " " + r[1] + " " + r[2])
+
+# ---------- Table families ----------
+ok("tab:families" in T and len(T["tab:families"]) == 8, "tab:families row count")
+fam_rows = {r[0]: r for r in T.get("tab:families", [])}
+def first_num(cell):
+    m = re.search(r"[+-]?\d+\.\d+", cell)
+    return m.group(0) if m else ""
+def all_nums(cell):
+    return re.findall(r"[+-]?\d+\.\d+", cell)
+# Qwen seeds 1-4 and 5-8, Gemma, Ministral
+q_g1_em = find(t1["primarios"], bench="emembench")["diff"]
+q_g1_em_s58 = find(conf["seeds_5_8"]["F1"], A="FULL", B="H3 v2")["diff"]
+q_g1_me = find(t1["primarios"], bench="memeye")["diff"]
+q_g1_mg = find(t1["primarios"], bench="memgallery")["diff"]
+g2_raw = t1["seguranca_emembench_full"]
+q_g2_em = (g2_raw[0] if isinstance(g2_raw, list) else g2_raw)["diff"]
+q_g4_em = find(t1["full_vs_controles"], contra="C1", bench="emembench", mode="rag")["diff"]
+q_g4_em_s58 = find(conf["seeds_5_8"]["F4"], A="FULL", B="C1", mode="rag")["diff"]
+q_g5_em = find(t1["abstencao_full_vs_controles"], contra="C1", mode="rag", grupo="not answerable")["diff"]
+q_g5_em_s58 = find(conf["seeds_5_8"]["F5"], A="FULL", B="C1", mode="rag", grupo="not answerable")["diff"]
+
+r_em = fam_rows["G1 EMemBench rag (FULL - H3 v2)"]
+nums_q = all_nums(r_em[1])
+eq(nums_q[0], q_g1_em, "tab:families qwen G1 em"); eq(nums_q[1], q_g1_em_s58, "tab:families qwen G1 em s58")
+eq(first_num(r_em[2]), find(vf["G1"], bench="emembench")["diff"], "tab:families gemma G1 em")
+eq(first_num(r_em[3]), find(vf3["G1"], bench="emembench")["diff"], "tab:families ministral G1 em")
+
+r_me = fam_rows["G1 MemEye rag (FULL - H3 v2)"]
+eq(first_num(r_me[1]), q_g1_me, "tab:families qwen G1 me")
+eq(first_num(r_me[2]), find(vf["G1"], bench="memeye")["diff"], "tab:families gemma G1 me")
+eq(first_num(r_me[3]), find(vf3["G1"], bench="memeye")["diff"], "tab:families ministral G1 me")
+
+r_mg = fam_rows["G1 Mem-Gallery rag (FULL - H3 v2)"]
+eq(first_num(r_mg[1]), q_g1_mg, "tab:families qwen G1 mg")
+eq(first_num(r_mg[2]), find(vf["G1"], bench="memgallery")["diff"], "tab:families gemma G1 mg")
+eq(first_num(r_mg[3]), find(vf3["G1"], bench="memgallery")["diff"], "tab:families ministral G1 mg")
+
+r_g2 = fam_rows["G2 EMemBench full (FULL - H3 v2)"]
+eq(first_num(r_g2[1]), q_g2_em, "tab:families qwen G2 em")
+eq(first_num(r_g2[2]), find(vf["G2"], bench="emembench")["diff"], "tab:families gemma G2 em")
+eq(first_num(r_g2[3]), find(vf3["G2"], bench="emembench")["diff"], "tab:families ministral G2 em")
+
+r_g4 = fam_rows["G4 EMemBench rag (FULL - C1)"]
+nums_g4 = all_nums(r_g4[1])
+eq(nums_g4[0], q_g4_em, "tab:families qwen G4 em"); eq(nums_g4[1], q_g4_em_s58, "tab:families qwen G4 em s58")
+eq(first_num(r_g4[2]), find(vf["G4"], bench="emembench")["diff"], "tab:families gemma G4 em")
+eq(first_num(r_g4[3]), find(vf3["G4"], bench="emembench")["diff"], "tab:families ministral G4 em")
+
+r_g5 = fam_rows["G5 EMemBench rag NA (FULL - C1)"]
+nums_g5 = all_nums(r_g5[1])
+eq(nums_g5[0], q_g5_em, "tab:families qwen G5 em"); eq(nums_g5[1], q_g5_em_s58, "tab:families qwen G5 em s58")
+eq(first_num(r_g5[2]), find(vf["G5"], A="FULL", B="C1", mode="rag")["diff"], "tab:families gemma G5 em")
+eq(first_num(r_g5[3]), find(vf3["G5"], A="FULL", B="C1", mode="rag")["diff"], "tab:families ministral G5 em")
+
 # ---------- Prose statements: (label, substring that must appear in tex, condition on data) ----------
 def has(s):
     return s in tex
@@ -280,6 +356,42 @@ prose("vlm2 verdict", "Thesis: not replicated.", vlm2["criterios"]["tese"]["vere
 lv = {(x["system"], x["dir"].split("/")[0]): x for x in vlm2["orcamento_contexto"]}
 mins = {s: min(x["reducao_min"] for x in vlm2["orcamento_contexto"] if x["system"] == s) for s in ("FULL", "C1")}
 prose("vlm2 min reductions", "$0.4055$ for FULL and $0.5571$ for C1", rnd(mins["FULL"], 4) == 0.4055 and rnd(mins["C1"], 4) == 0.5571)
+mins3 = {sys_k: min(x["reducao_min"] for x in vlm3["orcamento_contexto"] if x["system"] == sys_k) for sys_k in ("FULL", "C1", "M1_h3")}
+maxs3 = {sys_k: max(x["reducao_max"] for x in vlm3["orcamento_contexto"] if x["system"] == sys_k) for sys_k in ("FULL", "C1", "M1_h3")}
+prose("vlm3 min reductions", "40.4--42.9\\,\\% for FULL (minimum $0.4037$)",
+      rnd(mins3["FULL"], 4) == 0.4037 and rnd(mins3["FULL"]*100, 1) == 40.4 and rnd(maxs3["FULL"]*100, 1) == 42.9)
+prose("vlm3 C1 reductions", "55.7--58.3\\,\\% for C1 (minimum $0.5567$)",
+      rnd(mins3["C1"], 4) == 0.5567 and rnd(mins3["C1"]*100, 1) == 55.7 and rnd(maxs3["C1"]*100, 1) == 58.3)
+prose("vlm3 M1_h3 reductions", "40.0--44.0\\,\\% for \\texttt{M1\\_h3}",
+      rnd(mins3["M1_h3"]*100, 1) == 40.0 and rnd(maxs3["M1_h3"]*100, 1) == 44.0)
+g1_v3 = find(vf3["G1"], bench="emembench")
+prose("vlm3 G1 two-level CI", "two-level CI $[+0.0529$; $+0.1196]$",
+      rnd(g1_v3["c_lo"], 4) == 0.0529 and rnd(g1_v3["c_hi"], 4) == 0.1196)
+g3_me_v3 = find(vf3["G3"], bench="memeye")
+prose("vlm3 G3 MemEye two-level CI", "two-level CI $[+0.0067$; $+0.0759]$",
+      rnd(g3_me_v3["c_lo"], 4) == 0.0067 and rnd(g3_me_v3["c_hi"], 4) == 0.0759)
+g4_em_v3 = find(vf3["G4"], bench="emembench")
+prose("vlm3 G4 EMemBench two-level CI", "two-level CI $[+0.0081$; $+0.0853]$",
+      rnd(g4_em_v3["c_lo"], 4) == 0.0081 and rnd(g4_em_v3["c_hi"], 4) == 0.0853)
+g5_h3_v3 = find(vf3["G5"], A="FULL", B="H3 v2", mode="rag")
+prose("vlm3 G5 H3 two-level CI", "two-level CI $[+0.0608$; $+0.2887]$",
+      rnd(g5_h3_v3["c_lo"], 4) == 0.0608 and rnd(g5_h3_v3["c_hi"], 4) == 0.2887)
+g1_mg_v2 = find(vf["G1"], bench="memgallery")
+prose("vlm2 G1 Mem-Gallery two-level CI", "($[+0.0136$; $+0.1831]$)",
+      rnd(g1_mg_v2["c_lo"], 4) == 0.0136 and rnd(g1_mg_v2["c_hi"], 4) == 0.1831)
+f_c1_v3 = find(vf3["factuais"], A="FULL", B="C1", mode="rag")
+prose("vlm3 factual C1", "FULL $-$ C1 rag $+0.0313$ ($p=0.0353$, 90\\,\\% CI lower bound $+0.0063>-0.05$)",
+      rnd(f_c1_v3["diff"], 4) == 0.0313 and rnd(f_c1_v3["p"], 4) == 0.0353 and rnd(f_c1_v3["lo90"], 4) == 0.0063)
+f_h3_v3 = find(vf3["factuais"], A="FULL", B="H3 v2", mode="rag")
+prose("vlm3 factual H3 rag", "FULL $-$ H3~v2 rag $+0.0595$ ($p=0.0004$, 90\\,\\% CI lower bound $+0.0327>-0.05$)",
+      rnd(f_h3_v3["diff"], 4) == 0.0595 and rnd(f_h3_v3["p"], 4) == 0.0004 and rnd(f_h3_v3["lo90"], 4) == 0.0327)
+f_h3f_v3 = find(vf3["factuais"], A="FULL", B="H3 v2", mode="full")
+prose("vlm3 factual H3 full", "FULL $-$ H3~v2 full $-0.0132$ ($p=0.2792$, 90\\,\\% CI lower bound $-0.0342>-0.05$)",
+      rnd(f_h3f_v3["diff"], 4) == -0.0132 and rnd(f_h3f_v3["p"], 4) == 0.2792 and rnd(f_h3f_v3["lo90"], 4) == -0.0342)
+prose("vlm3 verdict replicated", "tie-break 2/3 in favour of the thesis",
+      vlm3["criterios"]["tese"]["veredito"] == "replicada" and vlm3["criterios"]["tese"]["desempate_qwen_vs_gemma"] == "pro_tese_2_de_3_familias")
+prose("vlm3 abstention replicated", "Abstention (G5): replicated.",
+      vlm3["criterios"]["abstencao"]["veredito"] == "replicada")
 f1c = conf["seeds_5_8"]["F1"]
 f1c = f1c[0] if isinstance(f1c, list) else f1c
 prose("confirm two-level CI", "[$-0.0040$; $+0.0746$]", rnd(f1c["c_lo"], 4) == -0.0040 and rnd(f1c["c_hi"], 4) == 0.0746)

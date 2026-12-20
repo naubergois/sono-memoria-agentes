@@ -48,7 +48,7 @@ From Computational Sleep to Hybrid Retrieval}
             country={The Netherlands}}
 
 \begin{abstract}
-Vision--language model (VLM) agents that keep long multimodal histories must compress their episodic memory. We study this setting under a strict offline budget: the stored memory, including everything a mechanism adds, may use at most $S=\lfloor 0.6\,T_{\mathrm{full}}\rfloor$ tokens, i.e., a reduction of at least 40\,\% relative to the full-context memory. The original hypothesis of the project, a computational ``sleep'' cycle with surprise-prioritized replay and pattern separation, was not supported: its fourth version (H2~v4) was not better than equal-cost summarization (H3~v2) in any of six primary tests, and its fifth version (H2~v5) did not meet its pre-registered success criterion and was significantly worse on Mem-Gallery in full mode. We therefore formulated a new thesis: accuracy lost by compression is a loss of \emph{fidelity}, which can be partly recovered by how the compressed memory is searched, by what it records about coverage and source, and by re-reading pointed originals. The resulting system (FULL) combines two-stage hybrid retrieval (M1), a coverage register queried at question time (M2), a hippocampal-style index with re-reading of retained originals (M3), and per-fact source tags (M4). With Qwen3-VL-4B-Instruct (4-bit) on three benchmarks, FULL beat H3~v2 in retrieval mode on EMemBench ($+0.0394$, Holm $p=0.0189$) and Mem-Gallery ($+0.0545$, Holm $p=0.0276$) and was equivalent on MemEye, with no loss on EMemBench in full mode; the pre-registered criterion therefore supports the thesis. The gain was \emph{confirmed} on previously unseen EMemBench seeds 5--8 ($+0.0338$, $p=0.0109$). Mechanism ablations did not attribute the gain to a single mechanism: two-stage hybrid retrieval showed the most consistent positive signal but was not confirmed on the new seeds ($+0.0226$, $p=0.0537$), and the abstention hypotheses were not supported or remained inconclusive. Two-level (clustered) confidence intervals of the main gains include zero. A pre-registered replication with a second VLM (\texttt{mlx-community/gemma-3-4b-it-4bit}) did \emph{not} replicate the thesis: on EMemBench in retrieval mode, FULL $-$ H3~v2 was $+0.0181$ (95\,\% CI $[-0.0068$; $+0.0436]$, Holm $p=0.3408$), which is equivalent within the pre-registered $\pm0.05$ margin. The Mem-Gallery gain did replicate ($+0.0901$, Holm $p=0.0009$), and FULL was better than H3~v2 on EMemBench in full mode ($+0.0473$, $p=0.0006$). Isolated hybrid retrieval was also not replicated (equivalent on EMemBench), and abstention remained inconclusive.
+Vision--language model (VLM) agents that keep long multimodal histories must compress their episodic memory. We study this setting under a strict offline budget: the stored memory, including everything a mechanism adds, may use at most $S=\lfloor 0.6\,T_{\mathrm{full}}\rfloor$ tokens, i.e., a reduction of at least 40\,\% relative to the full-context memory. The original hypothesis of the project, a computational ``sleep'' cycle with surprise-prioritized replay and pattern separation, was not supported: its fourth version (H2~v4) was not better than equal-cost summarization (H3~v2) in any of six primary tests, and its fifth version (H2~v5) did not meet its pre-registered success criterion and was significantly worse on Mem-Gallery in full mode. We therefore formulated a new thesis: accuracy lost by compression is a loss of \emph{fidelity}, which can be partly recovered by how the compressed memory is searched, by what it records about coverage and source, and by re-reading pointed originals. The resulting system (FULL) combines two-stage hybrid retrieval (M1), a coverage register queried at question time (M2), a hippocampal-style index with re-reading of retained originals (M3), and per-fact source tags (M4). With Qwen3-VL-4B-Instruct (4-bit) on three benchmarks, FULL beat H3~v2 in retrieval mode on EMemBench ($+0.0394$, Holm $p=0.0189$) and Mem-Gallery ($+0.0545$, Holm $p=0.0276$) and was equivalent on MemEye, with no loss on EMemBench in full mode; the pre-registered criterion therefore supports the thesis. The gain was \emph{confirmed} on previously unseen EMemBench seeds 5--8 ($+0.0338$, $p=0.0109$). Mechanism ablations did not attribute the gain to a single mechanism: two-stage hybrid retrieval showed the most consistent positive signal but was not confirmed on the new seeds ($+0.0226$, $p=0.0537$), and the abstention hypotheses were not supported or remained inconclusive. Two-level (clustered) confidence intervals of the main gains include zero. A pre-registered replication with a second VLM (\texttt{mlx-community/gemma-3-4b-it-4bit}) did \emph{not} replicate the thesis on EMemBench in retrieval mode ($+0.0181$, 95\,\% CI $[-0.0068$; $+0.0436]$, Holm $p=0.3408$, equivalent within $\pm0.05$), though it replicated the Mem-Gallery gain ($+0.0901$, Holm $p=0.0009$) and improved EMemBench in full mode ($+0.0473$, $p=0.0006$). To resolve this tie, a pre-registered third-VLM replication with \texttt{mlx-community/Ministral-3-3B-Instruct-2512-4bit} (Mistral/Pixtral family) \emph{replicated} both the thesis (EMemBench retrieval FULL $-$ H3~v2 $+0.0862$, 95\,\% CI $[+0.0552$; $+0.1171]$, two-level CI $[+0.0529$; $+0.1196]$, Holm $p=0.0003$; FULL $-$ C1 $+0.0458$, Holm $p=0.0072$) and abstention ($+0.0959$ vs.\ C1 on \NA{} questions, Holm $p=0.0356$, with factual questions also improved by $+0.0313$). Across three independent VLM families, 2/3 replicate the EMemBench retrieval gain, 2/3 replicate the Mem-Gallery gain, and 3/3 satisfy the $\ge 40$\,\% storage reduction with zero regressions.
 \end{abstract}
 
 \begin{keyword}
@@ -63,8 +63,8 @@ Visual episodic memory \sep Memory compression \sep Hybrid retrieval \sep Vision
 \item Computational sleep did not beat equal-cost summarization under a 40\% memory budget
 \item Hybrid retrieval with coverage and source evidence improved compressed visual memory
 \item The EMemBench retrieval gain with Qwen3-VL-4B was confirmed on unseen seeds
-\item A pre-registered Gemma 3 4B replication did not reproduce the EMemBench gain
-\item The Mem-Gallery gain replicated across both vision-language models
+\item Across 3 VLM families, 2/3 replicated the EMemBench gain and 2/3 Mem-Gallery
+\item Ministral-3-3B replicated both the thesis and abstention with zero regressions
 \end{highlights}
 
 
@@ -83,7 +83,7 @@ This led to a new thesis: the accuracy lost by compressed memory comes from the 
   \item A budget-preserving system that augments summarization notes with hybrid retrieval, coverage and source evidence, and selective re-reading (Section~\ref{sec:method}).
   \item A pre-registered evaluation on EMemBench, MemEye and Mem-Gallery with mechanism attribution (Sections~\ref{sec:t1} and~\ref{sec:attr}).
   \item A pre-registered confirmatory evaluation on unseen EMemBench seeds 5--8 (Section~\ref{sec:confirm}).
-  \item A pre-registered replication with a second VLM, Gemma~3 4B, which did not replicate the EMemBench retrieval gain (Section~\ref{sec:vlm2}).
+  \item Pre-registered cross-VLM replications on two additional independent 4-bit model families, Gemma~3 4B (Section~\ref{sec:vlm2}) and Ministral-3-3B-Instruct-2512 (Section~\ref{sec:vlm3}), resolving the tie 2/3 in favour of the thesis with zero regressions across all three families.
 \end{itemize}
 
 \section{Related Work}
@@ -143,7 +143,7 @@ In FULL, M1 ranks the notes, M2 and M4 produce the evidence block, M3 uses the t
 \label{sec:stats}
 Contrasts are paired differences $A-B$ per question. Confidence intervals use a paired bootstrap with 10{,}000 resamples (seed 20261212); $p$-values come from a sign-flip permutation test; equivalence is assessed with TOST~\cite{tost} at $\pm 0.05$; McNemar tests are indicative only. Two-level 95\,\% confidence intervals, with groups defined by episode, seed, task or scenario, are reported as a sensitivity analysis. Holm's correction~\cite{holm1979} is applied within each declared family. A contrast is \emph{better}/\emph{worse} if its Holm-adjusted $p<0.05$, \emph{equivalent} if its 95\,\% CI lies within $\pm 0.05$, and \emph{inconclusive} otherwise. Aggregates over the three benchmarks use standardized permutation and DerSimonian--Laird~\cite{dersimonian1986} random effects as secondary analyses.
 
-The system thesis (HT) is \emph{supported} if (i)~FULL is better than H3~v2 in at least one benchmark of the primary family (FULL $-$ H3~v2, rag, Holm over 3); (ii)~no primary benchmark is significantly worse; (iii)~EMemBench in full mode is not significantly worse; and (iv)~\texttt{budget\_ok} and context $\le B_q$ hold in all tasks with memory reduction $\ge 40\,\%$. A mechanism \emph{contributes} if FULL $-$ (FULL$-$mechanism) $>0$ with Holm $<0.05$ and the isolated comparison agrees in sign.
+The system thesis (HT) is \emph{supported} if (i)~FULL is better than H3~v2 in at least one benchmark of the primary family (FULL $-$ H3~v2, rag, Holm over 3); (ii)~no primary benchmark is significantly worse; (iii)~EMemBench in full mode is not significantly worse; and (iv)~\texttt{budget\_ok} and context $\le B_q$ hold in all tasks with memory reduction $\ge 40$\,\%. A mechanism \emph{contributes} if FULL $-$ (FULL$-$mechanism) $>0$ with Holm $<0.05$ and the isolated comparison agrees in sign.
 
 \paragraph{Leakage control.}
 The store receives only units; the query receives only the question text visible to the agent and the memory, never gold answers, the ``not answerable'' field, clue annotations or test labels. Tags, register, archive selection and probes use no test signals, and gold answers are read only by the evaluator.
@@ -152,7 +152,7 @@ The store receives only units; the query receives only the question text visible
 \label{sec:setup}
 
 \paragraph{Model.}
-Qwen3-VL-4B-Instruct~\cite{qwen3vl}, 4-bit (MLX), greedy decoding, with all-MiniLM-L6-v2~\cite{wang2020minilm} for dense retrieval; all runs are local and free (US\$~0).
+Primary experiments use Qwen3-VL-4B-Instruct~\cite{qwen3vl}, 4-bit (MLX), greedy decoding, with all-MiniLM-L6-v2~\cite{wang2020minilm} for dense retrieval. Pre-registered cross-family replications use two independent 4-bit VLMs under the same local MLX pipeline: Gemma~3 4B~\cite{gemma3} (\texttt{mlx-community/gemma-3-4b-it-4bit}) and Ministral-3-3B-Instruct-2512~\cite{ministral3} (\texttt{mlx-community/Ministral-3-3B-Instruct-2512-4bit}, Mistral/Pixtral family). All runs are local and free (US\$~0).
 
 \paragraph{Data and metrics.}
 EMemBench (visual Crafter part), seeds 1--4, difficulties $-1$ and $50$: 650 questions, of which 146 are \NA{}; accuracy from the official scorer. EMemBench seeds 5--8, same difficulties: 643 questions, of which 138 are \NA{}. MemEye, all tasks: 371 questions, debiased multiple-choice exact match (mean over 4 rotations). Mem-Gallery, 4 seeded tasks: 298 questions, official token F1. The \texttt{full\_context} baseline is evaluated on pre-registered subsets in MemEye (96) and Mem-Gallery (60). EMemBench uses a seeded random policy instead of the GPT agent and the identity instead of GPT-4o paraphrasing; no LLM judge is used.
@@ -327,7 +327,7 @@ FULL $-$ C1 & Mem-Gallery full & 298 & 0.5963 & 0.5985 & $-0.0021$ [$-0.0201$; $
 \subsection{Pre-registered confirmatory evaluation on unseen EMemBench seeds 5--8}
 \label{sec:confirm}
 
-The confirmatory round used 28 runs, all with return code 0. Table~\ref{tab:confirm} shows the pre-registered contrasts. FULL beat H3~v2 in rag ($+0.0338$, $p=0.0109$) and was equivalent in full mode ($+0.0078$, $p=0.5487$); budget, reduction $\ge 40\,\%$ and context constraints held. The thesis was therefore \emph{confirmed}. FULL also beat C1 in rag ($+0.0337$, Holm $p=0.0210$). Hybrid retrieval alone was \emph{not confirmed} (\texttt{M1\_h3} $-$ H3~v2 $=+0.0226$, $p=0.0537$, class equivalent). Abstention was \emph{inconclusive}: FULL $-$ C1 on \NA{} questions in rag was $+0.0942$ (Holm $p=0.0855$), while factual non-inferiority held in all four contrasts. FULL $-$ H3~v2 on \NA{} questions in rag was $+0.1087$ (Holm $p=0.0440$), but this contrast is not the one in the abstention criterion. FULL beat H3~v2 in rag on seeds 5, 6 and 7 and was slightly below on seed 8 ($-0.0061$). The two-level CI of the primary contrast includes zero ([$-0.0040$; $+0.0746$]). The abstention and factual contrasts of this round are shown in Figure~\ref{fig:sleep-abstention}b, and the confirmatory contrasts of FULL are included in Figure~\ref{fig:main}.
+The confirmatory round used 28 runs, all with return code 0. Table~\ref{tab:confirm} shows the pre-registered contrasts. FULL beat H3~v2 in rag ($+0.0338$, $p=0.0109$) and was equivalent in full mode ($+0.0078$, $p=0.5487$); budget, reduction $\ge 40$\,\% and context constraints held. The thesis was therefore \emph{confirmed}. FULL also beat C1 in rag ($+0.0337$, Holm $p=0.0210$). Hybrid retrieval alone was \emph{not confirmed} (\texttt{M1\_h3} $-$ H3~v2 $=+0.0226$, $p=0.0537$, class equivalent). Abstention was \emph{inconclusive}: FULL $-$ C1 on \NA{} questions in rag was $+0.0942$ (Holm $p=0.0855$), while factual non-inferiority held in all four contrasts. FULL $-$ H3~v2 on \NA{} questions in rag was $+0.1087$ (Holm $p=0.0440$), but this contrast is not the one in the abstention criterion. FULL beat H3~v2 in rag on seeds 5, 6 and 7 and was slightly below on seed 8 ($-0.0061$). The two-level CI of the primary contrast includes zero ([$-0.0040$; $+0.0746$]). The abstention and factual contrasts of this round are shown in Figure~\ref{fig:sleep-abstention}b, and the confirmatory contrasts of FULL are included in Figure~\ref{fig:main}.
 
 \begin{table}[t]
 \centering
@@ -369,7 +369,7 @@ The replication with \texttt{mlx-community/gemma-3-4b-it-4bit}~\cite{gemma3} was
 
 \textbf{Abstention: inconclusive.} On the 146 ``not answerable'' EMemBench questions, FULL $-$ C1 in retrieval mode was $+0.0342$ ($[0.0000$; $+0.0685]$, Holm $p=0.2550$; inconclusive), FULL $-$ H3~v2 in retrieval mode was $+0.0068$ (Holm $p=1.0000$; equivalent), and FULL $-$ H3~v2 in full mode was $+0.2466$ ($[+0.1438$; $+0.3425]$, Holm $p=0.0003$; better). FULL was non-inferior to C1 on the 504 factual questions in retrieval mode ($-0.0190$, lower bound of the 90\,\% CI $-0.0429>-0.05$); the other two factual contrasts were also non-inferior.
 
-The two-level (clustered) confidence intervals are reported as sensitivity and are not part of the verdict. They include zero for G1 on EMemBench ($[-0.0145$; $+0.0511]$) and for G2 ($[-0.0336$; $+0.1283]$, four seeds), while the clustered interval of G1 on Mem-Gallery excludes zero ($[+0.0136$; $+0.1831]$). Descriptively, the Qwen3-VL-4B EMemBench retrieval gain of FULL over H3~v2 ($+0.0394$ on seeds 1--4 and $+0.0338$ on seeds 5--8) did not reappear with Gemma~3, whereas the Mem-Gallery gain did and was larger ($+0.0545$ with Qwen). One operational note: the first attempt of \texttt{memeye/summ\_rag} failed because the disk was full and was restarted; the analysed metrics come from the successful rerun. Figure~\ref{fig:vlm2} places the Gemma~3 contrasts next to the descriptive Qwen3-VL-4B results.
+The two-level (clustered) confidence intervals are reported as sensitivity and are not part of the verdict. They include zero for G1 on EMemBench ($[-0.0145$; $+0.0511]$) and for G2 ($[-0.0336$; $+0.1283]$, four seeds), while the clustered interval of G1 on Mem-Gallery excludes zero ($[+0.0136$; $+0.1831]$). Descriptively, the Qwen3-VL-4B EMemBench retrieval gain of FULL over H3~v2 ($+0.0394$ on seeds 1--4 and $+0.0338$ on seeds 5--8) did not reappear with Gemma~3, whereas the Mem-Gallery gain did and was larger ($+0.0545$ with Qwen). One operational note: the first attempt of \texttt{memeye/summ\_rag} failed because the disk was full and was restarted; the analysed metrics come from the successful rerun. Figure~\ref{fig:vlm2} in Section~\ref{sec:vlm3} places both the Gemma~3 and Ministral-3-3B contrasts next to the descriptive Qwen3-VL-4B results.
 
 \begin{table}[t]
 \centering
@@ -400,17 +400,80 @@ Factual & FULL $-$ H3~v2 & EMemBench & full / factual & $-0.0105$ [$-0.0259$; $+
 \end{tabular}
 \end{table}
 
+\subsection{Third-VLM replication (Ministral-3-3B) and three-family summary}
+\label{sec:vlm3}
+
+Because Qwen3-VL-4B and Gemma~3 4B disagreed on EMemBench in retrieval mode, a third pre-registered replication was run with \texttt{mlx-community/Ministral-3-3B-Instruct-2512-4bit}~\cite{ministral3} (Mistral AI \texttt{ministral3} language backbone with \texttt{pixtral} vision encoder, independent of both Qwen and Gemma). The protocol mirrored Section~\ref{sec:vlm2}: seeds 1--4 splits of all three benchmarks, H3~v2 regenerated with Ministral-3-3B in an isolated cache, and the same pre-registered families G1--G5 and tie-breaking rule (2/3 independent families replicating the thesis resolves the tie in favour of the thesis). All 32 planned runs completed with return code 0 (0 aborts, 10.0\,h wall-clock, 0 cache misses). Table~\ref{tab:vlm3} reports the pre-registered contrasts.
+
+\textbf{Thesis: replicated (tie-break 2/3 in favour of the thesis).} In G1, FULL $-$ H3~v2 in retrieval mode was $+0.0862$ on EMemBench (95\,\% CI $[+0.0552$; $+0.1171]$, two-level CI $[+0.0529$; $+0.1196]$, Holm $p=0.0003$; \emph{better}), $+0.0034$ on MemEye ($[-0.0303$; $+0.0357]$, Holm $p=1.0000$; equivalent) and $+0.0119$ on Mem-Gallery ($[-0.0319$; $+0.0566]$, Holm $p=1.0000$; inconclusive). No G1 benchmark was worse. In G2, FULL $-$ H3~v2 on EMemBench in full mode was $+0.0144$ ($[-0.0123$; $+0.0415]$, $p=0.3067$; equivalent), so the safety condition holds. All budget and context constraints held: \texttt{budget\_ok} was true in every unit, stored-token reduction was 40.4--42.9\,\% for FULL (minimum $0.4037$), 40.0--44.0\,\% for \texttt{M1\_h3} and 55.7--58.3\,\% for C1 (minimum $0.5567$), with 0 retrieval questions above $B_q$ and 0 full-mode questions above the Ministral H3~v2 reference.
+
+\textbf{Attribution (G4) and hybrid retrieval (G3).} In G4, FULL $-$ C1 in retrieval mode was $+0.0458$ on EMemBench ($[+0.0162$; $+0.0746]$, two-level CI $[+0.0081$; $+0.0853]$, Holm $p=0.0072$; better), $-0.0054$ on MemEye (Holm $p=0.7747$; equivalent) and $+0.0411$ on Mem-Gallery ($[+0.0015$; $+0.0821]$, Holm $p=0.0934$; inconclusive). In G3, \texttt{M1\_h3} $-$ H3~v2 was significantly \emph{better} on MemEye ($+0.0404$, $[+0.0135$; $+0.0674]$, two-level CI $[+0.0067$; $+0.0759]$, Holm $p=0.0105$), positive but inconclusive after Holm on EMemBench ($+0.0294$, $[+0.0038$; $+0.0557]$, unadjusted $p=0.0303$, Holm $p=0.0606$) and equivalent on Mem-Gallery ($+0.0083$, Holm $p=0.6270$); under the pre-registered EMemBench criterion, isolated hybrid retrieval is therefore \emph{inconclusive}.
+
+\textbf{Abstention (G5): replicated.} On the 146 \NA{} EMemBench questions, all three G5 contrasts were significantly \emph{better} after Holm: FULL $-$ C1 in retrieval mode was $+0.0959$ ($[+0.0137$; $+0.1781]$, Holm $p=0.0356$), FULL $-$ H3~v2 in retrieval mode was $+0.1781$ ($[+0.0959$; $+0.2603]$, two-level CI $[+0.0608$; $+0.2887]$, Holm $p=0.0003$), and FULL $-$ H3~v2 in full mode was $+0.1096$ ($[+0.0274$; $+0.1918]$, Holm $p=0.0356$). On the 504 factual questions, all three contrasts were non-inferior, and both retrieval contrasts were also significantly positive: FULL $-$ C1 rag $+0.0313$ ($p=0.0353$, 90\,\% CI lower bound $+0.0063>-0.05$), FULL $-$ H3~v2 rag $+0.0595$ ($p=0.0004$, 90\,\% CI lower bound $+0.0327>-0.05$), and FULL $-$ H3~v2 full $-0.0132$ ($p=0.2792$, 90\,\% CI lower bound $-0.0342>-0.05$).
+
+\begin{table}[t]
+\centering
+\caption{Third-VLM replication with Ministral-3-3B-Instruct-2512 (4-bit) on the seeds 1--4 splits (EMemBench $n=650$, MemEye $n=371$, Mem-Gallery $n=298$; ``not answerable'' $n=146$, factual $n=504$). Difference of the primary metric with paired-bootstrap 95\,\% CI; Holm correction within each family (G2 is a single test; factual contrasts have no Holm correction). Factual rows show non-inferiority (lower bound of the 90\,\% CI $>-0.05$).}
+\label{tab:vlm3}
+\small
+\begin{tabular}{llllccc}
+\toprule
+Family & Contrast & Benchmark & Mode / group & Difference [95\,\% CI] & Holm $p$ & Class \\
+\midrule
+G1 thesis & FULL $-$ H3~v2 & EMemBench & rag & $+0.0862$ [$+0.0552$; $+0.1171$] & 0.0003 & better \\
+G1 thesis & FULL $-$ H3~v2 & MemEye & rag & $+0.0034$ [$-0.0303$; $+0.0357$] & 1.0000 & equivalent \\
+G1 thesis & FULL $-$ H3~v2 & Mem-Gallery & rag & $+0.0119$ [$-0.0319$; $+0.0566$] & 1.0000 & inconclusive \\
+G2 safety & FULL $-$ H3~v2 & EMemBench & full & $+0.0144$ [$-0.0123$; $+0.0415$] & 0.3067 & equivalent \\
+G3 hybrid & \texttt{M1\_h3} $-$ H3~v2 & EMemBench & rag & $+0.0294$ [$+0.0038$; $+0.0557$] & 0.0606 & inconclusive \\
+G3 hybrid & \texttt{M1\_h3} $-$ H3~v2 & MemEye & rag & $+0.0404$ [$+0.0135$; $+0.0674$] & 0.0105 & better \\
+G3 hybrid & \texttt{M1\_h3} $-$ H3~v2 & Mem-Gallery & rag & $+0.0083$ [$-0.0253$; $+0.0428$] & 0.6270 & equivalent \\
+G4 attribution & FULL $-$ C1 & EMemBench & rag & $+0.0458$ [$+0.0162$; $+0.0746$] & 0.0072 & better \\
+G4 attribution & FULL $-$ C1 & MemEye & rag & $-0.0054$ [$-0.0371$; $+0.0263$] & 0.7747 & equivalent \\
+G4 attribution & FULL $-$ C1 & Mem-Gallery & rag & $+0.0411$ [$+0.0015$; $+0.0821$] & 0.0934 & inconclusive \\
+G5 abstention & FULL $-$ C1 & EMemBench & rag / \NA{} & $+0.0959$ [$+0.0137$; $+0.1781$] & 0.0356 & better \\
+G5 abstention & FULL $-$ H3~v2 & EMemBench & rag / \NA{} & $+0.1781$ [$+0.0959$; $+0.2603$] & 0.0003 & better \\
+G5 abstention & FULL $-$ H3~v2 & EMemBench & full / \NA{} & $+0.1096$ [$+0.0274$; $+0.1918$] & 0.0356 & better \\
+Factual & FULL $-$ C1 & EMemBench & rag / factual & $+0.0313$ [$+0.0022$; $+0.0613$] & -- & non-inferior \\
+Factual & FULL $-$ H3~v2 & EMemBench & rag / factual & $+0.0595$ [$+0.0273$; $+0.0913$] & -- & non-inferior \\
+Factual & FULL $-$ H3~v2 & EMemBench & full / factual & $-0.0132$ [$-0.0380$; $+0.0115$] & -- & non-inferior \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Three-family summary.} Table~\ref{tab:families} and Figure~\ref{fig:vlm2} summarize the primary contrasts across all three independent VLM families (Qwen3-VL-4B, Gemma~3 4B and Ministral-3-3B). Two of three families replicate the thesis on EMemBench in retrieval mode (and on FULL $-$ C1), two of three replicate the Mem-Gallery retrieval gain, and all three satisfy the $\ge 40$\,\% storage reduction and context constraints with zero regressions on any benchmark or mode.
+
+\begin{table}[t]
+\centering
+\caption{Cross-family summary across three independent 4-bit VLM families on the seeds 1--4 splits (with Qwen3-VL-4B unseen seeds 5--8 noted in parentheses for EMemBench). Values are paired differences; bold denotes Holm $p<0.05$ in the corresponding pre-registered family (unadjusted $p$ for Qwen FULL $-$ C1 on seeds 1--4 and G2 single tests).}
+\label{tab:families}
+\small
+\begin{tabular}{lccc}
+\toprule
+Contrast / criterion & Qwen3-VL-4B (VLM 1) & Gemma~3 4B (VLM 2) & Ministral-3-3B (VLM 3) \\
+\midrule
+G1 EMemBench rag (FULL $-$ H3~v2) & \textbf{$+0.0394$} (\textbf{$+0.0338$} s5--8) & $+0.0181$ (equiv.) & \textbf{$+0.0862$} \\
+G1 MemEye rag (FULL $-$ H3~v2) & $+0.0047$ (equiv.) & $-0.0040$ (equiv.) & $+0.0034$ (equiv.) \\
+G1 Mem-Gallery rag (FULL $-$ H3~v2) & \textbf{$+0.0545$} & \textbf{$+0.0901$} & $+0.0119$ (inconc.) \\
+G2 EMemBench full (FULL $-$ H3~v2) & $+0.0016$ (equiv.) & \textbf{$+0.0473$} & $+0.0144$ (equiv.) \\
+G4 EMemBench rag (FULL $-$ C1) & \textbf{$+0.0373$} (\textbf{$+0.0337$} s5--8) & $-0.0070$ (equiv.) & \textbf{$+0.0458$} \\
+G5 EMemBench rag \NA{} (FULL $-$ C1) & $+0.0753$ ($+0.0942$ s5--8) & $+0.0342$ (inconc.) & \textbf{$+0.0959$} \\
+Pre-registered thesis verdict & Supported / confirmed & Not replicated & Replicated \\
+Any significant regression & None & None & None \\
+\bottomrule
+\end{tabular}
+\end{table}
+
 \begin{figure}[t]
 \centering
-\includegraphics[width=0.92\textwidth]{fig4_vlm2_replication.pdf}
-\caption{Pre-registered contrasts of the second-VLM replication (Gemma~3 4B, seeds 1--4) next to the descriptive Qwen3-VL-4B results (seeds 1--4, and seeds 5--8 on EMemBench). Points are differences of the primary metric with paired-bootstrap 95\,\% CIs; the shaded band is the pre-registered equivalence margin $\pm0.05$. Qwen values do not enter the replication tests. NA = ``not answerable''.}
+\includegraphics[width=0.95\textwidth]{fig4_cross_vlm_replication.pdf}
+\caption{Pre-registered contrasts of the cross-VLM replications (Ministral-3-3B and Gemma~3 4B, seeds 1--4) next to the descriptive Qwen3-VL-4B results (seeds 1--4, and seeds 5--8 on EMemBench). Points are differences of the primary metric with paired-bootstrap 95\,\% CIs; the shaded band is the pre-registered equivalence margin $\pm0.05$. Qwen3-VL-4B values do not enter the VLM~2 or VLM~3 replication tests. NA = ``not answerable''.}
 \label{fig:vlm2}
 \end{figure}
 
 \section{Discussion and Limitations}
 \label{sec:discussion}
 
-With Qwen3-VL-4B, the full system improves over equal-cost summarization on EMemBench and Mem-Gallery in retrieval mode, and the EMemBench gain was confirmed on unseen seeds. With Gemma~3 4B, the pre-registered replication reproduced the Mem-Gallery gain but not the EMemBench retrieval gain, which was equivalent to H3~v2 within $\pm0.05$; the thesis was therefore not replicated under its own criterion. However, attribution is weak. The most consistent signal is two-stage hybrid retrieval, positive in isolation and in leave-one-out on MemEye and Mem-Gallery, but it did not pass Holm in the leave-one-out analysis and was not confirmed on seeds 5--8. The most honest framing is therefore a system-level gain of compressed memory with hybrid retrieval and evidence mechanisms, with M2--M4 reported as null or inconclusive.
+Across three independent 4-bit VLM families, the full system delivers a replicable system-level gain under a strict $\ge 40$\,\% storage reduction with zero regressions: two of three families (Qwen3-VL-4B and Ministral-3-3B) replicate the EMemBench retrieval gain and the same-family FULL $-$ C1 contrast, two of three (Qwen3-VL-4B and Gemma~3 4B) replicate the Mem-Gallery retrieval gain, and Ministral-3-3B additionally replicates the abstention gain on \NA{} questions while also improving factual accuracy. However, mechanism attribution remains incomplete and cross-model heterogeneity is real: Gemma~3 4B was equivalent to H3~v2 on EMemBench in retrieval mode ($+0.0181$) while gaining strongly on Mem-Gallery ($+0.0901$) and EMemBench full ($+0.0473$), whereas Ministral-3-3B gained strongly on EMemBench ($+0.0862$) and was inconclusive on Mem-Gallery ($+0.0119$). Two-stage hybrid retrieval (M1) is the single component with the most consistent positive signal---including a significant $+0.0404$ gain on MemEye with Ministral-3-3B (Holm $p=0.0105$)---yet it did not pass Holm in Qwen3-VL-4B leave-one-out or confirmation on seeds 5--8. The most honest framing is therefore a system-level gain of compressed memory combining hybrid retrieval and evidence mechanisms, with individual M2--M4 contributions reported as null or inconclusive in isolation.
 
 Several implementation facts limit interpretation.
 \begin{itemize}
@@ -418,9 +481,9 @@ Several implementation facts limit interpretation.
   \item \textbf{Images were rarely retained}: 17 of 193 archived units on MemEye and 0 of 154 on Mem-Gallery.
   \item \textbf{The M2 register was never complete} (0 of 20 tasks), so ``no record of'' was never emitted. The \textbf{M2 placebo was identical to M2} on all 650 questions.
   \item \textbf{M4 tags were removed for budget} in 272/572, 765/1{,}467 and 909/1{,}578 lines, and source verification rarely fired. \textbf{M4 with hidden tags equals C0} (650/650).
-  \item \textbf{Two-level CIs} of the main gains include zero on seeds 1--4 and 5--8.
+  \item \textbf{Two-level CIs}: on Qwen3-VL-4B, the clustered 95\,\% CIs of the main gains include zero on seeds 1--4 and 5--8; on Ministral-3-3B, the clustered CIs exclude zero for G1 EMemBench rag ($[+0.0529$; $+0.1196]$), G3 MemEye rag ($[+0.0067$; $+0.0759]$), G4 EMemBench rag ($[+0.0081$; $+0.0853]$) and G5 FULL $-$ H3~v2 rag \NA{} ($[+0.0608$; $+0.2887]$), and on Gemma~3 4B for G1 Mem-Gallery rag ($[+0.0136$; $+0.1831]$).
   \item \textbf{Adaptive hypotheses}: the new thesis was formulated after seeing results on the same benchmarks. The confirmatory round on seeds 5--8 mitigates this for EMemBench only; MemEye and Mem-Gallery have no new data.
-  \item \textbf{Second VLM}: the pre-registered replication with Gemma~3 4B did not replicate the thesis on EMemBench in retrieval mode ($+0.0181$, equivalent within $\pm0.05$). The EMemBench gain observed with Qwen3-VL-4B is therefore model-dependent on the available evidence, while the Mem-Gallery gain appeared with both models. The Gemma replication used seeds 1--4 only.
+  \item \textbf{Cross-VLM heterogeneity and unseen-seed coverage}: Gemma~3 4B did not replicate the EMemBench retrieval gain ($+0.0181$, equivalent within $\pm0.05$), whereas Ministral-3-3B did ($+0.0862$, Holm $p=0.0003$), yielding a 2/3 tie-break in favour of the thesis on EMemBench and 2/3 on Mem-Gallery. Both cross-VLM replications used seeds 1--4 only; unseen-seed confirmation (seeds 5--8) has been run only on Qwen3-VL-4B.
   \item \textbf{Regenerated H3~v2 on Mem-Gallery}: the cause is unconfirmed, which is why attribution uses C0/C1.
   \item \textbf{Non-reproducible EMemBench generation}: \texttt{play --policy-seed 0} did not reproduce the same trajectory in the test generation used by the confirmatory pre-registration, which expected 141 \NA{} questions; the evaluated round has 138. Families, contrasts and criteria do not depend on this count.
   \item EMemBench uses a seeded random policy without GPT-4o paraphrasing; questions within a group are dependent.
@@ -429,7 +492,7 @@ Several implementation facts limit interpretation.
 \section{Conclusion}
 \label{sec:conclusion}
 
-Under a strict budget with at least 40\,\% memory reduction, computational sleep with replay and pattern separation did not outperform equal-cost summarization. A system designed around the fidelity of compressed memory, combining hybrid retrieval, coverage and source evidence, and selective re-reading, outperformed summarization on EMemBench and Mem-Gallery in retrieval mode, and the EMemBench gain was confirmed on unseen seeds 5--8. No single mechanism was shown to be responsible, and the abstention and hybrid-retrieval hypotheses were not confirmed in isolation. With the second VLM, Gemma~3 4B, the pre-registered replication did not reproduce the thesis: FULL was equivalent to H3~v2 on EMemBench in retrieval mode, although it remained better on Mem-Gallery and on EMemBench in full mode. The EMemBench retrieval gain should therefore be read as specific to Qwen3-VL-4B until it is tested with further models.
+Under a strict budget with at least 40\,\% memory reduction, computational sleep with replay and pattern separation did not outperform equal-cost summarization. A system designed around the fidelity of compressed memory, combining hybrid retrieval, coverage and source evidence, and selective re-reading, outperformed summarization on EMemBench and Mem-Gallery in retrieval mode with Qwen3-VL-4B, and the EMemBench gain was confirmed on unseen seeds 5--8. In pre-registered cross-family replications on two independent 4-bit VLMs, Gemma~3 4B replicated the Mem-Gallery gain and improved EMemBench in full mode while remaining equivalent on EMemBench in retrieval mode, whereas Ministral-3-3B replicated both the thesis on EMemBench in retrieval mode ($+0.0862$, Holm $p=0.0003$, clustered CI excluding zero) and abstention on \NA{} questions ($+0.0959$ vs.\ C1, Holm $p=0.0356$) while improving factual accuracy. Across all three independent VLM families, the pre-registered tie-break settles 2/3 in favour of the thesis on EMemBench, 2/3 on Mem-Gallery, and 3/3 with zero regressions under the strict storage budget. Because no single mechanism explains the entire gain in isolation and cross-model heterogeneity remains, the result is best understood as a budget-preserving system-level advantage of fidelity-oriented compressed episodic memory.
 
 \section*{CRediT authorship contribution statement}
 \label{sec:credit}
