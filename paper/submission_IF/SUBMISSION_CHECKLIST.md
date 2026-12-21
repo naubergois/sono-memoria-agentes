@@ -29,7 +29,7 @@ Figure numbering follows the order of appearance in the manuscript: Figure 1 = `
 | Highlights: 3–5 bullets, ≤ 85 characters including spaces, separate editable file | 5 bullets: 63, 77, 81, 77, 84 characters; identical in `highlights.txt`, `main.tex` and `Highlights.docx` | OK |
 | Keywords: maximum 6 | 6 | OK |
 | Highlights mandatory; CRediT contributions required | Highlights present; CRediT section present for all 6 authors | OK |
-| Funding statement | "This research did not receive any specific grant…" | OK |
+| Funding statement | "This research was supported by the Universidade de Fortaleza (UNIFOR) / Fundação Edson Queiroz…" (no grant number) | OK |
 | Competing interest statement | "no known competing financial interests…" | OK |
 | Declaration of generative AI in the writing process | Present before the references | OK |
 | Data availability | Present (GitHub repository; Zenodo DOI planned) | OK |

@@ -58,7 +58,7 @@ Evidence fusion; Visual episodic memory; Memory compression; Hybrid retrieval; V
 
 ## Funding
 
-This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors.
+This research was supported by the Universidade de Fortaleza (UNIFOR) / Fundação Edson Queiroz. The funding institution had no involvement in the study design, in the collection, analysis and interpretation of data, in the writing of the report, or in the decision to submit the article for publication.
 
 ## Declaration of competing interest
 
