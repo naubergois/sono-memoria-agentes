@@ -7,8 +7,8 @@ Source version: commit `cb56a69` (branch `nova-tese`, GitHub `main`). Article ty
 
 | File | Editorial Manager item type | Status |
 | --- | --- | --- |
-| `Manuscript_Information_Fusion.pdf` | Manuscript (PDF for review; 33 pp.) | Ready – byte-identical to `paper/main.pdf` |
-| `Manuscript_LaTeX_Source.zip` | LaTeX Source Files (editable source: `main.tex`, `references.bib`, `figures/fig1_main_results.pdf`, `figures/fig2_ablations.pdf`, `figures/fig3_abstention_sleep.pdf`, `figures/fig4_cross_vlm_replication.pdf`) | Ready – compiles cleanly; output 33 pp. |
+| `Manuscript_Information_Fusion.pdf` | Manuscript (PDF for review; 34 pp.) | Ready – byte-identical to `paper/main.pdf` |
+| `Manuscript_LaTeX_Source.zip` | LaTeX Source Files (editable source: `main.tex`, `references.bib`, `figures/fig1_main_results.pdf`, `figures/fig2_ablations.pdf`, `figures/fig3_abstention_sleep.pdf`, `figures/fig4_cross_vlm_replication.pdf`) | Ready – compiles with 0 overfull text boxes; output 34 pp. |
 | `Highlights.docx` (editable) / `Highlights.txt` | Highlights | Ready – 5 bullets, all ≤ 85 characters |
 | `Cover_Letter.docx` / `Cover_Letter.pdf` | Cover Letter | Ready – answers explicitly the 7 cover-letter questions (Q1–Q7) of the Information Fusion Guide for Authors, using only facts, numbers and references from `paper/main.tex` and `paper/references.bib` |
 | `Declaration_of_Interest.docx` / `.txt` | Declaration of Interest Statement / Declaration of Competing Interests | Ready – standard Elsevier "no known competing interests" wording, all 6 authors listed. If the portal offers the Elsevier declarations tool, generate the statement there instead (the guide says not to convert that tool's .docx to another format) |
@@ -23,7 +23,7 @@ Figure numbering follows the order of appearance in the manuscript: Figure 1 = `
 
 | Requirement (Information Fusion Guide for Authors) | Manuscript | Result |
 | --- | --- | --- |
-| Research article: 10–35 pages, including figures, tables, references, appendices and biosketches | 33 pages (`pdfinfo`; elsarticle preprint, 12 pt, letter) | OK (2 pages of margin) |
+| Research article: 10–35 pages, including figures, tables, references, appendices and biosketches | 34 pages (`pdfinfo`; elsarticle preprint, 12 pt, letter) | OK (1 page of margin) |
 | Research article: maximum 50 references | 38 references, 38 cited keys (`audit_manuscript.py`) | OK |
 | Abstract ≤ 250 words | ≈ 247 words (tokens with letters/digits; 250 counting "(", "%") | OK, close to the limit |
 | Highlights: 3–5 bullets, ≤ 85 characters including spaces, separate editable file | 5 bullets: 63, 77, 81, 77, 84 characters; identical in `highlights.txt`, `main.tex` and `Highlights.docx` | OK |

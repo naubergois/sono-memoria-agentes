@@ -13,6 +13,8 @@
 \graphicspath{{figures/}}
 \usepackage{amsmath,amssymb}
 \usepackage[hidelinks]{hyperref}
+\usepackage{xurl}      % allow line breaks in URLs at any character
+\usepackage{placeins}   % \FloatBarrier keeps floats before the references
 
 \newcommand{\NA}{not answerable}
 % elsarticle on TeX Live does not define \orcid. A bare \orcid{...} after \author is typeset
@@ -21,6 +23,7 @@
 
 \journal{Information Fusion}
 
+\emergencystretch=2em
 \begin{document}
 \begin{frontmatter}
 
@@ -165,8 +168,10 @@ Given a query $q$, evidence fusion proceeds in two coupled stages:
   with ties broken by $s_1(q,u)$.
   \item \emph{Context-level multimodal evidence fusion (FULL).} The final query context concatenates the top-ranked notes in chronological order $\mathrm{Chrono}(\mathcal{N}_2(q))$, the bounded coverage-and-provenance evidence block $\mathcal{E}_{\mathrm{cov,src}}(q)$ (at most 40 tokens, from M2 and M4), and hybrid-ranked retained originals $\mathcal{A}_{\mathrm{orig}}^{*}(q)$ pointed to by $\mathcal{N}_2(q)$ up to the remaining token budget $r(q)$:
   \begin{equation}
-    \mathcal{C}_{\mathrm{FULL}}(q) = \mathrm{Chrono}\!\bigl(\mathcal{N}_2(q)\bigr) \;\oplus\; \mathcal{E}_{\mathrm{cov,src}}(q) \;\oplus\; \mathcal{A}_{\mathrm{orig}}^{*}(q),
-    \qquad |\mathcal{C}_{\mathrm{FULL}}(q)| \le B_q(q).
+  \begin{split}
+    \mathcal{C}_{\mathrm{FULL}}(q) &= \mathrm{Chrono}\!\bigl(\mathcal{N}_2(q)\bigr) \;\oplus\; \mathcal{E}_{\mathrm{cov,src}}(q) \;\oplus\; \mathcal{A}_{\mathrm{orig}}^{*}(q),\\
+    |\mathcal{C}_{\mathrm{FULL}}(q)| &\le B_q(q).
+  \end{split}
     \label{eq:fusion-ctx}
   \end{equation}
 \end{enumerate}
@@ -200,7 +205,8 @@ The store receives only units; the query receives only the question text visible
 \label{sec:setup}
 
 \paragraph{Model.}
-Primary experiments use Qwen3-VL-4B-Instruct~\cite{qwen3vl}, 4-bit (MLX), greedy decoding, with all-MiniLM-L6-v2~\cite{wang2020minilm} for dense retrieval. Pre-registered cross-family replications use two independent 4-bit VLMs under the same local MLX pipeline: Gemma~3 4B~\cite{gemma3} (\texttt{mlx-community/gemma-3-4b-it-4bit}) and Ministral-3-3B-Instruct-2512~\cite{ministral3} (\texttt{mlx-community/Ministral-3-3B-Instruct-2512-4bit}, Mistral/Pixtral family). All runs are local and free (US\$~0).
+Primary experiments use Qwen3-VL-4B-Instruct~\cite{qwen3vl}, 4-bit (MLX), greedy decoding, with all-MiniLM-L6-v2~\cite{wang2020minilm} for dense retrieval. Pre-registered cross-family replications use two independent 4-bit VLMs under the same local MLX pipeline: Gemma~3 4B~\cite{gemma3} (\texttt{mlx-community/\allowbreak gemma-3-\allowbreak 4b-it-4bit}) and Ministral-3-3B-Instruct-2512~\cite{ministral3}\\ (\texttt{mlx-community/\allowbreak Ministral-\allowbreak 3-3B-\allowbreak Instruct-\allowbreak 2512-4bit},\\ Mistral/Pixtral family). All runs are local and free (US\$~0).
+
 
 \paragraph{Data and metrics.}
 EMemBench (visual Crafter part), seeds 1--4, difficulties $-1$ and $50$: 650 questions, of which 146 are \NA{}; accuracy from the official scorer. EMemBench seeds 5--8, same difficulties: 643 questions, of which 138 are \NA{}. MemEye, all tasks: 371 questions, debiased multiple-choice exact match (mean over 4 rotations). Mem-Gallery, 4 seeded tasks: 298 questions, official token F1. The \texttt{full\_context} baseline is evaluated on pre-registered subsets in MemEye (96) and Mem-Gallery (60). EMemBench uses a seeded random policy instead of the GPT agent and the identity instead of GPT-4o paraphrasing; no LLM judge is used.
@@ -419,7 +425,7 @@ Factual & FULL $-$ H3~v2 & full / factual & 505 & $-0.0118$ [$-0.0351$; $+0.0111
 \subsection{Second-VLM replication (Gemma 3 4B)}
 \label{sec:vlm2}
 
-The replication with \texttt{mlx-community/gemma-3-4b-it-4bit}~\cite{gemma3} was pre-registered before the model was downloaded. It uses the seeds 1--4 splits of the three benchmarks, generates the H3~v2 reference with the new model, and keeps captions and notes in an isolated cache. All 32 planned runs completed. Table~\ref{tab:vlm2} follows families G1--G5 of the pre-registration. By that pre-registration, the thesis is replicated if G1 on EMemBench is positive with Holm $<0.05$, no G1 benchmark is significantly worse, G2 is not significantly worse, and the budget and context constraints hold; it is not replicated if G1 on EMemBench is equivalent (95\,\% CI inside $\pm0.05$) or significantly worse, or if any of the other conditions fails.
+The replication with \texttt{mlx-community/\allowbreak gemma-3-\allowbreak 4b-it-4bit}~\cite{gemma3} was pre-registered before the model was downloaded. It uses the seeds 1--4 splits of the three benchmarks, generates the H3~v2 reference with the new model, and keeps captions and notes in an isolated cache. All 32 planned runs completed. Table~\ref{tab:vlm2} follows families G1--G5 of the pre-registration. By that pre-registration, the thesis is replicated if G1 on EMemBench is positive with Holm $<0.05$, no G1 benchmark is significantly worse, G2 is not significantly worse, and the budget and context constraints hold; it is not replicated if G1 on EMemBench is equivalent (95\,\% CI inside $\pm0.05$) or significantly worse, or if any of the other conditions fails.
 
 \textbf{Thesis: not replicated.} In G1, FULL $-$ H3~v2 in retrieval mode was $+0.0181$ on EMemBench (95\,\% CI $[-0.0068$; $+0.0436]$, Holm $p=0.3408$), which is \emph{equivalent} within $\pm0.05$; $-0.0040$ on MemEye ($[-0.0317$; $+0.0243]$, Holm $p=0.8149$; equivalent); and $+0.0901$ on Mem-Gallery ($[+0.0418$; $+0.1393]$, Holm $p=0.0009$; better). The EMemBench equivalence alone makes the thesis not replicated. No G1 benchmark was significantly worse. In G2, FULL $-$ H3~v2 on EMemBench in full mode was $+0.0473$ ($[+0.0206$; $+0.0741]$, $p=0.0006$; better), so the safety condition holds. The budget condition holds: \texttt{budget\_ok} was true and the reduction was at least 40\,\% in every task or difficulty of FULL and C1 (minimum reduction $0.4055$ for FULL and $0.5571$ for C1), no retrieval question of FULL, C1 or \texttt{M1\_h3} had context above $B_q$, and no FULL question in full mode had a larger context than the Gemma H3~v2 full reference.
 
@@ -465,7 +471,7 @@ Factual & FULL $-$ H3~v2 & EMemBench & full / factual & $-0.0105$ [$-0.0259$; $+
 \subsection{Third-VLM replication (Ministral-3-3B) and three-family summary}
 \label{sec:vlm3}
 
-Because Qwen3-VL-4B and Gemma~3 4B disagreed on EMemBench in retrieval mode, a third pre-registered replication was run with \texttt{mlx-community/Ministral-3-3B-Instruct-2512-4bit}~\cite{ministral3} (Mistral AI \texttt{ministral3} language backbone with \texttt{pixtral} vision encoder, independent of both Qwen and Gemma). The protocol mirrored Section~\ref{sec:vlm2}: seeds 1--4 splits of all three benchmarks, H3~v2 regenerated with Ministral-3-3B in an isolated cache, and the same pre-registered families G1--G5 and tie-breaking rule (2/3 independent families replicating the thesis resolves the tie in favour of the thesis). All 32 planned runs completed with return code 0 (0 aborts, 10.0\,h wall-clock, 0 cache misses). Table~\ref{tab:vlm3} reports the pre-registered contrasts.
+Because Qwen3-VL-4B and Gemma~3 4B disagreed on EMemBench in retrieval mode, a third pre-registered replication was run with \texttt{mlx-community/\allowbreak Ministral-\allowbreak 3-3B-\allowbreak Instruct-\allowbreak 2512-4bit}~\cite{ministral3} (Mistral AI \texttt{ministral3} language backbone with \texttt{pixtral} vision encoder, independent of both Qwen and Gemma). The protocol mirrored Section~\ref{sec:vlm2}: seeds 1--4 splits of all three benchmarks, H3~v2 regenerated with Ministral-3-3B in an isolated cache, and the same pre-registered families G1--G5 and tie-breaking rule (2/3 independent families replicating the thesis resolves the tie in favour of the thesis). All 32 planned runs completed with return code 0 (0 aborts, 10.0\,h wall-clock, 0 cache misses). Table~\ref{tab:vlm3} reports the pre-registered contrasts.
 
 \textbf{Thesis: replicated (tie-break 2/3 in favour of the thesis).} In G1, FULL $-$ H3~v2 in retrieval mode was $+0.0862$ on EMemBench (95\,\% CI $[+0.0552$; $+0.1171]$, two-level CI $[+0.0529$; $+0.1196]$, Holm $p=0.0003$; \emph{better}), $+0.0034$ on MemEye ($[-0.0303$; $+0.0357]$, Holm $p=1.0000$; equivalent) and $+0.0119$ on Mem-Gallery ($[-0.0319$; $+0.0566]$, Holm $p=1.0000$; inconclusive). No G1 benchmark was worse. In G2, FULL $-$ H3~v2 on EMemBench in full mode was $+0.0144$ ($[-0.0123$; $+0.0415]$, $p=0.3067$; equivalent), so the safety condition holds. All budget and context constraints held: \texttt{budget\_ok} was true in every unit, stored-token reduction was 40.4--42.9\,\% for FULL (minimum $0.4037$), 40.0--44.0\,\% for \texttt{M1\_h3} and 55.7--58.3\,\% for C1 (minimum $0.5567$), with 0 retrieval questions above $B_q$ and 0 full-mode questions above the Ministral H3~v2 reference.
 
@@ -562,7 +568,7 @@ Several implementation facts limit interpretation.
   \item \textbf{Adaptive hypotheses}: the new thesis was formulated after seeing results on the same benchmarks. The confirmatory round on seeds 5--8 mitigates this for EMemBench only; MemEye and Mem-Gallery have no new data.
   \item \textbf{Cross-VLM heterogeneity and unseen-seed coverage}: Gemma~3 4B did not replicate the EMemBench retrieval gain ($+0.0181$, equivalent within $\pm0.05$), whereas Ministral-3-3B did ($+0.0862$, Holm $p=0.0003$), yielding a 2/3 tie-break in favour of the thesis on EMemBench and 2/3 on Mem-Gallery. Both cross-VLM replications used seeds 1--4 only; unseen-seed confirmation (seeds 5--8) has been run only on Qwen3-VL-4B.
   \item \textbf{Regenerated H3~v2 on Mem-Gallery}: the cause is unconfirmed, which is why attribution uses C0/C1.
-  \item \textbf{Non-reproducible EMemBench generation}: \texttt{play --policy-seed 0} did not reproduce the same trajectory in the test generation used by the confirmatory pre-registration, which expected 141 \NA{} questions; the evaluated round has 138. Families, contrasts and criteria do not depend on this count.
+  \item \textbf{Non-reproducible EMemBench generation}:\\ \texttt{play --policy-seed 0} did not reproduce the same trajectory in the test generation used by the confirmatory pre-registration, which expected 141 \NA{} questions; the evaluated round has 138. Families, contrasts and criteria do not depend on this count.
   \item \textbf{Baseline scope}: comparisons are restricted to the evaluated baselines (equal-cost summarization H3~v2, reserve controls C0/C1, and the sleep systems H2~v4/v5); a standalone hybrid BM25+dense/RRF baseline designed and tuned under the same stored-content-token cap (beyond the fixed \texttt{M1\_h3} and \texttt{M1\_leve} ablations) is left for future work.
   \item \textbf{Scope of the sleep falsification}: the computational-sleep results reported here (H2~v4 and H2~v5 versus H3~v2) were obtained with Qwen3-VL-4B. A pre-registered replication of the sleep falsification with a second VLM (Gemma~3 4B) is in progress; its results are not reported in this manuscript.
   \item EMemBench uses a seeded random policy without GPT-4o paraphrasing; questions within a group are dependent.
@@ -596,8 +602,10 @@ During the preparation of this work, the authors used AI-assisted tools, includi
 
 \section*{Data and code availability}
 \label{sec:data-code}
-All pre-registration documents, experimental configurations, per-run predictions, memory notes and metrics, statistical analysis scripts, and manuscript audit scripts (\texttt{audit\_manuscript.py}, automated numeric and citation checks against primary JSON outputs, all passing) are publicly available in the GitHub repository \url{https://github.com/naubergois/sono-memoria-agentes}, which will be archived on Zenodo with a persistent DOI. The raw benchmark datasets, model weights and generation caches are not redistributed there; their sources, pinned revisions and licenses are documented in the repository. The code is planned for release under an open-source license (Apache-2.0 or MIT). Benchmark datasets follow their upstream licenses: MemEye and Mem-Gallery derivatives are planned for release under CC-BY-4.0, whereas EMemBench is distributed under CC BY-NC 4.0 and its derived artifacts will respect the non-commercial license restriction.
+All pre-registration documents, experimental configurations, per-run predictions, memory notes and metrics, statistical analysis scripts, and manuscript audit scripts (\texttt{audit\_manuscript.py}, automated numeric and citation checks against primary JSON outputs, all passing) are publicly available in the GitHub repository\\ \path{https://github.com/naubergois/sono-memoria-agentes}, which will be archived on Zenodo with a persistent DOI. The raw benchmark datasets, model weights and generation caches are not redistributed there; their sources, pinned revisions and licenses are documented in the repository. The code is planned for release under an open-source license (Apache-2.0 or MIT). Benchmark datasets follow their upstream licenses: MemEye and Mem-Gallery derivatives are planned for release under CC-BY-4.0, whereas EMemBench is distributed under CC BY-NC 4.0 and its derived artifacts will respect the non-commercial license restriction.
 
+
+\FloatBarrier
 \begingroup\sloppy
 \bibliographystyle{elsarticle-num}
 \bibliography{references}
