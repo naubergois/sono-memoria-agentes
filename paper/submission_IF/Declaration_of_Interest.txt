@@ -1,0 +1,16 @@
+Declaration of Interest Statement
+
+Journal: Information Fusion (Elsevier)
+Manuscript title: Multi-Source Evidence Fusion for Compressed Visual Episodic Memory in VLM Agents under a Strict Storage Budget
+
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
+
+This statement is made by the corresponding author on behalf of all authors:
+1. Francisco Nauber Bernardo Gois (Controladoria e Ouvidoria Geral do Estado do Ceará (CGE Ceará), Fortaleza, Brazil; Universidade de Fortaleza (UNIFOR), Programa de Pós-Graduação em Informática Aplicada (PPGIA), Fortaleza, Brazil)
+2. Lucas Alberto Fumagalli Coelho (Fundação Cearense de Meteorologia e Recursos Hídricos (FUNCEME), Fortaleza, Brazil)
+3. Daniel Valente de Macedo (Saxion University of Applied Sciences, Deventer, The Netherlands)
+4. Vládia Célia Monteiro Pinheiro (Universidade de Fortaleza (UNIFOR), Programa de Pós-Graduação em Informática Aplicada (PPGIA), Fortaleza, Brazil)
+5. Adriano Bessa Albuquerque (Universidade de Fortaleza (UNIFOR), Programa de Pós-Graduação em Informática Aplicada (PPGIA), Fortaleza, Brazil)
+6. Alexandre Lobo (University of Saint Joseph, Macau, China)
+
+Corresponding author: Francisco Nauber Bernardo Gois (francisco.gois@cge.ce.gov.br; naubergois@gmail.com)

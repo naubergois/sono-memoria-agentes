@@ -1,0 +1,7 @@
+Highlights
+
+- Evidence fusion improves retrieval-mode accuracy in 2 of 3 VLMs
+- With Qwen3-VL-4B, computational sleep failed to beat equal-cost summarization
+- Fusing lexical, dense, coverage, provenance, and original cues beat summarization
+- Across 3 VLM families, 2/3 replicated each of EMemBench and Mem-Gallery gains
+- Unseen EMemBench seeds confirmed the Qwen3-VL-4B gain; Ministral-3-3B also abstained
