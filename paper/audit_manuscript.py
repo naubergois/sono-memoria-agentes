@@ -421,7 +421,22 @@ figs = re.findall(r"\\includegraphics(?:\[[^\]]*\])?\{([^}]*)\}", tex)
 for f in figs:
     base = os.path.splitext(f)[0]
     ok(os.path.exists(P("paper/figures", base + ".pdf")) and os.path.exists(P("paper/figures", base + ".png")), "figure missing: " + f)
-ok(len(figs) == 4, "expected 4 figures, found %d" % len(figs))
+# Expected figures, in order of appearance: 2 didactic figures (Sections 3 and 4) + 4 result figures.
+EXPECTED_FIGS = ["fig_method_full_architecture.pdf", "fig_experimental_protocol.pdf",
+                 "fig3_abstention_sleep.pdf", "fig1_main_results.pdf",
+                 "fig2_ablations.pdf", "fig4_cross_vlm_replication.pdf"]
+ok(len(figs) == 6, "expected 6 figures, found %d" % len(figs))
+ok(figs == EXPECTED_FIGS, "figure list/order differs from expected: %s" % figs)
+ok(len(set(figs)) == len(figs), "duplicate figure inclusion: %s" % figs)
+fig_envs = re.findall(r"\\begin\{figure\*?\}(?:\[[^\]]*\])?(.*?)\\end\{figure\*?\}", tex, re.S)
+ok(len(fig_envs) == 6, "expected 6 figure environments, found %d" % len(fig_envs))
+for env in fig_envs:
+    inc = re.findall(r"\\includegraphics(?:\[[^\]]*\])?\{([^}]*)\}", env)
+    labs = re.findall(r"\\label\{(fig:[^}]*)\}", env)
+    ok(len(inc) == 1 and len(labs) == 1 and "\\caption{" in env,
+       "figure environment without exactly one graphic, one label and a caption: %s" % inc)
+for lab in ("fig:method", "fig:protocol"):
+    ok(("\\label{%s}" % lab) in tex, "didactic figure label missing: " + lab)
 labels = set(re.findall(r"\\label\{((?:fig|tab|sec|eq):[^}]*)\}", tex))
 for r in set(re.findall(r"\\(?:ref|eqref|autoref)\{([^}]*)\}", tex)):
     ok(r in labels, "dangling ref " + r)
