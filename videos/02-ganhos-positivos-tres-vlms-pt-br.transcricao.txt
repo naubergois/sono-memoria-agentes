@@ -1,0 +1,17 @@
+Transcrição automática (ASR) do áudio, revisada apenas para nomes próprios e pontuação.
+Vídeo: 02-ganhos-positivos-tres-vlms-pt-br.mp4 (1:16, português)
+
+[00:00] Olá, pessoal da FUNCEME e da Unifor. Temos uma ótima notícia da nossa pesquisa sobre memória episódica visual comprimida em agentes.
+[00:06] Conseguimos resultados positivos, pré-registrados e sem nenhuma regressão.
+[00:10] Testamos o método em três famílias independentes de modelos visão-linguagem locais em 4 bits, Qwen 3, Gemma 3 e Ministral 3,
+[00:16] sempre reduzindo de 40 a 43% da memória, com zero violações de contexto.
+[00:21] No EMemBench, em modo RAG, ganhamos mais 3,9 pontos percentuais no Qwen 3, confirmado com mais 3,4 pontos nas seeds inéditas,
+[00:27] e mais 8,6 pontos no Ministral 3, com intervalo em dois níveis acima de zero.
+[00:32] No Gemma 3, houve ganho de mais 4,7 pontos no modo completo.
+[00:36] No Mem-Gallery, em modo RAG, o padrão positivo se repetiu: mais 5,5 pontos no Qwen 3 e mais 9 pontos no Gemma 3,
+[00:44] superando também o controle C1 em mais 8,2 pontos, sem regressão no Ministral 3.
+[00:51] O destaque especial é a abstenção em perguntas sem resposta.
+[00:54] O Gemma 3 ganhou mais 24,7 pontos no modo completo, o Qwen 3 mais 10,9 pontos nas seeds inéditas
+[01:00] e o Ministral 3 chegou a mais 17,8 pontos em RAG, melhorando também as perguntas factuais.
+[01:06] Com recuperação híbrida, cobertura e abstenção validadas em três famílias,
+[01:10] o manuscrito está sólido e pronto para a revisão do grupo FUNCEME e Unifor rumo à Information Fusion.

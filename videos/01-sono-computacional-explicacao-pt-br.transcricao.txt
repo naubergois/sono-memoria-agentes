@@ -1,0 +1,14 @@
+Transcrição automática (ASR) do áudio, revisada apenas para nomes próprios e pontuação.
+Vídeo: 01-sono-computacional-explicacao-pt-br.mp4 (1:02, português)
+
+[00:00] Olá, pessoal, eu sou o Nauber e quero explicar de forma simples a nossa pesquisa sobre sono computacional.
+[00:05] Imagine um agente de inteligência artificial que passa horas vendo imagens e conversando.
+[00:11] Ele não consegue guardar tudo na memória, porque o espaço é limitado.
+[00:14] A nossa pergunta foi: será que imitar o sono humano ajuda esse agente a lembrar melhor?
+[00:18] No sono computacional, enquanto o agente está parado, ele revisita o que viu, separa episódios parecidos para não confundir,
+[00:24] cria uma espécie de resumo com protótipos e esquece o que é menos importante, mas guardando de onde cada informação veio.
+[00:31] Nós testamos essa ideia de forma justa e pré-registrada. Comparamos com um método simples de resumir, usando exatamente o mesmo orçamento.
+[00:42] O resultado foi honesto: o sono, do jeito que testamos, não venceu o resumo simples.
+[00:47] O que realmente fez diferença foi buscar bem a informação guardada e saber quando a resposta não está na memória.
+[00:54] O próximo passo é melhorar a fidelidade dessa memória, com ponteiros para o material original.
+[00:58] É ciência testando uma ideia até o fim, mesmo quando a resposta é não.
