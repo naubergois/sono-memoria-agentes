@@ -25,9 +25,7 @@
 \renewcommand{\floatpagefraction}{0.80}
 
 \newcommand{\NA}{not answerable}
-% elsarticle on TeX Live does not define \orcid. A bare \orcid{...} after \author is typeset
-% onto a separate blank first page, so the ORCID is attached to the author name instead.
-\newcommand{\orcid}[1]{\href{https://orcid.org/#1}{\texttt{\footnotesize[#1]}}}
+% The ORCID goes in a title-page footnote, so that it is not repeated in the e-mail list.
 
 \journal{Information Fusion}
 
@@ -48,10 +46,11 @@
 \ead{vladiacelia@gmail.com}
 \author[unifor]{Adriano Bessa Albuquerque}
 \ead{adrianoba@unifor.br}
-\author[usj]{Alexandre Lobo\orcid{0000-0002-6472-8784}}
+\author[usj]{Alexandre Lobo\fnref{orcidAL}}
 \ead{alexandre.lobo@usj.edu.mo}
 
 \cortext[cor1]{Corresponding author.}
+\fntext[orcidAL]{ORCID: \href{https://orcid.org/0000-0002-6472-8784}{0000-0002-6472-8784}.}
 \affiliation[cge]{organization={Controladoria e Ouvidoria Geral do Estado do Cear\'a (CGE Cear\'a)},
             city={Fortaleza},
             country={Brazil}}
@@ -69,7 +68,7 @@
             country={China}}
 
 \begin{abstract}
-Vision--language model (VLM) agents with long multimodal histories must compress episodic memory, but compression discards lexical identifiers, modality provenance, and unrecorded details. We formulate compressed-memory fidelity as a \emph{multi-source evidence fusion} problem under a strict stored-token budget: stored content tokens, including auxiliary metadata and retained originals, may use at most $S=\lfloor 0.6\,T_{\mathrm{full}}\rfloor$ tokens ($\ge 40$\,\% reduction), and query context cannot exceed equal-cost textual summarization. First, a pre-registered falsification with Qwen3-VL-4B found that computational ``sleep'' consolidation (replay, prototypes, pattern separation) did not outperform equal-cost summarization: neither sleep variant won a primary test; lexical--dense retrieval fusion was the sole positive signal. We therefore design FULL, a label (not an acronym) for the complete budget-preserving system fusing four evidence channels: two-stage lexical--dense rank fusion, a coverage register, a hippocampal-style index with selective re-reading of retained originals, and per-fact provenance tags. With Qwen3-VL-4B, FULL beat equal-cost summarization in retrieval mode on EMemBench ($+0.0394$, Holm $p=0.0189$) and Mem-Gallery ($+0.0545$, Holm $p=0.0276$) and was equivalent on MemEye; the EMemBench gain was \emph{confirmed} on unseen seeds 5--8 ($+0.0338$, $p=0.0109$). Ablations isolated no single dominant mechanism, and two-level clustered confidence intervals on Qwen3-VL-4B include zero. In pre-registered replications, Gemma~3 4B did not replicate the EMemBench retrieval gain ($+0.0181$, Holm $p=0.3408$) but replicated Mem-Gallery ($+0.0901$, Holm $p=0.0009$), whereas Ministral-3-3B replicated EMemBench retrieval ($+0.0862$, Holm $p=0.0003$) and abstention. Across three VLM families, 2/3 replicate the EMemBench gain, 2/3 the Mem-Gallery gain, and 3/3 meet the $\ge 40$\,\% stored-token cap with no statistically detected regressions on pre-specified contrasts.
+Vision--language model (VLM) agents with long multimodal histories must compress episodic memory, but compression discards lexical identifiers, modality provenance, and unrecorded details. We formulate compressed-memory fidelity as a \emph{multi-source evidence fusion} problem under a strict stored-token budget: stored content tokens, including auxiliary metadata and retained originals, may use at most $S=\lfloor 0.6\,T_{\mathrm{full}}\rfloor$ tokens ($\ge 40$\,\% reduction), and query context cannot exceed equal-cost textual summarization. First, a pre-registered falsification with Qwen3-VL-4B found that computational ``sleep'' consolidation (replay, prototypes, pattern separation) did not outperform equal-cost summarization: neither sleep variant won a primary test; lexical--dense retrieval fusion was the sole positive signal. We therefore design FULL, the complete budget-preserving system, which fuses four evidence channels: two-stage lexical--dense rank fusion, a coverage register, a hippocampal-style index with selective re-reading of retained originals, and per-fact provenance tags. With Qwen3-VL-4B, FULL beat equal-cost summarization in retrieval mode on EMemBench ($+0.0394$, Holm $p=0.0189$) and Mem-Gallery ($+0.0545$, Holm $p=0.0276$) and was equivalent on MemEye; the EMemBench gain was \emph{confirmed} on unseen seeds 5--8 ($+0.0338$, $p=0.0109$). Ablations isolated no single dominant mechanism, and two-level clustered confidence intervals on Qwen3-VL-4B include zero. Pre-registered replications were mixed: Gemma~3 4B replicated the Mem-Gallery gain but not the EMemBench one, whereas Ministral-3-3B replicated the EMemBench gain and also improved abstention, whose pre-registered contrast was inconclusive with Qwen3-VL-4B. Across three VLM families, 2/3 replicate the EMemBench gain, 2/3 the Mem-Gallery gain, and 3/3 meet the $\ge 40$\,\% stored-token cap with no statistically detected regressions on pre-specified contrasts.
 \end{abstract}
 
 \begin{keyword}
@@ -85,7 +84,7 @@ Evidence fusion \sep Visual episodic memory \sep Memory compression \sep Hybrid 
 \item With Qwen3-VL-4B, computational sleep failed to beat equal-cost summarization
 \item Fusing lexical, dense, coverage, provenance, and original cues beat summarization
 \item Across 3 VLM families, 2/3 replicated each of EMemBench and Mem-Gallery gains
-\item Unseen EMemBench seeds confirmed the Qwen3-VL-4B gain; Ministral-3-3B also abstained
+\item Unseen seeds confirmed the Qwen3-VL-4B gain; Ministral-3-3B also improved abstention
 \end{highlights}
 
 
@@ -96,11 +95,11 @@ Long-horizon VLM agents accumulate multimodal episodic histories (dialogues with
 
 Recent survey work in this journal frames retrieval-augmented generation itself as an information-fusion problem combining symbolic and neural evidence~\cite{kang2027inffus}. Recovering lost episodic fidelity under a fixed stored-content-token budget is likewise a \emph{multi-source evidence fusion} problem. Rather than relying on a single compressed textual stream and a single dense similarity score, an agent must fuse complementary evidence channels---dense semantic similarity at note and passage granularity, exact lexical matching over identifiers, deterministic coverage registers signaling unobserved terms, modality-provenance tags distinguishing seen from said or inferred facts, and selective re-reading of retained original records---without exceeding the storage or query-context budget of standard summarization.
 
-Our investigation reached this evidence-fusion formulation through an explicit pre-registered falsification. The project began with a neuroscience-inspired hypothesis: an offline ``sleep'' cycle with surprise-prioritized replay, consolidation into prototypes, an episodic graph and homeostatic pruning, together with pattern separation to reduce interference, would improve recall while reducing memory by at least 40\,\%. Equal-cost summarization (H3) was declared in advance as the falsification control. As summarized in Section~\ref{sec:sleep}, neither H2~v4 nor H2~v5 beat H3~v2; ablations showed that the prototypes of v4 collapsed to the chunks of H3, that forcing replay did not help and hurt on Mem-Gallery, and that surprise priority was equal to or worse than random selection. The only component with a demonstrated positive effect was lexical--dense rank fusion (BM25 with reciprocal rank fusion), and only on Mem-Gallery.
+Our investigation reached this evidence-fusion formulation through an explicit pre-registered falsification. The project began with a neuroscience-inspired hypothesis: an offline ``sleep'' cycle with surprise-prioritized replay, consolidation into prototypes, an episodic graph and homeostatic pruning, together with pattern separation to reduce interference, would improve recall while reducing memory by at least 40\,\%. Equal-cost summarization (H3) was declared in advance as the falsification control. As summarized in Section~\ref{sec:sleep}, neither of the two versions of the sleep system (H2~v4 and H2~v5) beat equal-cost summarization (H3~v2); ablations showed that the prototypes of H2~v4 collapsed to the chunks of H3, that forcing replay did not help and hurt on Mem-Gallery, and that surprise priority was equal to or worse than random selection. The only component with a demonstrated positive effect was lexical--dense rank fusion (BM25 with reciprocal rank fusion), and only on Mem-Gallery.
 
 This negative finding motivated a constructive thesis: the accuracy lost by compressed memory stems from a loss of \emph{fusion fidelity} during compression, and it can be partly recovered by (i)~fusing lexical and dense retrieval signals across note and passage levels (M1), (ii)~explicitly recording and querying absence/coverage evidence (M2) and modality provenance (M4), and (iii)~selectively fusing retained original multimodal records into the query context via a hippocampal-style index (M3), rather than by offline replay or pattern separation. We evaluate these four mechanisms (M1--M4) and their combined system, which we call FULL, under the exact same storage and query-context budgets as H3~v2, with pre-registered criteria, reserve-tax controls (C0 and C1), leakage controls, unseen-seed confirmation, and cross-family replication across three independent 4-bit VLM families. \textbf{FULL is a label, not an acronym}: it denotes the \emph{complete} four-mechanism evidence-fusion system (M1--M4). At writing time, FULL builds a compressed store of notes, a coverage register, retained originals with their index, and provenance tags within the stored-content cap $S$; at query time, it fuses these complementary evidence channels into a memory context no larger than that of equal-cost summarization (Figure~\ref{fig:method}).
 
-\paragraph{Contributions.}
+\paragraph{Contributions}
 \begin{itemize}
   \item \textbf{The design of FULL, the complete multi-source evidence-fusion system (M1--M4).} FULL combines two-stage lexical--dense rank fusion (M1), a deterministic coverage register (M2), a hippocampal-style index with selective re-reading of retained originals (M3), and per-fact modality-provenance tags (M4), under a strict $\ge 40$\,\% reduction in stored content tokens and the query-context budget of equal-cost summarization (Section~\ref{sec:method}, Figure~\ref{fig:method}).
   \item A pre-registered falsification of computational sleep consolidation for compressed visual episodic memory, isolating lexical--dense fusion as the sole positive signal (Section~\ref{sec:sleep}).
@@ -135,13 +134,13 @@ SQuAD~2.0~\cite{rajpurkar2018squad2} established unanswerable questions as a tes
 \section{Methodology}
 \label{sec:method}
 
-\paragraph{What FULL is.}
+\paragraph{What FULL is}
 FULL is a label, not an acronym: it names the complete system that combines all four mechanisms M1--M4. Figure~\ref{fig:method} summarizes its design in two phases. At writing time, the multimodal history is compressed into notes, and deterministic code adds a coverage register of content lost by compression (M2), an archive of retained original units with pointers from the notes (M3), and modality-provenance tags (M4); notes, register, archive and tags together must fit the stored-content cap $S$ of Eq.~\eqref{eq:budget}. At query time, lexical and dense rankings are fused to select notes (M1), coverage and provenance checks may add a short evidence line (M2, M4), and retained originals pointed to by the selected notes may be re-read (M3); the fused memory context stays within the context budget of equal-cost summarization. Table~\ref{tab:notation} lists the system and control labels used throughout the paper.
 
 \begin{figure}[!t]
 \centering
 \includegraphics[width=\textwidth]{fig_method_full_architecture.pdf}
-\caption{Design of FULL, the complete four-mechanism evidence-fusion system (FULL is a label, not an acronym). The banner recalls the pivot from Study 1 to Study 2. (A)~Writing time: the multimodal history is compressed into notes, and deterministic code adds the M2 coverage register, the M3 archive of retained originals with pointers, and the M4 provenance tags, forming the FULL store within the stored-content cap $S$. (B)~Query time: M1 selects notes by lexical--dense rank fusion; M2 and M4 may add a short evidence line, and M3 may re-read retained originals (dashed arrows: conditional steps). The fused context, bounded by the context $B_q(q)$ of equal-cost summarization, goes to the local 4-bit VLM. The diagram shows the design, not measured effects of individual mechanisms.}
+\caption{Design of FULL, the complete four-mechanism evidence-fusion system. The banner recalls the pivot from Study 1 to Study 2. (A)~Writing time: the multimodal history is compressed into notes, and deterministic code adds the M2 coverage register, the M3 archive of retained originals with pointers, and the M4 provenance tags, forming the FULL store within the stored-content cap $S$. (B)~Query time: M1 selects notes by lexical--dense rank fusion; M2 and M4 may add a short evidence line, and M3 may re-read retained originals (dashed arrows: conditional steps). The fused context, bounded by the context $B_q(q)$ of equal-cost summarization, goes to the local 4-bit VLM. The diagram shows the design, not measured effects of individual mechanisms.}
 \label{fig:method}
 \end{figure}
 
@@ -167,7 +166,7 @@ FULL & Label (not an acronym) for the complete system combining M1--M4. \\
 \end{tabular}
 \end{table}
 
-\paragraph{Origin of the FULL design.}
+\paragraph{Origin of the FULL design}
 FULL (M1--M4) was designed after Study 1, the pre-registered falsification of computational sleep, to address the failure modes observed there: the sleep systems tied equal-cost summarization, their prototypes collapsed to the chunks of H3, and the only component with a demonstrated positive effect was lexical--dense retrieval fusion. The new thesis was therefore formulated after seeing results on the same benchmarks (see Section~\ref{sec:discussion}). To test it transparently, the design, contrasts and decision criteria of FULL were pre-registered before its evaluation; the EMemBench gain was then checked on previously unseen seeds 5--8, and the system was replicated, under separate pre-registrations, with two further VLM families (Gemma~3 4B and Ministral-3-3B). \enlargethispage{\baselineskip}MemEye and Mem-Gallery have no unseen-seed confirmation.
 
 
@@ -180,7 +179,7 @@ Let $T_{\mathrm{full}}$ be the number of tokens of the full-context memory of a 
 \end{equation}
 which corresponds to a reduction of at least 40\,\%, verified per task by the flag \texttt{budget\_ok}. The number of captioning calls and consolidation calls equals that of H3~v2, and the generated tokens, counting tags, register and pointers written by code, stay within the generation cap of H3~v2. At query time the context of each question $q$ must not exceed $B_q(q)$, the number of context tokens that H3~v2 builds for the same question. Derived indices (BM25, passage embeddings, probes) are query metadata derived from already stored text and are reported in bytes, outside $S$; accordingly, the $\ge 40$\,\% reduction refers specifically to stored content tokens rather than total on-disk bytes including auxiliary indices. In the original-retention archive of M3, retained originals count toward $S$: text by token count and images by their image-token count.
 
-\paragraph{Reserve and two families of notes.}
+\paragraph{Reserve and two families of notes}
 To fit the register, tags and archive inside $S$, notes are regenerated with a smaller cap, using the same prompts and the same number of calls as H3~v2. Family \textbf{N\_leve} uses a note cap of $(1-r)\cdot 0.6\,T_{\mathrm{chunk}}$ with $r=0.06$ (3\,\% for the M2 register and 3\,\% for the M4 tags); it is used by C0, M2, M4 and the N\_leve variant of M1. Family \textbf{N\_idx} uses $r=0.06+\rho$ with $\rho=0.20$, the fraction of $S$ reserved for the archive of originals; it is used by C1, M3, FULL and the leave-one-out ablations. The original cached H3~v2 notes are used only by \texttt{M1\_h3}, which changes retrieval without changing the budget. \textbf{C0} and \textbf{C1} are the corresponding controls with the dense retrieval of H3 and no mechanism; they measure the ``reserve tax'' of shrinking the notes.
 
 \subsection{Multi-source evidence fusion formulation}
@@ -217,19 +216,19 @@ Given a query $q$, evidence fusion proceeds in two coupled stages:
 \end{enumerate}
 The four mechanisms M1--M4 instantiate these channels as follows.
 
-\paragraph{M1: two-stage hybrid retrieval.}
+\paragraph{M1: two-stage hybrid retrieval}
 Each line of a note is a passage (notes without line breaks are split into non-overlapping windows of at most 48 words), embedded with MiniLM. This is motivated by an offline observation: MiniLM truncates its input at 256 word pieces, and 48.7\,\% of the 464 cached summaries exceed this length. In stage~1, $K_c=8$ candidate notes (or all notes if fewer) are recalled by equally weighted RRF ($k=60$) over three note rankings: dense similarity of the note, dense similarity of its best passage, and BM25 ($k_1=1.2$, $b=0.75$) over the full stored note text, including header and identifiers, with a boost of $1.0$ for cited identifiers. In stage~2, candidates are re-ranked by their best passage, where a passage score is the RRF of its dense and BM25 ranks within the passages of the candidates, with ties broken by the stage-1 score. The top-3 notes form the context in the chronological order of H3. There is no trigger. All hyperparameters are literature defaults and were not tuned on test data.
 
-\paragraph{M2: coverage register with a query-time probe.}
+\paragraph{M2: coverage register with a query-time probe}
 At writing time, a deterministic procedure lists the stems of content words ($\ge 4$ letters, not stop words) that occur in the original texts and captions but in no note, ordered by frequency and truncated at $L=\lfloor 0.03\,S\rfloor$ tokens, together with a flag indicating whether the list is complete. At query time, content terms of the question are classified as present, lost, or without record. The line \texttt{[coverage] no record of: ...} is emitted only when the register is complete; the line \texttt{[coverage] seen but not kept in notes: ...} signals lost terms. The evidence line has at most 40 tokens and is placed in the memory block; the answer prompt is unchanged.
 
-\paragraph{M3: hippocampal-style index and re-reading.}
+\paragraph{M3: hippocampal-style index and re-reading}
 Note items receive pointers $\langle$session:turn; image id$\rangle$. An archive of originals (original text and a reference to the original image) stores, up to $\rho S = 0.20\,S$ tokens, the units with the largest fidelity gap per token, selected greedily without using questions. At query time, the context uses the 2 best M1 notes, and the remaining $r(q)=B_q(q)-\text{tokens}(\text{2 notes}+\text{evidence line})$ is filled with retained originals pointed to by those notes, ranked by hybrid score; images enter the VLM at 384\,px. M3 is evaluated only in retrieval (rag) mode. A variant with an unlimited archive outside $S$ serves only as a ceiling and never supports cost or reduction claims.
 
-\paragraph{M4: source monitoring.}
+\paragraph{M4: source monitoring}
 After generation, each note item is tagged \texttt{V} (seen: at least 50\,\% of its content words appear in the caption/image of the units it cites), \texttt{T} (said: at least 50\,\% in text/dialogue/state), \texttt{VT} (both) or \texttt{I} (inferred). At query time, if the retrieved items matching the question terms are all \texttt{I}, the line \texttt{[source] only inferred, no observed record} is written. M2 and M4 share one evidence block of at most 40 tokens.
 
-\paragraph{Combined system.}
+\paragraph{Combined system}
 In FULL, M1 ranks the notes, M2 and M4 produce the evidence block, M3 uses the two best notes and fills the rest of $B_q$ with pointed originals, and the benchmark answer prompt is unchanged.
 
 \subsection{Pre-registered statistical protocol}
@@ -238,7 +237,7 @@ Contrasts are paired differences $A-B$ per question. Confidence intervals use a 
 
 The system thesis (HT) is \emph{supported} if (i)~FULL is better than H3~v2 in at least one benchmark of the primary family (FULL $-$ H3~v2, rag, Holm over 3); (ii)~no primary benchmark is significantly worse; (iii)~EMemBench in full mode is not significantly worse; and (iv)~\texttt{budget\_ok} and context $\le B_q$ hold in all tasks with memory reduction $\ge 40$\,\%. A mechanism \emph{contributes} if FULL $-$ (FULL$-$mechanism) $>0$ with Holm $<0.05$ and the isolated comparison agrees in sign.
 
-\paragraph{Leakage control.}
+\paragraph{Leakage control}
 The store receives only units; the query receives only the question text visible to the agent and the memory, never gold answers, the ``not answerable'' field, clue annotations or test labels. Tags, register, archive selection and probes use no test signals, and gold answers are read only by the evaluator.
 
 \section{Experimental Setup}
@@ -253,14 +252,14 @@ Figure~\ref{fig:protocol} summarizes the experimental design: the three public b
 \label{fig:protocol}
 \end{figure}
 
-\paragraph{Model.}
+\paragraph{Model}
 Primary experiments use Qwen3-VL-4B-Instruct~\cite{qwen3vl}, 4-bit (MLX), greedy decoding, with all-MiniLM-L6-v2~\cite{wang2020minilm} for dense retrieval. Pre-registered cross-family replications use two independent 4-bit VLMs under the same local MLX pipeline: Gemma~3 4B~\cite{gemma3} (\texttt{mlx-community/\allowbreak gemma-3-\allowbreak 4b-it-4bit}) and Ministral-3-3B-Instruct-2512~\cite{ministral3}\\ (\texttt{mlx-community/\allowbreak Ministral-\allowbreak 3-3B-\allowbreak Instruct-\allowbreak 2512-4bit},\\ Mistral/Pixtral family). All runs are local and free (US\$~0).
 
 
-\paragraph{Data and metrics.}
+\paragraph{Data and metrics}
 EMemBench (visual Crafter part), seeds 1--4, difficulties $-1$ and $50$: 650 questions, of which 146 are \NA{}; accuracy from the official scorer. EMemBench seeds 5--8, same difficulties: 643 questions, of which 138 are \NA{}. MemEye, all tasks: 371 questions, debiased multiple-choice exact match (mean over 4 rotations). Mem-Gallery, 4 seeded tasks: 298 questions, official token F1. The \texttt{full\_context} baseline is evaluated on pre-registered subsets in MemEye (96) and Mem-Gallery (60). EMemBench uses a seeded random policy instead of the GPT agent and the identity instead of GPT-4o paraphrasing; no LLM judge is used.
 
-\paragraph{Systems.}
+\paragraph{Systems}
 H3~v2 (equal-cost summarization, primary reference), C0 and C1 (reserve controls), FULL (M1+M2+M3+M4), isolated mechanisms (\texttt{M1\_h3}, \texttt{M1\_leve}, M2, M3, M4), leave-one-out variants, within-mechanism variants, and the comparators H2~v4, H2~v5 and dense RAG. Because the H3~v2 reference of Mem-Gallery was regenerated and matched only 17--18 of 40 earlier predictions for an unconfirmed reason, attribution comparisons use C0/C1 (same generation process), while H3~v2 remains the pre-registered reference of the success criterion.
 
 \section{Results}
@@ -344,7 +343,7 @@ EMemBench & full & 650 & 0.2142 & 0.2125 & -- & 0.2226 & $+0.0016$ [$-0.0200$; $
 \subsection{Mechanism attribution and ablations}
 \label{sec:attr}
 
-\paragraph{Isolated mechanisms (T2).}
+\paragraph{Isolated mechanisms (T2)}
 Table~\ref{tab:t2}: \texttt{M1\_h3} $-$ H3~v2 was positive on all three benchmarks but inconclusive after Holm (0.0831 each); \texttt{M1\_leve} beat C0 on EMemBench ($+0.0361$, Holm $p=0.0420$). M3 was equivalent to C1 on all benchmarks, and M2 and M4 were equivalent to C0 on EMemBench.
 
 \begin{table}[t]
@@ -373,7 +372,7 @@ M4 $-$ C0 & EMemBench & 650 & $+0.0003$ [$-0.0233$; $+0.0231$] & 0.9785 & equiva
 }
 \end{table}
 
-\paragraph{Leave-one-out (T3).}
+\paragraph{Leave-one-out (T3)}
 Table~\ref{tab:t3}: no mechanism met the pre-registered definition of ``contributes'' on any benchmark. Removing M1 cost $+0.0310$ on MemEye (Holm $p=0.1304$) and $+0.0462$ on Mem-Gallery (Holm $p=0.0597$), both inconclusive; on EMemBench removing M1 changed almost nothing ($+0.0011$). M2, M3 and M4 were dispensable/equivalent.
 
 \begin{table}[t]
@@ -399,16 +398,16 @@ FULL $-$ FULL$-$M4 & EMemBench & 650 & $-0.0129$ [$-0.0335$; $+0.0077$] & 0.2332
 }
 \end{table}
 
-\paragraph{Within-mechanism variants (T4, exploratory).}
+\paragraph{Within-mechanism variants (T4, exploratory)}
 No M1 variant differed from \texttt{M1\_leve} after Holm; removing the reranking step or the passages was equivalent on all benchmarks. The M2 placebo (register of another task, same size) produced identical outputs to M2 on all 650 EMemBench questions, so it cannot separate information from size; the static v5 register was above M2 ($+0.0239$, Holm $p=0.1254$) and above C0 ($+0.0293$, unadjusted $p=0.0217$). The unlimited-archive M3 variant beat M3 on MemEye ($+0.0586$, Holm $p=0.0009$), but it is a ceiling with the archive outside $S$. M4 with hidden tags was identical to C0 on all 650 questions, and shuffled tags were equivalent to M4.
 
-\paragraph{Abstention (EMemBench).}
+\paragraph{Abstention (EMemBench)}
 On the 146 \NA{} questions, FULL $-$ C0 was $+0.1233$ in rag, but FULL $-$ C1 was $+0.0753$ (Holm $p=0.2892$); M2 $-$ C0 was $+0.0411$ (Holm $p=0.2892$) and M4 $-$ C0 was $+0.0205$ (Holm $p=1.0000$). Neither M2 nor M4 alone significantly increased \NA{} accuracy, so H-M2/H-M4 are not supported by the isolated mechanisms. On factual questions ($n=504$), FULL, M2 and M4 were non-inferior to their same-family controls, except FULL $-$ C0 in full mode ($-0.0436$, 90\,\% CI lower bound $-0.0637$), a comparison across note families.
 
-\paragraph{Reserve tax.}
+\paragraph{Reserve tax}
 Shrinking the notes did not detectably cost accuracy: all C0 $-$ H3~v2 and C1 $-$ H3~v2 contrasts were equivalent except C1 $-$ H3~v2 on Mem-Gallery rag ($+0.0292$, $p=0.0750$, inconclusive).
 
-\paragraph{Full mode on MemEye and Mem-Gallery (FULLB).}
+\paragraph{Full mode on MemEye and Mem-Gallery (FULLB)}
 Table~\ref{tab:fullb}: FULL was equivalent to C1 in full mode on both benchmarks, and FULL $-$ H3~v2 was inconclusive on MemEye ($-0.0236$, $p=0.1014$) and equivalent on Mem-Gallery ($+0.0202$, $p=0.1682$). This mode is not part of the success criterion and does not change the T1 verdict; the negative sign on MemEye full is recorded as a descriptive caveat. Figure~\ref{fig:ablations} collects the attribution contrasts.
 
 \begin{table}[t]
@@ -432,7 +431,7 @@ FULL $-$ C1 & Mem-Gallery full & 298 & 0.5963 & 0.5985 & $-0.0021$ [$-0.0201$; $
 
 \begin{figure}[!t]
 \centering
-\includegraphics[width=0.93\textwidth]{fig2_ablations.pdf}
+\includegraphics[width=\textwidth]{fig2_ablations.pdf}
 \caption{Mechanism attribution. Paired differences with 95\,\% CIs for the isolated mechanisms (T2), leave-one-out contrasts (T3), hybrid retrieval alone on seeds 5--8 (F3), the unlimited-archive ceiling \texttt{M3\_unlim} $-$ M3 (T4, archive outside the budget $S$), and FULL in full mode on MemEye and Mem-Gallery (FULLB). Contrasts involving hybrid retrieval (M1) are the only ones with consistently positive point estimates, although several are inconclusive after Holm and M1 alone was not confirmed on seeds 5--8; the M2, M3 and M4 contrasts lie close to zero. Holm-adjusted $p$-values are shown except for FULLB (unadjusted $p$).}
 \label{fig:ablations}
 \end{figure}
@@ -526,7 +525,7 @@ Because Qwen3-VL-4B and Gemma~3 4B disagreed on EMemBench in retrieval mode, a t
 
 \textbf{Attribution (G4) and hybrid retrieval (G3).} In G4, FULL $-$ C1 in retrieval mode was $+0.0458$ on EMemBench ($[+0.0162$; $+0.0746]$, two-level CI $[+0.0081$; $+0.0853]$, Holm $p=0.0072$; better), $-0.0054$ on MemEye (Holm $p=0.7747$; equivalent) and $+0.0411$ on Mem-Gallery ($[+0.0015$; $+0.0821]$, Holm $p=0.0934$; inconclusive). In G3, \texttt{M1\_h3} $-$ H3~v2 was significantly \emph{better} on MemEye ($+0.0404$, $[+0.0135$; $+0.0674]$, two-level CI $[+0.0067$; $+0.0759]$, Holm $p=0.0105$), positive but inconclusive after Holm on EMemBench ($+0.0294$, $[+0.0038$; $+0.0557]$, unadjusted $p=0.0303$, Holm $p=0.0606$) and equivalent on Mem-Gallery ($+0.0083$, Holm $p=0.6270$); under the pre-registered EMemBench criterion, isolated hybrid retrieval is therefore \emph{inconclusive}.
 
-\textbf{Abstention (G5): replicated.} On the 146 \NA{} EMemBench questions, all three G5 contrasts were significantly \emph{better} after Holm: FULL $-$ C1 in retrieval mode was $+0.0959$ ($[+0.0137$; $+0.1781]$, Holm $p=0.0356$), FULL $-$ H3~v2 in retrieval mode was $+0.1781$ ($[+0.0959$; $+0.2603]$, two-level CI $[+0.0608$; $+0.2887]$, Holm $p=0.0003$), and FULL $-$ H3~v2 in full mode was $+0.1096$ ($[+0.0274$; $+0.1918]$, Holm $p=0.0356$). On the 504 factual questions, all three contrasts were non-inferior, and both retrieval contrasts were also significantly positive: FULL $-$ C1 rag $+0.0313$ ($p=0.0353$, 90\,\% CI lower bound $+0.0063>-0.05$), FULL $-$ H3~v2 rag $+0.0595$ ($p=0.0004$, 90\,\% CI lower bound $+0.0327>-0.05$), and FULL $-$ H3~v2 full $-0.0132$ ($p=0.2792$, 90\,\% CI lower bound $-0.0342>-0.05$).
+\textbf{Abstention (G5): replicated.} This verdict applies the pre-registered G5 criterion to Ministral-3-3B alone; with Qwen3-VL-4B the corresponding FULL $-$ C1 contrast in retrieval mode was positive but inconclusive (seeds 1--4: Holm $p=0.2892$; seeds 5--8: Holm $p=0.0855$), so it should not be read as the repetition of an established gain. On the 146 \NA{} EMemBench questions, all three G5 contrasts were significantly \emph{better} after Holm: FULL $-$ C1 in retrieval mode was $+0.0959$ ($[+0.0137$; $+0.1781]$, Holm $p=0.0356$), FULL $-$ H3~v2 in retrieval mode was $+0.1781$ ($[+0.0959$; $+0.2603]$, two-level CI $[+0.0608$; $+0.2887]$, Holm $p=0.0003$), and FULL $-$ H3~v2 in full mode was $+0.1096$ ($[+0.0274$; $+0.1918]$, Holm $p=0.0356$). On the 504 factual questions, all three contrasts were non-inferior, and both retrieval contrasts were also significantly positive: FULL $-$ C1 rag $+0.0313$ ($p=0.0353$, 90\,\% CI lower bound $+0.0063>-0.05$), FULL $-$ H3~v2 rag $+0.0595$ ($p=0.0004$, 90\,\% CI lower bound $+0.0327>-0.05$), and FULL $-$ H3~v2 full $-0.0132$ ($p=0.2792$, 90\,\% CI lower bound $-0.0342>-0.05$).
 
 \begin{table}[t]
 \centering
@@ -586,7 +585,7 @@ Any significant regression & None & None & None \\
 
 \begin{figure}[!t]
 \centering
-\includegraphics[width=0.90\textwidth]{fig4_cross_vlm_replication.pdf}
+\includegraphics[width=\textwidth]{fig4_cross_vlm_replication.pdf}
 \caption{Pre-registered contrasts of the cross-VLM replications (Ministral-3-3B and Gemma~3 4B, seeds 1--4) next to the descriptive Qwen3-VL-4B results (seeds 1--4, and seeds 5--8 on EMemBench). Points are differences of the primary metric with paired-bootstrap 95\,\% CIs; the shaded band is the pre-registered equivalence margin $\pm0.05$. Qwen3-VL-4B values do not enter the VLM~2 or VLM~3 replication tests. NA = ``not answerable''.}
 \label{fig:vlm2}
 \end{figure}
@@ -594,16 +593,16 @@ Any significant regression & None & None & None \\
 \subsection{Exploratory analyses: channel complementarity and cross-VLM pooling}
 \label{sec:exploratory}
 
-\paragraph{Channel complementarity (Qwen3-VL-4B, retrieval mode).}
+\paragraph{Channel complementarity (Qwen3-VL-4B, retrieval mode)}
 The leave-one-out ablations (Table~\ref{tab:t3}) did not show that any single channel is indispensable, and on EMemBench removing M2 or M4 gave slightly higher means than FULL (FULL $-$ FULL$-$M2 $-0.0086$; FULL $-$ FULL$-$M4 $-0.0129$). To see whether the channels nevertheless carry complementary information, we computed an exploratory, post-hoc oracle that selects, for each question, the highest score among FULL and its available leave-one-out variants. The oracle exceeds FULL by $+0.1196$ on EMemBench, $+0.1173$ on MemEye and $+0.0782$ on Mem-Gallery. Because it uses the reference answers, it is an upper bound rather than a deployable system, but it indicates that the channels succeed on partly different questions and that the fixed combination in FULL does not exploit all of this complementarity.
 
-\paragraph{Exploratory random-effects meta-analysis across the three VLMs.}
+\paragraph{Exploratory random-effects meta-analysis across the three VLMs}
 Pooling the FULL $-$ H3~v2 retrieval-mode contrasts of Qwen3-VL-4B (seeds 1--4), Gemma~3 4B and Ministral-3-3B with a DerSimonian--Laird random-effects model gives $+0.0470$ (95\,\% CI $[+0.0089$; $+0.0852]$, $I^2=82.2$\,\%) on EMemBench and $+0.0513$ ($[+0.0079$; $+0.0947]$, $I^2=63.6$\,\%) on Mem-Gallery, and $+0.0005$ ($[-0.0180$; $+0.0190]$, $I^2=0.0$\,\%) on MemEye. With only three studies and substantial heterogeneity, the more conservative Hartung--Knapp intervals include zero on all three benchmarks ($[-0.0389$; $+0.1330]$, $[-0.0452$; $+0.1478]$ and $[-0.0117$; $+0.0126]$, respectively). This pooling was not pre-registered and is reported only as an exploratory summary.
 
 \section{Discussion and Limitations}
 \label{sec:discussion}
 
-Across three independent 4-bit VLM families, the complete FULL system delivers a replicable system-level gain under a strict $\ge 40$\,\% reduction in stored content tokens with no statistically detected regressions on the pre-specified contrasts: two of three families (Qwen3-VL-4B and Ministral-3-3B) replicate the EMemBench retrieval gain and the same-family FULL $-$ C1 contrast, two of three (Qwen3-VL-4B and Gemma~3 4B) replicate the Mem-Gallery retrieval gain, and Ministral-3-3B additionally replicates the abstention gain on \NA{} questions while also improving factual accuracy. However, mechanism attribution remains incomplete and cross-model heterogeneity is real: Gemma~3 4B was equivalent to H3~v2 on EMemBench in retrieval mode ($+0.0181$) while gaining strongly on Mem-Gallery ($+0.0901$) and EMemBench full ($+0.0473$), whereas Ministral-3-3B gained strongly on EMemBench ($+0.0862$) and was inconclusive on Mem-Gallery ($+0.0119$). Two-stage hybrid retrieval (M1) is the single component with the most consistent positive signal---including a significant $+0.0404$ gain on MemEye with Ministral-3-3B (Holm $p=0.0105$)---yet it did not pass Holm in Qwen3-VL-4B leave-one-out or confirmation on seeds 5--8. The most honest framing is therefore a system-level gain of compressed memory combining hybrid retrieval and evidence mechanisms, with individual M2--M4 contributions reported as null or inconclusive in isolation.
+Across three independent 4-bit VLM families, the complete FULL system delivers a replicable system-level gain under a strict $\ge 40$\,\% reduction in stored content tokens with no statistically detected regressions on the pre-specified contrasts: two of three families (Qwen3-VL-4B and Ministral-3-3B) replicate the EMemBench retrieval gain and the same-family FULL $-$ C1 contrast, two of three (Qwen3-VL-4B and Gemma~3 4B) replicate the Mem-Gallery retrieval gain, and Ministral-3-3B additionally improves abstention on \NA{} questions, a contrast that was inconclusive with Qwen3-VL-4B, while also improving factual accuracy. However, mechanism attribution remains incomplete and cross-model heterogeneity is real: Gemma~3 4B was equivalent to H3~v2 on EMemBench in retrieval mode ($+0.0181$) while gaining strongly on Mem-Gallery ($+0.0901$) and EMemBench full ($+0.0473$), whereas Ministral-3-3B gained strongly on EMemBench ($+0.0862$) and was inconclusive on Mem-Gallery ($+0.0119$). Two-stage hybrid retrieval (M1) is the single component with the most consistent positive signal---including a significant $+0.0404$ gain on MemEye with Ministral-3-3B (Holm $p=0.0105$)---yet it did not pass Holm in Qwen3-VL-4B leave-one-out or confirmation on seeds 5--8. The most honest framing is therefore a system-level gain of compressed memory combining hybrid retrieval and evidence mechanisms, with individual M2--M4 contributions reported as null or inconclusive in isolation.
 
 From an evidence-fusion perspective, the cross-family pattern points to \emph{backbone- and task-dependent fusion sensitivity} rather than a universal gain. Gemma~3 4B replicated the Mem-Gallery gain ($+0.0901$, Holm $p=0.0009$, clustered CI $[+0.0136$; $+0.1831]$) and improved EMemBench in full mode ($+0.0473$, $p=0.0006$), yet remained statistically equivalent to H3~v2 on EMemBench in retrieval mode ($+0.0181$, Holm $p=0.3408$). Conversely, Ministral-3-3B achieved large, cluster-robust gains on EMemBench in retrieval mode ($+0.0862$, Holm $p=0.0003$) and abstention ($+0.0959$ vs.\ C1, Holm $p=0.0356$) while remaining inconclusive on Mem-Gallery ($+0.0119$). Because FULL reallocates 26\,\% of the storage budget ($r = 0.06 + \rho = 0.26$) from summary prose to auxiliary evidence channels, a net gain occurs only when the downstream VLM effectively exploits the fused retrieval ranking and provenance/coverage cues enough to outweigh the reserve tax on compressed note length. Where the backbone already extracts comparable signal from dense-ranked notes alone (as Gemma~3 4B did on EMemBench rag), the fused channels yield equivalence rather than improvement---yet with no statistically detected regressions across the pre-specified contrasts (noting an inconclusive $-0.0236$ point difference on MemEye full mode). This budget-dependent trade-off between prose consolidation and raw retention echoes recent analyses of operator selection under memory budgets~\cite{kang2026retain}, and our null result for external-note sleep consolidation remains distinct from weight-modifying offline sleep~\cite{behrouz2026sleep}.
 
@@ -626,7 +625,7 @@ Several implementation facts limit interpretation.
 \section{Conclusion}
 \label{sec:conclusion}
 
-Under a strict budget with at least 40\,\% memory reduction, computational sleep with replay and pattern separation did not outperform equal-cost summarization with Qwen3-VL-4B. A system designed around the fidelity of compressed memory, combining hybrid retrieval, coverage and source evidence, and selective re-reading, outperformed summarization on EMemBench and Mem-Gallery in retrieval mode with Qwen3-VL-4B, and the EMemBench gain was confirmed on unseen seeds 5--8. In pre-registered cross-family replications on two independent 4-bit VLMs, Gemma~3 4B replicated the Mem-Gallery gain and improved EMemBench in full mode while remaining equivalent on EMemBench in retrieval mode, whereas Ministral-3-3B replicated both the thesis on EMemBench in retrieval mode ($+0.0862$, Holm $p=0.0003$, clustered CI excluding zero) and abstention on \NA{} questions ($+0.0959$ vs.\ C1, Holm $p=0.0356$) while improving factual accuracy. Across all three independent VLM families, the pre-registered tie-break settles 2/3 in favour of the thesis on EMemBench, 2/3 on Mem-Gallery, and 3/3 with no statistically detected regressions on the pre-specified contrasts under the strict stored-content-token budget. Because no single mechanism explains the entire gain in isolation and cross-model heterogeneity remains, the result is best understood as a budget-preserving system-level advantage of fidelity-oriented compressed episodic memory.
+Under a strict budget with at least 40\,\% memory reduction, computational sleep with replay and pattern separation did not outperform equal-cost summarization with Qwen3-VL-4B. A system designed around the fidelity of compressed memory, combining hybrid retrieval, coverage and source evidence, and selective re-reading, outperformed summarization on EMemBench and Mem-Gallery in retrieval mode with Qwen3-VL-4B, and the EMemBench gain was confirmed on unseen seeds 5--8. In pre-registered cross-family replications on two independent 4-bit VLMs, Gemma~3 4B replicated the Mem-Gallery gain and improved EMemBench in full mode while remaining equivalent on EMemBench in retrieval mode, whereas Ministral-3-3B replicated the thesis on EMemBench in retrieval mode ($+0.0862$, Holm $p=0.0003$, clustered CI excluding zero) and also improved abstention on \NA{} questions ($+0.0959$ vs.\ C1, Holm $p=0.0356$) and factual accuracy. Across all three independent VLM families, the pre-registered tie-break settles 2/3 in favour of the thesis on EMemBench, 2/3 on Mem-Gallery, and 3/3 with no statistically detected regressions on the pre-specified contrasts under the strict stored-content-token budget. Because no single mechanism explains the entire gain in isolation and cross-model heterogeneity remains, the result is best understood as a budget-preserving system-level advantage of fidelity-oriented compressed episodic memory.
 
 \section*{CRediT authorship contribution statement}
 \label{sec:credit}

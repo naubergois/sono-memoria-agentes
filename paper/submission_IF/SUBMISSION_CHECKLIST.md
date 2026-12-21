@@ -25,7 +25,7 @@ Figure numbering follows the order of appearance in the manuscript: Figure 1 = `
 | --- | --- | --- |
 | Research article: 10–35 pages, including figures, tables, references, appendices and biosketches | 34 pages (PDFKit page count; elsarticle preprint, 12 pt, letter; margins set to 1.5 in with `geometry`, slightly wider text block than the preprint default) | OK (1 page of margin) |
 | Research article: maximum 50 references | 38 references, 38 cited keys (`audit_manuscript.py`) | OK |
-| Abstract ≤ 250 words | 247 words; rewritten in plain language (no H3 v2 / H2 v4 / H2 v5 codes; says FULL is a label, not an acronym) | OK, close to the limit |
+| Abstract ≤ 250 words | 243 words; plain language (no H3 v2 / H2 v4 / H2 v5 codes) | OK, close to the limit |
 | Highlights: 3–5 bullets, ≤ 85 characters including spaces, separate editable file | 5 bullets: 63, 77, 81, 77, 84 characters; identical in `highlights.txt`, `main.tex` and `Highlights.docx` | OK |
 | Keywords: maximum 6 | 6 | OK |
 | Highlights mandatory; CRediT contributions required | Highlights present; CRediT section present for all 6 authors | OK |

@@ -5,6 +5,14 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
+plt.rcParams.update({
+    "font.family": "sans-serif",
+    "font.sans-serif": ["Liberation Sans", "Arial", "Helvetica", "DejaVu Sans"],
+    "pdf.fonttype": 42,
+    "ps.fonttype": 42,
+})
+FS = 7.2  # pt; the canvas has the text width (390 pt), so sizes are final page sizes
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 v2 = json.load(open(os.path.join(ROOT, "experiments/2026-12-18_replicacao_vlm2/analise_vlm2.json"), encoding="utf-8"))
@@ -60,7 +68,9 @@ specs = [
     ("G5  FULL - H3 v2   EMemBench full, NA",  ("G5","FULL","H3 v2","emembench","full","not answerable"),None, q58("F5","FULL","H3 v2","full","not answerable")),
 ]
 
-fig, ax = plt.subplots(figsize=(8.6, 8.2))
+H = 392.0
+fig = plt.figure(figsize=(390 / 72.0, H / 72.0))
+ax = fig.add_axes([142 / 390, 62 / H, 242 / 390, (H - 66) / H])
 n = len(specs)
 series = [
     ("v3",  0.27, "#CC79A7", "^", "Ministral-3-3B (VLM 3, seeds 1-4)"),
@@ -77,7 +87,7 @@ for i, (lab, key, q14_val, q58_val) in enumerate(specs):
         if val is None:
             continue
         d, lo, hi = val
-        ax.errorbar([d], [y + dy], xerr=[[d - lo], [hi - d]], fmt=mk, color=col, ms=4.8, capsize=2, lw=1.2, label=leg)
+        ax.errorbar([d], [y + dy], xerr=[[d - lo], [hi - d]], fmt=mk, color=col, ms=3.6, capsize=1.6, lw=1.0, label=leg)
 
 ax.axvspan(-0.05, 0.05, color="0.92", zorder=0)
 ax.axvline(0, color="k", lw=0.8)
@@ -85,21 +95,27 @@ for yb in [n - 3.5, n - 4.5, n - 7.5, n - 10.5]:
     ax.axhline(yb, color="0.8", lw=0.6)
 
 ax.set_yticks(range(n))
-ax.set_yticklabels([r[0] for r in specs][::-1], fontsize=8, family="monospace")
-ax.set_xlabel("Difference of the primary metric (95% paired-bootstrap CI)")
-ax.set_title("Cross-VLM replications (Ministral-3-3B and Gemma 3 4B) vs. Qwen3-VL-4B\nshaded band: pre-registered equivalence margin +/-0.05", fontsize=10)
+labels = [" ".join(r[0].replace(" - ", " \u2212 ").split()) for r in specs]
+ax.set_yticklabels(labels[::-1], fontsize=FS)
+ax.set_ylim(-0.6, n - 0.4)
+ax.tick_params(axis="y", length=0, pad=3)
+ax.tick_params(axis="x", labelsize=FS, length=2.5, pad=2)
+for side in ("top", "right", "left"):
+    ax.spines[side].set_visible(False)
+ax.set_xlabel("Difference of the primary metric (95 % paired-bootstrap CI)", fontsize=FS + 0.3, labelpad=2)
 
 h, l = ax.get_legend_handles_labels()
 seen = {}
 for a, b in zip(h, l):
     seen.setdefault(b, a)
-ax.legend(seen.values(), seen.keys(), fontsize=8, loc="upper center", bbox_to_anchor=(0.45, -0.08), ncol=2, frameon=False)
-ax.text(-0.18, -0.18, "Qwen3-VL-4B values are descriptive and do not enter the VLM 2 or VLM 3 replication tests. NA = not answerable.", transform=ax.transAxes, fontsize=7.3)
+fig.legend(seen.values(), seen.keys(), fontsize=FS, loc="lower center", bbox_to_anchor=(0.5, 12 / H), ncol=2,
+           frameon=False, borderaxespad=0, borderpad=0)
+fig.text(0.5, 5 / H, "Shaded band: pre-registered equivalence margin \u00b10.05. NA: not answerable.",
+         fontsize=FS, ha="center", va="center", color="#4D4D4D")
 
-fig.tight_layout()
 out_pdf = os.path.join(HERE, "figures/fig4_cross_vlm_replication.pdf")
 out_png = os.path.join(HERE, "figures/fig4_cross_vlm_replication.png")
-fig.savefig(out_pdf, bbox_inches="tight", pad_inches=0.1)
-fig.savefig(out_png, dpi=300, bbox_inches="tight", pad_inches=0.1)
+fig.savefig(out_pdf)
+fig.savefig(out_png, dpi=300)
 print("wrote", out_pdf, out_png)
 

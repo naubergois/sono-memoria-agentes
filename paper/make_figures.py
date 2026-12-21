@@ -18,6 +18,7 @@ import os
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import matplotlib.transforms
 from matplotlib.lines import Line2D
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -163,41 +164,48 @@ def forest_row(ax, y, d, lo, hi, color, marker="o", filled=True, ms=5.0):
 
 
 
-def draw_forest(ax, rows, xlim, xticks, xlabel, xtext, text_fs=7.6, label_fs=8.0, bottom_pad=1.0, mono=True):
-    """rows: list of dicts. kind 'head' or 'pt'. Labels are drawn as y tick labels (outside axes)."""
+TW = 390.0      # pt; elsarticle preprint text width: figures are included at scale 1
+FS = 7.2        # pt; smallest text size used in the final page
+ROW = 10.6      # pt; row pitch of the forest plots
+
+
+def canvas(height):
+    return plt.figure(figsize=(TW / 72.0, height / 72.0))
+
+
+def panel(fig, height, left, width, bottom, nrows):
+    """Axes placed in points, with a fixed row pitch."""
+    return fig.add_axes([left / TW, bottom / height, width / TW, nrows * ROW / height])
+
+
+def draw_forest(fig, ax, rows, xlim, xticks, xlabel, left=3.0):
+    """rows: list of dicts, kind 'head' or 'pt'. Labels are left-aligned at the page margin."""
     n = len(rows)
-    labels = []
-    heads = []
+    ax.set_ylim(-0.6, n - 0.4)
+    ax.set_xlim(*xlim)
+    ax.axvline(0, color="black", lw=0.8, zorder=2)
+    trans = matplotlib.transforms.blended_transform_factory(fig.dpi_scale_trans, ax.transData)
     for i, row in enumerate(rows):
         y = n - 1 - i
-        labels.append(row["label"])
         if row["kind"] == "head":
-            heads.append(i)
+            ax.text(left / 72.0, y, row["label"], transform=trans, ha="left", va="center", fontsize=FS + 0.3,
+                    fontweight="bold", zorder=6, bbox=dict(fc="white", ec="none", pad=0.8))
             continue
-        forest_row(ax, y, row["d"], row["lo"], row["hi"], row["color"], row["marker"], ms=row.get("ms", 4.8))
+        ax.text((left + 7) / 72.0, y, row["label"].strip(), transform=trans, ha="left", va="center", fontsize=FS)
+        forest_row(ax, y, row["d"], row["lo"], row["hi"], row["color"], row["marker"], ms=row.get("ms", 4.0))
         if row.get("text"):
-            ax.annotate(row["text"], xy=(1.0, y), xycoords=ax.get_yaxis_transform(),
-                        xytext=(8, 0), textcoords="offset points", ha="left", va="center",
-                        fontsize=text_fs, family="DejaVu Sans Mono" if mono else None,
-                        annotation_clip=False)
-    ax.set_yticks(list(range(n))[::-1])
-    ax.set_yticklabels(labels, fontsize=label_fs)
-    for i in heads:
-        t = ax.get_yticklabels()[i]
-        t.set_fontweight("bold")
-        t.set_fontsize(label_fs + 0.3)
-    ax.tick_params(axis="y", length=0, pad=4)
-    ax.axvline(0, color="black", lw=0.8, zorder=2)
-    ax.set_ylim(-bottom_pad, n - 0.4)
-    ax.set_xlim(*xlim)
+            ax.annotate(row["text"], xy=(1.0, y), xycoords=ax.get_yaxis_transform(), xytext=(6, 0),
+                        textcoords="offset points", ha="left", va="center", fontsize=FS, annotation_clip=False)
+    ax.set_yticks([])
     ax.set_xticks(xticks)
-    ax.set_xlabel(xlabel)
+    ax.tick_params(axis="x", labelsize=FS, length=2.5, pad=2)
+    ax.set_xlabel(xlabel, fontsize=FS + 0.3, labelpad=2)
     ax.spines["left"].set_visible(False)
     return n
 
 
 def ci_text(d, lo, hi, ptxt):
-    return "%s [%s; %s],  %s" % (fmt(d), fmt(lo), fmt(hi), ptxt)
+    return "%s [%s; %s], %s" % (fmt(d), fmt(lo), fmt(hi), ptxt)
 
 
 # ---------------------------------------------------------------------------
@@ -212,31 +220,29 @@ def fig1():
                      "text": ci_text(r[2], r[3], r[4], ptxt) + cls})
     head("T1: FULL \u2212 H3 v2 (seeds 1\u20134)")
     for r in T1_H3[:3]:
-        pt("    " + r[0], r, "h3", "Holm p = %.4f" % r[5], "  (%s)" % r[6])
+        pt("    " + r[0], r, "h3", "Holm p = %.4f" % r[5])
     head("T1 safety: FULL \u2212 H3 v2 (seeds 1\u20134)")
-    pt("    " + T1_H3[3][0], T1_H3[3], "h3", "p = %.2f" % T1_H3[3][5], "  (%s)" % T1_H3[3][6])
+    pt("    " + T1_H3[3][0], T1_H3[3], "h3", "p = %.2f" % T1_H3[3][5])
     head("T1 attribution: FULL \u2212 C1 (seeds 1\u20134, rag)")
     for r in T1_C1:
         pt("    " + r[0], r, "c1", "p = %.4f" % r[5])
     head("Confirmation: EMemBench seeds 5\u20138")
-    pt("    FULL \u2212 H3 v2 (rag)", CONF_H3[0], "h3", "Holm p = %.4f" % CONF_H3[0][5], "  (%s)" % CONF_H3[0][6])
-    pt("    FULL \u2212 H3 v2 (full, safety)", CONF_H3[1], "h3", "Holm p = %.4f" % CONF_H3[1][5], "  (%s)" % CONF_H3[1][6])
+    pt("    FULL \u2212 H3 v2 (rag)", CONF_H3[0], "h3", "Holm p = %.4f" % CONF_H3[0][5])
+    pt("    FULL \u2212 H3 v2 (full, safety)", CONF_H3[1], "h3", "Holm p = %.4f" % CONF_H3[1][5])
     pt("    FULL \u2212 C1 (rag)", CONF_C1[0], "c1", "Holm p = %.4f" % CONF_C1[0][5])
 
-    fig, ax = plt.subplots(figsize=(7.4, 5.4))
-    draw_forest(ax, rows, (-0.06, 0.115), [-0.05, 0.0, 0.05, 0.10], "Paired difference in score (95 % CI)",
-                0, bottom_pad=0.6)
-    red = "Memory reduction of FULL \u2014 seeds 1\u20134: EMemBench %.1f %%, MemEye %.1f %%, Mem-Gallery %.1f %%;  seeds 5\u20138: %.1f\u2013%.1f %%" % (
-        100 * REDUCTION["EMemBench"], 100 * REDUCTION["MemEye"], 100 * REDUCTION["Mem-Gallery"],
-        100 * min(REDUCTION_58), 100 * max(REDUCTION_58))
+    n = len(rows)
+    H = n * ROW + 46
+    fig = canvas(H)
+    ax = panel(fig, H, 142, 88, 40, n)
+    draw_forest(fig, ax, rows, (-0.06, 0.115), [-0.05, 0.0, 0.05, 0.10], "Paired difference in score (95 % CI)")
+    # Stored-memory reductions (REDUCTION, REDUCTION_58) are given in the figure caption.
     handles = [
-        Line2D([], [], marker="o", ls="none", color=BLUE, ms=5, label="FULL \u2212 H3 v2 (pre-registered reference)"),
-        Line2D([], [], marker="s", ls="none", color=VERM, ms=5, label="FULL \u2212 C1 (same note family control)"),
+        Line2D([], [], marker="o", ls="none", color=BLUE, ms=4, label="FULL \u2212 H3 v2 (pre-registered reference)"),
+        Line2D([], [], marker="s", ls="none", color=VERM, ms=4, label="FULL \u2212 C1 (same note family control)"),
     ]
-    fig.tight_layout()
-    fig.legend(handles=handles, loc="lower center", bbox_to_anchor=(0.5, 0.0), frameon=False, ncol=2)
-    fig.text(0.5, 0.062, red, ha="center", va="center", fontsize=7.6, color=GREY)
-    fig.subplots_adjust(bottom=0.19, right=0.47)
+    fig.legend(handles=handles, loc="lower center", bbox_to_anchor=(0.5, 1 / H), frameon=False, ncol=2,
+               fontsize=FS, borderaxespad=0, borderpad=0)
     save(fig, "fig1_main_results")
 
 
@@ -251,7 +257,7 @@ def fig2():
         for lab, d, lo, hi, p, ptag in items:
             ptxt = ("Holm p = %.4f" % p) if ptag == "Holm" else ("p = %.4f" % p)
             rows.append({"kind": "pt", "label": "    " + lab, "d": d, "lo": lo, "hi": hi, "color": col, "marker": mk,
-                         "ms": 4.5, "text": ci_text(d, lo, hi, ptxt)})
+                         "ms": 3.8, "text": ci_text(d, lo, hi, ptxt)})
     H = lambda lst: [(b, d, lo, hi, p, "Holm") for b, d, lo, hi, p in lst]
     add("T2 isolated: M1_h3 \u2212 H3 v2", H(T2["M1_h3"]), "m1")
     add("T2 isolated: M1_leve \u2212 C0", H(T2["M1_leve"]), "m1")
@@ -266,18 +272,19 @@ def fig2():
     add("T4 ceiling outside budget: M3_unlim \u2212 M3 (archive outside S)", H(M3_UNLIM), "ceil")
     add("FULLB: full mode on MemEye and Mem-Gallery", [(lab, d, lo, hi, p, "p") for lab, d, lo, hi, p in FULLB], "fullb")
 
-    fig, ax = plt.subplots(figsize=(8.0, 8.8))
-    draw_forest(ax, rows, (-0.065, 0.105), [-0.05, 0.0, 0.05, 0.10], "Paired difference in score (95 % CI), rag unless stated",
-                0, text_fs=7.5, bottom_pad=0.6)
+    n = len(rows)
+    H = n * ROW + 58
+    fig = canvas(H)
+    ax = panel(fig, H, 142, 88, 52, n)
+    draw_forest(fig, ax, rows, (-0.065, 0.105), [-0.05, 0.0, 0.05, 0.10], "Paired difference in score (95 % CI)")
     handles = [
-        Line2D([], [], marker="o", ls="none", color=BLUE, ms=5, label="Hybrid retrieval (M1)"),
-        Line2D([], [], marker="D", ls="none", color=GREY, ms=4.5, label="Coverage register, index, source tags (M2\u2013M4)"),
-        Line2D([], [], marker="^", ls="none", color=PURPLE, ms=5.5, label="M3 with unlimited archive (outside budget)"),
-        Line2D([], [], marker="s", ls="none", color=ORANGE, ms=5, label="FULL in full mode (FULLB)"),
+        Line2D([], [], marker="o", ls="none", color=BLUE, ms=4, label="Hybrid retrieval (M1)"),
+        Line2D([], [], marker="D", ls="none", color=GREY, ms=3.6, label="Coverage register, index, source tags (M2\u2013M4)"),
+        Line2D([], [], marker="^", ls="none", color=PURPLE, ms=4.4, label="M3 with unlimited archive (outside budget)"),
+        Line2D([], [], marker="s", ls="none", color=ORANGE, ms=4, label="FULL in full mode (FULLB)"),
     ]
-    fig.tight_layout()
-    fig.legend(handles=handles, loc="lower center", bbox_to_anchor=(0.5, 0.0), frameon=False, ncol=2)
-    fig.subplots_adjust(bottom=0.115, right=0.60)
+    fig.legend(handles=handles, loc="lower center", bbox_to_anchor=(0.5, 1 / H), frameon=False, ncol=2,
+               fontsize=FS, borderaxespad=0, borderpad=0)
     save(fig, "fig2_ablations")
 
 
@@ -285,37 +292,36 @@ def fig2():
 # Figure 3: sleep (a) and abstention on seeds 5-8 (b)
 # ---------------------------------------------------------------------------
 def fig3():
-    fig, (axa, axb) = plt.subplots(1, 2, figsize=(9.2, 5.2), gridspec_kw={"width_ratios": [1.0, 1.25]})
-
     rows = []
     for k, items in SLEEP.items():
         rows.append({"kind": "head", "label": k})
         c, mk = {"H2 v4 \u2212 H3 v2": (GREEN, "o"), "H2 v5 \u2212 H3 v2": (VERM, "s")}[k]
         for lab, d, lo, hi, p in items:
-            rows.append({"kind": "pt", "label": "  " + lab, "d": d, "lo": lo, "hi": hi, "color": c, "marker": mk, "ms": 4.6,
-                         "text": "Holm %.4f" % p})
-    # p-values as a separate text column to the right of panel (a), inside axes
-    draw_forest(axa, rows, (-0.135, 0.10), [-0.10, -0.05, 0.0, 0.05, 0.10], "Difference vs. H3 v2 (95 % CI)", 0, text_fs=7.0, bottom_pad=0.7)
-    n = len(rows)
-    for i, row in enumerate(rows):
-        pass
-    axa.set_title("(a) Computational sleep vs. summarization", loc="left", fontweight="bold")
-
+            rows.append({"kind": "pt", "label": "  " + lab, "d": d, "lo": lo, "hi": hi, "color": c, "marker": mk, "ms": 3.8,
+                         "text": ci_text(d, lo, hi, "Holm p = %.4f" % p)})
     rowsb = [{"kind": "head", "label": "Not answerable questions (n = 138)"}]
     for r in ABST_58:
         if r[6] == "na":
-            rowsb.append({"kind": "pt", "label": "  " + r[0], "d": r[2], "lo": r[3], "hi": r[4], "color": BLUE, "marker": "o", "ms": 4.6, "text": r[5]})
+            rowsb.append({"kind": "pt", "label": "  " + r[0], "d": r[2], "lo": r[3], "hi": r[4], "color": BLUE, "marker": "o", "ms": 3.8, "text": ci_text(r[2], r[3], r[4], r[5])})
     rowsb.append({"kind": "head", "label": "Factual questions (n = 505)"})
     for r in ABST_58:
         if r[6] == "fact":
-            rowsb.append({"kind": "pt", "label": "  " + r[0], "d": r[2], "lo": r[3], "hi": r[4], "color": GREY, "marker": "D", "ms": 4.4, "text": r[5]})
-    draw_forest(axb, rowsb, (-0.10, 0.215), [-0.10, -0.05, 0.0, 0.05, 0.10, 0.15, 0.20], "Difference in accuracy (95 % CI)", 0,
-                label_fs=7.6, text_fs=7.0, bottom_pad=1.9)
+            rowsb.append({"kind": "pt", "label": "  " + r[0], "d": r[2], "lo": r[3], "hi": r[4], "color": GREY, "marker": "D", "ms": 3.6, "text": ci_text(r[2], r[3], r[4], r[5])})
+    na, nb = len(rows), len(rowsb)
+    bb = 26                              # bottom of panel (b)
+    ba = bb + nb * ROW + 42              # bottom of panel (a)
+    H = ba + na * ROW + 14
+    fig = canvas(H)
+    axa = panel(fig, H, 142, 88, ba, na)
+    axb = panel(fig, H, 142, 88, bb, nb)
+    draw_forest(fig, axa, rows, (-0.135, 0.10), [-0.10, 0.0, 0.10], "Difference vs. H3 v2 (95 % CI)")
+    draw_forest(fig, axb, rowsb, (-0.10, 0.215), [-0.10, 0.0, 0.10, 0.20],
+                "Difference in accuracy (95 % CI); dashed line: non-inferiority margin \u22120.05")
     axb.axvline(-0.05, color=GREY, lw=0.8, ls=(0, (3, 2)), zorder=2)
-    axb.text(-0.05, -0.75, "non-inferiority\nmargin \u22120.05", ha="center", va="top", fontsize=6.8, color=GREY)
-    axb.set_title("(b) Abstention, EMemBench seeds 5\u20138", loc="left", fontweight="bold")
-    fig.tight_layout(w_pad=5.0)
-    fig.subplots_adjust(right=0.885)
+    fig.text(3 / TW, (ba + na * ROW + 7) / H, "(a) Computational sleep vs. summarization", fontsize=8.2,
+             fontweight="bold", va="center")
+    fig.text(3 / TW, (bb + nb * ROW + 8) / H, "(b) Abstention, EMemBench seeds 5\u20138", fontsize=8.2,
+             fontweight="bold", va="center")
     save(fig, "fig3_abstention_sleep")
 
 

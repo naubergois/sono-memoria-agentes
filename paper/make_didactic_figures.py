@@ -138,7 +138,7 @@ def method_figure():
     metas = [
         (5, 122, C_M2, "M2   Coverage register", "content-word stems in\noriginals but in no note"),
         (134, 122, C_M3, "M3   Archive of originals", "largest fidelity gap; pointers\nto session:turn and image id"),
-        (263, 112, C_M4, "M4   Provenance tags", "per note item:\nV seen · T said · VT · I inferred"),
+        (263, 112, C_M4, "M4   Provenance tags", "label of each note item:\nseen, said, both, inferred"),
     ]
     for x, w, st, t1, t2 in metas:
         f.box(x, 204, w, 36, st, lw=1.1)
@@ -181,9 +181,9 @@ def method_figure():
 
     # channels
     chans = [
-        (120, C_M2, "M2   Coverage check", "lost or unrecorded terms"),
-        (92, C_M4, "M4   Provenance check", "matches only inferred?"),
-        (64, C_M3, "M3   Re-read originals", "pointed originals, ranked"),
+        (115, C_M2, "M2   Coverage check", "lost or unrecorded terms"),
+        (88, C_M4, "M4   Provenance check", "matches only inferred?"),
+        (61, C_M3, "M3   Re-read originals", "pointed originals, ranked"),
     ]
     for y, st, t1, t2 in chans:
         f.box(207, y, 96, 24, st, lw=1.1)
@@ -192,8 +192,8 @@ def method_figure():
 
     # M1 -> channels (conditional)
     f.line([(187, 112), (197, 112)], color=INK, lw=0.9, ls=DASH)
-    f.line([(197, 76), (197, 132)], color=INK, lw=0.9, ls=DASH)
-    for y in (132, 104, 76):
+    f.line([(197, 73), (197, 127)], color=INK, lw=0.9, ls=DASH)
+    for y in (127, 100, 73):
         f.arrow((197, y), (207, y), lw=0.9, ls=DASH)
     f.text(192, 146, " retrieved notes ", size=8.0, color=GREY)
     f.ax.texts[-1].set_bbox(dict(fc="white", ec="none", pad=0.4))
@@ -208,11 +208,11 @@ def method_figure():
     f.text(351.5, 83, "(M2, M4; ≤40 tok.)", size=8.0)
     f.text(351.5, 72, "+ originals (M3)", size=8.0)
 
-    f.line([(303, 132), (313, 132)], color=INK, lw=0.9)
-    f.line([(303, 104), (313, 104)], color=INK, lw=0.9)
-    f.line([(303, 76), (313, 76)], color=INK, lw=0.9)
-    f.line([(313, 76), (313, 132)], color=INK, lw=0.9)
-    f.arrow((313, 104), (317, 104))
+    f.line([(303, 127), (313, 127)], color=INK, lw=0.9)
+    f.line([(303, 100), (313, 100)], color=INK, lw=0.9)
+    f.line([(303, 73), (313, 73)], color=INK, lw=0.9)
+    f.line([(313, 73), (313, 127)], color=INK, lw=0.9)
+    f.arrow((313, 100), (317, 100))
 
     # top notes straight from M1 to fused context
     f.line([(160, 134), (160, 146)], color=INK, lw=0.9)
@@ -229,7 +229,7 @@ def method_figure():
     f.arrow((351.5, 62), (351.5, 54))
 
     # legend
-    f.box(5, 4, 290, 40, dict(fc="#FFFFFF", ec="#BBBBBB", ls="-"), lw=0.7)
+    f.box(5, 1, 290, 43, dict(fc="#FFFFFF", ec="#BBBBBB", ls="-"), lw=0.7)
     f.arrow((11, 35), (27, 35), lw=0.9, ls=DASH)
     f.text(31, 35, "dashed: deterministic metadata from originals (A);", size=8.0, ha="left")
     f.text(31, 26, "conditional step at query time (B)", size=8.0, ha="left")
@@ -242,81 +242,80 @@ def method_figure():
 # Section 4: pre-registered experimental design and cross-VLM replication
 # ---------------------------------------------------------------------------
 def protocol_figure():
-    H = 330.0
+    LH = 9.8    # line pitch (pt) for 8-pt text
+    GAP = 7.0   # vertical gap between boxes
+    H = 325.0
     f = Fig(H)
-    cols = [(4, 116), (132, 130), (274, 112)]  # (x, w)
+    cols = [(4, 112), (124, 146), (278, 108)]  # (x, w)
+    top = H - 22
 
-    heads = ["1   Benchmarks and modes", "2   Systems, same caps",
-             "3   Pre-registered validation"]
+    heads = ["1   Benchmarks, modes", "2   Systems, same caps", "3   Validation stages"]
     for (x, w), htxt in zip(cols, heads):
-        f.box(x, 308, w, 18, dict(fc="#E6E6E6", ec="#4D4D4D", ls="-"), lw=0.9)
-        f.text(x + w / 2, 317, htxt, size=8.2, weight="bold")
-    f.arrow((120, 317), (132, 317), lw=0.9)
-    f.arrow((262, 317), (274, 317), lw=0.9)
+        f.box(x, top, w, 18, dict(fc="#E6E6E6", ec="#4D4D4D", ls="-"), lw=0.9)
+        f.text(x + w / 2, top + 9, htxt, size=8.2, weight="bold")
+    f.arrow((116, top + 9), (124, top + 9), lw=0.9, ms=6)
+    f.arrow((270, top + 9), (278, top + 9), lw=0.9, ms=6)
 
-    # ---- column 1: benchmarks ----
-    x, w = cols[0]
-    bench = [
-        (256, 46, "EMemBench", "(visual Crafter part)", "seeds 1–4: 650 questions\nseeds 5–8: 643 questions\nmetric: accuracy"),
-        (204, 46, "MemEye", "(all tasks)", "371 questions\nmetric: debiased\nmultiple-choice EM"),
-        (152, 46, "Mem-Gallery", "(4 seeded tasks)", "298 questions\nmetric: official\ntoken F1"),
-    ]
-    for y, h, t1, t1b, t2 in bench:
-        f.box(x, y, w, h, C_IN, lw=1.0)
-        f.text(x + 6, y + h - 8, t1, size=8.0, weight="bold", ha="left")
-        f.text(x + 6, y + h - 17, t1b, size=8.0, ha="left", color="#333333")
-        f.text(x + 6, y + 13.5, t2, size=8.0, ha="left", color="#333333", lsp=1.15)
-    f.box(x, 62, w, 82, C_PLAIN, lw=0.9)
-    f.text(x + 6, 136, "Evaluation modes", size=8.0, weight="bold", ha="left")
-    f.text(x + 6, 99, "rag: retrieval; the memory\ncontext is built by the\nsystem\nfull: all stored notes\nare given\nabstention: EMemBench\n“not answerable” questions",
-           size=8.0, ha="left", color="#333333", lsp=1.18)
+    def stack(col, y, items, gap=GAP):
+        """Stack boxes downwards from y; the height follows from the number of lines."""
+        x, w = cols[col]
+        spans = []
+        for st, title, lines, lw in items:
+            n = len(lines) + (1 if title else 0)
+            h = n * LH + 7
+            f.box(x, y - h, w, h, st, lw=lw)
+            yy = y - 3.5 - LH / 2
+            if title:
+                f.text(x + 6, yy, title, size=8.0, weight="bold", ha="left")
+                yy -= LH
+            for ln in lines:
+                f.text(x + 6, yy, ln, size=8.0, ha="left", color="#333333")
+                yy -= LH
+            spans.append((y, y - h))
+            y -= h + gap
+        return spans
 
-    # ---- column 2: systems ----
-    x, w = cols[1]
-    f.box(x, 284, w, 18, C_BANNER, lw=0.8)
-    f.text(x + w / 2, 293, "stored content ≤ S (≥ 40 % reduction)", size=8.0)
-    systems = [
-        (244, 34, C_NOTE, "H3 v2   Equal-cost summarization", "primary reference"),
-        (202, 36, C_SLEEP, "H2 v4, H2 v5   Computational sleep", "replay, prototypes, pattern\nseparation (Study 1)"),
-        (160, 36, C_CTRL, "C0, C1   Reserve controls", "same note families, dense\nretrieval, no mechanism"),
-        (110, 44, C_FULL, "FULL   Complete system (M1–M4)", "M1 rank fusion · M2 coverage\nM3 originals · M4 provenance\n(Study 2)"),
-        (62, 42, C_PLAIN, "Ablations of FULL", "isolated mechanisms\n(M1 on H3 notes or N_leve,\nM2, M3, M4); leave-one-out"),
-    ]
-    for y, h, st, t1, t2 in systems:
-        f.box(x, y, w, h, st, lw=1.4 if st is C_FULL else 1.0)
-        f.text(x + 6, y + h - 9, t1, size=8.0, weight="bold", ha="left")
-        n = t2.count("\n") + 1
-        f.text(x + 6, y + (h - 13) / 2 - 1, t2, size=8.0, ha="left", color="#333333", lsp=1.15)
+    y0 = top - 6
+    ends = []
+    ends.append(stack(0, y0, [
+        (C_IN, "EMemBench", ["visual Crafter part", "seeds 1–4: 650 questions", "seeds 5–8: 643 questions",
+                             "metric: accuracy"], 1.0),
+        (C_IN, "MemEye", ["all tasks, 371 questions", "metric: debiased", "multiple-choice EM"], 1.0),
+        (C_IN, "Mem-Gallery", ["4 seeded tasks", "298 questions", "metric: official token F1"], 1.0),
+        (C_PLAIN, "Evaluation modes", ["rag: system builds the", "memory context", "full: all stored notes",
+                                       "abstention: EMemBench", "“not answerable” items"], 0.9),
+    ]))
+    ends.append(stack(1, y0, [
+        (C_BANNER, None, ["stored content ≤ S  (≥ 40 % cut)"], 0.8),
+        (C_NOTE, "H3 v2", ["equal-cost summarization", "(primary reference)"], 1.0),
+        (C_SLEEP, "H2 v4, H2 v5  (Study 1)", ["computational sleep: replay,", "prototypes, pattern separation"], 1.0),
+        (C_CTRL, "C0, C1", ["reserve controls: same note", "families, no mechanism"], 1.0),
+        (C_FULL, "FULL = M1–M4  (Study 2)", ["M1 rank fusion · M2 coverage", "M3 originals · M4 provenance"], 1.4),
+        (C_PLAIN, "Ablations of FULL", ["isolated mechanisms;", "leave-one-out"], 1.0),
+    ]))
+    st3 = stack(2, y0, [
+        (C_STAGE, "Discovery", ["Qwen3-VL-4B, seeds 1–4", "primary family T1:", "FULL − H3 v2 (rag)"], 1.0),
+        (C_STAGE, "Confirmation", ["Qwen3-VL-4B, unseen", "EMemBench seeds 5–8"], 1.0),
+        (C_STAGE, "Replication", ["Gemma 3 4B and", "Ministral-3-3B", "(seeds 1–4)"], 1.0),
+        (C_BANNER, "Statistics", ["paired tests, Holm-", "adjusted; TOST (±0.05);", "two-level clustered", "95 % CIs"], 0.8),
+    ], gap=13.0)
+    ends.append(st3)
+    cx = cols[2][0] + cols[2][1] / 2
+    f.arrow((cx, st3[0][1]), (cx, st3[1][0]))
+    f.arrow((cx, st3[1][1]), (cx, st3[2][0]))
 
-    # ---- column 3: validation ----
-    x, w = cols[2]
-    stages = [
-        (250, 52, "Discovery", "Qwen3-VL-4B, seeds 1–4\nT1 primary family:\nFULL − H3 v2 (rag)"),
-        (188, 50, "Confirmation", "unseen EMemBench\nseeds 5–8\n(Qwen3-VL-4B)"),
-        (122, 54, "Cross-family replication", "Gemma 3 4B and\nMinistral-3-3B\n(seeds 1–4)"),
-    ]
-    for y, h, t1, t2 in stages:
-        f.box(x, y, w, h, C_STAGE, lw=1.0)
-        f.text(x + 6, y + h - 9, t1, size=8.0, weight="bold", ha="left")
-        f.text(x + 6, y + (h - 16) / 2 - 1, t2, size=8.0, ha="left", color="#333333", lsp=1.15)
-    cx = x + w / 2
-    f.arrow((cx, 250), (cx, 238))
-    f.arrow((cx, 188), (cx, 176))
-    f.box(x, 62, w, 48, C_BANNER, lw=0.8)
-    f.text(x + 6, 102, "Statistics", size=8.0, weight="bold", ha="left")
-    f.text(x + 6, 81, "paired tests, Holm-\nadjusted; TOST (±0.05);\ntwo-level clustered\n95 % CIs",
-           size=8.0, ha="left", color="#333333", lsp=1.15)
-
-    # footer
-    f.box(4, 6, 382, 46, dict(fc="#FFFFFF", ec="#BBBBBB", ls="-"), lw=0.7)
-    f.text(10, 43, "Matched budgets: every system stores at most S stored content tokens; at query time the",
-           size=8.0, ha="left")
-    f.text(10, 34, "context of each question cannot exceed the context that H3 v2 builds for the same question.",
-           size=8.0, ha="left")
-    f.text(10, 25, "Pre-registered success: FULL better than H3 v2 in at least one primary benchmark, no primary",
-           size=8.0, ha="left")
-    f.text(10, 16, "benchmark significantly worse, EMemBench full mode not significantly worse, budgets respected.",
-           size=8.0, ha="left")
+    low = min(e[-1][1] for e in ends)
+    foot = ["Matched budgets: every system stores at most S stored content tokens; at query time the",
+            "context of each question cannot exceed the context that H3 v2 builds for the same question.",
+            "Pre-registered success: FULL better than H3 v2 in at least one primary benchmark, no primary",
+            "benchmark significantly worse, EMemBench full mode not significantly worse, budgets respected."]
+    fh = len(foot) * LH + 8
+    fy = low - 9 - fh
+    assert fy >= 2, "canvas too short: %.1f" % fy
+    f.box(4, fy, 382, fh, dict(fc="#FFFFFF", ec="#BBBBBB", ls="-"), lw=0.7)
+    for k, ln in enumerate(foot):
+        f.text(10, fy + fh - 4 - LH * (k + 0.5), ln, size=8.0, ha="left")
+    print("protocol: free space at bottom %.1f pt" % fy)
     return f.save("fig_experimental_protocol")
 
 
