@@ -29,7 +29,7 @@ Observação: dos cinco, a UNIFOR/PPGIA aparece como afiliação de Nauber, Vlá
 ## Arquivos
 - `main.tex`: manuscrito completo, no template da Information Fusion.
 - `highlights.txt`: os 5 destaques (highlights) exigidos pela Information Fusion, para enviar como arquivo separado chamado "Highlights".
-- `references.bib`: 29 entradas, todas conferidas em 18/12/2026 em fontes primárias (API do arXiv, Crossref, OpenAlex, DOIs da ACL Anthology e cartão do modelo no Hugging Face). Não resta nenhum `% TODO: verify DOI/venue`.
+- `references.bib`: 49 entradas (12 da Information Fusion), as 38 primeiras conferidas em 18–20/12/2026 e as 11 novas no Crossref em 22/12/2026, em fontes primárias (API do arXiv, Crossref, OpenAlex, DOIs da ACL Anthology e cartão do modelo no Hugging Face). Não resta nenhum `% TODO: verify DOI/venue`.
 - `README.md`: este guia.
 - `make_figures.py`: gera as três figuras do Qwen3-VL-4B (matplotlib; rodar `python3 make_figures.py` dentro de `paper/`). Os valores estão no próprio script, copiados dos JSONs de análise, e são conferidos contra os números arredondados das tabelas.
 - `figures/fig1_main_results.{pdf,png}`: forest plot de FULL − H3 v2 e FULL − C1 na T1 (seeds 1–4, incluindo a segurança em EMemBench full) e na confirmação (EMemBench seeds 5–8), com IC 95 %, p de Holm e redução de memória do FULL.

@@ -17,9 +17,9 @@ Repositório: https://github.com/naubergois/sono-memoria-agentes
 | Acompanhar a evolução da pesquisa (falsificação do sono -> fusão de evidências) | [Arco da pesquisa](#2-arco-da-pesquisa-ciência-honesta) |
 | Ver os números verificados e as limitações | [Resultados](#3-principais-resultados-verificados) e [Limitações](#4-limitações-relatadas-no-artigo) |
 | Assistir aos vídeos curtos | [Vídeos da pesquisa](#5-vídeos-da-pesquisa) · [`videos/`](videos/README.md) |
-| Ler o manuscrito | [`paper/main.pdf`](paper/main.pdf) (34 páginas, em inglês) |
+| Ler o manuscrito | [`paper/main.pdf`](paper/main.pdf) (35 páginas, em inglês) |
 | Pegar os arquivos da submissão à revista | [`paper/submission_IF/`](paper/submission_IF/) |
-| Conferir se cada número do artigo bate com os dados | `python3 paper/audit_manuscript.py` (saída esperada: `checks: 672 failures: 0`) |
+| Conferir se cada número do artigo bate com os dados | `python3 paper/audit_manuscript.py` (saída esperada: `checks: 699 failures: 0`) |
 
 ## Resumo
 
@@ -183,7 +183,7 @@ cd sono-memoria-agentes
 python3 paper/audit_manuscript.py
 ```
 
-A auditoria compara cada célula de tabela e um conjunto de afirmações de `paper/main.tex` com os JSONs de análise e confere citações, referências e autores. Saída esperada: `checks: 672 failures: 0`.
+A auditoria compara cada célula de tabela e um conjunto de afirmações de `paper/main.tex` com os JSONs de análise e confere citações, referências e autores. Saída esperada: `checks: 699 failures: 0`.
 
 As análises por rodada podem ser recalculadas a partir das predições armazenadas, por exemplo:
 

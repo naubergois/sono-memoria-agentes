@@ -17,9 +17,9 @@ Repository: https://github.com/naubergois/sono-memoria-agentes
 | Follow how the research evolved (sleep falsification -> evidence fusion) | [Research arc](#2-research-arc-honest-science) |
 | See the verified numbers and the limitations | [Key results](#3-key-verified-results) and [Limitations](#4-limitations-reported-in-the-paper) |
 | Watch the short explainers (Portuguese audio) | [Research videos](#5-research-videos) · [`videos/`](videos/README.md) |
-| Read the manuscript | [`paper/main.pdf`](paper/main.pdf) (34 pages) |
+| Read the manuscript | [`paper/main.pdf`](paper/main.pdf) (35 pages) |
 | Get the files for the journal submission | [`paper/submission_IF/`](paper/submission_IF/) |
-| Check that every number in the paper matches the data | [Reproducing](#reproducing): `python3 paper/audit_manuscript.py` (expected `checks: 672 failures: 0`) |
+| Check that every number in the paper matches the data | [Reproducing](#reproducing): `python3 paper/audit_manuscript.py` (expected `checks: 699 failures: 0`) |
 
 ## Summary
 
@@ -191,7 +191,7 @@ cd sono-memoria-agentes
 python3 paper/audit_manuscript.py
 ```
 
-The audit compares every table cell and a set of statements in `paper/main.tex` with the analysis JSON files and checks citations, references and authors. Expected output: `checks: 672 failures: 0`.
+The audit compares every table cell and a set of statements in `paper/main.tex` with the analysis JSON files and checks citations, references and authors. Expected output: `checks: 699 failures: 0`.
 
 The per-round analyses can be recomputed from the stored predictions, e.g.:
 
