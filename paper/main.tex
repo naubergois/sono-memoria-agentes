@@ -648,7 +648,7 @@ Several implementation facts limit interpretation.
   \item \textbf{Regenerated H3~v2 on Mem-Gallery}: the cause is unconfirmed, so attribution uses C0/C1.
   \item \textbf{Non-reproducible EMemBench generation}: \texttt{play --policy-seed 0} did not reproduce the confirmatory trajectory (141 expected \NA{} questions; 138 evaluated). Families, contrasts and criteria do not depend on this count.
   \item \textbf{Baseline scope}: comparisons cover equal-cost summarization H3~v2, reserve controls C0/C1, and sleep systems H2~v4/v5. A standalone hybrid BM25+dense/RRF baseline under the same stored-content cap, beyond \texttt{M1\_h3} and \texttt{M1\_leve}, is left for future work.
-  \item \textbf{Sleep falsification scope}: H2~v4 and H2~v5 versus H3~v2 were tested with Qwen3-VL-4B. A pre-registered Gemma~3 4B replication is in progress and is not reported here.
+  \item \textbf{Sleep falsification scope}: H2~v4 and H2~v5 versus H3~v2 were tested with Qwen3-VL-4B. Replicating the sleep falsification with a second VLM family (e.g., Gemma~3 4B) is left for future work.
   \item EMemBench uses a seeded random policy without GPT-4o paraphrasing; questions within a group are dependent.
 \end{itemize}
 
