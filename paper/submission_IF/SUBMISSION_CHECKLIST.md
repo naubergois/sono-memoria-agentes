@@ -1,7 +1,7 @@
 # Information Fusion (Elsevier) – Submission package and Editorial Manager upload guide
 
 Manuscript: **Multi-Source Evidence Fusion for Compressed Visual Episodic Memory in VLM Agents under a Strict Storage Budget**
-Source version: branch `nova-tese` (GitHub `main`), revision that addresses the readability review (didactic abstract, FULL defined, 2 didactic figures). Article type: **Research article**.
+Source version: branch `nova-tese` (GitHub `main`), revision that addresses the 23/12/2026 comments of Alexandre Lobo (impersonal abstract; tighter Limitations list with a closing framing paragraph). Article type: **Research article**.
 
 ## 1. Files in this folder and where each one goes
 
@@ -25,7 +25,7 @@ Figure numbering follows the order of appearance in the manuscript: Figure 1 = `
 | --- | --- | --- |
 | Research article: 10–35 pages, including figures, tables, references, appendices and biosketches | 35 pages (pypdf page count; elsarticle preprint, 12 pt, letter; margins set to 1.25 in with `geometry`) | OK (at the limit) |
 | Research article: maximum 50 references | 49 references, 49 cited keys (`audit_manuscript.py`); 12 of them from *Information Fusion* | OK |
-| Abstract ≤ 250 words | 243 words; plain language (no H3 v2 / H2 v4 / H2 v5 codes) | OK, close to the limit |
+| Abstract ≤ 250 words | 239 words (`texcount`); plain language (no H3 v2 / H2 v4 / H2 v5 codes); impersonal voice (`This work proposes FULL, ...`) | OK |
 | Highlights: 3–5 bullets, ≤ 85 characters including spaces, separate editable file | 5 bullets: 63, 77, 81, 77, 84 characters; identical in `highlights.txt`, `main.tex` and `Highlights.docx` | OK |
 | Keywords: maximum 6 | 6 | OK |
 | Highlights mandatory; CRediT contributions required | Highlights present; CRediT section present for all 6 authors | OK |
@@ -35,7 +35,7 @@ Figure numbering follows the order of appearance in the manuscript: Figure 1 = `
 | Data availability | Present (GitHub repository; Zenodo DOI planned) | OK |
 | LaTeX: elsarticle class, editable sources at submission | `elsarticle` preprint; source zip provided | OK |
 | Numbered references in order of appearance | `elsarticle-num` | OK |
-| Automated audit | `checks: 691 failures: 0` (now also checks the 6 figures: expected list and order, uniqueness, one graphic + label + caption per figure environment, didactic labels present) | OK |
+| Automated audit | `checks: 699 failures: 0` | OK |
 
 Sources: the current Guide for Authors on ScienceDirect could not be fetched directly (HTTP 403 from the fetch tools). The requirements above come from the search-engine index of the current guide (article types 10–35 pages / 50 references, abstract ≤ 250 words, highlights required, cover-letter questions, LaTeX source requirement) and from the Wayback Machine copy of 26/02/2024 (highlights 3–5 × 85 characters, ≤ 6 keywords, CRediT, title-page information, competing-interest statement, artwork formats).
 
