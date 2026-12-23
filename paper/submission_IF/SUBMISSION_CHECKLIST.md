@@ -1,13 +1,13 @@
 # Information Fusion (Elsevier) – Submission package and Editorial Manager upload guide
 
 Manuscript: **Multi-Source Evidence Fusion for Compressed Visual Episodic Memory in VLM Agents under a Strict Storage Budget**
-Source version: branch `nova-tese` (GitHub `main`), revision that addresses the 23/12/2026 comments of Alexandre Lobo (impersonal abstract; tighter Limitations list with a closing framing paragraph). Article type: **Research article**.
+Source version: branch `nova-tese` (GitHub `main`), revision that addresses the 23/12/2026 audio comments of Alexandre Lobo (no `\paragraph` / bold run-in lead-ins; Table 2 no longer splits a paragraph; Figure 1 uses “indexed notes”). Article type: **Research article**.
 
 ## 1. Files in this folder and where each one goes
 
 | File | Editorial Manager item type | Status |
 | --- | --- | --- |
-| `Manuscript_Information_Fusion.pdf` | Manuscript (PDF for review; 34 pp., 6 figures) | Ready – byte-identical to `paper/main.pdf` |
+| `Manuscript_Information_Fusion.pdf` | Manuscript (PDF for review; 35 pp., 6 figures) | Ready – byte-identical to `paper/main.pdf` |
 | `Manuscript_LaTeX_Source.zip` | LaTeX Source Files (editable source: `main.tex`, `references.bib`, `figures/fig_method_full_architecture.pdf`, `figures/fig_experimental_protocol.pdf`, `figures/fig3_abstention_sleep.pdf`, `figures/fig1_main_results.pdf`, `figures/fig2_ablations.pdf`, `figures/fig4_cross_vlm_replication.pdf`) | Ready – test-compiled from the zip with tectonic; output 35 pp. |
 | `Highlights.docx` (editable) / `Highlights.txt` | Highlights | Ready – 5 bullets, all ≤ 85 characters |
 | `Cover_Letter.docx` / `Cover_Letter.pdf` | Cover Letter | Ready – answers explicitly the 7 cover-letter questions (Q1–Q7) of the Information Fusion Guide for Authors, using only facts, numbers and references from `paper/main.tex` and `paper/references.bib` |
@@ -23,7 +23,7 @@ Figure numbering follows the order of appearance in the manuscript: Figure 1 = `
 
 | Requirement (Information Fusion Guide for Authors) | Manuscript | Result |
 | --- | --- | --- |
-| Research article: 10–35 pages, including figures, tables, references, appendices and biosketches | 35 pages (pypdf page count; elsarticle preprint, 12 pt, letter; margins set to 1.25 in with `geometry`) | OK (at the limit) |
+| Research article: 10–35 pages, including figures, tables, references, appendices and biosketches | 35 pages (`pdfinfo` page count; elsarticle preprint, 12 pt, letter; margins set to 1.25 in with `geometry`) | OK (at the limit) |
 | Research article: maximum 50 references | 49 references, 49 cited keys (`audit_manuscript.py`); 12 of them from *Information Fusion* | OK |
 | Abstract ≤ 250 words | 239 words (`texcount`); plain language (no H3 v2 / H2 v4 / H2 v5 codes); impersonal voice (`This work proposes FULL, ...`) | OK |
 | Highlights: 3–5 bullets, ≤ 85 characters including spaces, separate editable file | 5 bullets: 63, 77, 81, 77, 84 characters; identical in `highlights.txt`, `main.tex` and `Highlights.docx` | OK |
