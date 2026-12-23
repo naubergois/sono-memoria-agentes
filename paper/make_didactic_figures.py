@@ -119,7 +119,7 @@ def method_figure():
 
     f.box(199, 270, 92, 30, C_NOTE, lw=1.2)
     f.text(245, 290, "Compressed notes", size=8.2, weight="bold")
-    f.text(245, 280.5, r"$\mathcal{N}$  (N_idx family)", size=8.0)
+    f.text(245, 280.5, r"$\mathcal{N}$  (indexed notes)", size=8.0)
     f.arrow((179, 285), (199, 285))
 
     f.box(311, 262, 74, 46, C_STORE, lw=1.4)
