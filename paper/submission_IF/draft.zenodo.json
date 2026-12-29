@@ -1,0 +1,56 @@
+{
+  "_aviso": "RASCUNHO NAO ARQUIVADO - metadados sugeridos para Zenodo (card #20). Licenca ainda nao decidida; nenhum DOI foi gerado. Validar com coautores e remover este campo '_aviso' e preencher 'license' antes de qualquer upload.",
+  "metadata": {
+    "title": "Multi-Source Evidence Fusion for Compressed Visual Episodic Memory in VLM Agents under a Strict Storage Budget",
+    "upload_type": "software",
+    "description": "Code, pre-registration protocols, experimental configurations, analysis scripts and manuscript audit scripts accompanying the manuscript 'Multi-Source Evidence Fusion for Compressed Visual Episodic Memory in VLM Agents under a Strict Storage Budget' (submitted to Information Fusion). Benchmark datasets, model weights and generation caches are not redistributed; upstream licenses apply (including CC BY-NC 4.0 for EMemBench-derived artifacts).",
+    "creators": [
+      {
+        "name": "Gois, Francisco Nauber Bernardo",
+        "orcid": "0000-0001-9361-8659",
+        "affiliation": "Controladoria e Ouvidoria Geral do Estado do Ceara (CGE Ceara); Universidade de Fortaleza (UNIFOR), PPGIA"
+      },
+      {
+        "name": "Coelho, Lucas Alberto Fumagalli",
+        "orcid": "0000-0002-9884-3529",
+        "affiliation": "Fundacao Cearense de Meteorologia e Recursos Hidricos (FUNCEME)"
+      },
+      {
+        "name": "Macedo, Daniel Valente de",
+        "affiliation": "Saxion University of Applied Sciences"
+      },
+      {
+        "name": "Pinheiro, Vladia Celia Monteiro",
+        "orcid": "0000-0002-9851-8304",
+        "affiliation": "Universidade de Fortaleza (UNIFOR), PPGIA"
+      },
+      {
+        "name": "Albuquerque, Adriano Bessa",
+        "orcid": "0000-0002-1491-655X",
+        "affiliation": "Universidade de Fortaleza (UNIFOR), PPGIA"
+      },
+      {
+        "name": "Lobo, Alexandre",
+        "orcid": "0000-0002-6472-8784",
+        "affiliation": "University of Saint Joseph (USJ), Macau"
+      }
+    ],
+    "keywords": [
+      "evidence fusion",
+      "visual episodic memory",
+      "memory compression",
+      "hybrid retrieval",
+      "vision-language models",
+      "pre-registration"
+    ],
+    "license": "PENDENTE_DECISAO_AUTORES_Apache-2.0_ou_MIT",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/naubergois/sono-memoria-agentes",
+        "relation": "isSupplementTo",
+        "type": "software"
+      }
+    ],
+    "notes": "Version/commit to archive must be 50f4b04b94917141210307fd8caf3292d0b87a6b (Revision 4, 35 pages, 49 references, audit 699/699) or a later commit explicitly approved by the authors. EMemBench-derived artifacts are subject to CC BY-NC 4.0."
+  }
+}
