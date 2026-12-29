@@ -32,7 +32,7 @@ Fontes: `paper/submission_IF/Title_Page_and_CRediT.md` (e-mails, afiliações e 
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Francisco Nauber Bernardo Gois | Corresponding author | `francisco.gois@cge.ce.gov.br`; `naubergois@gmail.com` | `0000-0001-9361-8659` (ponte) | `7120891792554138` | CGE Ceará, Fortaleza, Brazil; UNIFOR, PPGIA, Fortaleza, Brazil |
 | 2 | Lucas Alberto Fumagalli Coelho | Co-author | `lucasfumagalli@gmail.com` | `0000-0002-9884-3529` (ponte) | `5854733866085475` | FUNCEME, Fortaleza, Brazil |
-| 3 | Daniel Valente de Macedo | Co-author | `Danielvalentemacedo@gmail.com` | **Não registrado — `[confirmar com Daniel se tem ORCID]`** | `1108754668964591` | Saxion University of Applied Sciences, Deventer, The Netherlands |
+| 3 | Daniel Valente de Macedo | Co-author | `Danielvalentemacedo@gmail.com` (manuscrito) ou `d.valentedemacedo@saxion.nl` (Gêmeo/Transfer EO — confirmar preferência) | `0000-0003-4720-6850` (consta nos `.tex` de Gêmeo e Transfer EO — **confirmar com Daniel**) | `1108754668964591` | Saxion University of Applied Sciences, Deventer, The Netherlands |
 | 4 | Vládia Célia Monteiro Pinheiro | Co-author | `vladiacelia@gmail.com` | `0000-0002-9851-8304` (ponte) | `2991281565518934` | UNIFOR, PPGIA, Fortaleza, Brazil |
 | 5 | Adriano Bessa Albuquerque | Co-author | `adrianoba@unifor.br` | `0000-0002-1491-655X` (ponte) | `2680368743615023` | UNIFOR, PPGIA, Fortaleza, Brazil |
 | 6 | Alexandre Lobo | Co-author | `alexandre.lobo@usj.edu.mo` | `0000-0002-6472-8784` (no manuscrito e na ponte) | — | University of Saint Joseph, Macau, China (Laboratory of Applied Neurosciences, Faculty of Business and Law — nome completo da unidade no cadastro da ponte) |
