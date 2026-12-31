@@ -4,7 +4,7 @@ Preparado em 28/12/2026 por Kimi (card #21). **Nada foi submetido, enviado por e
 
 - **Article type:** Research article
 - **Journal:** Information Fusion (Elsevier)
-- **Versão do manuscrito conferida:** ramo `claude/criticas-31dez` (31/12/2026, sem merge; a `main` continua na Revisão 4, commit `50f4b04`), 35 páginas (limite 10–35), 49 referências (limite 50; 12 da *Information Fusion*), resumo com até 250 palavras (contagem por espaços: 250) (≤ 250), auditoria automática `checks: 813 failures: 0`. PDF para revisão: `paper/submission_IF/Manuscript_Information_Fusion.pdf` (SHA-256 `89e7076758cfe1a45403f9b6614251569fcb3e8b93caf784c733fcf3fbfca88e`, idêntico a `paper/main.pdf`).
+- **Versão do manuscrito conferida:** ramo `claude/criticas-31dez` (31/12/2026, sem merge; a `main` continua na Revisão 4, commit `50f4b04`), 35 páginas (limite 10–35), 49 referências (limite 50; 12 da *Information Fusion*), resumo com até 250 palavras (contagem por espaços: 250) (≤ 250), auditoria automática `checks: 813 failures: 0`. PDF para revisão: `paper/submission_IF/Manuscript_Information_Fusion.pdf` (SHA-256 `a61a71ba817f45545220236f14817ac80b5b61655315f5e7f298f7a80f63891f`, idêntico a `paper/main.pdf`).
 - **Pendências bloqueadoras antes de clicar em "Approve Submission":**
   1. Revisão crítica humana dos coautores (especialmente Seções 2 e 5) e retorno do Alexandre Lobo — card #17 / crítica `ibd11910585` **continuam abertos**.
   2. Confirmação explícita dos 6 autores sobre ordem de autoria, papéis CRediT e declarações.
@@ -99,8 +99,8 @@ Critério usado: especialistas com publicações citadas no manuscrito ou direta
 
 | Arquivo | Tamanho (bytes) | Conferência |
 | --- | --- | --- |
-| `Manuscript_Information_Fusion.pdf` | 489.234 | 35 páginas, SHA-256 idêntico a `paper/main.pdf` (`89e70767…a88e`) |
-| `Manuscript_LaTeX_Source.zip` | 309.105 | `main.tex` e `references.bib` dentro do zip conferidos por leitura direta do zip: **byte-idênticos** aos de `paper/`; contém as 6 figuras PDF referenciadas |
+| `Manuscript_Information_Fusion.pdf` | 489.241 | 35 páginas, SHA-256 idêntico a `paper/main.pdf` (`a61a71ba…891f`) |
+| `Manuscript_LaTeX_Source.zip` | 309.130 | `main.tex` e `references.bib` dentro do zip conferidos por leitura direta do zip: **byte-idênticos** aos de `paper/`; contém as 6 figuras PDF referenciadas |
 | `Highlights.docx` / `Highlights.txt` | 36.990 / 416 | 5 bullets ≤ 85 caracteres (presentes; confirmar se portal aceita `.docx` ou `.txt`) |
 | `Cover_Letter.docx` / `Cover_Letter.pdf` | 42.875 / 131.106 | **Regerados em 31/12/2026** a partir de `paper/cover_letter_IF.md` via `regenerar_cover_letter.py` (Q1 com as 5 referências-chave + 4 artigos extras da *Information Fusion* já citados; 12 IF citadas no total). Verificados reabrindo `.docx` (python-docx) e `.pdf` (pypdf, 5 páginas, fontes Times New Roman embutidas). |
 | `Declaration_of_Interest.docx` / `.txt` | 37.392 / 1.379 | Texto padrão Elsevier "no known competing interests" com os 6 autores. Se o portal oferecer a ferramenta oficial Elsevier Declarations, gerar lá (não converter o `.docx` dela). |
