@@ -3,7 +3,7 @@
 Manuscript: **Multi-Source Evidence Fusion for Compressed Visual Episodic Memory in VLM Agents under a Strict Storage Budget**
 Source version: branch `main` (and `revisao-lobo-2`) at commit `50f4b04` in `~/Projetos/sono-memoria-agentes` (Revision 4 addressing Alexandre Lobo's reviews 2–4 and the 23/12/2026 comments: continuous prose without `\paragraph` / bold run-in lead-ins, Table 2 intact, Figure 1 uses “indexed notes”, Gemma sleep run reported as future work; 35 pages, 49 references, automated audit 699/699). Earlier labels `nova-tese` / `rev2` (`f0c1bf9`) and `/workspace/sono-nt` are superseded. Cover Letter and checklist updates of 28/12/2026 are committed on local branch `kimi/submission-if-50f4b04` on top of `50f4b04` (no changes to `main.tex` or to the manuscript PDF; nothing pushed). Article type: **Research article**.
 
-**Revision of 31/12/2026 (branch `claude/criticas-31dez`, not merged into `main`):** pre-registration described as version-controlled documents without independent registry; new post-hoc Table 13 (FULL − M1_h3, FULL − H2 v5) with script and JSON in `experiments/2026-12-31_contrastes_posthoc`; Holm family sizes explained; replication reported as one of two independent replications. 35 pages, 49 references, audit 813/813.
+**Revision 5, 31/12/2026 (PR #4, merged into `main` as `2c8b4cc`; supersedes the Revision 4 details above):** pre-registration described as version-controlled documents without independent registry; new post-hoc Table 13 (FULL − M1_h3, FULL − H2 v5) with script and JSON in `experiments/2026-12-31_contrastes_posthoc`; Holm family sizes explained; replication reported as one of two independent replications. 35 pages, 49 references, audit 813/813.
 
 ## 1. Files in this folder and where each one goes
 

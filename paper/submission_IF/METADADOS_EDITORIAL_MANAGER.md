@@ -4,7 +4,7 @@ Preparado em 28/12/2026 por Kimi (card #21). **Nada foi submetido, enviado por e
 
 - **Article type:** Research article
 - **Journal:** Information Fusion (Elsevier)
-- **Versão do manuscrito conferida:** ramo `claude/criticas-31dez` (31/12/2026, sem merge; a `main` continua na Revisão 4, commit `50f4b04`), 35 páginas (limite 10–35), 49 referências (limite 50; 12 da *Information Fusion*), resumo com até 250 palavras (contagem por espaços: 250) (≤ 250), auditoria automática `checks: 813 failures: 0`. PDF para revisão: `paper/submission_IF/Manuscript_Information_Fusion.pdf` (SHA-256 `a61a71ba817f45545220236f14817ac80b5b61655315f5e7f298f7a80f63891f`, idêntico a `paper/main.pdf`).
+- **Versão do manuscrito conferida:** Revisão 5 (31/12/2026), na `main` a partir do PR #4 (merge `2c8b4cc`), com acabamento da Tabela 2 em seguida, 35 páginas (limite 10–35), 49 referências (limite 50; 12 da *Information Fusion*), resumo com até 250 palavras (contagem por espaços: 250) (≤ 250), auditoria automática `checks: 813 failures: 0`. PDF para revisão: `paper/submission_IF/Manuscript_Information_Fusion.pdf` (SHA-256 `ad83662d0f0b24242e138da91bd30c70bc1035955fd48b8848d3842b1088a0ea`, idêntico a `paper/main.pdf`).
 - **Pendências bloqueadoras antes de clicar em "Approve Submission":**
   1. Revisão crítica humana dos coautores (especialmente Seções 2 e 5) e retorno do Alexandre Lobo — card #17 / crítica `ibd11910585` **continuam abertos**.
   2. Confirmação explícita dos 6 autores sobre ordem de autoria, papéis CRediT e declarações.
@@ -14,7 +14,7 @@ Preparado em 28/12/2026 por Kimi (card #21). **Nada foi submetido, enviado por e
 
 Multi-Source Evidence Fusion for Compressed Visual Episodic Memory in VLM Agents under a Strict Storage Budget
 
-> **Revisão de 31/12/2026, ramo `claude/criticas-31dez`, ainda sem merge na `main`:** quatro críticas tratadas (pré-registro, Tabela 13 post hoc FULL − M1_h3 e FULL − H2 v5, famílias de Holm, contagem 2/3). O pacote deste ramo corresponde ao manuscrito do ramo.
+> **Revisão 5, de 31/12/2026 (PR #4, merge `2c8b4cc`):** quatro críticas tratadas (pré-registro, Tabela 13 post hoc FULL − M1_h3 e FULL − H2 v5, famílias de Holm, contagem 2/3). O pacote corresponde ao manuscrito desta revisão. Os coautores ainda precisam ler e aprovar esta versão.
 
 ## 2. Abstract
 
@@ -99,14 +99,14 @@ Critério usado: especialistas com publicações citadas no manuscrito ou direta
 
 | Arquivo | Tamanho (bytes) | Conferência |
 | --- | --- | --- |
-| `Manuscript_Information_Fusion.pdf` | 489.241 | 35 páginas, SHA-256 idêntico a `paper/main.pdf` (`a61a71ba…891f`) |
-| `Manuscript_LaTeX_Source.zip` | 309.130 | `main.tex` e `references.bib` dentro do zip conferidos por leitura direta do zip: **byte-idênticos** aos de `paper/`; contém as 6 figuras PDF referenciadas |
+| `Manuscript_Information_Fusion.pdf` | 489.252 | 35 páginas, SHA-256 idêntico a `paper/main.pdf` (`ad83662d…a0ea`) |
+| `Manuscript_LaTeX_Source.zip` | 309.127 | `main.tex` e `references.bib` dentro do zip conferidos por leitura direta do zip: **byte-idênticos** aos de `paper/`; contém as 6 figuras PDF referenciadas |
 | `Highlights.docx` / `Highlights.txt` | 36.990 / 416 | 5 bullets ≤ 85 caracteres (presentes; confirmar se portal aceita `.docx` ou `.txt`) |
 | `Cover_Letter.docx` / `Cover_Letter.pdf` | 42.875 / 131.106 | **Regerados em 31/12/2026** a partir de `paper/cover_letter_IF.md` via `regenerar_cover_letter.py` (Q1 com as 5 referências-chave + 4 artigos extras da *Information Fusion* já citados; 12 IF citadas no total). Verificados reabrindo `.docx` (python-docx) e `.pdf` (pypdf, 5 páginas, fontes Times New Roman embutidas). |
 | `Declaration_of_Interest.docx` / `.txt` | 37.392 / 1.379 | Texto padrão Elsevier "no known competing interests" com os 6 autores. Se o portal oferecer a ferramenta oficial Elsevier Declarations, gerar lá (não converter o `.docx` dela). |
-| `Title_Page_and_CRediT.docx` / `.md` | 39.694 / 6.976 | Título, 6 autores, afiliações, e-mails, CRediT, funding, competência, IA generativa e disponibilidade. Arquivos datados de 24/12 09:42 (posteriores ao commit `50f4b04` de 23/12 20:27, cuja mensagem indica `submission_IF` atualizado); resumo atualizado em 31/12/2026 para o ramo `claude/criticas-31dez` (ORCIDs adicionais da ponte constam na Seção 4 acima). |
+| `Title_Page_and_CRediT.docx` / `.md` | 39.694 / 6.976 | Título, 6 autores, afiliações, e-mails, CRediT, funding, competência, IA generativa e disponibilidade. Arquivos datados de 24/12 09:42 (posteriores ao commit `50f4b04` de 23/12 20:27, cuja mensagem indica `submission_IF` atualizado); resumo atualizado em 31/12/2026 (Revisão 5) (ORCIDs adicionais da ponte constam na Seção 4 acima). |
 | `figures/` | 6 PDFs vetoriais + 6 PNGs 300 dpi + legendas | Mesmos arquivos de `paper/figures/` |
-| `SUBMISSION_CHECKLIST.md` | atualizado 31/12/2026 | Ramo `claude/criticas-31dez` (sem merge), auditoria 813/813, 35p/49 refs e M1 atualizados |
+| `SUBMISSION_CHECKLIST.md` | atualizado 31/12/2026 | Revisão 5 (PR #4), auditoria 813/813, 35p/49 refs e M1 atualizados |
 
 ## 11. Campos de formulário no portal (respostas sugeridas — conferir contra o texto do manuscrito)
 
