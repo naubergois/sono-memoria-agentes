@@ -27,7 +27,7 @@ Vision-language model (VLM) agents with long multimodal histories must compress 
 
 1. **Study 1 (pre-registered falsification).** Computational "sleep" consolidation (replay, prototypes, pattern separation; H2 v4 and H2 v5) did not outperform H3 v2 with Qwen3-VL-4B. Lexical-dense retrieval fusion was the only positive signal.
 2. **Study 2 (FULL).** A budget-preserving evidence-fusion system combining two-stage lexical-dense rank fusion (M1), a coverage register (M2), a hippocampal-style index with selective re-reading of retained originals (M3) and per-fact provenance tags (M4).
-3. **Confirmation and replication.** FULL was confirmed on unseen EMemBench seeds 5-8 and replicated with two further VLM families (Gemma 3 4B, Ministral-3-3B). Across the three families, 2/3 replicate the EMemBench retrieval gain, 2/3 the Mem-Gallery gain, and 3/3 meet the storage reduction with no statistically detected regressions on the pre-specified contrasts. Limitations (Gemma 3 4B on EMemBench retrieval, inconclusive single-mechanism ablations, clustered confidence intervals that include zero) are reported in the paper.
+3. **Confirmation and replication.** FULL was confirmed on unseen EMemBench seeds 5-8 and tested in two independent replications (Gemma 3 4B, Ministral-3-3B). Each of the two retrieval gains recurred in one of the two replications (EMemBench with Ministral-3-3B, Mem-Gallery with Gemma 3 4B), and all three families meet the storage reduction with no statistically detected regressions on the pre-specified contrasts. Limitations (Gemma 3 4B on EMemBench retrieval, inconclusive single-mechanism ablations, clustered confidence intervals that include zero) are reported in the paper.
 
 All models are local 4-bit VLMs run with MLX on Apple Silicon; no paid API and no LLM judge were used.
 
@@ -69,7 +69,7 @@ The new thesis: the accuracy lost by compressed memory comes from a loss of *fus
 
 M2 and M4 share one evidence block of at most 40 tokens. To pay for the register, tags and archive inside the same budget, the notes are regenerated with a slightly smaller cap (the "reserve"); the controls **C0** and **C1** use the same shorter notes without any mechanism, so they measure this "reserve tax".
 
-Because the new thesis was formulated after seeing Study 1 results on the same benchmarks, its design, contrasts and decision criteria were **pre-registered before evaluation**, the EMemBench gain was checked on **previously unseen seeds 5-8**, and the system was replicated, under separate pre-registrations, with **two further VLM families**.
+Because the new thesis was formulated after seeing Study 1 results on the same benchmarks, its design, contrasts and decision criteria were **pre-registered before evaluation** (documents committed to this repository before the runs; no independent registry, and the repository was made public after the runs), the EMemBench gain was checked on **previously unseen seeds 5-8**, and the system was replicated, under separate pre-registrations, with **two further VLM families**.
 
 ## 3. Key verified results
 
@@ -82,7 +82,7 @@ Differences are FULL - H3 v2 in retrieval (rag) mode unless stated otherwise; "H
 | Gemma 3 4B, seeds 1-4 | +0.0181, Holm p = 0.3408 (equivalent) | -0.0040, equivalent | **+0.0901**, Holm p = 0.0009 | Not replicated (EMemBench criterion) |
 | Ministral-3-3B, seeds 1-4 | **+0.0862**, Holm p = 0.0003 | +0.0034, equivalent | +0.0119, inconclusive | Replicated |
 
-**Three-family summary.** 2/3 families replicate the EMemBench retrieval gain (Qwen3-VL-4B and Ministral-3-3B), 2/3 replicate the Mem-Gallery gain (Qwen3-VL-4B and Gemma 3 4B), and 3/3 meet the >= 40 % stored-content-token cap and the context constraints, with no statistically detected regressions on the pre-specified contrasts.
+**Three-family summary.** The EMemBench retrieval gain appears in 2 of 3 families (Qwen3-VL-4B and Ministral-3-3B) and the Mem-Gallery gain in 2 of 3 (Qwen3-VL-4B and Gemma 3 4B). These counts include Qwen3-VL-4B, where the effects were first observed: among the two independent replications, each gain recurs in one. All 3 families meet the >= 40 % stored-content-token cap and the context constraints, with no statistically detected regressions on the pre-specified contrasts.
 
 Other results reported in the paper:
 
@@ -90,6 +90,7 @@ Other results reported in the paper:
 - **Safety check.** On EMemBench in full mode, FULL was equivalent to H3 v2 with Qwen3-VL-4B (+0.0016) and Ministral-3-3B (+0.0144) and better with Gemma 3 4B (+0.0473, p = 0.0006).
 - **Attribution against the reserve control C1.** FULL - C1 on EMemBench rag: +0.0373 (Qwen3-VL-4B, seeds 1-4), +0.0337 (seeds 5-8, Holm p = 0.0210), +0.0458 (Ministral-3-3B, Holm p = 0.0072), -0.0070 (Gemma 3 4B, equivalent).
 - **Abstention on "not answerable" EMemBench questions.** Ministral-3-3B replicated it (FULL - C1 rag +0.0959, Holm p = 0.0356). With Qwen3-VL-4B on seeds 5-8, FULL - H3 v2 was +0.1087 (Holm p = 0.0440) but the pre-registered abstention contrast FULL - C1 was inconclusive (+0.0942, Holm p = 0.0855). Gemma 3 4B gained +0.2466 in full mode (Holm p = 0.0003) but was inconclusive in rag.
+- **Post-hoc contrasts (not pre-registered; `experiments/2026-12-31_contrastes_posthoc`).** With Qwen3-VL-4B, FULL showed no detectable gain over hybrid retrieval alone (M1_h3) on any benchmark. FULL beat M1_h3 with Ministral-3-3B on EMemBench (+0.0568, Holm p = 0.0009) and with Gemma 3 4B on Mem-Gallery (+0.0505, Holm p = 0.0417, clustered CI including zero). FULL - H2 v5: +0.0001 on EMemBench, +0.0263 on MemEye (inconclusive), +0.1134 on Mem-Gallery (Holm p = 0.0003).
 - **Secondary aggregate (Qwen3-VL-4B).** Positive over the three benchmarks (standardized permutation z = +0.090, p = 0.0007).
 
 ## 4. Limitations reported in the paper

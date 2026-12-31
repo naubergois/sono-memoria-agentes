@@ -27,7 +27,7 @@ Agentes baseados em modelos de visão-linguagem (VLMs) com históricos multimoda
 
 1. **Estudo 1 (falsificação pré-registrada).** A consolidação por "sono" computacional (replay, protótipos, separação de padrões; H2 v4 e H2 v5) não superou o H3 v2 com o Qwen3-VL-4B. A fusão de recuperação léxica-densa foi o único sinal positivo.
 2. **Estudo 2 (FULL).** Um sistema de fusão de evidências que preserva o orçamento, combinando fusão de rankings léxica-densa em dois estágios (M1), um registro de cobertura (M2), um índice inspirado no hipocampo com releitura seletiva de originais retidos (M3) e etiquetas de proveniência por fato (M4).
-3. **Confirmação e replicação.** O FULL foi confirmado em seeds inéditas 5-8 do EMemBench e replicado em mais duas famílias de VLMs (Gemma 3 4B e Ministral-3-3B). Entre as três famílias, 2/3 replicam o ganho de recuperação no EMemBench, 2/3 o ganho no Mem-Gallery, e 3/3 cumprem a redução de armazenamento, sem regressões estatisticamente detectadas nos contrastes pré-especificados.
+3. **Confirmação e replicação.** O FULL foi confirmado em seeds inéditas 5-8 do EMemBench e testado em duas replicações independentes (Gemma 3 4B e Ministral-3-3B). Cada um dos dois ganhos de recuperação reapareceu em uma das duas replicações (EMemBench no Ministral-3-3B, Mem-Gallery no Gemma 3 4B), e as três famílias cumprem a redução de armazenamento, sem regressões estatisticamente detectadas nos contrastes pré-especificados.
 
 Todos os modelos são VLMs locais em 4 bits, executados com MLX em Apple Silicon; não foram usadas APIs pagas nem juiz LLM.
 
@@ -82,7 +82,7 @@ As diferenças são FULL - H3 v2 no modo de recuperação (rag), salvo indicaç�
 | Gemma 3 4B, seeds 1-4 | +0,0181, Holm p = 0,3408 (equivalente) | -0,0040, equivalente | **+0,0901**, Holm p = 0,0009 | Não replicada (critério do EMemBench) |
 | Ministral-3-3B, seeds 1-4 | **+0,0862**, Holm p = 0,0003 | +0,0034, equivalente | +0,0119, inconclusivo | Replicada |
 
-**Resumo das três famílias.** 2/3 das famílias replicam o ganho de recuperação no EMemBench (Qwen3-VL-4B e Ministral-3-3B), 2/3 replicam o ganho no Mem-Gallery (Qwen3-VL-4B e Gemma 3 4B), e 3/3 cumprem o teto de >= 40 % de redução dos tokens de conteúdo armazenados e as restrições de contexto, sem regressões estatisticamente detectadas nos contrastes pré-especificados.
+**Resumo das três famílias.** O ganho de recuperação no EMemBench aparece em 2 de 3 famílias (Qwen3-VL-4B e Ministral-3-3B) e o do Mem-Gallery em 2 de 3 (Qwen3-VL-4B e Gemma 3 4B). Essas contagens incluem o Qwen3-VL-4B, onde os efeitos foram observados primeiro: entre as duas replicações independentes, cada ganho reaparece em uma. As 3 famílias cumprem o teto de >= 40 % de redução dos tokens de conteúdo armazenados e as restrições de contexto, sem regressões estatisticamente detectadas nos contrastes pré-especificados.
 
 Outros resultados relatados no artigo:
 
@@ -90,6 +90,7 @@ Outros resultados relatados no artigo:
 - **Checagem de segurança.** No EMemBench em modo completo, o FULL foi equivalente ao H3 v2 com Qwen3-VL-4B (+0,0016) e Ministral-3-3B (+0,0144) e melhor com Gemma 3 4B (+0,0473, p = 0,0006).
 - **Atribuição contra o controle de reserva C1.** FULL - C1 no EMemBench rag: +0,0373 (Qwen3-VL-4B, seeds 1-4), +0,0337 (seeds 5-8, Holm p = 0,0210), +0,0458 (Ministral-3-3B, Holm p = 0,0072), -0,0070 (Gemma 3 4B, equivalente).
 - **Abstenção em perguntas "sem resposta" do EMemBench.** O Ministral-3-3B replicou (FULL - C1 rag +0,0959, Holm p = 0,0356). Com o Qwen3-VL-4B nas seeds 5-8, FULL - H3 v2 foi +0,1087 (Holm p = 0,0440), mas o contraste pré-registrado de abstenção FULL - C1 foi inconclusivo (+0,0942, Holm p = 0,0855). O Gemma 3 4B ganhou +0,2466 em modo completo (Holm p = 0,0003), mas foi inconclusivo em rag.
+- **Contrastes post hoc (não pré-registrados; `experiments/2026-12-31_contrastes_posthoc`).** Com o Qwen3-VL-4B, o FULL não mostrou ganho detectável sobre a recuperação híbrida sozinha (M1_h3) em nenhum benchmark. O FULL superou o M1_h3 com o Ministral-3-3B no EMemBench (+0,0568, Holm p = 0,0009) e com o Gemma 3 4B no Mem-Gallery (+0,0505, Holm p = 0,0417, IC agrupado inclui zero). FULL - H2 v5: +0,0001 no EMemBench, +0,0263 no MemEye (inconclusivo), +0,1134 no Mem-Gallery (Holm p = 0,0003).
 - **Agregado secundário (Qwen3-VL-4B).** Positivo nos três benchmarks (permutação padronizada z = +0,090, p = 0,0007).
 
 ## 4. Limitações relatadas no artigo
