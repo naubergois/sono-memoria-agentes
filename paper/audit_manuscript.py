@@ -292,6 +292,22 @@ eq(nums_g5[0], q_g5_em, "tab:families qwen G5 em"); eq(nums_g5[1], q_g5_em_s58, 
 eq(first_num(r_g5[2]), find(vf["G5"], A="FULL", B="C1", mode="rag")["diff"], "tab:families gemma G5 em")
 eq(first_num(r_g5[3]), find(vf3["G5"], A="FULL", B="C1", mode="rag")["diff"], "tab:families ministral G5 em")
 
+# ---------- Table posthoc (exploratory, not pre-registered) ----------
+ph = L("experiments/2026-12-31_contrastes_posthoc/analise_posthoc.json")
+ph_rows = ph["full_vs_m1h3"] + ph["full_vs_h2v5"]
+ok(len(T.get("tab:posthoc", [])) == len(ph_rows) == 13, "tab:posthoc row count")
+for r in T.get("tab:posthoc", []):
+    Bc = r[0].partition(" - ")[2].strip()
+    seeds = "5-8" if "s5--8" in r[1] else "1-4"
+    rec = find(ph_rows, vlm=r[1].replace("(s5--8)", "").strip(), B=Bc, bench=B[r[2]], seeds=seeds)
+    ok(rec is not None, "tab:posthoc row not found %s" % r)
+    if rec is None: continue
+    lab = "tab:posthoc " + " ".join(r[:3])
+    check_contrast(r[3], rec, lab, "p_holm", r[5])
+    lo, hi = ci(r[4])[:2]
+    eq(lo, rec["c_lo"], lab + " c_lo"); eq(hi, rec["c_hi"], lab + " c_hi")
+    ok(r[6] == {"melhor": "better", "equivalente": "equivalent", "inconclusivo": "inconclusive", "pior": "worse"}[rec["classe"]], lab + " class")
+
 # ---------- Prose statements: (label, substring that must appear in tex, condition on data) ----------
 def has(s):
     return s in tex
@@ -407,6 +423,17 @@ for x in conf["contagens"]:
     cnt[x.get("seeds")][0] += x["perguntas"]; cnt[x.get("seeds")][1] += x["not_answerable"]
 prose("counts seeds 5-8", "643 questions, of which 138 are \\NA{}", cnt.get("5-8") == [643, 138])
 prose("counts seeds 1-4", "650 questions, of which 146 are \\NA{}", cnt.get("1-4") == [650, 146])
+
+phf = lambda k, **kw: find(ph[k], **kw)
+_a, _b, _c = phf("full_vs_m1h3", vlm="Ministral-3-3B", bench="emembench"), phf("full_vs_m1h3", vlm="Ministral-3-3B", bench="memeye"), phf("full_vs_m1h3", vlm="Gemma 3 4B", bench="memgallery")
+prose("posthoc Ministral EMemBench", "Ministral-3-3B on EMemBench ($+0.0568$, two-level CI excluding zero)", rnd(_a["diff"], 4) == 0.0568 and _a["c_lo"] > 0)
+prose("posthoc Ministral MemEye", "negative, inconclusive difference on MemEye ($-0.0371$)", rnd(_b["diff"], 4) == -0.0371 and _b["classe"] == "inconclusivo")
+prose("posthoc Gemma Mem-Gallery", "Gemma~3 4B on Mem-Gallery ($+0.0505$, two-level CI including zero)", rnd(_c["diff"], 4) == 0.0505 and _c["c_lo"] < 0 < _c["c_hi"])
+_h = phf("h2v5_vs_h3_holm3_rag", bench="emembench")
+prose("posthoc v5 Holm over 3", "the adjusted $p$ of H2~v5 would be $0.0303$", rnd(_h["p_holm3"], 4) == 0.0303)
+_d, _e = phf("full_vs_h2v5", bench="emembench"), phf("full_vs_h2v5", bench="memgallery")
+prose("posthoc FULL vs v5 EMemBench", "the same accuracy ($+0.0001$)", rnd(_d["diff"], 4) == 0.0001)
+prose("posthoc FULL vs v5 Mem-Gallery", "lies on Mem-Gallery ($+0.1134$, Holm $p=0.0003$)", rnd(_e["diff"], 4) == 0.1134 and rnd(_e["p_holm"], 4) == 0.0003)
 
 # ---------- highlights ----------
 items = [l[2:].strip() for l in high.splitlines() if l.startswith("- ")]

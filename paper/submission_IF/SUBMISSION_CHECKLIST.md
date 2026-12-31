@@ -3,6 +3,8 @@
 Manuscript: **Multi-Source Evidence Fusion for Compressed Visual Episodic Memory in VLM Agents under a Strict Storage Budget**
 Source version: branch `main` (and `revisao-lobo-2`) at commit `50f4b04` in `~/Projetos/sono-memoria-agentes` (Revision 4 addressing Alexandre Lobo's reviews 2–4 and the 23/12/2026 comments: continuous prose without `\paragraph` / bold run-in lead-ins, Table 2 intact, Figure 1 uses “indexed notes”, Gemma sleep run reported as future work; 35 pages, 49 references, automated audit 699/699). Earlier labels `nova-tese` / `rev2` (`f0c1bf9`) and `/workspace/sono-nt` are superseded. Cover Letter and checklist updates of 28/12/2026 are committed on local branch `kimi/submission-if-50f4b04` on top of `50f4b04` (no changes to `main.tex` or to the manuscript PDF; nothing pushed). Article type: **Research article**.
 
+**Revision of 31/12/2026 (branch `claude/criticas-31dez`, not merged into `main`):** pre-registration described as version-controlled documents without independent registry; new post-hoc Table 13 (FULL − M1_h3, FULL − H2 v5) with script and JSON in `experiments/2026-12-31_contrastes_posthoc`; Holm family sizes explained; replication reported as one of two independent replications. 35 pages, 49 references, audit 813/813.
+
 ## 1. Files in this folder and where each one goes
 
 | File | Editorial Manager item type | Status |
@@ -25,8 +27,8 @@ Figure numbering follows the order of appearance in the manuscript: Figure 1 = `
 | --- | --- | --- |
 | Research article: 10–35 pages, including figures, tables, references, appendices and biosketches | 35 pages (`pdfinfo` page count; elsarticle preprint, 12 pt, letter; margins set to 1.25 in with `geometry`) | OK (at the limit) |
 | Research article: maximum 50 references | 49 references, 49 cited keys (`audit_manuscript.py`); 12 of them from *Information Fusion* | OK |
-| Abstract ≤ 250 words | 239 words (`texcount`); plain language (no H3 v2 / H2 v4 / H2 v5 codes); impersonal voice (`This work proposes FULL, ...`) | OK |
-| Highlights: 3–5 bullets, ≤ 85 characters including spaces, separate editable file | 5 bullets: 63, 77, 81, 77, 84 characters; identical in `highlights.txt`, `main.tex` and `Highlights.docx` | OK |
+| Abstract ≤ 250 words | 250 words (whitespace count, at the limit); plain language (no H3 v2 / H2 v4 / H2 v5 codes); impersonal voice (`This work proposes FULL, ...`) | OK |
+| Highlights: 3–5 bullets, ≤ 85 characters including spaces, separate editable file | 5 bullets: 79, 77, 76, 73, 84 characters; identical in `highlights.txt`, `main.tex` and `Highlights.docx` | OK |
 | Keywords: maximum 6 | 6 | OK |
 | Highlights mandatory; CRediT contributions required | Highlights present; CRediT section present for all 6 authors | OK |
 | Funding statement | "This research was supported by the Universidade de Fortaleza (UNIFOR) / Fundação Edson Queiroz…" (no grant number) | OK |
@@ -35,7 +37,7 @@ Figure numbering follows the order of appearance in the manuscript: Figure 1 = `
 | Data availability | Present (GitHub repository; Zenodo DOI planned) | OK |
 | LaTeX: elsarticle class, editable sources at submission | `elsarticle` preprint; source zip provided | OK |
 | Numbered references in order of appearance | `elsarticle-num` | OK |
-| Automated audit | `checks: 699 failures: 0` | OK |
+| Automated audit | `checks: 813 failures: 0` | OK |
 
 Sources: the current Guide for Authors on ScienceDirect could not be fetched directly (HTTP 403 from the fetch tools). The requirements above come from the search-engine index of the current guide (article types 10–35 pages / 50 references, abstract ≤ 250 words, highlights required, cover-letter questions, LaTeX source requirement) and from the Wayback Machine copy of 26/02/2024 (highlights 3–5 × 85 characters, ≤ 6 keywords, CRediT, title-page information, competing-interest statement, artwork formats).
 
