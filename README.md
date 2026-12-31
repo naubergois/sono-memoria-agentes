@@ -54,7 +54,7 @@ All models are local 4-bit VLMs run with MLX on Apple Silicon; no paid API and n
   - Both sleep versions and H3 v2 reduce memory by at least 40 %, so compression alone does not distinguish sleep from summarization.
 - **What survived.** The only component with a demonstrated positive effect was **lexical-dense retrieval fusion** (BM25 combined with dense retrieval by reciprocal rank fusion), and only on Mem-Gallery. This negative result motivated Study 2.
 
-The scope of the sleep falsification is Qwen3-VL-4B; the paper notes that a pre-registered replication with Gemma 3 4B was in progress and is not reported in the manuscript.
+The scope of the sleep falsification is Qwen3-VL-4B; replicating it with a second VLM family (e.g., Gemma 3 4B) is left for future work.
 
 ### Study 2: multi-source evidence fusion (FULL = M1 + M2 + M3 + M4)
 

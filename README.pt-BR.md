@@ -54,7 +54,7 @@ Todos os modelos são VLMs locais em 4 bits, executados com MLX em Apple Silicon
   - As duas versões de sono e o H3 v2 reduzem a memória em pelo menos 40 %, então a compressão sozinha não diferencia sono de sumarização.
 - **O que sobrou.** O único componente com efeito positivo demonstrado foi a **fusão de recuperação léxica-densa** (BM25 combinado com recuperação densa por fusão de rankings recíprocos), e apenas no Mem-Gallery. Esse resultado negativo motivou o Estudo 2.
 
-O escopo da falsificação do sono é o Qwen3-VL-4B; o artigo registra que uma replicação pré-registrada com o Gemma 3 4B estava em andamento e não é relatada no manuscrito.
+O escopo da falsificação do sono é o Qwen3-VL-4B; replicá-la com uma segunda família de VLM (por exemplo, o Gemma 3 4B) fica como trabalho futuro.
 
 ### Estudo 2: fusão de evidências multi-fonte (FULL = M1 + M2 + M3 + M4)
 
